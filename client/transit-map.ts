@@ -1,6 +1,7 @@
 type Point = { x: number; y: number };
 type Stop = Point & { label: string };
 export type VehicleMarker = Point & { label: string; heading: Point };
+export type MapLine = { color: string; stops: Stop[]; paths: Point[][] };
 type View = { left: number; top: number; width: number; height: number };
 
 const TICK_SPACINGS = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000];
@@ -24,9 +25,7 @@ function svg<K extends keyof SVGElementTagNameMap>(
 }
 
 export function createTransitMap(root: SVGSVGElement) {
-  let color = "#000";
-  let stops: Stop[] = [];
-  let paths: Point[][] = [];
+  let lines: MapLine[] = [];
   let vertices: Point[] = [];
   let vehicle: VehicleMarker | undefined;
   let showJoints = false;
@@ -35,18 +34,13 @@ export function createTransitMap(root: SVGSVGElement) {
   let moved = false;
   let frame = 0;
 
-  function setData(
-    lineColor: string,
-    lineStops: Stop[],
-    linePaths: Point[][],
-    selectedVehicle?: VehicleMarker,
-  ) {
-    color = lineColor;
-    stops = lineStops;
-    paths = linePaths;
+  function setData(mapLines: MapLine[], selectedVehicle?: VehicleMarker) {
+    lines = mapLines;
     vehicle = selectedVehicle;
     vertices = [
-      ...new Map(paths.flat().map((p) => [`${p.x},${p.y}`, p])).values(),
+      ...new Map(
+        lines.flatMap((l) => l.paths.flat()).map((p) => [`${p.x},${p.y}`, p]),
+      ).values(),
     ];
     fit = fitView();
     if (!moved || !view) view = { ...fit };
@@ -54,7 +48,7 @@ export function createTransitMap(root: SVGSVGElement) {
   }
 
   function fitView(): View {
-    const all = [...stops, ...paths.flat()];
+    const all = lines.flatMap((l) => [...l.stops, ...l.paths.flat()]);
     const xs = all.map((p) => p.x);
     const ys = all.map((p) => -p.y);
     const span = Math.max(
@@ -174,15 +168,17 @@ export function createTransitMap(root: SVGSVGElement) {
         },
         "y (north)",
       ),
-      ...paths.map((path) =>
-        svg("polyline", {
-          ...line,
-          points: path.map(({ x, y }) => `${x},${-y}`).join(" "),
-          fill: "none",
-          stroke: color,
-          "stroke-width": 2.5,
-          "stroke-linejoin": "round",
-        }),
+      ...lines.flatMap(({ color, paths }) =>
+        paths.map((path) =>
+          svg("polyline", {
+            ...line,
+            points: path.map(({ x, y }) => `${x},${-y}`).join(" "),
+            fill: "none",
+            stroke: color,
+            "stroke-width": 2.5,
+            "stroke-linejoin": "round",
+          }),
+        ),
       ),
       ...(showJoints ? vertices : []).map(({ x, y }) =>
         svg("circle", {
@@ -194,24 +190,26 @@ export function createTransitMap(root: SVGSVGElement) {
           "fill-opacity": 0.5,
         }),
       ),
-      ...stops.map(({ label, x, y }) => {
-        const dot = svg("circle", {
-          cx: x,
-          cy: -y,
-          r: unit * 0.7,
-          fill: color,
-          stroke: "#333",
-          "stroke-width": unit * 0.12,
-        });
-        dot.append(
-          svg(
-            "title",
-            {},
-            `${label}: x ${x.toFixed(1)} m, y ${y.toFixed(1)} m`,
-          ),
-        );
-        return dot;
-      }),
+      ...lines.flatMap(({ color, stops }) =>
+        stops.map(({ label, x, y }) => {
+          const dot = svg("circle", {
+            cx: x,
+            cy: -y,
+            r: unit * 0.7,
+            fill: color,
+            stroke: "#333",
+            "stroke-width": unit * 0.12,
+          });
+          dot.append(
+            svg(
+              "title",
+              {},
+              `${label}: x ${x.toFixed(1)} m, y ${y.toFixed(1)} m`,
+            ),
+          );
+          return dot;
+        }),
+      ),
       ...(vehicle ? drawVehicle(vehicle, unit) : []),
     );
   }

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>TTC Line 1 state</title>
+    <title>TTC lines state</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
@@ -24,6 +24,10 @@
           <label>
             <input id="show-joints" type="checkbox" />
             Show joints
+          </label>
+          <label>
+            Line
+            <select id="line"></select>
           </label>
           <label>
             Vehicle
@@ -48,7 +52,7 @@
         <div class="chart-controls">
           <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
           <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
-          <button id="zoom-fit" type="button" aria-label="Fit the line">
+          <button id="zoom-fit" type="button" aria-label="Fit the lines">
             Fit
           </button>
         </div>

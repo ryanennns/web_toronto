@@ -7,7 +7,6 @@ import { drawVelocityChart } from "./velocity-chart.ts";
 
 const historySeconds = 90;
 
-const lineId = "ttc-line-1";
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
 
 const statusEl = document.querySelector<HTMLElement>("#status")!;
@@ -28,12 +27,15 @@ showJoints.addEventListener("change", () =>
   map.setShowJoints(showJoints.checked),
 );
 
+const lineSelect = document.querySelector<HTMLSelectElement>("#line")!;
 const vehicleSelect = document.querySelector<HTMLSelectElement>("#vehicle")!;
 const zoomVehicle = document.querySelector<HTMLButtonElement>("#zoom-vehicle")!;
 const vehicleInfo = document.querySelector<HTMLElement>("#vehicle-info")!;
-let selectedVehicleId = new URLSearchParams(location.hash.slice(1)).get(
-  "vehicle",
-);
+const hashParams = new URLSearchParams(location.hash.slice(1));
+let selectedVehicleId = hashParams.get("vehicle");
+// Vehicle ids are "<line id>:vehicle-NN", so a vehicle link implies its line.
+let selectedLineId =
+  hashParams.get("line") ?? selectedVehicleId?.split(":")[0] ?? "ttc-line-1";
 let selectedMarker: VehicleMarker | undefined;
 
 const velocityHistory = createVelocityHistory(historySeconds, TICKS_PER_SECOND);
@@ -69,19 +71,27 @@ function renderVehiclePanel(line: TransitLine, vehicle?: TransitVehicle) {
       : "");
 }
 
+function writeHash() {
+  const params = new URLSearchParams({ line: selectedLineId });
+  if (selectedVehicleId) params.set("vehicle", selectedVehicleId);
+  history.replaceState(null, "", `#${params}`);
+}
+
 function selectVehicle(id: string | null) {
   selectedVehicleId = id || null;
   vehicleSelect.value = selectedVehicleId ?? "";
-  history.replaceState(
-    null,
-    "",
-    selectedVehicleId
-      ? `#${new URLSearchParams({ vehicle: selectedVehicleId })}`
-      : location.pathname + location.search,
-  );
+  writeHash();
   render();
 }
 
+function selectLine(id: string) {
+  selectedLineId = id;
+  if (!selectedVehicleId?.startsWith(`${id}:`)) selectedVehicleId = null;
+  writeHash();
+  render();
+}
+
+lineSelect.addEventListener("change", () => selectLine(lineSelect.value));
 vehicleSelect.addEventListener("change", () =>
   selectVehicle(vehicleSelect.value),
 );
@@ -97,6 +107,17 @@ stateEl.addEventListener("pointerdown", (event) => {
 
 const shortId = (vehicle: TransitVehicle) =>
   vehicle.id.split(":").at(-1) ?? vehicle.id;
+
+function syncLineOptions(lines: TransitLine[]) {
+  const ids = lines.map((line) => line.id);
+  const current = [...lineSelect.options].map((o) => o.value);
+  if (current.join() !== ids.join()) {
+    lineSelect.replaceChildren(
+      ...lines.map((line) => new Option(line.name, line.id)),
+    );
+  }
+  lineSelect.value = selectedLineId;
+}
 
 function syncVehicleOptions(line: TransitLine) {
   const ids = line.vehicles.map((vehicle) => vehicle.id);
@@ -219,9 +240,10 @@ function render() {
   );
   linesJson.refresh();
 
-  const line = state.transitLines.find((l) => l.id === lineId);
+  syncLineOptions(state.transitLines);
+  const line = state.transitLines.find((l) => l.id === selectedLineId);
   if (!line) {
-    stateEl.textContent = `The server holds no line ${lineId}.`;
+    stateEl.textContent = `The server holds no line ${selectedLineId}.`;
     return;
   }
   const geometry = state.transitLineGeometries.find(
@@ -322,12 +344,17 @@ function render() {
   );
 
   map.setData(
-    line.color,
-    line.stops.map(({ id, station_id, point }) => ({
-      label: `${id} (${station_id})`,
-      ...point,
+    state.transitLines.map((l) => ({
+      color: l.color,
+      stops: l.stops.map(({ id, station_id, point }) => ({
+        label: `${l.short_name} ${id} (${station_id})`,
+        ...point,
+      })),
+      paths:
+        state!.transitLineGeometries
+          .find((g) => g.line_id === l.id)
+          ?.segments.map((segment) => segment.path) ?? [],
     })),
-    geometry?.segments.map((segment) => segment.path) ?? [],
     selectedMarker,
   );
 }
