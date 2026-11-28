@@ -27,6 +27,7 @@ export function createTransitMap(root: SVGSVGElement) {
   let stops: Stop[] = [];
   let paths: Point[][] = [];
   let vertices: Point[] = [];
+  let showJoints = false;
   let fit: View | undefined;
   let view: View | undefined;
   let moved = false;
@@ -175,7 +176,7 @@ export function createTransitMap(root: SVGSVGElement) {
           "stroke-linejoin": "round",
         }),
       ),
-      ...vertices.map(({ x, y }) =>
+      ...(showJoints ? vertices : []).map(({ x, y }) =>
         svg("circle", {
           class: "vertex",
           cx: x,
@@ -335,5 +336,10 @@ export function createTransitMap(root: SVGSVGElement) {
     }
   });
 
-  return { setData, zoom, reset };
+  function setShowJoints(show: boolean) {
+    showJoints = show;
+    requestDraw();
+  }
+
+  return { setData, zoom, reset, setShowJoints };
 }

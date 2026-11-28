@@ -23,6 +23,11 @@ document
 document
   .querySelector("#zoom-fit")!
   .addEventListener("click", () => map.reset());
+const showJoints = document.querySelector<HTMLInputElement>("#show-joints")!;
+map.setShowJoints(showJoints.checked);
+showJoints.addEventListener("change", () =>
+  map.setShowJoints(showJoints.checked),
+);
 
 let connected = false;
 let received = 0;

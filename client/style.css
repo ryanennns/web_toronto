@@ -32,6 +32,15 @@ aside {
   cursor: grabbing;
 }
 
+.chart-options {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  background: rgb(255 255 255 / 0.85);
+  font-size: 0.9rem;
+}
+
 .chart-controls {
   position: absolute;
   top: 0.5rem;
