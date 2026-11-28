@@ -33,6 +33,35 @@ canvas {
   font-size: 12px;
 }
 
+#terrain-controls {
+  margin: 8px 0 0;
+  padding: 4px 8px 6px;
+  border: 1px solid rgb(0 0 0 / 0.15);
+  border-radius: 4px;
+}
+
+#terrain-controls label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#terrain-controls input[type="range"] {
+  flex: 1;
+}
+
+#terrain-status {
+  margin-left: 6px;
+  color: #666;
+  font-size: 12px;
+}
+
+.hud .attribution {
+  margin: 4px 0 0;
+  color: #666;
+  font-size: 11px;
+}
+
 #status.ok {
   color: #2e7d32;
 }

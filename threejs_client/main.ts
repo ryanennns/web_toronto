@@ -30,6 +30,7 @@ import { T1_CARS } from "./t1-layout.ts";
 import { FLEXITY_CARS } from "./flexity-layout.ts";
 import { STREETCAR_CARS } from "./streetcar-layout.ts";
 import { doorOpening } from "./doors.ts";
+import { loadTerrain, type TerrainCover } from "./terrain.ts";
 
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
 const MAX_TRAINS = 256;
@@ -44,6 +45,8 @@ const STREETCAR_PLATFORM_HEIGHT = 0.3;
 // Every streetcar route shares one street level, a level above Line 1.
 const LEVEL_DEPTH = 12;
 const STREETCAR_LEVEL = LEVEL_DEPTH;
+// The terrain cover's lake level: clear of the streetcars on their level.
+const TERRAIN_FLOAT = STREETCAR_LEVEL + 8;
 
 const toScene = (p: Vector3D, lift = 0) =>
   new THREE.Vector3(p.x, p.z + lift, -p.y);
@@ -97,6 +100,38 @@ routeMaterial.resolution.set(window.innerWidth, window.innerHeight);
 const route = new THREE.Group();
 route.name = "Tracks";
 scene.add(route);
+
+// The terrain loads alongside the trains, and the scene runs without it.
+const terrainControls = document.querySelector<HTMLFieldSetElement>("#terrain-controls")!;
+const terrainShow = document.querySelector<HTMLInputElement>("#terrain-show")!;
+const terrainOpacity = document.querySelector<HTMLInputElement>("#terrain-opacity")!;
+const terrainRelief = document.querySelector<HTMLInputElement>("#terrain-relief")!;
+const terrainReliefValue = document.querySelector<HTMLOutputElement>("#terrain-relief-value")!;
+const terrainStatus = document.querySelector<HTMLElement>("#terrain-status")!;
+let terrain: TerrainCover | undefined;
+function syncTerrain() {
+  if (!terrain) return;
+  terrain.setOpacity(terrainShow.checked ? Number(terrainOpacity.value) : 0);
+  terrain.setRelief(Number(terrainRelief.value));
+  terrainReliefValue.textContent = `${Number(terrainRelief.value).toFixed(1)}×`;
+  terrainStatus.textContent = `lake +${TERRAIN_FLOAT} m, ground to +${Math.round(TERRAIN_FLOAT + terrain.range * Number(terrainRelief.value))} m`;
+}
+for (const input of [terrainShow, terrainOpacity, terrainRelief])
+  input.addEventListener("input", syncTerrain);
+loadTerrain(import.meta.env.BASE_URL, renderer).then(
+  (cover) => {
+    terrain = cover;
+    cover.setFloat(TERRAIN_FLOAT);
+    scene.add(cover.object);
+    document.querySelector("#terrain-attribution")!.textContent = cover.attribution;
+    terrainControls.disabled = false;
+    syncTerrain();
+  },
+  (error) => {
+    console.error(error);
+    terrainStatus.textContent = `failed to load: ${error}`;
+  },
+);
 
 window.addEventListener("resize", () => {
   camera.aspect = window.innerWidth / window.innerHeight;
@@ -504,5 +539,6 @@ Object.assign(window, {
   camera,
   controls,
   fleets,
+  terrain: () => terrain,
   debug: () => ({ state, views, place }),
 });
