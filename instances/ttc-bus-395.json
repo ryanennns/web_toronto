@@ -1,0 +1,635 @@
+{
+  "id": "ttc-bus-395",
+  "name": "York Mills",
+  "short_name": "395",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "16037",
+      "name": "Rouge Hill GO Station Loop",
+      "location": {
+        "latitude": 43.780709,
+        "longitude": -79.130359
+      }
+    },
+    {
+      "id": "13068",
+      "name": "Lawrence Ave East at East Ave - Rouge Hill GO Station",
+      "location": {
+        "latitude": 43.780829,
+        "longitude": -79.131368
+      }
+    },
+    {
+      "id": "10141",
+      "name": "Port Union Rd at Lawrence Ave East North Side",
+      "location": {
+        "latitude": 43.780021,
+        "longitude": -79.136654
+      }
+    },
+    {
+      "id": "9885",
+      "name": "Port Union Rd at Adenmore Rd North Side",
+      "location": {
+        "latitude": 43.781768,
+        "longitude": -79.13747
+      }
+    },
+    {
+      "id": "16808",
+      "name": "Port Union Rd at Conference Blvd",
+      "location": {
+        "latitude": 43.786023,
+        "longitude": -79.139246
+      }
+    },
+    {
+      "id": "16807",
+      "name": "Port Union Rd at Tilley Dr",
+      "location": {
+        "latitude": 43.788615,
+        "longitude": -79.140347
+      }
+    },
+    {
+      "id": "16805",
+      "name": "Kingston Rd at Sheppard Ave East West Side",
+      "location": {
+        "latitude": 43.79855,
+        "longitude": -79.146975
+      }
+    },
+    {
+      "id": "16806",
+      "name": "Kingston Rd at Rylander Blvd",
+      "location": {
+        "latitude": 43.797281,
+        "longitude": -79.148975
+      }
+    },
+    {
+      "id": "12545",
+      "name": "Kingston Rd at Ellesmere Rd",
+      "location": {
+        "latitude": 43.793758,
+        "longitude": -79.154476
+      }
+    },
+    {
+      "id": "10522",
+      "name": "Ellesmere Rd at Muirbank Blvd",
+      "location": {
+        "latitude": 43.793969,
+        "longitude": -79.157635
+      }
+    },
+    {
+      "id": "10523",
+      "name": "Ellesmere Rd at Meadowvale Rd",
+      "location": {
+        "latitude": 43.792623,
+        "longitude": -79.163292
+      }
+    },
+    {
+      "id": "10524",
+      "name": "Ellesmere Rd at Zaph Ave",
+      "location": {
+        "latitude": 43.79184,
+        "longitude": -79.166565
+      }
+    },
+    {
+      "id": "10525",
+      "name": "Ellesmere Rd at Scarboro Ave",
+      "location": {
+        "latitude": 43.79106,
+        "longitude": -79.169811
+      }
+    },
+    {
+      "id": "10526",
+      "name": "Ellesmere Rd at Morrish Rd",
+      "location": {
+        "latitude": 43.790274,
+        "longitude": -79.173121
+      }
+    },
+    {
+      "id": "10527",
+      "name": "Ellesmere Rd at Calverley Trail",
+      "location": {
+        "latitude": 43.78949,
+        "longitude": -79.176571
+      }
+    },
+    {
+      "id": "10528",
+      "name": "Ellesmere Rd at Highland Creek Park",
+      "location": {
+        "latitude": 43.788976,
+        "longitude": -79.178809
+      }
+    },
+    {
+      "id": "9471",
+      "name": "Ellesmere Rd at Calthorpe Ave",
+      "location": {
+        "latitude": 43.788586,
+        "longitude": -79.180524
+      }
+    },
+    {
+      "id": "9472",
+      "name": "Ellesmere Rd at Conlins Rd",
+      "location": {
+        "latitude": 43.788024,
+        "longitude": -79.182973
+      }
+    },
+    {
+      "id": "9473",
+      "name": "Ellesmere Rd at Military Trail (East)",
+      "location": {
+        "latitude": 43.78669,
+        "longitude": -79.188167
+      }
+    },
+    {
+      "id": "7699",
+      "name": "Ellesmere Rd at Military Trail (East) West Side",
+      "location": {
+        "latitude": 43.786502,
+        "longitude": -79.189027
+      }
+    },
+    {
+      "id": "7703",
+      "name": "Ellesmere Rd at Morningside Ave",
+      "location": {
+        "latitude": 43.785523,
+        "longitude": -79.193129
+      }
+    },
+    {
+      "id": "7701",
+      "name": "Ellesmere Rd at Mornelle Crt",
+      "location": {
+        "latitude": 43.785001,
+        "longitude": -79.195193
+      }
+    },
+    {
+      "id": "7705",
+      "name": "Ellesmere Rd at Neilson Rd - Scarborough Health Network Centenary Hospital",
+      "location": {
+        "latitude": 43.782805,
+        "longitude": -79.204762
+      }
+    },
+    {
+      "id": "7700",
+      "name": "Ellesmere Rd at Military Trail (West)",
+      "location": {
+        "latitude": 43.779894,
+        "longitude": -79.217004
+      }
+    },
+    {
+      "id": "7691",
+      "name": "Ellesmere Rd at Helicon Gate West Side",
+      "location": {
+        "latitude": 43.778605,
+        "longitude": -79.222594
+      }
+    },
+    {
+      "id": "1045",
+      "name": "Ellesmere Rd at Dormington Dr West Side",
+      "location": {
+        "latitude": 43.777547,
+        "longitude": -79.227204
+      }
+    },
+    {
+      "id": "1049",
+      "name": "Ellesmere Rd at Markham Rd",
+      "location": {
+        "latitude": 43.776669,
+        "longitude": -79.231287
+      }
+    },
+    {
+      "id": "1043",
+      "name": "Ellesmere Rd at Dolly Varden Blvd West Side",
+      "location": {
+        "latitude": 43.775797,
+        "longitude": -79.235291
+      }
+    },
+    {
+      "id": "7677",
+      "name": "Ellesmere Rd at Bellamy Rd North",
+      "location": {
+        "latitude": 43.774537,
+        "longitude": -79.241437
+      }
+    },
+    {
+      "id": "7712",
+      "name": "Ellesmere Rd at Parkington Cres",
+      "location": {
+        "latitude": 43.773539,
+        "longitude": -79.245841
+      }
+    },
+    {
+      "id": "7695",
+      "name": "Ellesmere Rd at McCowan Rd",
+      "location": {
+        "latitude": 43.77237,
+        "longitude": -79.251163
+      }
+    },
+    {
+      "id": "7682",
+      "name": "Ellesmere Rd at Borough Approach East",
+      "location": {
+        "latitude": 43.771587,
+        "longitude": -79.255056
+      }
+    },
+    {
+      "id": "7710",
+      "name": "Ellesmere Rd at Borough Approach West",
+      "location": {
+        "latitude": 43.771077,
+        "longitude": -79.257524
+      }
+    },
+    {
+      "id": "7685",
+      "name": "Ellesmere Rd at Brimley Rd",
+      "location": {
+        "latitude": 43.770303,
+        "longitude": -79.261001
+      }
+    },
+    {
+      "id": "7672",
+      "name": "1300 Ellesmere Rd",
+      "location": {
+        "latitude": 43.769539,
+        "longitude": -79.26445
+      }
+    },
+    {
+      "id": "7681",
+      "name": "Ellesmere Rd at Birkdale Rd",
+      "location": {
+        "latitude": 43.769104,
+        "longitude": -79.26641
+      }
+    },
+    {
+      "id": "7707",
+      "name": "Ellesmere Rd at Oakley Blvd",
+      "location": {
+        "latitude": 43.768604,
+        "longitude": -79.268713
+      }
+    },
+    {
+      "id": "7697",
+      "name": "Ellesmere Rd at Midland Ave",
+      "location": {
+        "latitude": 43.768149,
+        "longitude": -79.270795
+      }
+    },
+    {
+      "id": "9619",
+      "name": "Ellesmere Rd at East Service Rd",
+      "location": {
+        "latitude": 43.767743,
+        "longitude": -79.272603
+      }
+    },
+    {
+      "id": "9620",
+      "name": "Ellesmere Rd at West Service Rd",
+      "location": {
+        "latitude": 43.766455,
+        "longitude": -79.278682
+      }
+    },
+    {
+      "id": "7692",
+      "name": "Ellesmere Rd at Kennedy Rd",
+      "location": {
+        "latitude": 43.766017,
+        "longitude": -79.28076
+      }
+    },
+    {
+      "id": "7722",
+      "name": "Ellesmere Rd at Dundalk Dr West Side",
+      "location": {
+        "latitude": 43.765185,
+        "longitude": -79.284336
+      }
+    },
+    {
+      "id": "14329",
+      "name": "741 Ellesmere Rd at Mondeo Dr",
+      "location": {
+        "latitude": 43.764459,
+        "longitude": -79.287449
+      }
+    },
+    {
+      "id": "7679",
+      "name": "Ellesmere Rd at Birchmount Rd West Side",
+      "location": {
+        "latitude": 43.763409,
+        "longitude": -79.291907
+      }
+    },
+    {
+      "id": "11859",
+      "name": "Ellesmere Rd at Principal Rd",
+      "location": {
+        "latitude": 43.76279,
+        "longitude": -79.294575
+      }
+    },
+    {
+      "id": "7708",
+      "name": "426 Ellesmere Rd",
+      "location": {
+        "latitude": 43.762102,
+        "longitude": -79.297487
+      }
+    },
+    {
+      "id": "7720",
+      "name": "Ellesmere Rd at Warden Ave",
+      "location": {
+        "latitude": 43.761429,
+        "longitude": -79.300415
+      }
+    },
+    {
+      "id": "7689",
+      "name": "Ellesmere Rd at Crocus Dr",
+      "location": {
+        "latitude": 43.760452,
+        "longitude": -79.30435
+      }
+    },
+    {
+      "id": "7686",
+      "name": "Ellesmere Rd at Claudius Gate",
+      "location": {
+        "latitude": 43.759681,
+        "longitude": -79.307806
+      }
+    },
+    {
+      "id": "7714",
+      "name": "Ellesmere Rd at Pharmacy Ave",
+      "location": {
+        "latitude": 43.75918,
+        "longitude": -79.310072
+      }
+    },
+    {
+      "id": "6372",
+      "name": "Ellesmere Rd at Victoria Park Ave",
+      "location": {
+        "latitude": 43.758123,
+        "longitude": -79.31474
+      }
+    },
+    {
+      "id": "8026",
+      "name": "Parkwoods Village Dr at Combermere Dr North Side",
+      "location": {
+        "latitude": 43.758376,
+        "longitude": -79.319508
+      }
+    },
+    {
+      "id": "8029",
+      "name": "Parkwoods Village Dr at Gisburn Rd",
+      "location": {
+        "latitude": 43.760085,
+        "longitude": -79.321793
+      }
+    },
+    {
+      "id": "16689",
+      "name": "Parkwoods Village Dr at York Mills Rd",
+      "location": {
+        "latitude": 43.761128,
+        "longitude": -79.323838
+      }
+    },
+    {
+      "id": "9073",
+      "name": "York Mills Rd at Fenside Dr",
+      "location": {
+        "latitude": 43.760782,
+        "longitude": -79.327546
+      }
+    },
+    {
+      "id": "9083",
+      "name": "York Mills Rd at Sandover Dr (1222 York Mills)",
+      "location": {
+        "latitude": 43.759813,
+        "longitude": -79.331751
+      }
+    },
+    {
+      "id": "11397",
+      "name": "1200-1202 York Mills Rd",
+      "location": {
+        "latitude": 43.759132,
+        "longitude": -79.333893
+      }
+    },
+    {
+      "id": "9079",
+      "name": "York Mills Rd at Lochinvar Cres",
+      "location": {
+        "latitude": 43.757624,
+        "longitude": -79.339319
+      }
+    },
+    {
+      "id": "9087",
+      "name": "York Mills Rd at Valentine Dr",
+      "location": {
+        "latitude": 43.757207,
+        "longitude": -79.341181
+      }
+    },
+    {
+      "id": "9071",
+      "name": "York Mills Rd at Don Mills Rd",
+      "location": {
+        "latitude": 43.756053,
+        "longitude": -79.3466
+      }
+    },
+    {
+      "id": "10605",
+      "name": "900 York Mills Rd",
+      "location": {
+        "latitude": 43.755228,
+        "longitude": -79.350256
+      }
+    },
+    {
+      "id": "9078",
+      "name": "York Mills Rd at Lesmill Rd West Side",
+      "location": {
+        "latitude": 43.754734,
+        "longitude": -79.352534
+      }
+    },
+    {
+      "id": "16654",
+      "name": "York Mills Rd at Scarsdale Rd West Side",
+      "location": {
+        "latitude": 43.753447,
+        "longitude": -79.358043
+      }
+    },
+    {
+      "id": "9077",
+      "name": "York Mills Rd at Leslie St West Side",
+      "location": {
+        "latitude": 43.753001,
+        "longitude": -79.360766
+      }
+    },
+    {
+      "id": "7466",
+      "name": "York Mills Rd at Banbury Rd (East)",
+      "location": {
+        "latitude": 43.752639,
+        "longitude": -79.365268
+      }
+    },
+    {
+      "id": "7464",
+      "name": "York Mills Rd at Banbury Rd (West)",
+      "location": {
+        "latitude": 43.751639,
+        "longitude": -79.370302
+      }
+    },
+    {
+      "id": "7473",
+      "name": "York Mills Rd at Sandfield Rd",
+      "location": {
+        "latitude": 43.750689,
+        "longitude": -79.374746
+      }
+    },
+    {
+      "id": "7469",
+      "name": "York Mills Rd at Harrison Rd",
+      "location": {
+        "latitude": 43.749891,
+        "longitude": -79.378669
+      }
+    },
+    {
+      "id": "9069",
+      "name": "York Mills Rd at Bayview Ave West Side",
+      "location": {
+        "latitude": 43.748013,
+        "longitude": -79.38482
+      }
+    },
+    {
+      "id": "3258",
+      "name": "York Mills Rd at Fenn Ave",
+      "location": {
+        "latitude": 43.747131,
+        "longitude": -79.388881
+      }
+    },
+    {
+      "id": "16701",
+      "name": "York Mills Rd at Birchwood Ave West Side",
+      "location": {
+        "latitude": 43.746412,
+        "longitude": -79.392178
+      }
+    },
+    {
+      "id": "3255",
+      "name": "York Mills Rd at Cedarwood Ave West Side",
+      "location": {
+        "latitude": 43.745953,
+        "longitude": -79.394494
+      }
+    },
+    {
+      "id": "7474",
+      "name": "York Mills Rd at Upper Highland Cres",
+      "location": {
+        "latitude": 43.745541,
+        "longitude": -79.396356
+      }
+    },
+    {
+      "id": "9074",
+      "name": "York Mills Rd at Old Yonge St",
+      "location": {
+        "latitude": 43.744926,
+        "longitude": -79.399283
+      }
+    },
+    {
+      "id": "3265",
+      "name": "York Mills Rd at York Ridge Rd",
+      "location": {
+        "latitude": 43.74447,
+        "longitude": -79.401416
+      }
+    },
+    {
+      "id": "11334",
+      "name": "York Mills Rd at Old York Mills Rd",
+      "location": {
+        "latitude": 43.744461,
+        "longitude": -79.404964
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "9473",
+      "next_station": "7699",
+      "value": 0.92,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "9079",
+      "next_station": "11397",
+      "value": 0.58,
+      "direction": "to Rouge Hill GO Station Loop"
+    }
+  ]
+}

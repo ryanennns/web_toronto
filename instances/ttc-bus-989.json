@@ -1,0 +1,243 @@
+{
+  "id": "ttc-bus-989",
+  "name": "Weston Express",
+  "short_name": "989",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 10.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14706",
+      "name": "Keele Station",
+      "location": {
+        "latitude": 43.655373,
+        "longitude": -79.459836
+      }
+    },
+    {
+      "id": "7886",
+      "name": "Keele St at Dundas St West",
+      "location": {
+        "latitude": 43.665275,
+        "longitude": -79.464376
+      }
+    },
+    {
+      "id": "11689",
+      "name": "Keele St at St Clair Ave West",
+      "location": {
+        "latitude": 43.672216,
+        "longitude": -79.467341
+      }
+    },
+    {
+      "id": "8763",
+      "name": "Weston Rd at Rogers Rd",
+      "location": {
+        "latitude": 43.681291,
+        "longitude": -79.476257
+      }
+    },
+    {
+      "id": "16595",
+      "name": "Mount Dennis Station",
+      "location": {
+        "latitude": 43.688559,
+        "longitude": -79.488047
+      }
+    },
+    {
+      "id": "2419",
+      "name": "Eglinton Ave West at Weston Rd",
+      "location": {
+        "latitude": 43.687153,
+        "longitude": -79.489369
+      }
+    },
+    {
+      "id": "8759",
+      "name": "Weston Rd at Ray Ave",
+      "location": {
+        "latitude": 43.688657,
+        "longitude": -79.493997
+      }
+    },
+    {
+      "id": "8733",
+      "name": "Weston Rd at Jane St",
+      "location": {
+        "latitude": 43.691277,
+        "longitude": -79.50065
+      }
+    },
+    {
+      "id": "16058",
+      "name": "Weston Rd at Lawrence Ave West",
+      "location": {
+        "latitude": 43.700325,
+        "longitude": -79.516475
+      }
+    },
+    {
+      "id": "8704",
+      "name": "Weston Rd at Church St",
+      "location": {
+        "latitude": 43.702978,
+        "longitude": -79.525105
+      }
+    },
+    {
+      "id": "7443",
+      "name": "Weston Rd at Oak St North Side",
+      "location": {
+        "latitude": 43.708152,
+        "longitude": -79.533625
+      }
+    },
+    {
+      "id": "7446",
+      "name": "Weston Rd at Walsh Ave",
+      "location": {
+        "latitude": 43.716396,
+        "longitude": -79.537036
+      }
+    },
+    {
+      "id": "8737",
+      "name": "Weston Rd at Jubilee Cres",
+      "location": {
+        "latitude": 43.725848,
+        "longitude": -79.535589
+      }
+    },
+    {
+      "id": "8766",
+      "name": "Weston Rd at Sheppard Ave West",
+      "location": {
+        "latitude": 43.733471,
+        "longitude": -79.538003
+      }
+    },
+    {
+      "id": "8698",
+      "name": "Weston Rd at Bradstock Rd",
+      "location": {
+        "latitude": 43.738874,
+        "longitude": -79.539217
+      }
+    },
+    {
+      "id": "8741",
+      "name": "Weston Rd at Lanyard Rd",
+      "location": {
+        "latitude": 43.748184,
+        "longitude": -79.541419
+      }
+    },
+    {
+      "id": "8723",
+      "name": "Weston Rd at Finch Ave West",
+      "location": {
+        "latitude": 43.75179,
+        "longitude": -79.542165
+      }
+    },
+    {
+      "id": "8753",
+      "name": "Weston Rd at Ormont Dr",
+      "location": {
+        "latitude": 43.764726,
+        "longitude": -79.545136
+      }
+    },
+    {
+      "id": "11875",
+      "name": "Weston Rd at Steeles Ave West",
+      "location": {
+        "latitude": 43.770129,
+        "longitude": -79.546298
+      }
+    },
+    {
+      "id": "10651",
+      "name": "Old Weston Rd at Steeles Ave West",
+      "location": {
+        "latitude": 43.77113,
+        "longitude": -79.543542
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7886",
+      "next_station": "11689",
+      "value": 0.568,
+      "direction": "to Steeles via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "2419",
+      "next_station": "8759",
+      "value": 0.53,
+      "direction": "to Steeles via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "8704",
+      "next_station": "7443",
+      "value": 0.069,
+      "direction": "to Steeles via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8737",
+      "next_station": "8766",
+      "value": 0.449,
+      "direction": "to Steeles via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "8723",
+      "next_station": "8753",
+      "value": 0.477,
+      "direction": "to Steeles via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "8753",
+      "next_station": "8723",
+      "value": 0.523,
+      "direction": "to Keele Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "8766",
+      "next_station": "8737",
+      "value": 0.551,
+      "direction": "to Keele Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "7443",
+      "next_station": "8704",
+      "value": 0.931,
+      "direction": "to Keele Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "8759",
+      "next_station": "2419",
+      "value": 0.47,
+      "direction": "to Keele Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "11689",
+      "next_station": "7886",
+      "value": 0.432,
+      "direction": "to Keele Station"
+    }
+  ]
+}

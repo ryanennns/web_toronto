@@ -1,0 +1,358 @@
+{
+  "id": "ttc-bus-122",
+  "name": "Graydon Hall",
+  "short_name": "122",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 7.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "9073",
+      "name": "York Mills Rd at Fenside Dr",
+      "location": {
+        "latitude": 43.760782,
+        "longitude": -79.327546
+      }
+    },
+    {
+      "id": "13959",
+      "name": "Lynedock Cres at Fenside Dr East Side",
+      "location": {
+        "latitude": 43.761865,
+        "longitude": -79.328158
+      }
+    },
+    {
+      "id": "13960",
+      "name": "Lynedock Cres at Climans Rd",
+      "location": {
+        "latitude": 43.762316,
+        "longitude": -79.324862
+      }
+    },
+    {
+      "id": "13961",
+      "name": "Lynedock Cres at Roywood Dr",
+      "location": {
+        "latitude": 43.763956,
+        "longitude": -79.322579
+      }
+    },
+    {
+      "id": "13962",
+      "name": "Roywood Dr at Fortrose Cres (East)",
+      "location": {
+        "latitude": 43.765953,
+        "longitude": -79.326021
+      }
+    },
+    {
+      "id": "13963",
+      "name": "Roywood Dr at Fortrose Cres (West)",
+      "location": {
+        "latitude": 43.765905,
+        "longitude": -79.329219
+      }
+    },
+    {
+      "id": "13956",
+      "name": "Roywood Dr at Marbury Cres (East)",
+      "location": {
+        "latitude": 43.764221,
+        "longitude": -79.333938
+      }
+    },
+    {
+      "id": "13954",
+      "name": "Underpass Gate at Roywood Dr West Side",
+      "location": {
+        "latitude": 43.762551,
+        "longitude": -79.335751
+      }
+    },
+    {
+      "id": "13952",
+      "name": "Underpass Gate at Fenelon Dr",
+      "location": {
+        "latitude": 43.762094,
+        "longitude": -79.3376
+      }
+    },
+    {
+      "id": "13949",
+      "name": "Fenelon Dr at Graydon Hall Dr",
+      "location": {
+        "latitude": 43.763443,
+        "longitude": -79.338922
+      }
+    },
+    {
+      "id": "9656",
+      "name": "Opposite 185 Graydon Hall Dr",
+      "location": {
+        "latitude": 43.764325,
+        "longitude": -79.342106
+      }
+    },
+    {
+      "id": "9657",
+      "name": "Graydon Hall Dr at Graydon Hall Pl",
+      "location": {
+        "latitude": 43.764854,
+        "longitude": -79.344085
+      }
+    },
+    {
+      "id": "9658",
+      "name": "20 Graydon Hall Dr",
+      "location": {
+        "latitude": 43.762983,
+        "longitude": -79.345295
+      }
+    },
+    {
+      "id": "9659",
+      "name": "Graydon Hall Dr at Don Mills Rd",
+      "location": {
+        "latitude": 43.761915,
+        "longitude": -79.346799
+      }
+    },
+    {
+      "id": "9776",
+      "name": "Duncan Mill Rd at Don Mills Rd West Side",
+      "location": {
+        "latitude": 43.761806,
+        "longitude": -79.347777
+      }
+    },
+    {
+      "id": "9661",
+      "name": "Duncan Mill Rd at Valleybrook Dr",
+      "location": {
+        "latitude": 43.761898,
+        "longitude": -79.352804
+      }
+    },
+    {
+      "id": "9662",
+      "name": "156 Duncan Mill Rd",
+      "location": {
+        "latitude": 43.761758,
+        "longitude": -79.355471
+      }
+    },
+    {
+      "id": "9663",
+      "name": "Duncan Mill Rd at Lesmill Rd",
+      "location": {
+        "latitude": 43.760844,
+        "longitude": -79.358184
+      }
+    },
+    {
+      "id": "9664",
+      "name": "100 Lesmill Rd",
+      "location": {
+        "latitude": 43.758894,
+        "longitude": -79.357208
+      }
+    },
+    {
+      "id": "9665",
+      "name": "Lesmill Rd at Valleybrook Dr",
+      "location": {
+        "latitude": 43.75777,
+        "longitude": -79.354884
+      }
+    },
+    {
+      "id": "9666",
+      "name": "20 Lesmill Rd",
+      "location": {
+        "latitude": 43.756615,
+        "longitude": -79.352929
+      }
+    },
+    {
+      "id": "9777",
+      "name": "Lesmill Rd at York Mills Rd",
+      "location": {
+        "latitude": 43.754889,
+        "longitude": -79.352262
+      }
+    },
+    {
+      "id": "16654",
+      "name": "York Mills Rd at Scarsdale Rd West Side",
+      "location": {
+        "latitude": 43.753447,
+        "longitude": -79.358043
+      }
+    },
+    {
+      "id": "9077",
+      "name": "York Mills Rd at Leslie St West Side",
+      "location": {
+        "latitude": 43.753001,
+        "longitude": -79.360766
+      }
+    },
+    {
+      "id": "7466",
+      "name": "York Mills Rd at Banbury Rd (East)",
+      "location": {
+        "latitude": 43.752639,
+        "longitude": -79.365268
+      }
+    },
+    {
+      "id": "7464",
+      "name": "York Mills Rd at Banbury Rd (West)",
+      "location": {
+        "latitude": 43.751639,
+        "longitude": -79.370302
+      }
+    },
+    {
+      "id": "7473",
+      "name": "York Mills Rd at Sandfield Rd",
+      "location": {
+        "latitude": 43.750689,
+        "longitude": -79.374746
+      }
+    },
+    {
+      "id": "7469",
+      "name": "York Mills Rd at Harrison Rd",
+      "location": {
+        "latitude": 43.749891,
+        "longitude": -79.378669
+      }
+    },
+    {
+      "id": "9069",
+      "name": "York Mills Rd at Bayview Ave West Side",
+      "location": {
+        "latitude": 43.748013,
+        "longitude": -79.38482
+      }
+    },
+    {
+      "id": "3258",
+      "name": "York Mills Rd at Fenn Ave",
+      "location": {
+        "latitude": 43.747131,
+        "longitude": -79.388881
+      }
+    },
+    {
+      "id": "16701",
+      "name": "York Mills Rd at Birchwood Ave West Side",
+      "location": {
+        "latitude": 43.746412,
+        "longitude": -79.392178
+      }
+    },
+    {
+      "id": "3255",
+      "name": "York Mills Rd at Cedarwood Ave West Side",
+      "location": {
+        "latitude": 43.745953,
+        "longitude": -79.394494
+      }
+    },
+    {
+      "id": "7474",
+      "name": "York Mills Rd at Upper Highland Cres",
+      "location": {
+        "latitude": 43.745541,
+        "longitude": -79.396356
+      }
+    },
+    {
+      "id": "9074",
+      "name": "York Mills Rd at Old Yonge St",
+      "location": {
+        "latitude": 43.744926,
+        "longitude": -79.399283
+      }
+    },
+    {
+      "id": "3265",
+      "name": "York Mills Rd at York Ridge Rd",
+      "location": {
+        "latitude": 43.74447,
+        "longitude": -79.401416
+      }
+    },
+    {
+      "id": "11334",
+      "name": "York Mills Rd at Old York Mills Rd",
+      "location": {
+        "latitude": 43.744461,
+        "longitude": -79.404964
+      }
+    },
+    {
+      "id": "14811",
+      "name": "York Mills Station",
+      "location": {
+        "latitude": 43.745338,
+        "longitude": -79.406424
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "13963",
+      "next_station": "13956",
+      "value": 0.197,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "9663",
+      "next_station": "9664",
+      "value": 0.038,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7464",
+      "next_station": "7473",
+      "value": 0.962,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "14811",
+      "next_station": "11334",
+      "value": 0.0,
+      "direction": "to York Mills Rd at Fenside Dr"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "7473",
+      "next_station": "7464",
+      "value": 0.038,
+      "direction": "to York Mills Rd at Fenside Dr"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "9664",
+      "next_station": "9663",
+      "value": 0.962,
+      "direction": "to York Mills Rd at Fenside Dr"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "13956",
+      "next_station": "13963",
+      "value": 0.803,
+      "direction": "to York Mills Rd at Fenside Dr"
+    }
+  ]
+}

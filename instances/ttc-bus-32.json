@@ -1,0 +1,243 @@
+{
+  "id": "ttc-bus-32",
+  "name": "Eglinton West",
+  "short_name": "32",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 10.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "11629",
+      "name": "Michael Power / St Joseph H.S.",
+      "location": {
+        "latitude": 43.65916,
+        "longitude": -79.58283
+      }
+    },
+    {
+      "id": "2399",
+      "name": "Eglinton Ave West at Renforth Dr East Side",
+      "location": {
+        "latitude": 43.666543,
+        "longitude": -79.587065
+      }
+    },
+    {
+      "id": "2416",
+      "name": "Eglinton Ave West at Walkway to Rangoon Rd",
+      "location": {
+        "latitude": 43.670474,
+        "longitude": -79.577739
+      }
+    },
+    {
+      "id": "2343",
+      "name": "Eglinton Ave West at The East Mall",
+      "location": {
+        "latitude": 43.671654,
+        "longitude": -79.571438
+      }
+    },
+    {
+      "id": "2382",
+      "name": "Eglinton Ave West at Martin Grove Rd East Side",
+      "location": {
+        "latitude": 43.67442,
+        "longitude": -79.562591
+      }
+    },
+    {
+      "id": "2377",
+      "name": "Eglinton Ave West at Lloyd Manor Rd",
+      "location": {
+        "latitude": 43.675433,
+        "longitude": -79.558022
+      }
+    },
+    {
+      "id": "2370",
+      "name": "Eglinton Ave West at Kipling Ave",
+      "location": {
+        "latitude": 43.677014,
+        "longitude": -79.551181
+      }
+    },
+    {
+      "id": "2328",
+      "name": "Eglinton Ave West at Bemersyde Dr",
+      "location": {
+        "latitude": 43.678401,
+        "longitude": -79.545008
+      }
+    },
+    {
+      "id": "2362",
+      "name": "Eglinton Ave West at Islington Ave",
+      "location": {
+        "latitude": 43.679694,
+        "longitude": -79.539177
+      }
+    },
+    {
+      "id": "2404",
+      "name": "Eglinton Ave West at Eden Valley Dr",
+      "location": {
+        "latitude": 43.680945,
+        "longitude": -79.533052
+      }
+    },
+    {
+      "id": "2402",
+      "name": "Eglinton Ave West at Royal York Rd",
+      "location": {
+        "latitude": 43.682131,
+        "longitude": -79.526845
+      }
+    },
+    {
+      "id": "12135",
+      "name": "Eglinton Ave West at Royal York Rd East Side",
+      "location": {
+        "latitude": 43.682279,
+        "longitude": -79.526015
+      }
+    },
+    {
+      "id": "16050",
+      "name": "4005 Eglinton Ave West",
+      "location": {
+        "latitude": 43.683341,
+        "longitude": -79.516851
+      }
+    },
+    {
+      "id": "2406",
+      "name": "Eglinton Ave West at Scarlett Rd",
+      "location": {
+        "latitude": 43.683789,
+        "longitude": -79.511557
+      }
+    },
+    {
+      "id": "15359",
+      "name": "Eglinton Ave West at Emmett Ave",
+      "location": {
+        "latitude": 43.684309,
+        "longitude": -79.504438
+      }
+    },
+    {
+      "id": "2366",
+      "name": "Eglinton Ave West at Jane St East Side",
+      "location": {
+        "latitude": 43.68452,
+        "longitude": -79.498076
+      }
+    },
+    {
+      "id": "16194",
+      "name": "Opposite 3574 Eglinton Ave West",
+      "location": {
+        "latitude": 43.686259,
+        "longitude": -79.49217
+      }
+    },
+    {
+      "id": "9383",
+      "name": "Eglinton Ave West at Weston Rd",
+      "location": {
+        "latitude": 43.68671,
+        "longitude": -79.489925
+      }
+    },
+    {
+      "id": "16746",
+      "name": "Keelesdale Rd at Eglinton Ave West",
+      "location": {
+        "latitude": 43.687574,
+        "longitude": -79.484512
+      }
+    },
+    {
+      "id": "16596",
+      "name": "Mount Dennis Station",
+      "location": {
+        "latitude": 43.688658,
+        "longitude": -79.487557
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "2399",
+      "next_station": "2416",
+      "value": 0.106,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "2343",
+      "next_station": "2382",
+      "value": 0.853,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "2328",
+      "next_station": "2362",
+      "value": 0.745,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "12135",
+      "next_station": "16050",
+      "value": 0.991,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "2366",
+      "next_station": "16194",
+      "value": 0.854,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "16194",
+      "next_station": "2366",
+      "value": 0.146,
+      "direction": "to Michael Power / St Joseph H.S."
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "16050",
+      "next_station": "12135",
+      "value": 0.009,
+      "direction": "to Michael Power / St Joseph H.S."
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "2362",
+      "next_station": "2328",
+      "value": 0.255,
+      "direction": "to Michael Power / St Joseph H.S."
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "2382",
+      "next_station": "2343",
+      "value": 0.147,
+      "direction": "to Michael Power / St Joseph H.S."
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "2416",
+      "next_station": "2399",
+      "value": 0.894,
+      "direction": "to Michael Power / St Joseph H.S."
+    }
+  ]
+}

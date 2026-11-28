@@ -1,0 +1,100 @@
+{
+  "id": "ttc-bus-184",
+  "name": "Ancaster Park",
+  "short_name": "184",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 0.8,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14820",
+      "name": "Wilson Station",
+      "location": {
+        "latitude": 43.734918,
+        "longitude": -79.451104
+      }
+    },
+    {
+      "id": "13470",
+      "name": "Opposite 675 Wilson Ave",
+      "location": {
+        "latitude": 43.733006,
+        "longitude": -79.455114
+      }
+    },
+    {
+      "id": "1656",
+      "name": "Wilson Ave at Dufferin St West Side",
+      "location": {
+        "latitude": 43.732143,
+        "longitude": -79.459421
+      }
+    },
+    {
+      "id": "1267",
+      "name": "Maniza Rd at Regent Rd",
+      "location": {
+        "latitude": 43.732257,
+        "longitude": -79.463087
+      }
+    },
+    {
+      "id": "1268",
+      "name": "Maniza Rd at Spalding Rd",
+      "location": {
+        "latitude": 43.734032,
+        "longitude": -79.463844
+      }
+    },
+    {
+      "id": "1266",
+      "name": "Maniza Rd at Plewes Rd",
+      "location": {
+        "latitude": 43.734903,
+        "longitude": -79.464216
+      }
+    },
+    {
+      "id": "1265",
+      "name": "Maniza Rd at Gilley Rd",
+      "location": {
+        "latitude": 43.735734,
+        "longitude": -79.464573
+      }
+    },
+    {
+      "id": "11194",
+      "name": "Maniza Rd at Home Rd",
+      "location": {
+        "latitude": 43.736487,
+        "longitude": -79.464898
+      }
+    },
+    {
+      "id": "11450",
+      "name": "Maniza Rd at Powell Rd",
+      "location": {
+        "latitude": 43.7375,
+        "longitude": -79.465327
+      }
+    },
+    {
+      "id": "11451",
+      "name": "Ancaster Rd at Powell Rd South Side",
+      "location": {
+        "latitude": 43.73656,
+        "longitude": -79.467968
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "11451",
+      "next_station": "11450",
+      "value": 0.0,
+      "direction": "to Wilson Station"
+    }
+  ]
+}

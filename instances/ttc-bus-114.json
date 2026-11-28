@@ -1,0 +1,244 @@
+{
+  "id": "ttc-bus-114",
+  "name": "Queens Quay East",
+  "short_name": "114",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 9.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "851",
+      "name": "Lakeshore Garage",
+      "location": {
+        "latitude": 43.656152,
+        "longitude": -79.330193
+      }
+    },
+    {
+      "id": "13536",
+      "name": "Lakeshore Garage Exit at Commissioners St",
+      "location": {
+        "latitude": 43.654958,
+        "longitude": -79.330348
+      }
+    },
+    {
+      "id": "11918",
+      "name": "Commissioners St at Carlaw Ave",
+      "location": {
+        "latitude": 43.65275,
+        "longitude": -79.335401
+      }
+    },
+    {
+      "id": "6317",
+      "name": "Commissioners St at Logan Ave",
+      "location": {
+        "latitude": 43.651835,
+        "longitude": -79.337506
+      }
+    },
+    {
+      "id": "6314",
+      "name": "Commissioners St at Bouchette St",
+      "location": {
+        "latitude": 43.650831,
+        "longitude": -79.339932
+      }
+    },
+    {
+      "id": "6319",
+      "name": "Commissioners St at Saulter St",
+      "location": {
+        "latitude": 43.649851,
+        "longitude": -79.342232
+      }
+    },
+    {
+      "id": "16443",
+      "name": "Commissioners St at Don Roadway",
+      "location": {
+        "latitude": 43.648791,
+        "longitude": -79.344715
+      }
+    },
+    {
+      "id": "6313",
+      "name": "130 Commissioners St",
+      "location": {
+        "latitude": 43.647582,
+        "longitude": -79.347458
+      }
+    },
+    {
+      "id": "16439",
+      "name": "Commissioners St at Munition St",
+      "location": {
+        "latitude": 43.646821,
+        "longitude": -79.349272
+      }
+    },
+    {
+      "id": "16437",
+      "name": "Commissioners St at Ookwemin St West Side",
+      "location": {
+        "latitude": 43.645226,
+        "longitude": -79.352883
+      }
+    },
+    {
+      "id": "16434",
+      "name": "Cherry St at Commissioners St North Side",
+      "location": {
+        "latitude": 43.645244,
+        "longitude": -79.353854
+      }
+    },
+    {
+      "id": "16432",
+      "name": "Cherry St at Lake Shore Blvd East",
+      "location": {
+        "latitude": 43.648354,
+        "longitude": -79.35633
+      }
+    },
+    {
+      "id": "15512",
+      "name": "Parliament St at Lake Shore Blvd East South Side",
+      "location": {
+        "latitude": 43.647168,
+        "longitude": -79.361601
+      }
+    },
+    {
+      "id": "15515",
+      "name": "Queens Quay East at Lower Sherbourne St",
+      "location": {
+        "latitude": 43.645321,
+        "longitude": -79.365284
+      }
+    },
+    {
+      "id": "15129",
+      "name": "Queens Quay East at Lower Jarvis St West Side",
+      "location": {
+        "latitude": 43.643833,
+        "longitude": -79.369494
+      }
+    },
+    {
+      "id": "1466",
+      "name": "Queens Quay East at Freeland St",
+      "location": {
+        "latitude": 43.642619,
+        "longitude": -79.372942
+      }
+    },
+    {
+      "id": "1467",
+      "name": "Queens Quay East at Yonge St",
+      "location": {
+        "latitude": 43.642166,
+        "longitude": -79.37421
+      }
+    },
+    {
+      "id": "262",
+      "name": "Bay St at Queens Quay West North Side - Jack Layton Ferry Terminal",
+      "location": {
+        "latitude": 43.641686,
+        "longitude": -79.377069
+      }
+    },
+    {
+      "id": "15151",
+      "name": "Bay St at Lake Shore Blvd W",
+      "location": {
+        "latitude": 43.643114,
+        "longitude": -79.377779
+      }
+    },
+    {
+      "id": "247",
+      "name": "Bay St at Front St West - Union Station",
+      "location": {
+        "latitude": 43.645849,
+        "longitude": -79.378935
+      }
+    },
+    {
+      "id": "16754",
+      "name": "1 Front St West - Union Station",
+      "location": {
+        "latitude": 43.646205,
+        "longitude": -79.377816
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "13536",
+      "next_station": "11918",
+      "value": 0.924,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16443",
+      "next_station": "6313",
+      "value": 0.923,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "16432",
+      "next_station": "15512",
+      "value": 0.31,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "15129",
+      "next_station": "1466",
+      "value": 0.323,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "16754",
+      "next_station": "247",
+      "value": 0.0,
+      "direction": "to Lakeshore Garage"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "1466",
+      "next_station": "15129",
+      "value": 0.677,
+      "direction": "to Lakeshore Garage"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "15512",
+      "next_station": "16432",
+      "value": 0.69,
+      "direction": "to Lakeshore Garage"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "6313",
+      "next_station": "16443",
+      "value": 0.077,
+      "direction": "to Lakeshore Garage"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "11918",
+      "next_station": "13536",
+      "value": 0.076,
+      "direction": "to Lakeshore Garage"
+    }
+  ]
+}

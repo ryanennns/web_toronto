@@ -1,0 +1,119 @@
+{
+  "id": "ttc-bus-944",
+  "name": "Kipling South Express",
+  "short_name": "944",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 5.5,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "12120",
+      "name": "Colonel Samuel Smith Park Dr",
+      "location": {
+        "latitude": 43.594276,
+        "longitude": -79.51684
+      }
+    },
+    {
+      "id": "12121",
+      "name": "Colonel Samuel Park at Humber College Cottages C-M",
+      "location": {
+        "latitude": 43.595885,
+        "longitude": -79.515835
+      }
+    },
+    {
+      "id": "12122",
+      "name": "Kipling Ave at Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.598061,
+        "longitude": -79.516776
+      }
+    },
+    {
+      "id": "4289",
+      "name": "Kipling Ave at Birmingham St",
+      "location": {
+        "latitude": 43.600574,
+        "longitude": -79.517845
+      }
+    },
+    {
+      "id": "4326",
+      "name": "Kipling Ave at Horner Ave",
+      "location": {
+        "latitude": 43.607025,
+        "longitude": -79.520518
+      }
+    },
+    {
+      "id": "4307",
+      "name": "Kipling Ave at Evans Ave North Side",
+      "location": {
+        "latitude": 43.616344,
+        "longitude": -79.524766
+      }
+    },
+    {
+      "id": "4361",
+      "name": "Kipling Ave at The Queensway North Side",
+      "location": {
+        "latitude": 43.621363,
+        "longitude": -79.526788
+      }
+    },
+    {
+      "id": "14723",
+      "name": "Kipling Station",
+      "location": {
+        "latitude": 43.638084,
+        "longitude": -79.535066
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "4289",
+      "next_station": "4326",
+      "value": 0.152,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4326",
+      "next_station": "4307",
+      "value": 0.988,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4361",
+      "next_station": "14723",
+      "value": 0.566,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "14723",
+      "next_station": "4361",
+      "value": 0.434,
+      "direction": "to Colonel Samuel Smith Park Dr"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "4307",
+      "next_station": "4326",
+      "value": 0.012,
+      "direction": "to Colonel Samuel Smith Park Dr"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "4326",
+      "next_station": "4289",
+      "value": 0.848,
+      "direction": "to Colonel Samuel Smith Park Dr"
+    }
+  ]
+}

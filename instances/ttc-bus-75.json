@@ -1,0 +1,259 @@
+{
+  "id": "ttc-bus-75",
+  "name": "Sherbourne",
+  "short_name": "75",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 10.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "7309",
+      "name": "Sherbourne St at Bloor St East - Sherbourne Station",
+      "location": {
+        "latitude": 43.672155,
+        "longitude": -79.376648
+      }
+    },
+    {
+      "id": "7326",
+      "name": "Sherbourne St at Maple Ave",
+      "location": {
+        "latitude": 43.674816,
+        "longitude": -79.377618
+      }
+    },
+    {
+      "id": "6537",
+      "name": "Maple Ave at Glen Rd East Side",
+      "location": {
+        "latitude": 43.674873,
+        "longitude": -79.375273
+      }
+    },
+    {
+      "id": "6400",
+      "name": "Glen Rd at Elm Ave",
+      "location": {
+        "latitude": 43.67592,
+        "longitude": -79.375063
+      }
+    },
+    {
+      "id": "7335",
+      "name": "South Dr at Glen Rd",
+      "location": {
+        "latitude": 43.677655,
+        "longitude": -79.374974
+      }
+    },
+    {
+      "id": "6401",
+      "name": "Glen Rd at Elm Ave",
+      "location": {
+        "latitude": 43.676149,
+        "longitude": -79.37519
+      }
+    },
+    {
+      "id": "6373",
+      "name": "Elm Ave at Sherbourne St",
+      "location": {
+        "latitude": 43.675161,
+        "longitude": -79.377707
+      }
+    },
+    {
+      "id": "7308",
+      "name": "Sherbourne St at Bloor St East South Side - Sherbourne Station",
+      "location": {
+        "latitude": 43.672008,
+        "longitude": -79.376834
+      }
+    },
+    {
+      "id": "7321",
+      "name": "Sherbourne St at Isabella St",
+      "location": {
+        "latitude": 43.669792,
+        "longitude": -79.3759
+      }
+    },
+    {
+      "id": "7333",
+      "name": "Sherbourne St at Wellesley St East",
+      "location": {
+        "latitude": 43.667257,
+        "longitude": -79.374835
+      }
+    },
+    {
+      "id": "7306",
+      "name": "418 Sherbourne St",
+      "location": {
+        "latitude": 43.665145,
+        "longitude": -79.373952
+      }
+    },
+    {
+      "id": "7311",
+      "name": "Sherbourne St at Carlton St",
+      "location": {
+        "latitude": 43.663382,
+        "longitude": -79.373214
+      }
+    },
+    {
+      "id": "7319",
+      "name": "Sherbourne St at Gerrard St East",
+      "location": {
+        "latitude": 43.661373,
+        "longitude": -79.372381
+      }
+    },
+    {
+      "id": "7313",
+      "name": "Sherbourne St at Dundas St East",
+      "location": {
+        "latitude": 43.658477,
+        "longitude": -79.371168
+      }
+    },
+    {
+      "id": "7331",
+      "name": "Sherbourne St at Shuter St",
+      "location": {
+        "latitude": 43.656418,
+        "longitude": -79.370296
+      }
+    },
+    {
+      "id": "7328",
+      "name": "Sherbourne St at Queen St East",
+      "location": {
+        "latitude": 43.654689,
+        "longitude": -79.369583
+      }
+    },
+    {
+      "id": "7329",
+      "name": "Sherbourne St at Richmond St East South Side",
+      "location": {
+        "latitude": 43.652663,
+        "longitude": -79.368912
+      }
+    },
+    {
+      "id": "7323",
+      "name": "Sherbourne St at King St East",
+      "location": {
+        "latitude": 43.651428,
+        "longitude": -79.368398
+      }
+    },
+    {
+      "id": "7317",
+      "name": "Sherbourne St at Front St East",
+      "location": {
+        "latitude": 43.650576,
+        "longitude": -79.368044
+      }
+    },
+    {
+      "id": "7315",
+      "name": "Sherbourne St at The Esplanade",
+      "location": {
+        "latitude": 43.649212,
+        "longitude": -79.367441
+      }
+    },
+    {
+      "id": "14371",
+      "name": "Lower Sherbourne St at Queens Quay East",
+      "location": {
+        "latitude": 43.645353,
+        "longitude": -79.365679
+      }
+    },
+    {
+      "id": "6477",
+      "name": "Lower Jarvis St at Queens Quay East North Side",
+      "location": {
+        "latitude": 43.64439,
+        "longitude": -79.369148
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6537",
+      "next_station": "6400",
+      "value": 0.009,
+      "direction": "to Queens Quay via South Drive"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "6373",
+      "next_station": "7308",
+      "value": 0.792,
+      "direction": "to Queens Quay via South Drive"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7306",
+      "next_station": "7311",
+      "value": 0.585,
+      "direction": "to Queens Quay via South Drive"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "7331",
+      "next_station": "7328",
+      "value": 0.485,
+      "direction": "to Queens Quay via South Drive"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "7315",
+      "next_station": "14371",
+      "value": 0.564,
+      "direction": "to Queens Quay via South Drive"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "14371",
+      "next_station": "7315",
+      "value": 0.436,
+      "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "7328",
+      "next_station": "7331",
+      "value": 0.515,
+      "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "7311",
+      "next_station": "7306",
+      "value": 0.415,
+      "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "7308",
+      "next_station": "6373",
+      "value": 0.208,
+      "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "6400",
+      "next_station": "6537",
+      "value": 0.991,
+      "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
+    }
+  ]
+}

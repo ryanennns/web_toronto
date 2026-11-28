@@ -1,0 +1,728 @@
+{
+  "id": "ttc-bus-54",
+  "name": "Lawrence East",
+  "short_name": "54",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 29.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16603",
+      "name": "Don Valley Station",
+      "location": {
+        "latitude": 43.721601,
+        "longitude": -79.337678
+      }
+    },
+    {
+      "id": "16748",
+      "name": "Wynford Dr at Don Mills Rd",
+      "location": {
+        "latitude": 43.723157,
+        "longitude": -79.339184
+      }
+    },
+    {
+      "id": "1942",
+      "name": "Don Mills Rd at Green Belt Dr North Side",
+      "location": {
+        "latitude": 43.727486,
+        "longitude": -79.340618
+      }
+    },
+    {
+      "id": "1922",
+      "name": "Don Mills Rd at The Donway East (South) North Side",
+      "location": {
+        "latitude": 43.732636,
+        "longitude": -79.342026
+      }
+    },
+    {
+      "id": "1961",
+      "name": "Don Mills Rd at Clock Tower Rd",
+      "location": {
+        "latitude": 43.73428,
+        "longitude": -79.342483
+      }
+    },
+    {
+      "id": "1946",
+      "name": "Don Mills Rd at Lawrence Ave East",
+      "location": {
+        "latitude": 43.736801,
+        "longitude": -79.34314
+      }
+    },
+    {
+      "id": "5259",
+      "name": "Lawrence Ave East at The Donway East",
+      "location": {
+        "latitude": 43.737567,
+        "longitude": -79.341124
+      }
+    },
+    {
+      "id": "5275",
+      "name": "Lawrence Ave East at Greenland Rd East Side",
+      "location": {
+        "latitude": 43.738331,
+        "longitude": -79.337526
+      }
+    },
+    {
+      "id": "5313",
+      "name": "Lawrence Ave East at Railside Rd (West) East Side",
+      "location": {
+        "latitude": 43.740739,
+        "longitude": -79.323821
+      }
+    },
+    {
+      "id": "5312",
+      "name": "Lawrence Ave East at Railside Rd (East)",
+      "location": {
+        "latitude": 43.741041,
+        "longitude": -79.319697
+      }
+    },
+    {
+      "id": "5245",
+      "name": "Lawrence Ave East at Carnforth Rd East Side",
+      "location": {
+        "latitude": 43.741391,
+        "longitude": -79.313816
+      }
+    },
+    {
+      "id": "5328",
+      "name": "Lawrence Ave East at Victoria Park Ave",
+      "location": {
+        "latitude": 43.741897,
+        "longitude": -79.310081
+      }
+    },
+    {
+      "id": "16527",
+      "name": "Lawrence Ave East at Townley Ave",
+      "location": {
+        "latitude": 43.742522,
+        "longitude": -79.30756
+      }
+    },
+    {
+      "id": "5305",
+      "name": "Lawrence Ave East at Pharmacy Ave",
+      "location": {
+        "latitude": 43.743031,
+        "longitude": -79.304863
+      }
+    },
+    {
+      "id": "16526",
+      "name": "Lawrence Ave East at Elinor Ave",
+      "location": {
+        "latitude": 43.743935,
+        "longitude": -79.300902
+      }
+    },
+    {
+      "id": "5330",
+      "name": "Lawrence Ave East at Warden Ave",
+      "location": {
+        "latitude": 43.745187,
+        "longitude": -79.295013
+      }
+    },
+    {
+      "id": "5255",
+      "name": "Lawrence Ave East at Crockford Blvd",
+      "location": {
+        "latitude": 43.745931,
+        "longitude": -79.291536
+      }
+    },
+    {
+      "id": "5325",
+      "name": "Lawrence Ave East at Underwriters Rd",
+      "location": {
+        "latitude": 43.746625,
+        "longitude": -79.288269
+      }
+    },
+    {
+      "id": "11676",
+      "name": "Lawrence Ave East at Birchmount Rd",
+      "location": {
+        "latitude": 43.747291,
+        "longitude": -79.285133
+      }
+    },
+    {
+      "id": "16611",
+      "name": "2231 Lawrence Ave East",
+      "location": {
+        "latitude": 43.748429,
+        "longitude": -79.279828
+      }
+    },
+    {
+      "id": "5279",
+      "name": "Lawrence Ave East at Kennedy Rd East Side",
+      "location": {
+        "latitude": 43.74948,
+        "longitude": -79.274276
+      }
+    },
+    {
+      "id": "14730",
+      "name": "Lawrence East Station",
+      "location": {
+        "latitude": 43.750667,
+        "longitude": -79.270497
+      }
+    },
+    {
+      "id": "5311",
+      "name": "Lawrence Ave East at Prudential Dr East Side",
+      "location": {
+        "latitude": 43.751064,
+        "longitude": -79.266658
+      }
+    },
+    {
+      "id": "5294",
+      "name": "Lawrence Ave East at Midland Ave East Side",
+      "location": {
+        "latitude": 43.751579,
+        "longitude": -79.264207
+      }
+    },
+    {
+      "id": "9930",
+      "name": "Lawrence Ave East at Brockley Dr East Side",
+      "location": {
+        "latitude": 43.752153,
+        "longitude": -79.261408
+      }
+    },
+    {
+      "id": "5286",
+      "name": "Lawrence Ave East at Marcos Blvd",
+      "location": {
+        "latitude": 43.752704,
+        "longitude": -79.258639
+      }
+    },
+    {
+      "id": "5239",
+      "name": "Lawrence Ave East at Brimley Rd",
+      "location": {
+        "latitude": 43.753319,
+        "longitude": -79.255596
+      }
+    },
+    {
+      "id": "5229",
+      "name": "Lawrence Ave East at Barrymore Rd",
+      "location": {
+        "latitude": 43.754129,
+        "longitude": -79.251669
+      }
+    },
+    {
+      "id": "16865",
+      "name": "Lawrence Ave E at Valparaiso Ave - Scarborough General Hospital",
+      "location": {
+        "latitude": 43.755141,
+        "longitude": -79.24689
+      }
+    },
+    {
+      "id": "5242",
+      "name": "Lawrence Ave East at Burnview Cres East Side",
+      "location": {
+        "latitude": 43.756645,
+        "longitude": -79.239711
+      }
+    },
+    {
+      "id": "5235",
+      "name": "Lawrence Ave East at Ben Stanton Blvd East Side",
+      "location": {
+        "latitude": 43.756956,
+        "longitude": -79.238185
+      }
+    },
+    {
+      "id": "5233",
+      "name": "Lawrence Ave East at Bellamy Rd North",
+      "location": {
+        "latitude": 43.757514,
+        "longitude": -79.23561
+      }
+    },
+    {
+      "id": "5273",
+      "name": "Lawrence Ave East at Greencedar Circt East Side",
+      "location": {
+        "latitude": 43.758141,
+        "longitude": -79.232683
+      }
+    },
+    {
+      "id": "5307",
+      "name": "Lawrence Ave East at Cedarbrae Mall",
+      "location": {
+        "latitude": 43.758704,
+        "longitude": -79.229975
+      }
+    },
+    {
+      "id": "9503",
+      "name": "Lawrence Ave East at Markham Rd",
+      "location": {
+        "latitude": 43.759631,
+        "longitude": -79.225553
+      }
+    },
+    {
+      "id": "5274",
+      "name": "Lawrence Ave East at Greencrest Circt East Side",
+      "location": {
+        "latitude": 43.760144,
+        "longitude": -79.223083
+      }
+    },
+    {
+      "id": "5264",
+      "name": "Lawrence Ave East at Fortune Gate East Side",
+      "location": {
+        "latitude": 43.760842,
+        "longitude": -79.219824
+      }
+    },
+    {
+      "id": "5316",
+      "name": "Lawrence Ave East at Scarborough Golf Club Rd",
+      "location": {
+        "latitude": 43.761645,
+        "longitude": -79.216118
+      }
+    },
+    {
+      "id": "5297",
+      "name": "Lawrence Ave East at Mossbank Dr",
+      "location": {
+        "latitude": 43.762725,
+        "longitude": -79.211184
+      }
+    },
+    {
+      "id": "5319",
+      "name": "Lawrence Ave East at Susan St",
+      "location": {
+        "latitude": 43.763163,
+        "longitude": -79.209074
+      }
+    },
+    {
+      "id": "5299",
+      "name": "Lawrence Ave East at Orton Park Rd",
+      "location": {
+        "latitude": 43.763877,
+        "longitude": -79.205766
+      }
+    },
+    {
+      "id": "5302",
+      "name": "Lawrence Ave East at Overture Rd",
+      "location": {
+        "latitude": 43.765307,
+        "longitude": -79.199552
+      }
+    },
+    {
+      "id": "5266",
+      "name": "Lawrence Ave East at Galloway Rd",
+      "location": {
+        "latitude": 43.765979,
+        "longitude": -79.196566
+      }
+    },
+    {
+      "id": "5228",
+      "name": "4121 Lawrence Ave East",
+      "location": {
+        "latitude": 43.766708,
+        "longitude": -79.193248
+      }
+    },
+    {
+      "id": "5281",
+      "name": "Lawrence Ave East at Kingston Rd",
+      "location": {
+        "latitude": 43.767433,
+        "longitude": -79.190127
+      }
+    },
+    {
+      "id": "4423",
+      "name": "Lawrence Ave East at Morningside Ave",
+      "location": {
+        "latitude": 43.76821,
+        "longitude": -79.186546
+      }
+    },
+    {
+      "id": "4419",
+      "name": "Lawrence Ave East at Ling Rd",
+      "location": {
+        "latitude": 43.769003,
+        "longitude": -79.18293
+      }
+    },
+    {
+      "id": "4418",
+      "name": "Lawrence Ave East at Homestead Rd",
+      "location": {
+        "latitude": 43.769641,
+        "longitude": -79.180335
+      }
+    },
+    {
+      "id": "5284",
+      "name": "Lawrence Ave East at Manse Rd East Side",
+      "location": {
+        "latitude": 43.770643,
+        "longitude": -79.175848
+      }
+    },
+    {
+      "id": "4425",
+      "name": "Lawrence Ave East at Valia Rd",
+      "location": {
+        "latitude": 43.771392,
+        "longitude": -79.172549
+      }
+    },
+    {
+      "id": "4422",
+      "name": "Lawrence Ave East at Megan Ave",
+      "location": {
+        "latitude": 43.771806,
+        "longitude": -79.170693
+      }
+    },
+    {
+      "id": "11185",
+      "name": "Lawrence Ave East at Morning Dew Rd",
+      "location": {
+        "latitude": 43.772188,
+        "longitude": -79.169034
+      }
+    },
+    {
+      "id": "4414",
+      "name": "Lawrence Ave East at Bennett Rd",
+      "location": {
+        "latitude": 43.772716,
+        "longitude": -79.16665
+      }
+    },
+    {
+      "id": "4413",
+      "name": "Lawrence Ave East at Beechgrove Dr",
+      "location": {
+        "latitude": 43.7737,
+        "longitude": -79.161987
+      }
+    },
+    {
+      "id": "5291",
+      "name": "Lawrence Ave East at Meadowvale Rd East Side",
+      "location": {
+        "latitude": 43.775069,
+        "longitude": -79.156041
+      }
+    },
+    {
+      "id": "5303",
+      "name": "Lawrence Ave East at Paulander Ave",
+      "location": {
+        "latitude": 43.775814,
+        "longitude": -79.15299
+      }
+    },
+    {
+      "id": "5251",
+      "name": "Lawrence Ave East at Cherryhill Ave",
+      "location": {
+        "latitude": 43.776343,
+        "longitude": -79.150675
+      }
+    },
+    {
+      "id": "16250",
+      "name": "Lawrence Ave East at Centennial Rd East Side",
+      "location": {
+        "latitude": 43.777376,
+        "longitude": -79.146048
+      }
+    },
+    {
+      "id": "5250",
+      "name": "Lawrence Ave East at Bridgeport Dr",
+      "location": {
+        "latitude": 43.778477,
+        "longitude": -79.140996
+      }
+    },
+    {
+      "id": "5310",
+      "name": "Lawrence Ave East at Port Union Rd",
+      "location": {
+        "latitude": 43.779434,
+        "longitude": -79.136915
+      }
+    },
+    {
+      "id": "6530",
+      "name": "Rouge Hill GO Station Loop",
+      "location": {
+        "latitude": 43.780905,
+        "longitude": -79.129822
+      }
+    },
+    {
+      "id": "9967",
+      "name": "Lawrence Ave East at Stotts Ter",
+      "location": {
+        "latitude": 43.782983,
+        "longitude": -79.128003
+      }
+    },
+    {
+      "id": "9969",
+      "name": "Lawrence Ave East at Opposite Walkway to Ridgewood Rd",
+      "location": {
+        "latitude": 43.786215,
+        "longitude": -79.12498
+      }
+    },
+    {
+      "id": "9970",
+      "name": "Starspray Loop at Lawrence Ave East",
+      "location": {
+        "latitude": 43.788634,
+        "longitude": -79.123111
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1942",
+      "next_station": "1922",
+      "value": 0.009,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "5259",
+      "next_station": "5275",
+      "value": 0.628,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "5313",
+      "next_station": "5312",
+      "value": 0.532,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "5305",
+      "next_station": "16526",
+      "value": 0.148,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "5325",
+      "next_station": "11676",
+      "value": 0.305,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "14730",
+      "next_station": "5311",
+      "value": 0.011,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "5239",
+      "next_station": "5229",
+      "value": 0.583,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "5235",
+      "next_station": "5233",
+      "value": 0.732,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "5264",
+      "next_station": "5316",
+      "value": 0.141,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "5299",
+      "next_station": "5302",
+      "value": 0.55,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "4423",
+      "next_station": "4419",
+      "value": 0.309,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "11185",
+      "next_station": "4414",
+      "value": 0.21,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "5303",
+      "next_station": "5251",
+      "value": 0.587,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "5310",
+      "next_station": "6530",
+      "value": 0.312,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "9970",
+      "next_station": "9969",
+      "value": 0.0,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "6530",
+      "next_station": "5310",
+      "value": 0.688,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "5251",
+      "next_station": "5303",
+      "value": 0.413,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "4414",
+      "next_station": "11185",
+      "value": 0.79,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "4419",
+      "next_station": "4423",
+      "value": 0.691,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "5302",
+      "next_station": "5299",
+      "value": 0.45,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-21",
+      "current_station": "5316",
+      "next_station": "5264",
+      "value": 0.859,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-22",
+      "current_station": "5233",
+      "next_station": "5235",
+      "value": 0.268,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-23",
+      "current_station": "5229",
+      "next_station": "5239",
+      "value": 0.417,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-24",
+      "current_station": "5311",
+      "next_station": "14730",
+      "value": 0.989,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-25",
+      "current_station": "11676",
+      "next_station": "5325",
+      "value": 0.695,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-26",
+      "current_station": "16526",
+      "next_station": "5305",
+      "value": 0.852,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-27",
+      "current_station": "5312",
+      "next_station": "5313",
+      "value": 0.468,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-28",
+      "current_station": "5275",
+      "next_station": "5259",
+      "value": 0.372,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-29",
+      "current_station": "1922",
+      "next_station": "1942",
+      "value": 0.991,
+      "direction": "to Don Valley Station"
+    }
+  ]
+}

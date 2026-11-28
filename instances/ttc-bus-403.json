@@ -1,0 +1,268 @@
+{
+  "id": "ttc-bus-403",
+  "name": "South Don Mills",
+  "short_name": "403",
+  "mode": "bus",
+  "color": "#6D6E71",
+  "max_active_vehicles": 1.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "11656",
+      "name": "1050 Don Mills Rd - Shops On Don Mills",
+      "location": {
+        "latitude": 43.734083,
+        "longitude": -79.345789
+      }
+    },
+    {
+      "id": "11655",
+      "name": "1 Overland Dr - Better Living - Thompson House",
+      "location": {
+        "latitude": 43.732392,
+        "longitude": -79.347425
+      }
+    },
+    {
+      "id": "1991",
+      "name": "The Donway West at Clock Tower Rd North Side",
+      "location": {
+        "latitude": 43.733429,
+        "longitude": -79.346994
+      }
+    },
+    {
+      "id": "1990",
+      "name": "The Donway West at Lawrence Ave East",
+      "location": {
+        "latitude": 43.735644,
+        "longitude": -79.346469
+      }
+    },
+    {
+      "id": "9156",
+      "name": "Lawrence Ave East at Don Mills Rd",
+      "location": {
+        "latitude": 43.736929,
+        "longitude": -79.343888
+      }
+    },
+    {
+      "id": "5259",
+      "name": "Lawrence Ave East at The Donway East",
+      "location": {
+        "latitude": 43.737567,
+        "longitude": -79.341124
+      }
+    },
+    {
+      "id": "1981",
+      "name": "16 The Donway East - Opposite Don Mills Collegiate",
+      "location": {
+        "latitude": 43.736053,
+        "longitude": -79.340644
+      }
+    },
+    {
+      "id": "1983",
+      "name": "The Donway East at Greenland Rd - Donway Place",
+      "location": {
+        "latitude": 43.734213,
+        "longitude": -79.340141
+      }
+    },
+    {
+      "id": "16370",
+      "name": "120 Dallimore Circle",
+      "location": {
+        "latitude": 43.730245,
+        "longitude": -79.332425
+      }
+    },
+    {
+      "id": "16411",
+      "name": "16 Dallimore Cir",
+      "location": {
+        "latitude": 43.731133,
+        "longitude": -79.33483
+      }
+    },
+    {
+      "id": "15526",
+      "name": "Don Mills Rd at Barber Greene Rd South Side",
+      "location": {
+        "latitude": 43.727242,
+        "longitude": -79.340888
+      }
+    },
+    {
+      "id": "1978",
+      "name": "Don Mills Rd at Wynford Dr",
+      "location": {
+        "latitude": 43.723169,
+        "longitude": -79.339832
+      }
+    },
+    {
+      "id": "9126",
+      "name": "Don Mills Rd at Eglinton Ave East - Don Valley Station",
+      "location": {
+        "latitude": 43.720012,
+        "longitude": -79.338948
+      }
+    },
+    {
+      "id": "11187",
+      "name": "St Dennis Dr at Don Mills Rd East Side",
+      "location": {
+        "latitude": 43.716675,
+        "longitude": -79.33644
+      }
+    },
+    {
+      "id": "11188",
+      "name": "25 St Dennis Dr",
+      "location": {
+        "latitude": 43.717866,
+        "longitude": -79.33313
+      }
+    },
+    {
+      "id": "11189",
+      "name": "St Dennis Dr at Deauville Lane",
+      "location": {
+        "latitude": 43.718185,
+        "longitude": -79.331789
+      }
+    },
+    {
+      "id": "3475",
+      "name": "Deauville Lane at St Dennis Dr South Side",
+      "location": {
+        "latitude": 43.717713,
+        "longitude": -79.331085
+      }
+    },
+    {
+      "id": "15674",
+      "name": "10 Deauville Lane",
+      "location": {
+        "latitude": 43.717409,
+        "longitude": -79.331117
+      }
+    },
+    {
+      "id": "11653",
+      "name": "Flemingdon Park Shopping Centre",
+      "location": {
+        "latitude": 43.714156,
+        "longitude": -79.334738
+      }
+    },
+    {
+      "id": "3634",
+      "name": "Gateway Blvd South Side at Sunny Glenway East Side",
+      "location": {
+        "latitude": 43.71162,
+        "longitude": -79.330353
+      }
+    },
+    {
+      "id": "9508",
+      "name": "Gateway Blvd at Sunny Glenway (West) West Side",
+      "location": {
+        "latitude": 43.710687,
+        "longitude": -79.331693
+      }
+    },
+    {
+      "id": "3689",
+      "name": "Gateway Blvd at Don Mills Rd",
+      "location": {
+        "latitude": 43.710173,
+        "longitude": -79.334116
+      }
+    },
+    {
+      "id": "2978",
+      "name": "Overlea Blvd at Don Mills Rd West Side",
+      "location": {
+        "latitude": 43.709806,
+        "longitude": -79.335392
+      }
+    },
+    {
+      "id": "2986",
+      "name": "Overlea Blvd at William Morgan Dr West Side",
+      "location": {
+        "latitude": 43.708042,
+        "longitude": -79.341737
+      }
+    },
+    {
+      "id": "8361",
+      "name": "Thorncliffe Park Dr East at Overlea Blvd South Side",
+      "location": {
+        "latitude": 43.707006,
+        "longitude": -79.343507
+      }
+    },
+    {
+      "id": "8362",
+      "name": "56 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.704541,
+        "longitude": -79.341784
+      }
+    },
+    {
+      "id": "8345",
+      "name": "44 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.702448,
+        "longitude": -79.342715
+      }
+    },
+    {
+      "id": "8357",
+      "name": "38 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.702133,
+        "longitude": -79.34446
+      }
+    },
+    {
+      "id": "8347",
+      "name": "26 Thorncliffe Park Dr at Grandstand Pl",
+      "location": {
+        "latitude": 43.703125,
+        "longitude": -79.346257
+      }
+    },
+    {
+      "id": "8348",
+      "name": "12 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.704579,
+        "longitude": -79.348905
+      }
+    },
+    {
+      "id": "11651",
+      "name": "East York Town Centre",
+      "location": {
+        "latitude": 43.705908,
+        "longitude": -79.347132
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "11651",
+      "next_station": "8348",
+      "value": 0.0,
+      "direction": "to 1050 Don Mills Rd - Shops On Don Mills"
+    }
+  ]
+}

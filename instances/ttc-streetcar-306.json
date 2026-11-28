@@ -1,0 +1,553 @@
+{
+  "id": "ttc-streetcar-306",
+  "name": "Carlton",
+  "short_name": "306",
+  "mode": "streetcar",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "14741",
+      "name": "Main Street Station",
+      "location": {
+        "latitude": 43.688861,
+        "longitude": -79.301804
+      }
+    },
+    {
+      "id": "1263",
+      "name": "Main St at Danforth Ave - Danforth GO Station",
+      "location": {
+        "latitude": 43.688299,
+        "longitude": -79.302006
+      }
+    },
+    {
+      "id": "13923",
+      "name": "Main St at Gerrard St East",
+      "location": {
+        "latitude": 43.684182,
+        "longitude": -79.300207
+      }
+    },
+    {
+      "id": "1126",
+      "name": "Gerrard St East at Norwood Rd",
+      "location": {
+        "latitude": 43.683463,
+        "longitude": -79.302731
+      }
+    },
+    {
+      "id": "1119",
+      "name": "Gerrard St East at Glenmount Park Rd",
+      "location": {
+        "latitude": 43.682773,
+        "longitude": -79.305845
+      }
+    },
+    {
+      "id": "1121",
+      "name": "Gerrard St East at Golfview Ave",
+      "location": {
+        "latitude": 43.682091,
+        "longitude": -79.308289
+      }
+    },
+    {
+      "id": "1128",
+      "name": "Gerrard St East at Woodbine Ave",
+      "location": {
+        "latitude": 43.680919,
+        "longitude": -79.310592
+      }
+    },
+    {
+      "id": "1123",
+      "name": "Gerrard St East at Kingsmount Park Rd",
+      "location": {
+        "latitude": 43.67986,
+        "longitude": -79.312662
+      }
+    },
+    {
+      "id": "1116",
+      "name": "Gerrard St East at Bowmore Rd",
+      "location": {
+        "latitude": 43.67819,
+        "longitude": -79.314912
+      }
+    },
+    {
+      "id": "1114",
+      "name": "Gerrard St East at Beaton Ave",
+      "location": {
+        "latitude": 43.67629,
+        "longitude": -79.316879
+      }
+    },
+    {
+      "id": "1117",
+      "name": "Gerrard St East at Coxwell Ave",
+      "location": {
+        "latitude": 43.675659,
+        "longitude": -79.319842
+      }
+    },
+    {
+      "id": "1794",
+      "name": "Coxwell Ave at Lower Gerrard St East",
+      "location": {
+        "latitude": 43.673091,
+        "longitude": -79.319449
+      }
+    },
+    {
+      "id": "1079",
+      "name": "Gerrard St East at Ashdale Ave",
+      "location": {
+        "latitude": 43.67239,
+        "longitude": -79.321719
+      }
+    },
+    {
+      "id": "15357",
+      "name": "Gerrard St East at Woodfield Rd",
+      "location": {
+        "latitude": 43.671946,
+        "longitude": -79.323676
+      }
+    },
+    {
+      "id": "1090",
+      "name": "Gerrard St East at Greenwood Ave",
+      "location": {
+        "latitude": 43.671001,
+        "longitude": -79.327856
+      }
+    },
+    {
+      "id": "1103",
+      "name": "Gerrard St East at Prust Ave",
+      "location": {
+        "latitude": 43.670451,
+        "longitude": -79.330316
+      }
+    },
+    {
+      "id": "1095",
+      "name": "Gerrard St East at Leslie St",
+      "location": {
+        "latitude": 43.66988,
+        "longitude": -79.332933
+      }
+    },
+    {
+      "id": "1093",
+      "name": "Gerrard St East at Jones Ave",
+      "location": {
+        "latitude": 43.669327,
+        "longitude": -79.335419
+      }
+    },
+    {
+      "id": "1099",
+      "name": "Gerrard St East at Marjory Ave",
+      "location": {
+        "latitude": 43.668855,
+        "longitude": -79.337448
+      }
+    },
+    {
+      "id": "1101",
+      "name": "Gerrard St East at Pape Ave",
+      "location": {
+        "latitude": 43.668233,
+        "longitude": -79.340247
+      }
+    },
+    {
+      "id": "16906",
+      "name": "Gerrard St East at Carlaw Ave",
+      "location": {
+        "latitude": 43.66795,
+        "longitude": -79.341655
+      }
+    },
+    {
+      "id": "1097",
+      "name": "Gerrard St East at Logan Ave",
+      "location": {
+        "latitude": 43.667162,
+        "longitude": -79.345079
+      }
+    },
+    {
+      "id": "1086",
+      "name": "Gerrard St East at De Grassi St",
+      "location": {
+        "latitude": 43.66641,
+        "longitude": -79.348419
+      }
+    },
+    {
+      "id": "1082",
+      "name": "Gerrard St East at Broadview Ave",
+      "location": {
+        "latitude": 43.665547,
+        "longitude": -79.352365
+      }
+    },
+    {
+      "id": "1108",
+      "name": "Gerrard St East at St Matthews Rd",
+      "location": {
+        "latitude": 43.664968,
+        "longitude": -79.354903
+      }
+    },
+    {
+      "id": "1105",
+      "name": "Gerrard St East at River St",
+      "location": {
+        "latitude": 43.66382,
+        "longitude": -79.359047
+      }
+    },
+    {
+      "id": "1110",
+      "name": "Gerrard St East at Sumach St",
+      "location": {
+        "latitude": 43.66327,
+        "longitude": -79.361269
+      }
+    },
+    {
+      "id": "1107",
+      "name": "Gerrard St East at Sackville St",
+      "location": {
+        "latitude": 43.662685,
+        "longitude": -79.363903
+      }
+    },
+    {
+      "id": "1102",
+      "name": "Gerrard St East at Parliament St",
+      "location": {
+        "latitude": 43.662071,
+        "longitude": -79.3667
+      }
+    },
+    {
+      "id": "6641",
+      "name": "Parliament St at Oak St",
+      "location": {
+        "latitude": 43.660975,
+        "longitude": -79.366731
+      }
+    },
+    {
+      "id": "6635",
+      "name": "Parliament St at Dundas St East",
+      "location": {
+        "latitude": 43.659597,
+        "longitude": -79.366164
+      }
+    },
+    {
+      "id": "2123",
+      "name": "Dundas St East at Ontario St",
+      "location": {
+        "latitude": 43.658961,
+        "longitude": -79.368357
+      }
+    },
+    {
+      "id": "2131",
+      "name": "Dundas St East at Sherbourne St",
+      "location": {
+        "latitude": 43.658406,
+        "longitude": -79.370878
+      }
+    },
+    {
+      "id": "2119",
+      "name": "Dundas St East at Jarvis St",
+      "location": {
+        "latitude": 43.657163,
+        "longitude": -79.374378
+      }
+    },
+    {
+      "id": "2117",
+      "name": "Dundas St East at Church St",
+      "location": {
+        "latitude": 43.656583,
+        "longitude": -79.376993
+      }
+    },
+    {
+      "id": "2136",
+      "name": "Dundas St East at Yonge St - TMU Station",
+      "location": {
+        "latitude": 43.656426,
+        "longitude": -79.380755
+      }
+    },
+    {
+      "id": "2143",
+      "name": "Dundas St West at Bay St",
+      "location": {
+        "latitude": 43.655845,
+        "longitude": -79.383493
+      }
+    },
+    {
+      "id": "244",
+      "name": "Bay St at Elm St",
+      "location": {
+        "latitude": 43.657136,
+        "longitude": -79.384178
+      }
+    },
+    {
+      "id": "248",
+      "name": "Bay St at Gerrard St West North Side",
+      "location": {
+        "latitude": 43.65878,
+        "longitude": -79.384865
+      }
+    },
+    {
+      "id": "238",
+      "name": "Bay St at College St",
+      "location": {
+        "latitude": 43.660671,
+        "longitude": -79.385671
+      }
+    },
+    {
+      "id": "829",
+      "name": "College St at Elizabeth St",
+      "location": {
+        "latitude": 43.660618,
+        "longitude": -79.387271
+      }
+    },
+    {
+      "id": "841",
+      "name": "College St at Queen's Park - Queen's Park Station",
+      "location": {
+        "latitude": 43.659999,
+        "longitude": -79.390138
+      }
+    },
+    {
+      "id": "838",
+      "name": "College St at McCaul St",
+      "location": {
+        "latitude": 43.659317,
+        "longitude": -79.393278
+      }
+    },
+    {
+      "id": "845",
+      "name": "College St at St George St",
+      "location": {
+        "latitude": 43.658801,
+        "longitude": -79.395745
+      }
+    },
+    {
+      "id": "844",
+      "name": "College St at Spadina Ave",
+      "location": {
+        "latitude": 43.658013,
+        "longitude": -79.399632
+      }
+    },
+    {
+      "id": "12338",
+      "name": "College St at Augusta Ave",
+      "location": {
+        "latitude": 43.657485,
+        "longitude": -79.403078
+      }
+    },
+    {
+      "id": "817",
+      "name": "College St at Borden St",
+      "location": {
+        "latitude": 43.657064,
+        "longitude": -79.405017
+      }
+    },
+    {
+      "id": "812",
+      "name": "College St at Bathurst St",
+      "location": {
+        "latitude": 43.65657,
+        "longitude": -79.407339
+      }
+    },
+    {
+      "id": "831",
+      "name": "College St at Euclid Ave",
+      "location": {
+        "latitude": 43.655822,
+        "longitude": -79.411298
+      }
+    },
+    {
+      "id": "833",
+      "name": "College St at Grace St",
+      "location": {
+        "latitude": 43.654987,
+        "longitude": -79.415437
+      }
+    },
+    {
+      "id": "823",
+      "name": "College St at Crawford St",
+      "location": {
+        "latitude": 43.65523,
+        "longitude": -79.418874
+      }
+    },
+    {
+      "id": "840",
+      "name": "College St at Ossington Ave",
+      "location": {
+        "latitude": 43.654475,
+        "longitude": -79.422554
+      }
+    },
+    {
+      "id": "825",
+      "name": "College St at Dovercourt Rd",
+      "location": {
+        "latitude": 43.653692,
+        "longitude": -79.426251
+      }
+    },
+    {
+      "id": "834",
+      "name": "College St at Havelock St",
+      "location": {
+        "latitude": 43.653051,
+        "longitude": -79.429269
+      }
+    },
+    {
+      "id": "827",
+      "name": "College St at Dufferin St",
+      "location": {
+        "latitude": 43.652635,
+        "longitude": -79.432423
+      }
+    },
+    {
+      "id": "819",
+      "name": "College St at Brock Ave",
+      "location": {
+        "latitude": 43.651884,
+        "longitude": -79.4362
+      }
+    },
+    {
+      "id": "836",
+      "name": "College St at Lansdowne Ave",
+      "location": {
+        "latitude": 43.651168,
+        "longitude": -79.439866
+      }
+    },
+    {
+      "id": "990",
+      "name": "Dundas St West at Sterling Rd",
+      "location": {
+        "latitude": 43.650684,
+        "longitude": -79.442777
+      }
+    },
+    {
+      "id": "988",
+      "name": "Dundas St West at Sorauren Ave",
+      "location": {
+        "latitude": 43.651198,
+        "longitude": -79.445012
+      }
+    },
+    {
+      "id": "986",
+      "name": "Dundas St West at Howard Park Ave",
+      "location": {
+        "latitude": 43.651921,
+        "longitude": -79.447458
+      }
+    },
+    {
+      "id": "1155",
+      "name": "Howard Park Ave at Roncesvalles Ave",
+      "location": {
+        "latitude": 43.651592,
+        "longitude": -79.45081
+      }
+    },
+    {
+      "id": "1151",
+      "name": "Howard Park Ave at Indian Rd",
+      "location": {
+        "latitude": 43.650763,
+        "longitude": -79.454889
+      }
+    },
+    {
+      "id": "1153",
+      "name": "Howard Park Ave at Parkside Dr",
+      "location": {
+        "latitude": 43.649162,
+        "longitude": -79.457476
+      }
+    },
+    {
+      "id": "1252",
+      "name": "High Park Loop",
+      "location": {
+        "latitude": 43.647681,
+        "longitude": -79.458045
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1116",
+      "next_station": "1114",
+      "value": 0.045,
+      "direction": "to High Park"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1108",
+      "next_station": "1082",
+      "value": 0.205,
+      "direction": "to Main Street Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "238",
+      "next_station": "829",
+      "value": 0.545,
+      "direction": "to High Park"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "836",
+      "next_station": "819",
+      "value": 0.705,
+      "direction": "to Main Street Station"
+    }
+  ]
+}

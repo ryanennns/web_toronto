@@ -1,0 +1,463 @@
+{
+  "id": "ttc-bus-43",
+  "name": "Kennedy",
+  "short_name": "43",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 14.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "11251",
+      "name": "Midland Ave at Steeles Ave East South Side",
+      "location": {
+        "latitude": 43.825426,
+        "longitude": -79.297157
+      }
+    },
+    {
+      "id": "10530",
+      "name": "4150 Midland Ave",
+      "location": {
+        "latitude": 43.823372,
+        "longitude": -79.29622
+      }
+    },
+    {
+      "id": "5732",
+      "name": "Midland Ave at Passmore Ave",
+      "location": {
+        "latitude": 43.820918,
+        "longitude": -79.295178
+      }
+    },
+    {
+      "id": "11252",
+      "name": "Passmore Ave at Silver Star Blvd",
+      "location": {
+        "latitude": 43.820112,
+        "longitude": -79.297805
+      }
+    },
+    {
+      "id": "11253",
+      "name": "Opposite 65 Passmore Ave",
+      "location": {
+        "latitude": 43.819548,
+        "longitude": -79.300258
+      }
+    },
+    {
+      "id": "11254",
+      "name": "Passmore Ave at Kennedy Rd",
+      "location": {
+        "latitude": 43.818764,
+        "longitude": -79.303701
+      }
+    },
+    {
+      "id": "12197",
+      "name": "Kennedy Rd at Purcell Sq South Side",
+      "location": {
+        "latitude": 43.817073,
+        "longitude": -79.304258
+      }
+    },
+    {
+      "id": "11558",
+      "name": "Kennedy Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.812989,
+        "longitude": -79.30244
+      }
+    },
+    {
+      "id": "4060",
+      "name": "Kennedy Rd at McNicoll Ave South Side",
+      "location": {
+        "latitude": 43.811559,
+        "longitude": -79.301785
+      }
+    },
+    {
+      "id": "10601",
+      "name": "Kennedy Rd at Perthshire St",
+      "location": {
+        "latitude": 43.809073,
+        "longitude": -79.300661
+      }
+    },
+    {
+      "id": "4065",
+      "name": "3008 Kennedy Rd",
+      "location": {
+        "latitude": 43.807615,
+        "longitude": -79.299985
+      }
+    },
+    {
+      "id": "4078",
+      "name": "Kennedy Rd at Dancy Ave",
+      "location": {
+        "latitude": 43.805403,
+        "longitude": -79.298996
+      }
+    },
+    {
+      "id": "4131",
+      "name": "Kennedy Rd at Trojan Gate",
+      "location": {
+        "latitude": 43.804063,
+        "longitude": -79.298391
+      }
+    },
+    {
+      "id": "4082",
+      "name": "Kennedy Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.801374,
+        "longitude": -79.296959
+      }
+    },
+    {
+      "id": "4099",
+      "name": "Kennedy Rd at Lovering Rd",
+      "location": {
+        "latitude": 43.799183,
+        "longitude": -79.295366
+      }
+    },
+    {
+      "id": "4105",
+      "name": "Kennedy Rd at Norcap Ave",
+      "location": {
+        "latitude": 43.797278,
+        "longitude": -79.294518
+      }
+    },
+    {
+      "id": "4091",
+      "name": "Kennedy Rd at Huntingwood Dr",
+      "location": {
+        "latitude": 43.795259,
+        "longitude": -79.293699
+      }
+    },
+    {
+      "id": "4097",
+      "name": "Kennedy Rd at Linwood Ave South Side",
+      "location": {
+        "latitude": 43.793178,
+        "longitude": -79.29276
+      }
+    },
+    {
+      "id": "13342",
+      "name": "Kennedy Rd at Havendale Rd",
+      "location": {
+        "latitude": 43.791187,
+        "longitude": -79.29188
+      }
+    },
+    {
+      "id": "16418",
+      "name": "Opposite 2423 Kennedy Rd",
+      "location": {
+        "latitude": 43.787714,
+        "longitude": -79.2904
+      }
+    },
+    {
+      "id": "4112",
+      "name": "Kennedy Rd at Bonis Ave South Side",
+      "location": {
+        "latitude": 43.785211,
+        "longitude": -79.289393
+      }
+    },
+    {
+      "id": "4122",
+      "name": "Kennedy Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.783429,
+        "longitude": -79.288528
+      }
+    },
+    {
+      "id": "4092",
+      "name": "Kennedy Rd at Jade St",
+      "location": {
+        "latitude": 43.781686,
+        "longitude": -79.28759
+      }
+    },
+    {
+      "id": "4110",
+      "name": "Kennedy Rd at Pently Cres South Side",
+      "location": {
+        "latitude": 43.779544,
+        "longitude": -79.286703
+      }
+    },
+    {
+      "id": "4128",
+      "name": "Kennedy Rd at Village Green Sq",
+      "location": {
+        "latitude": 43.777387,
+        "longitude": -79.28586
+      }
+    },
+    {
+      "id": "4062",
+      "name": "Kennedy Rd at Antrim Cres South Side",
+      "location": {
+        "latitude": 43.771331,
+        "longitude": -79.283286
+      }
+    },
+    {
+      "id": "4087",
+      "name": "Kennedy Rd at Glamorgan Ave South Side",
+      "location": {
+        "latitude": 43.768713,
+        "longitude": -79.282189
+      }
+    },
+    {
+      "id": "4080",
+      "name": "Kennedy Rd at Ellesmere Rd",
+      "location": {
+        "latitude": 43.765995,
+        "longitude": -79.281298
+      }
+    },
+    {
+      "id": "4072",
+      "name": "Kennedy Rd at Brigstock Rd South Side",
+      "location": {
+        "latitude": 43.760979,
+        "longitude": -79.279507
+      }
+    },
+    {
+      "id": "4103",
+      "name": "Kennedy Rd at Munham Gate",
+      "location": {
+        "latitude": 43.759482,
+        "longitude": -79.278888
+      }
+    },
+    {
+      "id": "4124",
+      "name": "Kennedy Rd at Shropshire Dr South Side",
+      "location": {
+        "latitude": 43.757087,
+        "longitude": -79.277979
+      }
+    },
+    {
+      "id": "4086",
+      "name": "Kennedy Rd at Forbes Rd South Side",
+      "location": {
+        "latitude": 43.755088,
+        "longitude": -79.27719
+      }
+    },
+    {
+      "id": "4132",
+      "name": "Kennedy Rd at Wickware Gate",
+      "location": {
+        "latitude": 43.753344,
+        "longitude": -79.276476
+      }
+    },
+    {
+      "id": "4076",
+      "name": "Kennedy Rd at Cornwallis Dr South Side",
+      "location": {
+        "latitude": 43.751587,
+        "longitude": -79.275821
+      }
+    },
+    {
+      "id": "4096",
+      "name": "Kennedy Rd at Lawrence Ave East",
+      "location": {
+        "latitude": 43.749694,
+        "longitude": -79.27518
+      }
+    },
+    {
+      "id": "4084",
+      "name": "Kennedy Rd at Flora Dr",
+      "location": {
+        "latitude": 43.748488,
+        "longitude": -79.274791
+      }
+    },
+    {
+      "id": "4116",
+      "name": "Kennedy Rd at Radnor Ave",
+      "location": {
+        "latitude": 43.746029,
+        "longitude": -79.27381
+      }
+    },
+    {
+      "id": "4118",
+      "name": "Kennedy Rd at Ranstone Gardens",
+      "location": {
+        "latitude": 43.742208,
+        "longitude": -79.272214
+      }
+    },
+    {
+      "id": "4069",
+      "name": "900 Kennedy Rd",
+      "location": {
+        "latitude": 43.739959,
+        "longitude": -79.27129
+      }
+    },
+    {
+      "id": "13696",
+      "name": "Kennedy Rd at Bertrand Ave",
+      "location": {
+        "latitude": 43.737678,
+        "longitude": -79.270323
+      }
+    },
+    {
+      "id": "4093",
+      "name": "Kennedy Rd at Landseer Rd South Side",
+      "location": {
+        "latitude": 43.734685,
+        "longitude": -79.269149
+      }
+    },
+    {
+      "id": "3539",
+      "name": "Eglinton Ave East at Kennedy Station",
+      "location": {
+        "latitude": 43.732292,
+        "longitude": -79.267117
+      }
+    },
+    {
+      "id": "16453",
+      "name": "Kennedy Station Drop-off Platform",
+      "location": {
+        "latitude": 43.732229,
+        "longitude": -79.263511
+      }
+    },
+    {
+      "id": "16393",
+      "name": "Kennedy Station - Platform B",
+      "location": {
+        "latitude": 43.731995,
+        "longitude": -79.262851
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "11252",
+      "next_station": "11253",
+      "value": 0.391,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "10601",
+      "next_station": "4065",
+      "value": 0.746,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4091",
+      "next_station": "4097",
+      "value": 0.661,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "4092",
+      "next_station": "4110",
+      "value": 0.984,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "4080",
+      "next_station": "4072",
+      "value": 0.172,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "4076",
+      "next_station": "4096",
+      "value": 0.502,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "13696",
+      "next_station": "4093",
+      "value": 0.495,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "4093",
+      "next_station": "13696",
+      "value": 0.505,
+      "direction": "to Midland Ave at Steeles Ave East South Side"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "4096",
+      "next_station": "4076",
+      "value": 0.498,
+      "direction": "to Midland Ave at Steeles Ave East South Side"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "4072",
+      "next_station": "4080",
+      "value": 0.828,
+      "direction": "to Midland Ave at Steeles Ave East South Side"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "4110",
+      "next_station": "4092",
+      "value": 0.016,
+      "direction": "to Midland Ave at Steeles Ave East South Side"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "4097",
+      "next_station": "4091",
+      "value": 0.339,
+      "direction": "to Midland Ave at Steeles Ave East South Side"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "4065",
+      "next_station": "10601",
+      "value": 0.254,
+      "direction": "to Midland Ave at Steeles Ave East South Side"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "11253",
+      "next_station": "11252",
+      "value": 0.609,
+      "direction": "to Midland Ave at Steeles Ave East South Side"
+    }
+  ]
+}

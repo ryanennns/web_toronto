@@ -1,0 +1,285 @@
+{
+  "id": "ttc-bus-88",
+  "name": "South Leaside",
+  "short_name": "88",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 8.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14819",
+      "name": "St Clair Station",
+      "location": {
+        "latitude": 43.687713,
+        "longitude": -79.392394
+      }
+    },
+    {
+      "id": "7504",
+      "name": "Pleasant Blvd at Avoca Ave",
+      "location": {
+        "latitude": 43.688313,
+        "longitude": -79.389151
+      }
+    },
+    {
+      "id": "6111",
+      "name": "St Clair Ave East at Inglewood Dr East Side",
+      "location": {
+        "latitude": 43.689575,
+        "longitude": -79.386639
+      }
+    },
+    {
+      "id": "10686",
+      "name": "St Clair Ave East at Clifton Rd",
+      "location": {
+        "latitude": 43.690041,
+        "longitude": -79.384484
+      }
+    },
+    {
+      "id": "8145",
+      "name": "St Clair Ave East at Welland Ave",
+      "location": {
+        "latitude": 43.691076,
+        "longitude": -79.379718
+      }
+    },
+    {
+      "id": "8620",
+      "name": "Welland Ave at Heath St East",
+      "location": {
+        "latitude": 43.692921,
+        "longitude": -79.38026
+      }
+    },
+    {
+      "id": "7985",
+      "name": "Moore Ave at Brendan Rd",
+      "location": {
+        "latitude": 43.695296,
+        "longitude": -79.378662
+      }
+    },
+    {
+      "id": "7987",
+      "name": "Moore Ave at Lumley Ave",
+      "location": {
+        "latitude": 43.695729,
+        "longitude": -79.376458
+      }
+    },
+    {
+      "id": "7989",
+      "name": "Moore Ave at Orchard Green",
+      "location": {
+        "latitude": 43.696143,
+        "longitude": -79.374664
+      }
+    },
+    {
+      "id": "7525",
+      "name": "Bayview Ave at Moore Ave North Side",
+      "location": {
+        "latitude": 43.697259,
+        "longitude": -79.371767
+      }
+    },
+    {
+      "id": "8325",
+      "name": "Sutherland Dr at Bayview Ave East Side",
+      "location": {
+        "latitude": 43.698745,
+        "longitude": -79.372081
+      }
+    },
+    {
+      "id": "8327",
+      "name": "Sutherland Dr at Bessborough Dr",
+      "location": {
+        "latitude": 43.699165,
+        "longitude": -79.370248
+      }
+    },
+    {
+      "id": "8333",
+      "name": "Sutherland Dr at Rolph Rd",
+      "location": {
+        "latitude": 43.700225,
+        "longitude": -79.36725
+      }
+    },
+    {
+      "id": "8329",
+      "name": "Sutherland Dr at Hanna Rd",
+      "location": {
+        "latitude": 43.701423,
+        "longitude": -79.365594
+      }
+    },
+    {
+      "id": "8332",
+      "name": "Sutherland Dr at Millwood Rd",
+      "location": {
+        "latitude": 43.703236,
+        "longitude": -79.364402
+      }
+    },
+    {
+      "id": "11621",
+      "name": "Millwood Rd at Randolph Rd",
+      "location": {
+        "latitude": 43.703118,
+        "longitude": -79.363458
+      }
+    },
+    {
+      "id": "7981",
+      "name": "Millwood Rd at Southvale Dr",
+      "location": {
+        "latitude": 43.702461,
+        "longitude": -79.361822
+      }
+    },
+    {
+      "id": "5752",
+      "name": "Millwood Rd at Redway Rd South Side",
+      "location": {
+        "latitude": 43.701745,
+        "longitude": -79.357668
+      }
+    },
+    {
+      "id": "2979",
+      "name": "Overlea Blvd at Millwood Rd East Side",
+      "location": {
+        "latitude": 43.702452,
+        "longitude": -79.35223
+      }
+    },
+    {
+      "id": "2980",
+      "name": "Overlea Blvd at Leaside Park Dr East Side",
+      "location": {
+        "latitude": 43.703699,
+        "longitude": -79.350961
+      }
+    },
+    {
+      "id": "4520",
+      "name": "Overlea Blvd at Thorncliffe Park Dr (West)",
+      "location": {
+        "latitude": 43.704776,
+        "longitude": -79.349853
+      }
+    },
+    {
+      "id": "8349",
+      "name": "11 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.704287,
+        "longitude": -79.348715
+      }
+    },
+    {
+      "id": "8350",
+      "name": "Thorncliffe Park Dr at Milepost Pl",
+      "location": {
+        "latitude": 43.703301,
+        "longitude": -79.346929
+      }
+    },
+    {
+      "id": "8358",
+      "name": "35 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.701905,
+        "longitude": -79.344381
+      }
+    },
+    {
+      "id": "8344",
+      "name": "49 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.702437,
+        "longitude": -79.342468
+      }
+    },
+    {
+      "id": "9498",
+      "name": "75 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.70495,
+        "longitude": -79.341952
+      }
+    },
+    {
+      "id": "8352",
+      "name": "Thorncliffe Park Dr (East) at Overlea Blvd",
+      "location": {
+        "latitude": 43.706926,
+        "longitude": -79.343188
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "10686",
+      "next_station": "8145",
+      "value": 0.063,
+      "direction": "to Thorncliffe Park"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7989",
+      "next_station": "7525",
+      "value": 0.867,
+      "direction": "to Thorncliffe Park"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7981",
+      "next_station": "5752",
+      "value": 0.519,
+      "direction": "to Thorncliffe Park"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8350",
+      "next_station": "8358",
+      "value": 0.873,
+      "direction": "to Thorncliffe Park"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "8358",
+      "next_station": "8350",
+      "value": 0.127,
+      "direction": "to St Clair Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "5752",
+      "next_station": "7981",
+      "value": 0.481,
+      "direction": "to St Clair Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "7525",
+      "next_station": "7989",
+      "value": 0.133,
+      "direction": "to St Clair Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "8145",
+      "next_station": "10686",
+      "value": 0.937,
+      "direction": "to St Clair Station"
+    }
+  ]
+}

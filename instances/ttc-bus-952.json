@@ -1,0 +1,279 @@
+{
+  "id": "ttc-bus-952",
+  "name": "Lawrence West Express",
+  "short_name": "952",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 14.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14725",
+      "name": "Lawrence Station",
+      "location": {
+        "latitude": 43.725556,
+        "longitude": -79.402351
+      }
+    },
+    {
+      "id": "5336",
+      "name": "Lawrence Ave West at Avenue Rd",
+      "location": {
+        "latitude": 43.722424,
+        "longitude": -79.41525
+      }
+    },
+    {
+      "id": "5339",
+      "name": "Lawrence Ave West at Bathurst St",
+      "location": {
+        "latitude": 43.719461,
+        "longitude": -79.429301
+      }
+    },
+    {
+      "id": "14733",
+      "name": "Lawrence West Station",
+      "location": {
+        "latitude": 43.715586,
+        "longitude": -79.444126
+      }
+    },
+    {
+      "id": "5361",
+      "name": "Lawrence Ave West at Dufferin St",
+      "location": {
+        "latitude": 43.714223,
+        "longitude": -79.454377
+      }
+    },
+    {
+      "id": "5351",
+      "name": "Lawrence Ave West at Caledonia Rd West Side",
+      "location": {
+        "latitude": 43.711463,
+        "longitude": -79.467181
+      }
+    },
+    {
+      "id": "5341",
+      "name": "Lawrence Ave West at Benton Rd",
+      "location": {
+        "latitude": 43.710536,
+        "longitude": -79.471373
+      }
+    },
+    {
+      "id": "5382",
+      "name": "Lawrence Ave West at Keele St",
+      "location": {
+        "latitude": 43.709011,
+        "longitude": -79.477644
+      }
+    },
+    {
+      "id": "5357",
+      "name": "Lawrence Ave West at Culford Rd",
+      "location": {
+        "latitude": 43.706494,
+        "longitude": -79.487529
+      }
+    },
+    {
+      "id": "5379",
+      "name": "Lawrence Ave West at Jane St",
+      "location": {
+        "latitude": 43.70302,
+        "longitude": -79.503444
+      }
+    },
+    {
+      "id": "5396",
+      "name": "Lawrence Ave West at Pine St",
+      "location": {
+        "latitude": 43.702096,
+        "longitude": -79.508129
+      }
+    },
+    {
+      "id": "5413",
+      "name": "Lawrence Ave West at Weston Rd West Side",
+      "location": {
+        "latitude": 43.700019,
+        "longitude": -79.517036
+      }
+    },
+    {
+      "id": "5406",
+      "name": "Lawrence Ave West at Scarlett Rd",
+      "location": {
+        "latitude": 43.698314,
+        "longitude": -79.523078
+      }
+    },
+    {
+      "id": "5004",
+      "name": "Dixon Rd at St Phillips Rd",
+      "location": {
+        "latitude": 43.699997,
+        "longitude": -79.533962
+      }
+    },
+    {
+      "id": "4988",
+      "name": "Dixon Rd at Islington Ave",
+      "location": {
+        "latitude": 43.697362,
+        "longitude": -79.54593
+      }
+    },
+    {
+      "id": "4991",
+      "name": "Dixon Rd at Kipling Ave",
+      "location": {
+        "latitude": 43.694487,
+        "longitude": -79.558316
+      }
+    },
+    {
+      "id": "4993",
+      "name": "Dixon Rd at Martin Grove Rd",
+      "location": {
+        "latitude": 43.691791,
+        "longitude": -79.570592
+      }
+    },
+    {
+      "id": "4972",
+      "name": "Dixon Rd at Attwell Dr",
+      "location": {
+        "latitude": 43.688146,
+        "longitude": -79.586563
+      }
+    },
+    {
+      "id": "4976",
+      "name": "Dixon Rd at Carlingview Dr",
+      "location": {
+        "latitude": 43.686894,
+        "longitude": -79.595256
+      }
+    },
+    {
+      "id": "15144",
+      "name": "Jetliner Rd at Airport Rd South Side",
+      "location": {
+        "latitude": 43.685321,
+        "longitude": -79.607296
+      }
+    },
+    {
+      "id": "14092",
+      "name": "Pearson Airport Terminal 1 - Ground Level Column R4",
+      "location": {
+        "latitude": 43.681739,
+        "longitude": -79.611041
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "5336",
+      "next_station": "5339",
+      "value": 0.145,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14733",
+      "next_station": "5361",
+      "value": 0.305,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "5341",
+      "next_station": "5382",
+      "value": 0.976,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "5379",
+      "next_station": "5396",
+      "value": 0.862,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "5004",
+      "next_station": "4988",
+      "value": 0.304,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "4991",
+      "next_station": "4993",
+      "value": 0.758,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "4976",
+      "next_station": "15144",
+      "value": 0.223,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "15144",
+      "next_station": "4976",
+      "value": 0.777,
+      "direction": "to Lawrence Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "4993",
+      "next_station": "4991",
+      "value": 0.242,
+      "direction": "to Lawrence Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "4988",
+      "next_station": "5004",
+      "value": 0.696,
+      "direction": "to Lawrence Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "5396",
+      "next_station": "5379",
+      "value": 0.138,
+      "direction": "to Lawrence Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "5382",
+      "next_station": "5341",
+      "value": 0.024,
+      "direction": "to Lawrence Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "5361",
+      "next_station": "14733",
+      "value": 0.695,
+      "direction": "to Lawrence Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "5339",
+      "next_station": "5336",
+      "value": 0.855,
+      "direction": "to Lawrence Station"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "ttc-bus-31",
+  "name": "Greenwood",
+  "short_name": "31",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "11181",
+      "name": "Eastern Ave at Queen St East South Side",
+      "location": {
+        "latitude": 43.666788,
+        "longitude": -79.312738
+      }
+    },
+    {
+      "id": "12415",
+      "name": "Eastern Ave at Coxwell Ave",
+      "location": {
+        "latitude": 43.665602,
+        "longitude": -79.316143
+      }
+    },
+    {
+      "id": "16158",
+      "name": "Eastern Ave at Connaught Ave",
+      "location": {
+        "latitude": 43.6634,
+        "longitude": -79.321586
+      }
+    },
+    {
+      "id": "15064",
+      "name": "Eastern Ave at Knox Ave",
+      "location": {
+        "latitude": 43.662595,
+        "longitude": -79.325198
+      }
+    },
+    {
+      "id": "15240",
+      "name": "Eastern Ave at Leslie St",
+      "location": {
+        "latitude": 43.661646,
+        "longitude": -79.329382
+      }
+    },
+    {
+      "id": "15063",
+      "name": "Leslie St at Queen St East",
+      "location": {
+        "latitude": 43.662722,
+        "longitude": -79.329892
+      }
+    },
+    {
+      "id": "3052",
+      "name": "Queen St East at Jones Ave",
+      "location": {
+        "latitude": 43.662783,
+        "longitude": -79.332569
+      }
+    },
+    {
+      "id": "1185",
+      "name": "Jones Ave at Dundas St East",
+      "location": {
+        "latitude": 43.666057,
+        "longitude": -79.334146
+      }
+    },
+    {
+      "id": "16926",
+      "name": "Dundas St East at Leslie St",
+      "location": {
+        "latitude": 43.666612,
+        "longitude": -79.331881
+      }
+    },
+    {
+      "id": "16928",
+      "name": "Greenwood Ave at Dundas St East North Side",
+      "location": {
+        "latitude": 43.667919,
+        "longitude": -79.32665
+      }
+    },
+    {
+      "id": "3668",
+      "name": "Greenwood Ave at Athletic Ave",
+      "location": {
+        "latitude": 43.669339,
+        "longitude": -79.327249
+      }
+    },
+    {
+      "id": "3677",
+      "name": "Greenwood Ave at Gerrard St East",
+      "location": {
+        "latitude": 43.670755,
+        "longitude": -79.327828
+      }
+    },
+    {
+      "id": "3679",
+      "name": "Greenwood Ave at Ivy Ave",
+      "location": {
+        "latitude": 43.673245,
+        "longitude": -79.328865
+      }
+    },
+    {
+      "id": "3688",
+      "name": "Greenwood Ave at Torbrick Rd",
+      "location": {
+        "latitude": 43.676224,
+        "longitude": -79.330067
+      }
+    },
+    {
+      "id": "3675",
+      "name": "Greenwood Ave at Felstead Ave",
+      "location": {
+        "latitude": 43.677719,
+        "longitude": -79.330707
+      }
+    },
+    {
+      "id": "3682",
+      "name": "Greenwood Ave at Mountnoel Ave",
+      "location": {
+        "latitude": 43.679361,
+        "longitude": -79.331386
+      }
+    },
+    {
+      "id": "3671",
+      "name": "Greenwood Ave at Danforth Ave",
+      "location": {
+        "latitude": 43.681306,
+        "longitude": -79.332193
+      }
+    },
+    {
+      "id": "14694",
+      "name": "Greenwood Station",
+      "location": {
+        "latitude": 43.682553,
+        "longitude": -79.330354
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "15240",
+      "next_station": "15063",
+      "value": 0.519,
+      "direction": "to Greenwood Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14694",
+      "next_station": "3671",
+      "value": 0.0,
+      "direction": "to Eastern Ave at Queen St East South Side"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "15063",
+      "next_station": "15240",
+      "value": 0.481,
+      "direction": "to Eastern Ave at Queen St East South Side"
+    }
+  ]
+}

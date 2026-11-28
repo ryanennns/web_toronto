@@ -1,0 +1,393 @@
+{
+  "id": "ttc-bus-118",
+  "name": "Thistle Down",
+  "short_name": "118",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 4.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14802",
+      "name": "Wilson Station",
+      "location": {
+        "latitude": 43.734709,
+        "longitude": -79.450841
+      }
+    },
+    {
+      "id": "13470",
+      "name": "Opposite 675 Wilson Ave",
+      "location": {
+        "latitude": 43.733006,
+        "longitude": -79.455114
+      }
+    },
+    {
+      "id": "1656",
+      "name": "Wilson Ave at Dufferin St West Side",
+      "location": {
+        "latitude": 43.732143,
+        "longitude": -79.459421
+      }
+    },
+    {
+      "id": "8870",
+      "name": "Wilson Ave at Lady York Ave",
+      "location": {
+        "latitude": 43.731296,
+        "longitude": -79.464343
+      }
+    },
+    {
+      "id": "8857",
+      "name": "Wilson Ave at Garratt Blvd",
+      "location": {
+        "latitude": 43.730462,
+        "longitude": -79.468017
+      }
+    },
+    {
+      "id": "8876",
+      "name": "Wilson Ave at Murray Rd",
+      "location": {
+        "latitude": 43.729711,
+        "longitude": -79.471403
+      }
+    },
+    {
+      "id": "8843",
+      "name": "Wilson Ave at Apex Lane",
+      "location": {
+        "latitude": 43.728721,
+        "longitude": -79.475772
+      }
+    },
+    {
+      "id": "8851",
+      "name": "Wilson Ave at Dubray Ave",
+      "location": {
+        "latitude": 43.728331,
+        "longitude": -79.4775
+      }
+    },
+    {
+      "id": "8869",
+      "name": "Wilson Ave at Keele St",
+      "location": {
+        "latitude": 43.726925,
+        "longitude": -79.481737
+      }
+    },
+    {
+      "id": "8833",
+      "name": "Wilson Ave at Agate Rd West Side",
+      "location": {
+        "latitude": 43.725812,
+        "longitude": -79.486393
+      }
+    },
+    {
+      "id": "8866",
+      "name": "Wilson Ave at Julian Rd West Side - Humber River Hospital",
+      "location": {
+        "latitude": 43.724669,
+        "longitude": -79.491492
+      }
+    },
+    {
+      "id": "8881",
+      "name": "Wilson Ave at Ridge Rd West Side",
+      "location": {
+        "latitude": 43.723931,
+        "longitude": -79.494594
+      }
+    },
+    {
+      "id": "8872",
+      "name": "Wilson Ave at Lexfield Ave West Side",
+      "location": {
+        "latitude": 43.723418,
+        "longitude": -79.497052
+      }
+    },
+    {
+      "id": "8888",
+      "name": "Wilson Ave at William Cragg Dr",
+      "location": {
+        "latitude": 43.722678,
+        "longitude": -79.500338
+      }
+    },
+    {
+      "id": "8856",
+      "name": "Wilson Ave at Epic Lane Rd",
+      "location": {
+        "latitude": 43.72139,
+        "longitude": -79.506142
+      }
+    },
+    {
+      "id": "8862",
+      "name": "Wilson Ave at Jane St",
+      "location": {
+        "latitude": 43.721071,
+        "longitude": -79.508391
+      }
+    },
+    {
+      "id": "16830",
+      "name": "1700 Wilson Ave",
+      "location": {
+        "latitude": 43.720315,
+        "longitude": -79.512079
+      }
+    },
+    {
+      "id": "15755",
+      "name": "Wilson Ave at Beverly Hills Dr",
+      "location": {
+        "latitude": 43.71926,
+        "longitude": -79.516618
+      }
+    },
+    {
+      "id": "8844",
+      "name": "Wilson Ave at Clayson Rd West Side",
+      "location": {
+        "latitude": 43.717719,
+        "longitude": -79.523505
+      }
+    },
+    {
+      "id": "8854",
+      "name": "Wilson Ave at Wendell Ave",
+      "location": {
+        "latitude": 43.716951,
+        "longitude": -79.526937
+      }
+    },
+    {
+      "id": "8885",
+      "name": "Wilson Ave at Walsh Ave",
+      "location": {
+        "latitude": 43.716009,
+        "longitude": -79.531191
+      }
+    },
+    {
+      "id": "8524",
+      "name": "Walsh Ave at Weston Rd",
+      "location": {
+        "latitude": 43.717159,
+        "longitude": -79.537219
+      }
+    },
+    {
+      "id": "6233",
+      "name": "Albion Rd at Weston Rd West Side",
+      "location": {
+        "latitude": 43.717594,
+        "longitude": -79.538481
+      }
+    },
+    {
+      "id": "6217",
+      "name": "Albion Rd at Armel Crt",
+      "location": {
+        "latitude": 43.721252,
+        "longitude": -79.545458
+      }
+    },
+    {
+      "id": "14315",
+      "name": "Albion Rd at Shendale Dr",
+      "location": {
+        "latitude": 43.722506,
+        "longitude": -79.547278
+      }
+    },
+    {
+      "id": "6225",
+      "name": "Albion Rd at Golfdown Dr West Side",
+      "location": {
+        "latitude": 43.72375,
+        "longitude": -79.548765
+      }
+    },
+    {
+      "id": "6222",
+      "name": "Albion Rd at Elmhurst Dr",
+      "location": {
+        "latitude": 43.725042,
+        "longitude": -79.550293
+      }
+    },
+    {
+      "id": "11269",
+      "name": "Arcot Blvd at Albion Rd East Side",
+      "location": {
+        "latitude": 43.726957,
+        "longitude": -79.551356
+      }
+    },
+    {
+      "id": "11270",
+      "name": "Tandridge Cres at Arcot Blvd North Side",
+      "location": {
+        "latitude": 43.728041,
+        "longitude": -79.5496
+      }
+    },
+    {
+      "id": "11271",
+      "name": "Opposite 840 Tandridge Cres",
+      "location": {
+        "latitude": 43.729251,
+        "longitude": -79.548455
+      }
+    },
+    {
+      "id": "11265",
+      "name": "75 Tandridge Cres",
+      "location": {
+        "latitude": 43.72896,
+        "longitude": -79.546
+      }
+    },
+    {
+      "id": "11266",
+      "name": "Tandridge Cres at Byng Ave",
+      "location": {
+        "latitude": 43.727411,
+        "longitude": -79.549047
+      }
+    },
+    {
+      "id": "11267",
+      "name": "Arcot Blvd at Albion Rd",
+      "location": {
+        "latitude": 43.726996,
+        "longitude": -79.551708
+      }
+    },
+    {
+      "id": "6219",
+      "name": "Albion Rd at Bankfield Dr",
+      "location": {
+        "latitude": 43.730649,
+        "longitude": -79.554146
+      }
+    },
+    {
+      "id": "6221",
+      "name": "Albion Rd at Calstock Dr",
+      "location": {
+        "latitude": 43.734052,
+        "longitude": -79.557996
+      }
+    },
+    {
+      "id": "11566",
+      "name": "Thistle Down Blvd at Albion Rd East Side",
+      "location": {
+        "latitude": 43.735793,
+        "longitude": -79.560798
+      }
+    },
+    {
+      "id": "11567",
+      "name": "Thistle Down Blvd at Barkwin Dr East Side",
+      "location": {
+        "latitude": 43.737229,
+        "longitude": -79.55876
+      }
+    },
+    {
+      "id": "11568",
+      "name": "Thistle Down Blvd at Thistle Down Blvd North Side",
+      "location": {
+        "latitude": 43.738261,
+        "longitude": -79.556203
+      }
+    },
+    {
+      "id": "11569",
+      "name": "Thistle Down Blvd at Dashwood Cres (South)",
+      "location": {
+        "latitude": 43.740063,
+        "longitude": -79.556304
+      }
+    },
+    {
+      "id": "11570",
+      "name": "Thistle Down Blvd at Kenhill Dr",
+      "location": {
+        "latitude": 43.741274,
+        "longitude": -79.553785
+      }
+    },
+    {
+      "id": "14959",
+      "name": "Thistle Down Blvd at Atwood Pl",
+      "location": {
+        "latitude": 43.741392,
+        "longitude": -79.550688
+      }
+    },
+    {
+      "id": "11572",
+      "name": "Thistle Down Blvd at Bridgenorth Cres",
+      "location": {
+        "latitude": 43.738805,
+        "longitude": -79.552533
+      }
+    },
+    {
+      "id": "11573",
+      "name": "Thistle Down Blvd at Bentwick Cres (East)",
+      "location": {
+        "latitude": 43.737811,
+        "longitude": -79.556739
+      }
+    },
+    {
+      "id": "11574",
+      "name": "Thistle Down Blvd at Barkwin Dr West Side",
+      "location": {
+        "latitude": 43.737098,
+        "longitude": -79.559458
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8833",
+      "next_station": "8866",
+      "value": 0.666,
+      "direction": "to Thistle Down via Tandridge"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "11266",
+      "next_station": "11267",
+      "value": 0.934,
+      "direction": "to Thistle Down via Tandridge"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "11267",
+      "next_station": "11266",
+      "value": 0.066,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8866",
+      "next_station": "8833",
+      "value": 0.334,
+      "direction": "to Wilson Station"
+    }
+  ]
+}

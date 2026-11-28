@@ -1,0 +1,204 @@
+{
+  "id": "ttc-bus-984",
+  "name": "Sheppard West Express",
+  "short_name": "984",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 9.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14775",
+      "name": "Sheppard-Yonge Station",
+      "location": {
+        "latitude": 43.761521,
+        "longitude": -79.412454
+      }
+    },
+    {
+      "id": "7269",
+      "name": "Sheppard Ave West at Brentwood Ave",
+      "location": {
+        "latitude": 43.758338,
+        "longitude": -79.425494
+      }
+    },
+    {
+      "id": "7266",
+      "name": "Sheppard Ave West at Bathurst St West Side",
+      "location": {
+        "latitude": 43.755487,
+        "longitude": -79.439308
+      }
+    },
+    {
+      "id": "7298",
+      "name": "Sheppard Ave West at Wilmington Ave",
+      "location": {
+        "latitude": 43.752815,
+        "longitude": -79.451879
+      }
+    },
+    {
+      "id": "7300",
+      "name": "Sheppard Ave West at Wilson Heights Blvd",
+      "location": {
+        "latitude": 43.751824,
+        "longitude": -79.45659
+      }
+    },
+    {
+      "id": "14654",
+      "name": "Sheppard West Station",
+      "location": {
+        "latitude": 43.749353,
+        "longitude": -79.462105
+      }
+    },
+    {
+      "id": "14658",
+      "name": "Sheppard West Station",
+      "location": {
+        "latitude": 43.748826,
+        "longitude": -79.462288
+      }
+    },
+    {
+      "id": "3106",
+      "name": "Sheppard Ave West at Bakersfield St West Side - Downsview Park Station",
+      "location": {
+        "latitude": 43.754319,
+        "longitude": -79.480593
+      }
+    },
+    {
+      "id": "6072",
+      "name": "Sheppard Ave West at Keele St",
+      "location": {
+        "latitude": 43.744972,
+        "longitude": -79.486103
+      }
+    },
+    {
+      "id": "6087",
+      "name": "Sheppard Ave West at Sentinel Rd",
+      "location": {
+        "latitude": 43.743786,
+        "longitude": -79.491659
+      }
+    },
+    {
+      "id": "6058",
+      "name": "Sheppard Ave West at Arleta Ave",
+      "location": {
+        "latitude": 43.741662,
+        "longitude": -79.501303
+      }
+    },
+    {
+      "id": "6068",
+      "name": "Sheppard Ave West at Jane St",
+      "location": {
+        "latitude": 43.739571,
+        "longitude": -79.512964
+      }
+    },
+    {
+      "id": "6086",
+      "name": "Sheppard Ave West at Rivalda Rd",
+      "location": {
+        "latitude": 43.73481,
+        "longitude": -79.533737
+      }
+    },
+    {
+      "id": "6091",
+      "name": "Sheppard Ave West at Weston Rd",
+      "location": {
+        "latitude": 43.733919,
+        "longitude": -79.537904
+      }
+    },
+    {
+      "id": "4807",
+      "name": "Bradstock Rd at Weston Rd East Side",
+      "location": {
+        "latitude": 43.739021,
+        "longitude": -79.538944
+      }
+    },
+    {
+      "id": "15386",
+      "name": "Sheppard Ave West at Abraham Welsh Rd East Side",
+      "location": {
+        "latitude": 43.7347,
+        "longitude": -79.533297
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7269",
+      "next_station": "7266",
+      "value": 0.254,
+      "direction": "to Weston Rd"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7300",
+      "next_station": "14654",
+      "value": 0.938,
+      "direction": "to Weston Rd"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "3106",
+      "next_station": "6072",
+      "value": 0.984,
+      "direction": "to Weston Rd"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "6068",
+      "next_station": "6086",
+      "value": 0.307,
+      "direction": "to Weston Rd"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "15386",
+      "next_station": "4807",
+      "value": 0.0,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "6086",
+      "next_station": "6068",
+      "value": 0.693,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "6072",
+      "next_station": "3106",
+      "value": 0.016,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "14654",
+      "next_station": "7300",
+      "value": 0.062,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "7266",
+      "next_station": "7269",
+      "value": 0.746,
+      "direction": "to Sheppard-Yonge Station"
+    }
+  ]
+}

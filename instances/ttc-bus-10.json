@@ -1,0 +1,172 @@
+{
+  "id": "ttc-bus-10",
+  "name": "Van Horne",
+  "short_name": "10",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 1.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "15330",
+      "name": "Don Mills Station",
+      "location": {
+        "latitude": 43.775799,
+        "longitude": -79.346887
+      }
+    },
+    {
+      "id": "1949",
+      "name": "Don Mills Rd at Leith Hill Rd North Side",
+      "location": {
+        "latitude": 43.777534,
+        "longitude": -79.347811
+      }
+    },
+    {
+      "id": "1929",
+      "name": "Don Mills Rd at Fairview Mall Dr North Side",
+      "location": {
+        "latitude": 43.77953,
+        "longitude": -79.348701
+      }
+    },
+    {
+      "id": "1938",
+      "name": "Don Mills Rd at Godstone Rd",
+      "location": {
+        "latitude": 43.782682,
+        "longitude": -79.348922
+      }
+    },
+    {
+      "id": "1919",
+      "name": "Don Mills Rd at Deerford Rd",
+      "location": {
+        "latitude": 43.785281,
+        "longitude": -79.35057
+      }
+    },
+    {
+      "id": "7384",
+      "name": "Van Horne Ave at Don Mills Rd East Side",
+      "location": {
+        "latitude": 43.787416,
+        "longitude": -79.352355
+      }
+    },
+    {
+      "id": "7387",
+      "name": "Van Horne Ave at Hobart Dr",
+      "location": {
+        "latitude": 43.787936,
+        "longitude": -79.349884
+      }
+    },
+    {
+      "id": "7390",
+      "name": "Van Horne Ave at Houston Cres (West)",
+      "location": {
+        "latitude": 43.787625,
+        "longitude": -79.347637
+      }
+    },
+    {
+      "id": "7391",
+      "name": "Van Horne Ave at Kingslake Rd",
+      "location": {
+        "latitude": 43.786639,
+        "longitude": -79.345567
+      }
+    },
+    {
+      "id": "7385",
+      "name": "Van Horne Ave at Edmonton Rd East Side",
+      "location": {
+        "latitude": 43.786993,
+        "longitude": -79.339497
+      }
+    },
+    {
+      "id": "7393",
+      "name": "Van Horne Ave at Lucifer Dr",
+      "location": {
+        "latitude": 43.787334,
+        "longitude": -79.337949
+      }
+    },
+    {
+      "id": "7381",
+      "name": "Van Horne Ave at Bickerton Cres",
+      "location": {
+        "latitude": 43.788106,
+        "longitude": -79.334411
+      }
+    },
+    {
+      "id": "7382",
+      "name": "Van Horne Ave at Clipper Rd",
+      "location": {
+        "latitude": 43.788696,
+        "longitude": -79.331756
+      }
+    },
+    {
+      "id": "7395",
+      "name": "Van Horne Ave at Victoria Park Ave",
+      "location": {
+        "latitude": 43.789053,
+        "longitude": -79.330117
+      }
+    },
+    {
+      "id": "7421",
+      "name": "Victoria Park Ave at Pleasant View Dr",
+      "location": {
+        "latitude": 43.785815,
+        "longitude": -79.328126
+      }
+    },
+    {
+      "id": "6764",
+      "name": "140 Pleasant View Dr",
+      "location": {
+        "latitude": 43.785195,
+        "longitude": -79.330497
+      }
+    },
+    {
+      "id": "6766",
+      "name": "Pleasant View Dr at Brian Dr",
+      "location": {
+        "latitude": 43.784614,
+        "longitude": -79.333107
+      }
+    },
+    {
+      "id": "6265",
+      "name": "Brian Ave at Margaret Ave",
+      "location": {
+        "latitude": 43.78653,
+        "longitude": -79.334248
+      }
+    },
+    {
+      "id": "6266",
+      "name": "Brian Ave at Van Horne Ave",
+      "location": {
+        "latitude": 43.787739,
+        "longitude": -79.334818
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6266",
+      "next_station": "6265",
+      "value": 0.0,
+      "direction": "to Don Mills Station"
+    }
+  ]
+}

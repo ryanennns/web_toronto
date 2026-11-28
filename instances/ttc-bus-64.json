@@ -1,0 +1,122 @@
+{
+  "id": "ttc-bus-64",
+  "name": "Main",
+  "short_name": "64",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "6213",
+      "name": "Wineva Ave at Queen St East",
+      "location": {
+        "latitude": 43.671096,
+        "longitude": -79.295898
+      }
+    },
+    {
+      "id": "5115",
+      "name": "Hambly Ave at Queen St East North Side",
+      "location": {
+        "latitude": 43.670942,
+        "longitude": -79.296867
+      }
+    },
+    {
+      "id": "5116",
+      "name": "Hambly Ave at Williamson Rd",
+      "location": {
+        "latitude": 43.673686,
+        "longitude": -79.298059
+      }
+    },
+    {
+      "id": "6211",
+      "name": "Williamson Rd at Southwood Dr",
+      "location": {
+        "latitude": 43.674124,
+        "longitude": -79.296434
+      }
+    },
+    {
+      "id": "6098",
+      "name": "Southwood Dr at Glen Ames",
+      "location": {
+        "latitude": 43.675736,
+        "longitude": -79.296726
+      }
+    },
+    {
+      "id": "6099",
+      "name": "Southwood Dr at Kingston Rd",
+      "location": {
+        "latitude": 43.678785,
+        "longitude": -79.297828
+      }
+    },
+    {
+      "id": "5535",
+      "name": "Main St at Lyall Ave North Side",
+      "location": {
+        "latitude": 43.680659,
+        "longitude": -79.298542
+      }
+    },
+    {
+      "id": "5538",
+      "name": "Main St at Swanwick Ave",
+      "location": {
+        "latitude": 43.682102,
+        "longitude": -79.299333
+      }
+    },
+    {
+      "id": "5533",
+      "name": "Main St at Gerrard St East",
+      "location": {
+        "latitude": 43.683794,
+        "longitude": -79.300051
+      }
+    },
+    {
+      "id": "11826",
+      "name": "Main St at Danforth Ave - Danforth GO Station",
+      "location": {
+        "latitude": 43.687796,
+        "longitude": -79.301532
+      }
+    },
+    {
+      "id": "14740",
+      "name": "Main Street Station",
+      "location": {
+        "latitude": 43.689034,
+        "longitude": -79.301209
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6098",
+      "next_station": "6099",
+      "value": 0.092,
+      "direction": "to Main Street Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14740",
+      "next_station": "11826",
+      "value": 0.0,
+      "direction": "to Wineva Ave at Queen St East"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "6099",
+      "next_station": "6098",
+      "value": 0.908,
+      "direction": "to Wineva Ave at Queen St East"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": "ttc-bus-13",
+  "name": "Avenue Rd",
+  "short_name": "13",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "1053",
+      "name": "Elm St at University Ave East Side",
+      "location": {
+        "latitude": 43.65647,
+        "longitude": -79.387885
+      }
+    },
+    {
+      "id": "1088",
+      "name": "Gerrard St West at Elizabeth St West Side",
+      "location": {
+        "latitude": 43.658144,
+        "longitude": -79.386788
+      }
+    },
+    {
+      "id": "1111",
+      "name": "Gerrard St East at University Ave",
+      "location": {
+        "latitude": 43.657731,
+        "longitude": -79.388929
+      }
+    },
+    {
+      "id": "1614",
+      "name": "University Ave at College St - Queen's Park Station",
+      "location": {
+        "latitude": 43.659717,
+        "longitude": -79.390178
+      }
+    },
+    {
+      "id": "1464",
+      "name": "Queen's Park Cres East at Wellesley St West",
+      "location": {
+        "latitude": 43.663459,
+        "longitude": -79.390475
+      }
+    },
+    {
+      "id": "1459",
+      "name": "Queen's Park Cres East at St Joseph St North Side",
+      "location": {
+        "latitude": 43.66527,
+        "longitude": -79.391226
+      }
+    },
+    {
+      "id": "1456",
+      "name": "Queen's Park at Charles St West North Side - Museum Station",
+      "location": {
+        "latitude": 43.667603,
+        "longitude": -79.393512
+      }
+    },
+    {
+      "id": "47",
+      "name": "Avenue Rd at Bloor St West North Side",
+      "location": {
+        "latitude": 43.669222,
+        "longitude": -79.394239
+      }
+    },
+    {
+      "id": "50",
+      "name": "Avenue Rd at Boswell Ave",
+      "location": {
+        "latitude": 43.67262,
+        "longitude": -79.395613
+      }
+    },
+    {
+      "id": "58",
+      "name": "Avenue Rd at Davenport Rd",
+      "location": {
+        "latitude": 43.674613,
+        "longitude": -79.396402
+      }
+    },
+    {
+      "id": "61",
+      "name": "Avenue Rd at Dupont St",
+      "location": {
+        "latitude": 43.677107,
+        "longitude": -79.397418
+      }
+    },
+    {
+      "id": "56",
+      "name": "Avenue Rd at Cottingham St",
+      "location": {
+        "latitude": 43.679417,
+        "longitude": -79.39837
+      }
+    },
+    {
+      "id": "63",
+      "name": "Avenue Rd at Edmund Ave North Side",
+      "location": {
+        "latitude": 43.682897,
+        "longitude": -79.399784
+      }
+    },
+    {
+      "id": "45",
+      "name": "Avenue Rd at Balmoral Ave North Side",
+      "location": {
+        "latitude": 43.684707,
+        "longitude": -79.400532
+      }
+    },
+    {
+      "id": "70",
+      "name": "Avenue Rd at St Clair Ave West North Side",
+      "location": {
+        "latitude": 43.686954,
+        "longitude": -79.401452
+      }
+    },
+    {
+      "id": "65",
+      "name": "Avenue Rd at Heath St West",
+      "location": {
+        "latitude": 43.688623,
+        "longitude": -79.402152
+      }
+    },
+    {
+      "id": "1242",
+      "name": "Lonsdale Rd at Avenue Rd East Side",
+      "location": {
+        "latitude": 43.690834,
+        "longitude": -79.402303
+      }
+    },
+    {
+      "id": "1437",
+      "name": "Oriole Pkwy at Gormley Ave",
+      "location": {
+        "latitude": 43.693639,
+        "longitude": -79.401714
+      }
+    },
+    {
+      "id": "1440",
+      "name": "Oriole Pkwy at Kilbarry Rd",
+      "location": {
+        "latitude": 43.695393,
+        "longitude": -79.402281
+      }
+    },
+    {
+      "id": "16135",
+      "name": "Oriole Pkwy at Frobisher Ave",
+      "location": {
+        "latitude": 43.697169,
+        "longitude": -79.402844
+      }
+    },
+    {
+      "id": "3407",
+      "name": "Chaplin Cres at Avenue Rd",
+      "location": {
+        "latitude": 43.698727,
+        "longitude": -79.405846
+      }
+    },
+    {
+      "id": "16136",
+      "name": "Avenue Rd at College View Ave",
+      "location": {
+        "latitude": 43.701784,
+        "longitude": -79.407293
+      }
+    },
+    {
+      "id": "11488",
+      "name": "Eglinton Ave West at Avenue Rd East Side",
+      "location": {
+        "latitude": 43.704641,
+        "longitude": -79.407957
+      }
+    },
+    {
+      "id": "2394",
+      "name": "Eglinton Ave West at Oriole Pkwy East Side",
+      "location": {
+        "latitude": 43.705148,
+        "longitude": -79.405541
+      }
+    },
+    {
+      "id": "2374",
+      "name": "Eglinton Ave West at Lascelles Blvd East Side",
+      "location": {
+        "latitude": 43.705641,
+        "longitude": -79.403203
+      }
+    },
+    {
+      "id": "2342",
+      "name": "Eglinton Ave West at Duplex Ave",
+      "location": {
+        "latitude": 43.706175,
+        "longitude": -79.400656
+      }
+    },
+    {
+      "id": "14950",
+      "name": "2190 Yonge St",
+      "location": {
+        "latitude": 43.705096,
+        "longitude": -79.398103
+      }
+    },
+    {
+      "id": "14670",
+      "name": "Eglinton Station",
+      "location": {
+        "latitude": 43.70476,
+        "longitude": -79.398499
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "50",
+      "next_station": "58",
+      "value": 0.559,
+      "direction": "to Eglinton Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14670",
+      "next_station": "14950",
+      "value": 0.0,
+      "direction": "to Elm St at University Ave East Side"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "58",
+      "next_station": "50",
+      "value": 0.441,
+      "direction": "to Elm St at University Ave East Side"
+    }
+  ]
+}

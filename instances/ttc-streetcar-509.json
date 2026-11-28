@@ -1,0 +1,159 @@
+{
+  "id": "ttc-streetcar-509",
+  "name": "Harbourfront",
+  "short_name": "509",
+  "mode": "streetcar",
+  "color": "#ED1C24",
+  "max_active_vehicles": 6.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "10935",
+      "name": "Union Station",
+      "location": {
+        "latitude": 43.645652,
+        "longitude": -79.37921
+      }
+    },
+    {
+      "id": "10946",
+      "name": "Queens Quay/Ferry Docks Station",
+      "location": {
+        "latitude": 43.641422,
+        "longitude": -79.377093
+      }
+    },
+    {
+      "id": "15333",
+      "name": "Queens Quay West at Harbourfront Centre",
+      "location": {
+        "latitude": 43.639782,
+        "longitude": -79.381319
+      }
+    },
+    {
+      "id": "6864",
+      "name": "Queens Quay West at Rees St West Side",
+      "location": {
+        "latitude": 43.63876,
+        "longitude": -79.387157
+      }
+    },
+    {
+      "id": "13370",
+      "name": "Queens Quay West at Lower Spadina Ave West Side",
+      "location": {
+        "latitude": 43.637528,
+        "longitude": -79.392624
+      }
+    },
+    {
+      "id": "13367",
+      "name": "Queens Quay West at Dan Leckie Way West Side",
+      "location": {
+        "latitude": 43.636492,
+        "longitude": -79.397299
+      }
+    },
+    {
+      "id": "13368",
+      "name": "Bathurst St at Queens Quay West North Side Billy Bishop Airport",
+      "location": {
+        "latitude": 43.636011,
+        "longitude": -79.398844
+      }
+    },
+    {
+      "id": "13362",
+      "name": "Fleet St at Bathurst St West Side",
+      "location": {
+        "latitude": 43.63642,
+        "longitude": -79.400545
+      }
+    },
+    {
+      "id": "14511",
+      "name": "Fleet St at Bastion St West Side",
+      "location": {
+        "latitude": 43.635968,
+        "longitude": -79.404148
+      }
+    },
+    {
+      "id": "14509",
+      "name": "Fleet St at Fort York Blvd West Side",
+      "location": {
+        "latitude": 43.636422,
+        "longitude": -79.407397
+      }
+    },
+    {
+      "id": "1063",
+      "name": "Manitoba Dr at Strachan Ave West Side",
+      "location": {
+        "latitude": 43.6363,
+        "longitude": -79.410411
+      }
+    },
+    {
+      "id": "15190",
+      "name": "Exhibition Loop",
+      "location": {
+        "latitude": 43.635874,
+        "longitude": -79.417054
+      }
+    },
+    {
+      "id": "13366",
+      "name": "Exhibition Loop at Manitoba Dr",
+      "location": {
+        "latitude": 43.636511,
+        "longitude": -79.41471
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "10946",
+      "next_station": "15333",
+      "value": 0.451,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "13370",
+      "next_station": "13367",
+      "value": 0.489,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "1063",
+      "next_station": "15190",
+      "value": 0.119,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "15190",
+      "next_station": "1063",
+      "value": 0.881,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "13367",
+      "next_station": "13370",
+      "value": 0.511,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "15333",
+      "next_station": "10946",
+      "value": 0.549,
+      "direction": "to Union Station"
+    }
+  ]
+}

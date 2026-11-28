@@ -1,0 +1,178 @@
+{
+  "id": "ttc-bus-77",
+  "name": "Swansea",
+  "short_name": "77",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "15092",
+      "name": "Runnymede Station",
+      "location": {
+        "latitude": 43.651824,
+        "longitude": -79.475539
+      }
+    },
+    {
+      "id": "7049",
+      "name": "Runnymede Rd at Bloor St West South Side",
+      "location": {
+        "latitude": 43.650853,
+        "longitude": -79.47626
+      }
+    },
+    {
+      "id": "7056",
+      "name": "Runnymede Rd at Deforest Rd",
+      "location": {
+        "latitude": 43.648854,
+        "longitude": -79.47542
+      }
+    },
+    {
+      "id": "7067",
+      "name": "Runnymede Rd at Morningside Ave",
+      "location": {
+        "latitude": 43.645951,
+        "longitude": -79.474253
+      }
+    },
+    {
+      "id": "6608",
+      "name": "Morningside Ave at Windermere Ave",
+      "location": {
+        "latitude": 43.644998,
+        "longitude": -79.478178
+      }
+    },
+    {
+      "id": "7448",
+      "name": "Windermere Ave at St Olaves Rd",
+      "location": {
+        "latitude": 43.642353,
+        "longitude": -79.475947
+      }
+    },
+    {
+      "id": "6305",
+      "name": "Coe Hill Dr at Windermere Ave South Side",
+      "location": {
+        "latitude": 43.641321,
+        "longitude": -79.474063
+      }
+    },
+    {
+      "id": "6303",
+      "name": "80 Coe Hill Dr",
+      "location": {
+        "latitude": 43.640484,
+        "longitude": -79.472043
+      }
+    },
+    {
+      "id": "6302",
+      "name": "44 Coe Hill Dr",
+      "location": {
+        "latitude": 43.639189,
+        "longitude": -79.469561
+      }
+    },
+    {
+      "id": "6304",
+      "name": "Coe Hill Dr at The Queensway",
+      "location": {
+        "latitude": 43.637672,
+        "longitude": -79.468551
+      }
+    },
+    {
+      "id": "6923",
+      "name": "The Queensway at Windermere Ave West Side",
+      "location": {
+        "latitude": 43.637314,
+        "longitude": -79.470466
+      }
+    },
+    {
+      "id": "15146",
+      "name": "The Queensway at South Kingsway",
+      "location": {
+        "latitude": 43.636234,
+        "longitude": -79.472881
+      }
+    },
+    {
+      "id": "10661",
+      "name": "South Kingsway at Ripley Ave",
+      "location": {
+        "latitude": 43.636704,
+        "longitude": -79.475022
+      }
+    },
+    {
+      "id": "10662",
+      "name": "South Kingsway at Ormskirk Ave",
+      "location": {
+        "latitude": 43.638666,
+        "longitude": -79.476559
+      }
+    },
+    {
+      "id": "10673",
+      "name": "Ormskirk Ave at Ripley Ave East Side",
+      "location": {
+        "latitude": 43.639262,
+        "longitude": -79.475792
+      }
+    },
+    {
+      "id": "10675",
+      "name": "60 Southport St",
+      "location": {
+        "latitude": 43.639349,
+        "longitude": -79.473648
+      }
+    },
+    {
+      "id": "10995",
+      "name": "Southport St at Windermere Pl",
+      "location": {
+        "latitude": 43.638188,
+        "longitude": -79.472291
+      }
+    },
+    {
+      "id": "7453",
+      "name": "Windermere Pl at Windermere Ave",
+      "location": {
+        "latitude": 43.63814,
+        "longitude": -79.47108
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6608",
+      "next_station": "7448",
+      "value": 0.441,
+      "direction": "to Queensway"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7453",
+      "next_station": "10995",
+      "value": 0.0,
+      "direction": "to Runnymede Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7448",
+      "next_station": "6608",
+      "value": 0.559,
+      "direction": "to Runnymede Station"
+    }
+  ]
+}

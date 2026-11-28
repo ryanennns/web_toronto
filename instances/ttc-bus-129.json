@@ -1,0 +1,596 @@
+{
+  "id": "ttc-bus-129",
+  "name": "McCowan North",
+  "short_name": "129",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 17.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16381",
+      "name": "Kennedy Station - Platform B",
+      "location": {
+        "latitude": 43.731718,
+        "longitude": -79.263836
+      }
+    },
+    {
+      "id": "16912",
+      "name": "Tara Mooregate",
+      "location": {
+        "latitude": 43.742683,
+        "longitude": -79.267034
+      }
+    },
+    {
+      "id": "16914",
+      "name": "Lawrence East",
+      "location": {
+        "latitude": 43.74964,
+        "longitude": -79.269965
+      }
+    },
+    {
+      "id": "16916",
+      "name": "Ellesmere",
+      "location": {
+        "latitude": 43.766819,
+        "longitude": -79.27646
+      }
+    },
+    {
+      "id": "16374",
+      "name": "Ellesmere Rd at Midland Ave East Side",
+      "location": {
+        "latitude": 43.767989,
+        "longitude": -79.270397
+      }
+    },
+    {
+      "id": "1613",
+      "name": "Triton Rd at Borough Dr",
+      "location": {
+        "latitude": 43.773482,
+        "longitude": -79.261427
+      }
+    },
+    {
+      "id": "14764",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774583,
+        "longitude": -79.257626
+      }
+    },
+    {
+      "id": "16529",
+      "name": "McCowan Rd at 300 Consilium Pl",
+      "location": {
+        "latitude": 43.778273,
+        "longitude": -79.253618
+      }
+    },
+    {
+      "id": "12078",
+      "name": "McCowan Rd at Highway 401",
+      "location": {
+        "latitude": 43.782557,
+        "longitude": -79.255208
+      }
+    },
+    {
+      "id": "1308",
+      "name": "McCowan Rd at Milner Ave North Side",
+      "location": {
+        "latitude": 43.785961,
+        "longitude": -79.256495
+      }
+    },
+    {
+      "id": "1300",
+      "name": "McCowan Rd at Invergordon Ave",
+      "location": {
+        "latitude": 43.787318,
+        "longitude": -79.257047
+      }
+    },
+    {
+      "id": "1317",
+      "name": "McCowan Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.789465,
+        "longitude": -79.258561
+      }
+    },
+    {
+      "id": "1310",
+      "name": "McCowan Rd at Nugget Ave",
+      "location": {
+        "latitude": 43.791895,
+        "longitude": -79.259599
+      }
+    },
+    {
+      "id": "1289",
+      "name": "McCowan Rd at Commander Blvd North Side",
+      "location": {
+        "latitude": 43.796506,
+        "longitude": -79.261528
+      }
+    },
+    {
+      "id": "1307",
+      "name": "McCowan Rd at Middlefield Rd",
+      "location": {
+        "latitude": 43.798532,
+        "longitude": -79.262287
+      }
+    },
+    {
+      "id": "1301",
+      "name": "McCowan Rd at Kenhatch Blvd",
+      "location": {
+        "latitude": 43.801324,
+        "longitude": -79.263574
+      }
+    },
+    {
+      "id": "1315",
+      "name": "McCowan Rd at Sandhurst Cir (South)",
+      "location": {
+        "latitude": 43.804979,
+        "longitude": -79.265073
+      }
+    },
+    {
+      "id": "1296",
+      "name": "McCowan Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.807878,
+        "longitude": -79.266239
+      }
+    },
+    {
+      "id": "2872",
+      "name": "McCowan Rd at Finch Ave East North Side",
+      "location": {
+        "latitude": 43.808611,
+        "longitude": -79.266562
+      }
+    },
+    {
+      "id": "2873",
+      "name": "McCowan Rd at Sandhurst Cir (North)",
+      "location": {
+        "latitude": 43.811497,
+        "longitude": -79.268991
+      }
+    },
+    {
+      "id": "13097",
+      "name": "McCowan Rd at Big Red Ave",
+      "location": {
+        "latitude": 43.813955,
+        "longitude": -79.270101
+      }
+    },
+    {
+      "id": "9359",
+      "name": "McCowan Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.817821,
+        "longitude": -79.271764
+      }
+    },
+    {
+      "id": "9799",
+      "name": "McCowan Rd at Walkway to Historic Ter",
+      "location": {
+        "latitude": 43.820193,
+        "longitude": -79.272839
+      }
+    },
+    {
+      "id": "9805",
+      "name": "McCowan Rd at Alton Towers Cir (South)",
+      "location": {
+        "latitude": 43.822377,
+        "longitude": -79.273762
+      }
+    },
+    {
+      "id": "10653",
+      "name": "McCowan Rd at Opposite Milliken Wells Shopping Centre",
+      "location": {
+        "latitude": 43.825007,
+        "longitude": -79.274966
+      }
+    },
+    {
+      "id": "9806",
+      "name": "McCowan Rd at Alton Towers Cir (North)",
+      "location": {
+        "latitude": 43.826687,
+        "longitude": -79.275711
+      }
+    },
+    {
+      "id": "9818",
+      "name": "4325 McCowan Rd - Milliken Park Rec Centre",
+      "location": {
+        "latitude": 43.828928,
+        "longitude": -79.275068
+      }
+    },
+    {
+      "id": "10576",
+      "name": "McCowan Rd at Steeles Ave East",
+      "location": {
+        "latitude": 43.830834,
+        "longitude": -79.274962
+      }
+    },
+    {
+      "id": "9807",
+      "name": "McCowan Rd at Steeles Ave East North Side",
+      "location": {
+        "latitude": 43.83177,
+        "longitude": -79.2752
+      }
+    },
+    {
+      "id": "9993",
+      "name": "McCowan Rd at Elson St",
+      "location": {
+        "latitude": 43.834965,
+        "longitude": -79.27602
+      }
+    },
+    {
+      "id": "11800",
+      "name": "McCowan Rd at Coleraine Ave",
+      "location": {
+        "latitude": 43.838225,
+        "longitude": -79.276865
+      }
+    },
+    {
+      "id": "9994",
+      "name": "McCowan Rd at Denison St",
+      "location": {
+        "latitude": 43.841358,
+        "longitude": -79.277698
+      }
+    },
+    {
+      "id": "11801",
+      "name": "McCowan Rd at Highglen Ave",
+      "location": {
+        "latitude": 43.845666,
+        "longitude": -79.278819
+      }
+    },
+    {
+      "id": "9995",
+      "name": "McCowan Rd at 14th Ave",
+      "location": {
+        "latitude": 43.849009,
+        "longitude": -79.279491
+      }
+    },
+    {
+      "id": "13480",
+      "name": "McCowan Rd at 14th Ave North Side",
+      "location": {
+        "latitude": 43.850231,
+        "longitude": -79.279674
+      }
+    },
+    {
+      "id": "9996",
+      "name": "McCowan Rd at South Unionville Ave",
+      "location": {
+        "latitude": 43.860711,
+        "longitude": -79.282728
+      }
+    },
+    {
+      "id": "14238",
+      "name": "McCowan Rd at Southdale Dr",
+      "location": {
+        "latitude": 43.865443,
+        "longitude": -79.283954
+      }
+    },
+    {
+      "id": "9997",
+      "name": "McCowan Rd at Highway 7",
+      "location": {
+        "latitude": 43.866966,
+        "longitude": -79.284291
+      }
+    },
+    {
+      "id": "9998",
+      "name": "McCowan Rd at Heritage Rd",
+      "location": {
+        "latitude": 43.869608,
+        "longitude": -79.284966
+      }
+    },
+    {
+      "id": "9999",
+      "name": "McCowan Rd at Bullock Dr - Centennial GO Station",
+      "location": {
+        "latitude": 43.872507,
+        "longitude": -79.285637
+      }
+    },
+    {
+      "id": "15448",
+      "name": "8600 McCowan Rd",
+      "location": {
+        "latitude": 43.874177,
+        "longitude": -79.286079
+      }
+    },
+    {
+      "id": "10435",
+      "name": "McCowan Rd at Raymerville Dr (South)",
+      "location": {
+        "latitude": 43.876809,
+        "longitude": -79.286683
+      }
+    },
+    {
+      "id": "10001",
+      "name": "McCowan Rd at Raymerville Dr (North)",
+      "location": {
+        "latitude": 43.881381,
+        "longitude": -79.28777
+      }
+    },
+    {
+      "id": "10002",
+      "name": "McCowan Rd at 16th Ave",
+      "location": {
+        "latitude": 43.885025,
+        "longitude": -79.288702
+      }
+    },
+    {
+      "id": "13520",
+      "name": "McCowan Rd at West Bay Drive",
+      "location": {
+        "latitude": 43.88733,
+        "longitude": -79.289261
+      }
+    },
+    {
+      "id": "14158",
+      "name": "McCowan Rd at James Parrott Ave",
+      "location": {
+        "latitude": 43.890421,
+        "longitude": -79.289968
+      }
+    },
+    {
+      "id": "13521",
+      "name": "McCowan Rd at Bur Oak Ave",
+      "location": {
+        "latitude": 43.89452,
+        "longitude": -79.29095
+      }
+    },
+    {
+      "id": "13877",
+      "name": "McCowan Rd at Castlemore Ave",
+      "location": {
+        "latitude": 43.898403,
+        "longitude": -79.29187
+      }
+    },
+    {
+      "id": "15591",
+      "name": "McCowan Rd at Percy Reesor St",
+      "location": {
+        "latitude": 43.901152,
+        "longitude": -79.292549
+      }
+    },
+    {
+      "id": "15596",
+      "name": "Major Mackenzie Dr East at McCowan Rd West Side",
+      "location": {
+        "latitude": 43.903427,
+        "longitude": -79.294134
+      }
+    },
+    {
+      "id": "15187",
+      "name": "Major Mackenzie Dr East at Stonebridge Dr",
+      "location": {
+        "latitude": 43.902225,
+        "longitude": -79.299231
+      }
+    },
+    {
+      "id": "13717",
+      "name": "Ridgecrest Rd at Major Mackenzie Dr East South Side",
+      "location": {
+        "latitude": 43.900348,
+        "longitude": -79.304527
+      }
+    },
+    {
+      "id": "13626",
+      "name": "Ridgecrest Rd at Wiltshire Dr",
+      "location": {
+        "latitude": 43.89876,
+        "longitude": -79.303632
+      }
+    },
+    {
+      "id": "13523",
+      "name": "Castlemore Ave at Ridgecrest Rd West Side",
+      "location": {
+        "latitude": 43.897223,
+        "longitude": -79.303475
+      }
+    },
+    {
+      "id": "13524",
+      "name": "Castlemore Ave at The Bridle Walk",
+      "location": {
+        "latitude": 43.896173,
+        "longitude": -79.308065
+      }
+    },
+    {
+      "id": "13627",
+      "name": "The Bridle Walk at Drawbridge Dr",
+      "location": {
+        "latitude": 43.897354,
+        "longitude": -79.308697
+      }
+    },
+    {
+      "id": "13526",
+      "name": "The Bridle Walk at Major Mackenzie Dr East",
+      "location": {
+        "latitude": 43.899444,
+        "longitude": -79.309415
+      }
+    },
+    {
+      "id": "13527",
+      "name": "Major Mackenzie Dr East at Ridgecrest Rd",
+      "location": {
+        "latitude": 43.900657,
+        "longitude": -79.304807
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16912",
+      "next_station": "16914",
+      "value": 0.142,
+      "direction": "to Major Mackenzie via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16916",
+      "next_station": "16374",
+      "value": 0.095,
+      "direction": "to Major Mackenzie via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "16529",
+      "next_station": "12078",
+      "value": 0.956,
+      "direction": "to Major Mackenzie via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "1315",
+      "next_station": "1296",
+      "value": 0.238,
+      "direction": "to Major Mackenzie via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "9806",
+      "next_station": "9818",
+      "value": 0.912,
+      "direction": "to Major Mackenzie via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "13480",
+      "next_station": "9996",
+      "value": 0.249,
+      "direction": "to Major Mackenzie via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "10435",
+      "next_station": "10001",
+      "value": 0.02,
+      "direction": "to Major Mackenzie via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "13877",
+      "next_station": "15591",
+      "value": 0.951,
+      "direction": "to Major Mackenzie via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "13527",
+      "next_station": "13526",
+      "value": 0.0,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "15591",
+      "next_station": "13877",
+      "value": 0.049,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "10001",
+      "next_station": "10435",
+      "value": 0.98,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "9996",
+      "next_station": "13480",
+      "value": 0.751,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "9818",
+      "next_station": "9806",
+      "value": 0.088,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "1296",
+      "next_station": "1315",
+      "value": 0.762,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "12078",
+      "next_station": "16529",
+      "value": 0.044,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "16374",
+      "next_station": "16916",
+      "value": 0.905,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "16914",
+      "next_station": "16912",
+      "value": 0.858,
+      "direction": "to Kennedy Station - Platform B"
+    }
+  ]
+}

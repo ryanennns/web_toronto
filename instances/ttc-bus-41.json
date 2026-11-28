@@ -1,0 +1,604 @@
+{
+  "id": "ttc-bus-41",
+  "name": "Keele",
+  "short_name": "41",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 17.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "15580",
+      "name": "Pioneer Village Station",
+      "location": {
+        "latitude": 43.776839,
+        "longitude": -79.508835
+      }
+    },
+    {
+      "id": "7766",
+      "name": "230 Ian MacDonald Blvd",
+      "location": {
+        "latitude": 43.775944,
+        "longitude": -79.507154
+      }
+    },
+    {
+      "id": "7764",
+      "name": "Ian MacDonald Blvd at Founders Rd East Side",
+      "location": {
+        "latitude": 43.777657,
+        "longitude": -79.50285
+      }
+    },
+    {
+      "id": "11940",
+      "name": "Ian MacDonald Blvd at The Chimneystack Rd",
+      "location": {
+        "latitude": 43.776417,
+        "longitude": -79.500781
+      }
+    },
+    {
+      "id": "12193",
+      "name": "The Pond Rd at Ian MacDonald Blvd West Side",
+      "location": {
+        "latitude": 43.77063,
+        "longitude": -79.499806
+      }
+    },
+    {
+      "id": "7992",
+      "name": "Sentinel Rd at The Pond Rd South Side",
+      "location": {
+        "latitude": 43.76938,
+        "longitude": -79.5024
+      }
+    },
+    {
+      "id": "15130",
+      "name": "Sentinel Rd at Cook Rd",
+      "location": {
+        "latitude": 43.767142,
+        "longitude": -79.501342
+      }
+    },
+    {
+      "id": "14845",
+      "name": "Murray Ross Pkwy at Sentinel Rd East Side",
+      "location": {
+        "latitude": 43.764927,
+        "longitude": -79.500283
+      }
+    },
+    {
+      "id": "14861",
+      "name": "Murray Ross Pkwy at Haynes Ave East Side",
+      "location": {
+        "latitude": 43.765533,
+        "longitude": -79.497545
+      }
+    },
+    {
+      "id": "16238",
+      "name": "Murray Ross Pkwy at Columbia Gate",
+      "location": {
+        "latitude": 43.766223,
+        "longitude": -79.494362
+      }
+    },
+    {
+      "id": "3995",
+      "name": "Keele St at Four Winds Dr",
+      "location": {
+        "latitude": 43.765884,
+        "longitude": -79.491793
+      }
+    },
+    {
+      "id": "11321",
+      "name": "Keele St at Finch Ave West - Finch West Station",
+      "location": {
+        "latitude": 43.763952,
+        "longitude": -79.491402
+      }
+    },
+    {
+      "id": "10755",
+      "name": "Keele St at Toro Rd",
+      "location": {
+        "latitude": 43.75995,
+        "longitude": -79.490202
+      }
+    },
+    {
+      "id": "9148",
+      "name": "Keele St at Broadoaks Dr",
+      "location": {
+        "latitude": 43.757567,
+        "longitude": -79.48964
+      }
+    },
+    {
+      "id": "4036",
+      "name": "Keele St at St Regis Cres",
+      "location": {
+        "latitude": 43.754632,
+        "longitude": -79.488881
+      }
+    },
+    {
+      "id": "3997",
+      "name": "Keele St at Grandravine Dr",
+      "location": {
+        "latitude": 43.752257,
+        "longitude": -79.488314
+      }
+    },
+    {
+      "id": "7885",
+      "name": "Keele St at Dovehouse Ave South Side",
+      "location": {
+        "latitude": 43.749356,
+        "longitude": -79.487633
+      }
+    },
+    {
+      "id": "9153",
+      "name": "3400 Keele St",
+      "location": {
+        "latitude": 43.747616,
+        "longitude": -79.487209
+      }
+    },
+    {
+      "id": "4030",
+      "name": "Keele St at Sheppard Ave West South Side",
+      "location": {
+        "latitude": 43.744425,
+        "longitude": -79.486485
+      }
+    },
+    {
+      "id": "4052",
+      "name": "Keele St at Wycombe Rd",
+      "location": {
+        "latitude": 43.742981,
+        "longitude": -79.48611
+      }
+    },
+    {
+      "id": "3976",
+      "name": "Keele St at Diana Dr South Side",
+      "location": {
+        "latitude": 43.740824,
+        "longitude": -79.48559
+      }
+    },
+    {
+      "id": "16132",
+      "name": "Keele St at Whitburn Cres South Side",
+      "location": {
+        "latitude": 43.736581,
+        "longitude": -79.484577
+      }
+    },
+    {
+      "id": "3964",
+      "name": "Keele St at Calvington Dr South Side",
+      "location": {
+        "latitude": 43.733145,
+        "longitude": -79.483707
+      }
+    },
+    {
+      "id": "9801",
+      "name": "Keele St at Tilbury Dr",
+      "location": {
+        "latitude": 43.730459,
+        "longitude": -79.483066
+      }
+    },
+    {
+      "id": "9880",
+      "name": "Keele St at Victory Dr",
+      "location": {
+        "latitude": 43.728712,
+        "longitude": -79.482637
+      }
+    },
+    {
+      "id": "4049",
+      "name": "Keele St at Wilson Ave South Side",
+      "location": {
+        "latitude": 43.726047,
+        "longitude": -79.48212
+      }
+    },
+    {
+      "id": "3983",
+      "name": "Keele St at Sir William Hearst Ave",
+      "location": {
+        "latitude": 43.724529,
+        "longitude": -79.48185
+      }
+    },
+    {
+      "id": "3987",
+      "name": "Keele St at Falstaff Ave South Side",
+      "location": {
+        "latitude": 43.720257,
+        "longitude": -79.480793
+      }
+    },
+    {
+      "id": "4026",
+      "name": "Keele St at Rustic Rd",
+      "location": {
+        "latitude": 43.717967,
+        "longitude": -79.480244
+      }
+    },
+    {
+      "id": "4011",
+      "name": "Keele St at Maple Leaf Dr",
+      "location": {
+        "latitude": 43.714888,
+        "longitude": -79.479565
+      }
+    },
+    {
+      "id": "4016",
+      "name": "Keele St at North Park Dr",
+      "location": {
+        "latitude": 43.711163,
+        "longitude": -79.478741
+      }
+    },
+    {
+      "id": "9152",
+      "name": "Keele St at Lawrence Ave West",
+      "location": {
+        "latitude": 43.708825,
+        "longitude": -79.478254
+      }
+    },
+    {
+      "id": "3972",
+      "name": "Keele St at Colville Rd",
+      "location": {
+        "latitude": 43.706337,
+        "longitude": -79.477644
+      }
+    },
+    {
+      "id": "3953",
+      "name": "Keele St at Arrowsmith Ave",
+      "location": {
+        "latitude": 43.704338,
+        "longitude": -79.477212
+      }
+    },
+    {
+      "id": "3993",
+      "name": "Keele St at Flamborough Dr",
+      "location": {
+        "latitude": 43.703006,
+        "longitude": -79.476876
+      }
+    },
+    {
+      "id": "3999",
+      "name": "Keele St at Gulliver Rd",
+      "location": {
+        "latitude": 43.699667,
+        "longitude": -79.476145
+      }
+    },
+    {
+      "id": "3998",
+      "name": "Keele St at Greenbrook Dr South Side",
+      "location": {
+        "latitude": 43.696813,
+        "longitude": -79.475456
+      }
+    },
+    {
+      "id": "3970",
+      "name": "Keele St at Clearview Heights South Side",
+      "location": {
+        "latitude": 43.693687,
+        "longitude": -79.474736
+      }
+    },
+    {
+      "id": "15994",
+      "name": "Trethewey Dr at Eglinton Ave West",
+      "location": {
+        "latitude": 43.690333,
+        "longitude": -79.475237
+      }
+    },
+    {
+      "id": "4058",
+      "name": "Keele St at Ypres Rd",
+      "location": {
+        "latitude": 43.687533,
+        "longitude": -79.47402
+      }
+    },
+    {
+      "id": "3979",
+      "name": "Keele St at Donald Ave",
+      "location": {
+        "latitude": 43.684989,
+        "longitude": -79.47293
+      }
+    },
+    {
+      "id": "14867",
+      "name": "Keele St at Rogers Rd",
+      "location": {
+        "latitude": 43.682269,
+        "longitude": -79.471749
+      }
+    },
+    {
+      "id": "11588",
+      "name": "Rogers Rd at Bicknell Ave",
+      "location": {
+        "latitude": 43.682014,
+        "longitude": -79.473592
+      }
+    },
+    {
+      "id": "14866",
+      "name": "Weston Rd at Avon Cres",
+      "location": {
+        "latitude": 43.68111,
+        "longitude": -79.476373
+      }
+    },
+    {
+      "id": "8765",
+      "name": "Weston Rd at Seneca Ave",
+      "location": {
+        "latitude": 43.680368,
+        "longitude": -79.475653
+      }
+    },
+    {
+      "id": "8750",
+      "name": "Weston Rd at Northland Ave",
+      "location": {
+        "latitude": 43.678973,
+        "longitude": -79.474256
+      }
+    },
+    {
+      "id": "8749",
+      "name": "Weston Rd at McCormack St",
+      "location": {
+        "latitude": 43.677281,
+        "longitude": -79.472119
+      }
+    },
+    {
+      "id": "11069",
+      "name": "Weston Rd at Gunns Rd South Side",
+      "location": {
+        "latitude": 43.675541,
+        "longitude": -79.470205
+      }
+    },
+    {
+      "id": "14434",
+      "name": "Weston Rd at Birdstone Cres (North)",
+      "location": {
+        "latitude": 43.674271,
+        "longitude": -79.469585
+      }
+    },
+    {
+      "id": "15750",
+      "name": "Weston Rd at St Clair Ave West",
+      "location": {
+        "latitude": 43.672671,
+        "longitude": -79.467774
+      }
+    },
+    {
+      "id": "7902",
+      "name": "Keele St at West Toronto St",
+      "location": {
+        "latitude": 43.670163,
+        "longitude": -79.466669
+      }
+    },
+    {
+      "id": "7894",
+      "name": "Keele St at Junction Rd",
+      "location": {
+        "latitude": 43.667947,
+        "longitude": -79.46573
+      }
+    },
+    {
+      "id": "7887",
+      "name": "Keele St at Dundas St West South Side",
+      "location": {
+        "latitude": 43.665088,
+        "longitude": -79.464501
+      }
+    },
+    {
+      "id": "7883",
+      "name": "Keele St at Annette St",
+      "location": {
+        "latitude": 43.663862,
+        "longitude": -79.464024
+      }
+    },
+    {
+      "id": "7892",
+      "name": "Keele St at Humberside Ave",
+      "location": {
+        "latitude": 43.661716,
+        "longitude": -79.463068
+      }
+    },
+    {
+      "id": "7890",
+      "name": "Keele St at Hillsview Ave",
+      "location": {
+        "latitude": 43.660394,
+        "longitude": -79.46249
+      }
+    },
+    {
+      "id": "7889",
+      "name": "Keele St at Glenlake Ave",
+      "location": {
+        "latitude": 43.658499,
+        "longitude": -79.461695
+      }
+    },
+    {
+      "id": "15431",
+      "name": "66 Keele St",
+      "location": {
+        "latitude": 43.656422,
+        "longitude": -79.460834
+      }
+    },
+    {
+      "id": "14705",
+      "name": "Keele Station",
+      "location": {
+        "latitude": 43.655427,
+        "longitude": -79.459586
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "11940",
+      "next_station": "12193",
+      "value": 0.249,
+      "direction": "to Keele Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16238",
+      "next_station": "3995",
+      "value": 0.584,
+      "direction": "to Keele Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "3997",
+      "next_station": "7885",
+      "value": 0.768,
+      "direction": "to Keele Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "16132",
+      "next_station": "3964",
+      "value": 0.932,
+      "direction": "to Keele Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "4026",
+      "next_station": "4011",
+      "value": 0.411,
+      "direction": "to Keele Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "3993",
+      "next_station": "3999",
+      "value": 0.896,
+      "direction": "to Keele Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "3979",
+      "next_station": "14867",
+      "value": 0.531,
+      "direction": "to Keele Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "15750",
+      "next_station": "7902",
+      "value": 0.55,
+      "direction": "to Keele Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "14705",
+      "next_station": "15431",
+      "value": 0.0,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "7902",
+      "next_station": "15750",
+      "value": 0.45,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "14867",
+      "next_station": "3979",
+      "value": 0.469,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "3999",
+      "next_station": "3993",
+      "value": 0.104,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "4011",
+      "next_station": "4026",
+      "value": 0.589,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "3964",
+      "next_station": "16132",
+      "value": 0.068,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "7885",
+      "next_station": "3997",
+      "value": 0.232,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "3995",
+      "next_station": "16238",
+      "value": 0.416,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "12193",
+      "next_station": "11940",
+      "value": 0.751,
+      "direction": "to Pioneer Village Station"
+    }
+  ]
+}

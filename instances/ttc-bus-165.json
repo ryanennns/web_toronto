@@ -1,0 +1,710 @@
+{
+  "id": "ttc-bus-165",
+  "name": "Weston Rd North",
+  "short_name": "165",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 23.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14808",
+      "name": "York Mills Station",
+      "location": {
+        "latitude": 43.74511,
+        "longitude": -79.40634
+      }
+    },
+    {
+      "id": "8891",
+      "name": "Wilson Ave at Yonge St West Side",
+      "location": {
+        "latitude": 43.743958,
+        "longitude": -79.407534
+      }
+    },
+    {
+      "id": "8890",
+      "name": "Wilson Ave at Yonge Blvd",
+      "location": {
+        "latitude": 43.741435,
+        "longitude": -79.415154
+      }
+    },
+    {
+      "id": "8841",
+      "name": "Wilson Ave at Belgrave Ave West Side",
+      "location": {
+        "latitude": 43.740676,
+        "longitude": -79.418495
+      }
+    },
+    {
+      "id": "8838",
+      "name": "Wilson Ave at Avenue Rd",
+      "location": {
+        "latitude": 43.740088,
+        "longitude": -79.421033
+      }
+    },
+    {
+      "id": "8883",
+      "name": "Wilson Ave at Ridley Blvd",
+      "location": {
+        "latitude": 43.739512,
+        "longitude": -79.423604
+      }
+    },
+    {
+      "id": "8846",
+      "name": "Wilson Ave at Clyde Ave West Side",
+      "location": {
+        "latitude": 43.738736,
+        "longitude": -79.427049
+      }
+    },
+    {
+      "id": "8840",
+      "name": "Wilson Ave at Bathurst St",
+      "location": {
+        "latitude": 43.737481,
+        "longitude": -79.433762
+      }
+    },
+    {
+      "id": "1654",
+      "name": "Wilson Ave at Bathurst St West Side",
+      "location": {
+        "latitude": 43.737389,
+        "longitude": -79.434643
+      }
+    },
+    {
+      "id": "15235",
+      "name": "340 Wilson Ave",
+      "location": {
+        "latitude": 43.736699,
+        "longitude": -79.437684
+      }
+    },
+    {
+      "id": "1661",
+      "name": "Wilson Ave at King High Ave",
+      "location": {
+        "latitude": 43.735702,
+        "longitude": -79.442466
+      }
+    },
+    {
+      "id": "1659",
+      "name": "Wilson Ave at Faywood Blvd",
+      "location": {
+        "latitude": 43.734883,
+        "longitude": -79.446263
+      }
+    },
+    {
+      "id": "15318",
+      "name": "Wilson Station",
+      "location": {
+        "latitude": 43.734937,
+        "longitude": -79.451122
+      }
+    },
+    {
+      "id": "13470",
+      "name": "Opposite 675 Wilson Ave",
+      "location": {
+        "latitude": 43.733006,
+        "longitude": -79.455114
+      }
+    },
+    {
+      "id": "1656",
+      "name": "Wilson Ave at Dufferin St West Side",
+      "location": {
+        "latitude": 43.732143,
+        "longitude": -79.459421
+      }
+    },
+    {
+      "id": "8870",
+      "name": "Wilson Ave at Lady York Ave",
+      "location": {
+        "latitude": 43.731296,
+        "longitude": -79.464343
+      }
+    },
+    {
+      "id": "8857",
+      "name": "Wilson Ave at Garratt Blvd",
+      "location": {
+        "latitude": 43.730462,
+        "longitude": -79.468017
+      }
+    },
+    {
+      "id": "8876",
+      "name": "Wilson Ave at Murray Rd",
+      "location": {
+        "latitude": 43.729711,
+        "longitude": -79.471403
+      }
+    },
+    {
+      "id": "8843",
+      "name": "Wilson Ave at Apex Lane",
+      "location": {
+        "latitude": 43.728721,
+        "longitude": -79.475772
+      }
+    },
+    {
+      "id": "8851",
+      "name": "Wilson Ave at Dubray Ave",
+      "location": {
+        "latitude": 43.728331,
+        "longitude": -79.4775
+      }
+    },
+    {
+      "id": "8869",
+      "name": "Wilson Ave at Keele St",
+      "location": {
+        "latitude": 43.726925,
+        "longitude": -79.481737
+      }
+    },
+    {
+      "id": "8833",
+      "name": "Wilson Ave at Agate Rd West Side",
+      "location": {
+        "latitude": 43.725812,
+        "longitude": -79.486393
+      }
+    },
+    {
+      "id": "8866",
+      "name": "Wilson Ave at Julian Rd West Side - Humber River Hospital",
+      "location": {
+        "latitude": 43.724669,
+        "longitude": -79.491492
+      }
+    },
+    {
+      "id": "8881",
+      "name": "Wilson Ave at Ridge Rd West Side",
+      "location": {
+        "latitude": 43.723931,
+        "longitude": -79.494594
+      }
+    },
+    {
+      "id": "8872",
+      "name": "Wilson Ave at Lexfield Ave West Side",
+      "location": {
+        "latitude": 43.723418,
+        "longitude": -79.497052
+      }
+    },
+    {
+      "id": "8888",
+      "name": "Wilson Ave at William Cragg Dr",
+      "location": {
+        "latitude": 43.722678,
+        "longitude": -79.500338
+      }
+    },
+    {
+      "id": "8856",
+      "name": "Wilson Ave at Epic Lane Rd",
+      "location": {
+        "latitude": 43.72139,
+        "longitude": -79.506142
+      }
+    },
+    {
+      "id": "8862",
+      "name": "Wilson Ave at Jane St",
+      "location": {
+        "latitude": 43.721071,
+        "longitude": -79.508391
+      }
+    },
+    {
+      "id": "16830",
+      "name": "1700 Wilson Ave",
+      "location": {
+        "latitude": 43.720315,
+        "longitude": -79.512079
+      }
+    },
+    {
+      "id": "15755",
+      "name": "Wilson Ave at Beverly Hills Dr",
+      "location": {
+        "latitude": 43.71926,
+        "longitude": -79.516618
+      }
+    },
+    {
+      "id": "8844",
+      "name": "Wilson Ave at Clayson Rd West Side",
+      "location": {
+        "latitude": 43.717719,
+        "longitude": -79.523505
+      }
+    },
+    {
+      "id": "8854",
+      "name": "Wilson Ave at Wendell Ave",
+      "location": {
+        "latitude": 43.716951,
+        "longitude": -79.526937
+      }
+    },
+    {
+      "id": "8885",
+      "name": "Wilson Ave at Walsh Ave",
+      "location": {
+        "latitude": 43.716009,
+        "longitude": -79.531191
+      }
+    },
+    {
+      "id": "8524",
+      "name": "Walsh Ave at Weston Rd",
+      "location": {
+        "latitude": 43.717159,
+        "longitude": -79.537219
+      }
+    },
+    {
+      "id": "8777",
+      "name": "Weston Rd at Wallasey Ave",
+      "location": {
+        "latitude": 43.718479,
+        "longitude": -79.537597
+      }
+    },
+    {
+      "id": "8727",
+      "name": "Weston Rd at Gaydon Ave",
+      "location": {
+        "latitude": 43.720275,
+        "longitude": -79.537346
+      }
+    },
+    {
+      "id": "8771",
+      "name": "Weston Rd at Sunset Trail",
+      "location": {
+        "latitude": 43.72174,
+        "longitude": -79.537093
+      }
+    },
+    {
+      "id": "8693",
+      "name": "Weston Rd at Aura Lea Blvd",
+      "location": {
+        "latitude": 43.723246,
+        "longitude": -79.536833
+      }
+    },
+    {
+      "id": "8737",
+      "name": "Weston Rd at Jubilee Cres",
+      "location": {
+        "latitude": 43.725848,
+        "longitude": -79.535589
+      }
+    },
+    {
+      "id": "8690",
+      "name": "Weston Rd at Burgundy Crt North Side",
+      "location": {
+        "latitude": 43.729288,
+        "longitude": -79.535903
+      }
+    },
+    {
+      "id": "8745",
+      "name": "Weston Rd at Mainshep Rd North Side",
+      "location": {
+        "latitude": 43.73191,
+        "longitude": -79.537535
+      }
+    },
+    {
+      "id": "8766",
+      "name": "Weston Rd at Sheppard Ave West",
+      "location": {
+        "latitude": 43.733471,
+        "longitude": -79.538003
+      }
+    },
+    {
+      "id": "6174",
+      "name": "Weston Rd at Coral Gable Dr",
+      "location": {
+        "latitude": 43.735517,
+        "longitude": -79.538468
+      }
+    },
+    {
+      "id": "8698",
+      "name": "Weston Rd at Bradstock Rd",
+      "location": {
+        "latitude": 43.738874,
+        "longitude": -79.539217
+      }
+    },
+    {
+      "id": "8709",
+      "name": "Weston Rd at Coronado Crt",
+      "location": {
+        "latitude": 43.740185,
+        "longitude": -79.539566
+      }
+    },
+    {
+      "id": "8731",
+      "name": "Weston Rd at Imogene Ave",
+      "location": {
+        "latitude": 43.742618,
+        "longitude": -79.540119
+      }
+    },
+    {
+      "id": "8728",
+      "name": "Weston Rd at Habitant Dr",
+      "location": {
+        "latitude": 43.745851,
+        "longitude": -79.540889
+      }
+    },
+    {
+      "id": "8688",
+      "name": "3395 Weston Rd",
+      "location": {
+        "latitude": 43.747195,
+        "longitude": -79.541201
+      }
+    },
+    {
+      "id": "8741",
+      "name": "Weston Rd at Lanyard Rd",
+      "location": {
+        "latitude": 43.748184,
+        "longitude": -79.541419
+      }
+    },
+    {
+      "id": "8723",
+      "name": "Weston Rd at Finch Ave West",
+      "location": {
+        "latitude": 43.75179,
+        "longitude": -79.542165
+      }
+    },
+    {
+      "id": "9104",
+      "name": "Weston Rd at Toryork Dr",
+      "location": {
+        "latitude": 43.753169,
+        "longitude": -79.542526
+      }
+    },
+    {
+      "id": "8720",
+      "name": "Weston Rd at Fenmar Dr North Side",
+      "location": {
+        "latitude": 43.758067,
+        "longitude": -79.543677
+      }
+    },
+    {
+      "id": "8739",
+      "name": "Weston Rd at Kenhar Dr",
+      "location": {
+        "latitude": 43.761598,
+        "longitude": -79.544474
+      }
+    },
+    {
+      "id": "8701",
+      "name": "3689 Weston Rd",
+      "location": {
+        "latitude": 43.762893,
+        "longitude": -79.544763
+      }
+    },
+    {
+      "id": "8753",
+      "name": "Weston Rd at Ormont Dr",
+      "location": {
+        "latitude": 43.764726,
+        "longitude": -79.545136
+      }
+    },
+    {
+      "id": "8726",
+      "name": "Weston Rd at Garyray Dr",
+      "location": {
+        "latitude": 43.767534,
+        "longitude": -79.545753
+      }
+    },
+    {
+      "id": "11875",
+      "name": "Weston Rd at Steeles Ave West",
+      "location": {
+        "latitude": 43.770129,
+        "longitude": -79.546298
+      }
+    },
+    {
+      "id": "10651",
+      "name": "Old Weston Rd at Steeles Ave West",
+      "location": {
+        "latitude": 43.77113,
+        "longitude": -79.543542
+      }
+    },
+    {
+      "id": "8316",
+      "name": "Steeles Ave West at Weston Rd",
+      "location": {
+        "latitude": 43.770521,
+        "longitude": -79.546149
+      }
+    },
+    {
+      "id": "8297",
+      "name": "Steeles Ave West at Pearce Rd",
+      "location": {
+        "latitude": 43.769841,
+        "longitude": -79.54938
+      }
+    },
+    {
+      "id": "8288",
+      "name": "Steeles Ave West at Klondike Dr",
+      "location": {
+        "latitude": 43.76923,
+        "longitude": -79.552088
+      }
+    },
+    {
+      "id": "7512",
+      "name": "Barmac Dr at Steeles Ave West South Side",
+      "location": {
+        "latitude": 43.767942,
+        "longitude": -79.554807
+      }
+    },
+    {
+      "id": "7510",
+      "name": "Barmac Dr at Garyray Dr",
+      "location": {
+        "latitude": 43.766174,
+        "longitude": -79.554068
+      }
+    },
+    {
+      "id": "7511",
+      "name": "Barmac Dr at Ormont Dr",
+      "location": {
+        "latitude": 43.764464,
+        "longitude": -79.553385
+      }
+    },
+    {
+      "id": "9316",
+      "name": "1235 Ormont Dr",
+      "location": {
+        "latitude": 43.764798,
+        "longitude": -79.549915
+      }
+    },
+    {
+      "id": "8005",
+      "name": "Ormont Dr at Barmac Dr (East)",
+      "location": {
+        "latitude": 43.764704,
+        "longitude": -79.547461
+      }
+    },
+    {
+      "id": "8006",
+      "name": "Ormont Dr at Weston Rd",
+      "location": {
+        "latitude": 43.764703,
+        "longitude": -79.545746
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8890",
+      "next_station": "8841",
+      "value": 0.031,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1654",
+      "next_station": "15235",
+      "value": 0.244,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "15318",
+      "next_station": "13470",
+      "value": 0.989,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8876",
+      "next_station": "8843",
+      "value": 0.87,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "8881",
+      "next_station": "8872",
+      "value": 0.15,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "16830",
+      "next_station": "15755",
+      "value": 0.659,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "8885",
+      "next_station": "8524",
+      "value": 0.654,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "8690",
+      "next_station": "8745",
+      "value": 0.431,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "8731",
+      "next_station": "8728",
+      "value": 0.804,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "8720",
+      "next_station": "8739",
+      "value": 0.593,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "8316",
+      "next_station": "8297",
+      "value": 0.35,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "8006",
+      "next_station": "8005",
+      "value": 0.0,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "8297",
+      "next_station": "8316",
+      "value": 0.65,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "8739",
+      "next_station": "8720",
+      "value": 0.407,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "8728",
+      "next_station": "8731",
+      "value": 0.196,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "8745",
+      "next_station": "8690",
+      "value": 0.569,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "8524",
+      "next_station": "8885",
+      "value": 0.346,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "15755",
+      "next_station": "16830",
+      "value": 0.341,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "8872",
+      "next_station": "8881",
+      "value": 0.85,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "8843",
+      "next_station": "8876",
+      "value": 0.13,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-21",
+      "current_station": "13470",
+      "next_station": "15318",
+      "value": 0.011,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-22",
+      "current_station": "15235",
+      "next_station": "1654",
+      "value": 0.756,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-23",
+      "current_station": "8841",
+      "next_station": "8890",
+      "value": 0.969,
+      "direction": "to York Mills Station"
+    }
+  ]
+}

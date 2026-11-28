@@ -1,0 +1,339 @@
+{
+  "id": "ttc-bus-405",
+  "name": "Etobicoke",
+  "short_name": "405",
+  "mode": "bus",
+  "color": "#6D6E71",
+  "max_active_vehicles": 2.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14302",
+      "name": "1540 Kipling Ave - Richview Residence - Kipling Building",
+      "location": {
+        "latitude": 43.680574,
+        "longitude": -79.552944
+      }
+    },
+    {
+      "id": "15273",
+      "name": "63 Widdicombe Hill Blvd - Huntingwood Place",
+      "location": {
+        "latitude": 43.677731,
+        "longitude": -79.555206
+      }
+    },
+    {
+      "id": "14304",
+      "name": "201 Lloyd Manor Rd - Lloyd Manor Place/Metro",
+      "location": {
+        "latitude": 43.675029,
+        "longitude": -79.555993
+      }
+    },
+    {
+      "id": "2370",
+      "name": "Eglinton Ave West at Kipling Ave",
+      "location": {
+        "latitude": 43.677014,
+        "longitude": -79.551181
+      }
+    },
+    {
+      "id": "2328",
+      "name": "Eglinton Ave West at Bemersyde Dr",
+      "location": {
+        "latitude": 43.678401,
+        "longitude": -79.545008
+      }
+    },
+    {
+      "id": "14301",
+      "name": "250 Wincott Dr - Richview Square Plaza (Rexall)",
+      "location": {
+        "latitude": 43.679633,
+        "longitude": -79.546443
+      }
+    },
+    {
+      "id": "3845",
+      "name": "Islington Ave at Summitcrest Dr",
+      "location": {
+        "latitude": 43.683125,
+        "longitude": -79.54029
+      }
+    },
+    {
+      "id": "3776",
+      "name": "Islington Ave at Deerfoot Rd",
+      "location": {
+        "latitude": 43.685138,
+        "longitude": -79.541182
+      }
+    },
+    {
+      "id": "3854",
+      "name": "Islington Ave at The Westway",
+      "location": {
+        "latitude": 43.688485,
+        "longitude": -79.542629
+      }
+    },
+    {
+      "id": "3855",
+      "name": "Islington Ave at Winnipeg Rd",
+      "location": {
+        "latitude": 43.692368,
+        "longitude": -79.544377
+      }
+    },
+    {
+      "id": "16009",
+      "name": "245 Dixon Rd - No Frills",
+      "location": {
+        "latitude": 43.696268,
+        "longitude": -79.54462
+      }
+    },
+    {
+      "id": "4980",
+      "name": "Dixon Rd at Dixington Cres East Side",
+      "location": {
+        "latitude": 43.697806,
+        "longitude": -79.542843
+      }
+    },
+    {
+      "id": "4981",
+      "name": "Dixon Rd at Tamarack Cir",
+      "location": {
+        "latitude": 43.698427,
+        "longitude": -79.539973
+      }
+    },
+    {
+      "id": "4995",
+      "name": "Dixon Rd at McManus Rd",
+      "location": {
+        "latitude": 43.699004,
+        "longitude": -79.537343
+      }
+    },
+    {
+      "id": "7025",
+      "name": "Royal York Rd at Royaleigh Ave South Side",
+      "location": {
+        "latitude": 43.698221,
+        "longitude": -79.533679
+      }
+    },
+    {
+      "id": "7037",
+      "name": "Royal York Rd at The Westway",
+      "location": {
+        "latitude": 43.696346,
+        "longitude": -79.53294
+      }
+    },
+    {
+      "id": "7041",
+      "name": "Royal York Rd at Yorkleigh Ave",
+      "location": {
+        "latitude": 43.694243,
+        "longitude": -79.531969
+      }
+    },
+    {
+      "id": "7039",
+      "name": "Royal York Rd at Weston Wood Rd",
+      "location": {
+        "latitude": 43.69197,
+        "longitude": -79.531007
+      }
+    },
+    {
+      "id": "14300",
+      "name": "1500 Royal York Rd - Royal York Plaza/Metro",
+      "location": {
+        "latitude": 43.691175,
+        "longitude": -79.530886
+      }
+    },
+    {
+      "id": "7033",
+      "name": "Royal York Rd at Trehorne Dr South Side",
+      "location": {
+        "latitude": 43.690038,
+        "longitude": -79.530124
+      }
+    },
+    {
+      "id": "6980",
+      "name": "Royal York Rd at Chapman Rd",
+      "location": {
+        "latitude": 43.68762,
+        "longitude": -79.529035
+      }
+    },
+    {
+      "id": "14307",
+      "name": "1447 Royal York Rd - Humbervale Residence",
+      "location": {
+        "latitude": 43.686434,
+        "longitude": -79.52746
+      }
+    },
+    {
+      "id": "14597",
+      "name": "La Rose Ave at Royal York Rd East Side",
+      "location": {
+        "latitude": 43.684227,
+        "longitude": -79.526751
+      }
+    },
+    {
+      "id": "12170",
+      "name": "135 La Rose Ave",
+      "location": {
+        "latitude": 43.685055,
+        "longitude": -79.523068
+      }
+    },
+    {
+      "id": "14299",
+      "name": "123 La Rose Ave - St Demetrius Seniors Residence",
+      "location": {
+        "latitude": 43.684992,
+        "longitude": -79.521984
+      }
+    },
+    {
+      "id": "12172",
+      "name": "La Rose Ave at Timothy Crt",
+      "location": {
+        "latitude": 43.685822,
+        "longitude": -79.519582
+      }
+    },
+    {
+      "id": "12173",
+      "name": "La Rose Ave at Arcade Dr",
+      "location": {
+        "latitude": 43.686395,
+        "longitude": -79.516788
+      }
+    },
+    {
+      "id": "12174",
+      "name": "La Rose Ave at Scarlett Rd",
+      "location": {
+        "latitude": 43.686547,
+        "longitude": -79.51461
+      }
+    },
+    {
+      "id": "7100",
+      "name": "Scarlett Rd at Richview Rd",
+      "location": {
+        "latitude": 43.685593,
+        "longitude": -79.512675
+      }
+    },
+    {
+      "id": "14298",
+      "name": "60 Richview Rd - Ukrainian Canadian Care Centre",
+      "location": {
+        "latitude": 43.684201,
+        "longitude": -79.519031
+      }
+    },
+    {
+      "id": "15272",
+      "name": "20/30 Fontenay Crt",
+      "location": {
+        "latitude": 43.682466,
+        "longitude": -79.512668
+      }
+    },
+    {
+      "id": "15271",
+      "name": "4005 Eglinton Ave West - Scarlett Heights Residence",
+      "location": {
+        "latitude": 43.682744,
+        "longitude": -79.520347
+      }
+    },
+    {
+      "id": "16050",
+      "name": "4005 Eglinton Ave West",
+      "location": {
+        "latitude": 43.683341,
+        "longitude": -79.516851
+      }
+    },
+    {
+      "id": "2406",
+      "name": "Eglinton Ave West at Scarlett Rd",
+      "location": {
+        "latitude": 43.683789,
+        "longitude": -79.511557
+      }
+    },
+    {
+      "id": "2426",
+      "name": "120 Emmett Ave at Roadway to West Park Healthcare Centre",
+      "location": {
+        "latitude": 43.686434,
+        "longitude": -79.508669
+      }
+    },
+    {
+      "id": "2424",
+      "name": "85 Emmett Ave",
+      "location": {
+        "latitude": 43.687264,
+        "longitude": -79.506296
+      }
+    },
+    {
+      "id": "2423",
+      "name": "Emmett Ave at Verona Ave",
+      "location": {
+        "latitude": 43.688587,
+        "longitude": -79.503988
+      }
+    },
+    {
+      "id": "16011",
+      "name": "150 Emmett Ave - West Park Long Term Care",
+      "location": {
+        "latitude": 43.689649,
+        "longitude": -79.509091
+      }
+    },
+    {
+      "id": "16010",
+      "name": "170 Emmett Ave - West Park Healthcare Centre - Main Entrance",
+      "location": {
+        "latitude": 43.689382,
+        "longitude": -79.507733
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "14300",
+      "next_station": "7033",
+      "value": 0.288,
+      "direction": "to Scarlett Rd"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7033",
+      "next_station": "14300",
+      "value": 0.712,
+      "direction": "to 1540 Kipling Ave - Richview Residence - Kipling Building"
+    }
+  ]
+}

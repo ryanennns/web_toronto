@@ -1,0 +1,501 @@
+{
+  "id": "ttc-bus-97",
+  "name": "Yonge",
+  "short_name": "97",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 8.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "12003",
+      "name": "Moore Park Ave at Yonge St West Side",
+      "location": {
+        "latitude": 43.793725,
+        "longitude": -79.419859
+      }
+    },
+    {
+      "id": "12043",
+      "name": "34 Moore Park Ave",
+      "location": {
+        "latitude": 43.793262,
+        "longitude": -79.421983
+      }
+    },
+    {
+      "id": "12044",
+      "name": "Moore Park Ave at Fargo Ave",
+      "location": {
+        "latitude": 43.792727,
+        "longitude": -79.424384
+      }
+    },
+    {
+      "id": "12045",
+      "name": "Hilda Ave at Moore Park Ave North Side",
+      "location": {
+        "latitude": 43.792736,
+        "longitude": -79.427045
+      }
+    },
+    {
+      "id": "12046",
+      "name": "Hilda Ave at Green Bush Rd",
+      "location": {
+        "latitude": 43.794365,
+        "longitude": -79.428403
+      }
+    },
+    {
+      "id": "12004",
+      "name": "Hilda Ave at Steeles Ave West",
+      "location": {
+        "latitude": 43.795595,
+        "longitude": -79.429004
+      }
+    },
+    {
+      "id": "8309",
+      "name": "Steeles Ave West at Tangreen Crt",
+      "location": {
+        "latitude": 43.796484,
+        "longitude": -79.42658
+      }
+    },
+    {
+      "id": "8299",
+      "name": "Steeles Ave West at Yonge St - Centerpoint Mall",
+      "location": {
+        "latitude": 43.797286,
+        "longitude": -79.422816
+      }
+    },
+    {
+      "id": "9059",
+      "name": "Yonge St at Steeles Ave West South Side",
+      "location": {
+        "latitude": 43.79729,
+        "longitude": -79.42005
+      }
+    },
+    {
+      "id": "15783",
+      "name": "Yonge St at Athabaska Ave",
+      "location": {
+        "latitude": 43.795681,
+        "longitude": -79.419635
+      }
+    },
+    {
+      "id": "9031",
+      "name": "Yonge St at Moore Park Ave",
+      "location": {
+        "latitude": 43.793966,
+        "longitude": -79.419209
+      }
+    },
+    {
+      "id": "15782",
+      "name": "Yonge St at Patricia Ave",
+      "location": {
+        "latitude": 43.79041,
+        "longitude": -79.418335
+      }
+    },
+    {
+      "id": "8976",
+      "name": "Yonge St at Drewry Ave",
+      "location": {
+        "latitude": 43.787152,
+        "longitude": -79.417538
+      }
+    },
+    {
+      "id": "9013",
+      "name": "5800 Yonge St",
+      "location": {
+        "latitude": 43.784107,
+        "longitude": -79.416819
+      }
+    },
+    {
+      "id": "9003",
+      "name": "Yonge St at Hendon Ave",
+      "location": {
+        "latitude": 43.781711,
+        "longitude": -79.416193
+      }
+    },
+    {
+      "id": "8989",
+      "name": "Yonge St at Finch Ave West - Finch Station",
+      "location": {
+        "latitude": 43.779948,
+        "longitude": -79.415773
+      }
+    },
+    {
+      "id": "9015",
+      "name": "Yonge St at Kempford Blvd",
+      "location": {
+        "latitude": 43.777067,
+        "longitude": -79.415018
+      }
+    },
+    {
+      "id": "8971",
+      "name": "Yonge St at Churchill Ave",
+      "location": {
+        "latitude": 43.773898,
+        "longitude": -79.414275
+      }
+    },
+    {
+      "id": "8982",
+      "name": "Yonge St at Ellerslie Ave",
+      "location": {
+        "latitude": 43.772295,
+        "longitude": -79.413801
+      }
+    },
+    {
+      "id": "9033",
+      "name": "Yonge St at Park Home Ave",
+      "location": {
+        "latitude": 43.769422,
+        "longitude": -79.413082
+      }
+    },
+    {
+      "id": "13869",
+      "name": "Yonge St at North York Blvd",
+      "location": {
+        "latitude": 43.766912,
+        "longitude": -79.412451
+      }
+    },
+    {
+      "id": "8983",
+      "name": "Yonge St at Elmhurst Ave",
+      "location": {
+        "latitude": 43.763356,
+        "longitude": -79.411485
+      }
+    },
+    {
+      "id": "9050",
+      "name": "Yonge St at Sheppard Ave West - Sheppard Station",
+      "location": {
+        "latitude": 43.761686,
+        "longitude": -79.411123
+      }
+    },
+    {
+      "id": "8990",
+      "name": "Yonge St at Florence Ave",
+      "location": {
+        "latitude": 43.758337,
+        "longitude": -79.41031
+      }
+    },
+    {
+      "id": "9021",
+      "name": "Yonge St at Lord Seaton Rd South Side",
+      "location": {
+        "latitude": 43.752127,
+        "longitude": -79.408292
+      }
+    },
+    {
+      "id": "8964",
+      "name": "Yonge St at William Carson Cres",
+      "location": {
+        "latitude": 43.74741,
+        "longitude": -79.40767
+      }
+    },
+    {
+      "id": "8891",
+      "name": "Wilson Ave at Yonge St West Side",
+      "location": {
+        "latitude": 43.743958,
+        "longitude": -79.407534
+      }
+    },
+    {
+      "id": "8940",
+      "name": "Yonge Blvd at Esgore Dr South Side",
+      "location": {
+        "latitude": 43.740686,
+        "longitude": -79.414736
+      }
+    },
+    {
+      "id": "8934",
+      "name": "Yonge Blvd at Apsley Rd",
+      "location": {
+        "latitude": 43.739314,
+        "longitude": -79.413182
+      }
+    },
+    {
+      "id": "8945",
+      "name": "Yonge Blvd at Harley Ave",
+      "location": {
+        "latitude": 43.738241,
+        "longitude": -79.41204
+      }
+    },
+    {
+      "id": "8947",
+      "name": "Yonge Blvd at Ridley Blvd",
+      "location": {
+        "latitude": 43.737438,
+        "longitude": -79.411183
+      }
+    },
+    {
+      "id": "8943",
+      "name": "Yonge Blvd at Felbrigg Ave",
+      "location": {
+        "latitude": 43.736694,
+        "longitude": -79.410079
+      }
+    },
+    {
+      "id": "15277",
+      "name": "Yonge Blvd at Brooke Ave",
+      "location": {
+        "latitude": 43.735675,
+        "longitude": -79.409014
+      }
+    },
+    {
+      "id": "9064",
+      "name": "Yonge St at Yonge Blvd South Side",
+      "location": {
+        "latitude": 43.733994,
+        "longitude": -79.404613
+      }
+    },
+    {
+      "id": "8985",
+      "name": "Yonge St at Fairlawn Ave",
+      "location": {
+        "latitude": 43.730953,
+        "longitude": -79.403849
+      }
+    },
+    {
+      "id": "9039",
+      "name": "Yonge St at Ranleigh Ave",
+      "location": {
+        "latitude": 43.728001,
+        "longitude": -79.403083
+      }
+    },
+    {
+      "id": "9020",
+      "name": "Yonge St at Lawrence Ave West - Lawrence Station",
+      "location": {
+        "latitude": 43.725286,
+        "longitude": -79.402385
+      }
+    },
+    {
+      "id": "8969",
+      "name": "Yonge St at Chatsworth Dr",
+      "location": {
+        "latitude": 43.722068,
+        "longitude": -79.401694
+      }
+    },
+    {
+      "id": "8998",
+      "name": "Yonge St at Glengrove Ave West",
+      "location": {
+        "latitude": 43.719635,
+        "longitude": -79.401209
+      }
+    },
+    {
+      "id": "9023",
+      "name": "Yonge St at Lytton Blvd",
+      "location": {
+        "latitude": 43.716726,
+        "longitude": -79.400585
+      }
+    },
+    {
+      "id": "8960",
+      "name": "Yonge St at Briar Hill Ave",
+      "location": {
+        "latitude": 43.713729,
+        "longitude": -79.399948
+      }
+    },
+    {
+      "id": "16092",
+      "name": "Yonge St at Castlefield Ave South Side",
+      "location": {
+        "latitude": 43.711635,
+        "longitude": -79.399535
+      }
+    },
+    {
+      "id": "9030",
+      "name": "Yonge St at Montgomery Ave",
+      "location": {
+        "latitude": 43.709702,
+        "longitude": -79.399096
+      }
+    },
+    {
+      "id": "15709",
+      "name": "Yonge St at Orchard View Blvd",
+      "location": {
+        "latitude": 43.708302,
+        "longitude": -79.3988
+      }
+    },
+    {
+      "id": "8981",
+      "name": "Yonge St at Eglinton Ave West - Eglinton Station",
+      "location": {
+        "latitude": 43.707156,
+        "longitude": -79.398556
+      }
+    },
+    {
+      "id": "14950",
+      "name": "2190 Yonge St",
+      "location": {
+        "latitude": 43.705096,
+        "longitude": -79.398103
+      }
+    },
+    {
+      "id": "8958",
+      "name": "Yonge St at Berwick Ave",
+      "location": {
+        "latitude": 43.704437,
+        "longitude": -79.397961
+      }
+    },
+    {
+      "id": "1673",
+      "name": "Yonge St at Manor Rd West",
+      "location": {
+        "latitude": 43.702611,
+        "longitude": -79.3976
+      }
+    },
+    {
+      "id": "1668",
+      "name": "Yonge St at Belsize Dr",
+      "location": {
+        "latitude": 43.700368,
+        "longitude": -79.39713
+      }
+    },
+    {
+      "id": "1669",
+      "name": "Yonge St at Chaplin Cres",
+      "location": {
+        "latitude": 43.698394,
+        "longitude": -79.39676
+      }
+    },
+    {
+      "id": "10800",
+      "name": "Yonge St at Merton St",
+      "location": {
+        "latitude": 43.696227,
+        "longitude": -79.396296
+      }
+    },
+    {
+      "id": "4732",
+      "name": "Yonge St at Heath St West",
+      "location": {
+        "latitude": 43.690258,
+        "longitude": -79.395043
+      }
+    },
+    {
+      "id": "9053",
+      "name": "Yonge St at St Clair Ave West - St Clair Station",
+      "location": {
+        "latitude": 43.688281,
+        "longitude": -79.394275
+      }
+    },
+    {
+      "id": "14818",
+      "name": "St Clair Station",
+      "location": {
+        "latitude": 43.687733,
+        "longitude": -79.392216
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "9059",
+      "next_station": "15783",
+      "value": 0.84,
+      "direction": "to St Clair Station via Yonge Blvd"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "8983",
+      "next_station": "9050",
+      "value": 0.175,
+      "direction": "to St Clair Station via Yonge Blvd"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "15277",
+      "next_station": "9064",
+      "value": 0.388,
+      "direction": "to St Clair Station via Yonge Blvd"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8958",
+      "next_station": "1673",
+      "value": 0.687,
+      "direction": "to St Clair Station via Yonge Blvd"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "1673",
+      "next_station": "8958",
+      "value": 0.313,
+      "direction": "to Moore Park Ave at Yonge St West Side"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "9064",
+      "next_station": "15277",
+      "value": 0.612,
+      "direction": "to Moore Park Ave at Yonge St West Side"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "9050",
+      "next_station": "8983",
+      "value": 0.825,
+      "direction": "to Moore Park Ave at Yonge St West Side"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "15783",
+      "next_station": "9059",
+      "value": 0.16,
+      "direction": "to Moore Park Ave at Yonge St West Side"
+    }
+  ]
+}

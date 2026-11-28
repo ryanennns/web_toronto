@@ -1,0 +1,301 @@
+{
+  "id": "ttc-bus-929",
+  "name": "Dufferin Express",
+  "short_name": "929",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 16.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "2032",
+      "name": "Dufferin Gate Loop",
+      "location": {
+        "latitude": 43.634401,
+        "longitude": -79.425872
+      }
+    },
+    {
+      "id": "9991",
+      "name": "Dufferin St at Springhurst Ave",
+      "location": {
+        "latitude": 43.634831,
+        "longitude": -79.425646
+      }
+    },
+    {
+      "id": "2071",
+      "name": "Dufferin St at Liberty St",
+      "location": {
+        "latitude": 43.636946,
+        "longitude": -79.426505
+      }
+    },
+    {
+      "id": "2066",
+      "name": "Dufferin St at King St West",
+      "location": {
+        "latitude": 43.638781,
+        "longitude": -79.427202
+      }
+    },
+    {
+      "id": "2081",
+      "name": "Dufferin St at Queen St West",
+      "location": {
+        "latitude": 43.642008,
+        "longitude": -79.428427
+      }
+    },
+    {
+      "id": "2043",
+      "name": "Dufferin St at Dundas St West",
+      "location": {
+        "latitude": 43.649459,
+        "longitude": -79.431252
+      }
+    },
+    {
+      "id": "2033",
+      "name": "Dufferin St at College St North Side",
+      "location": {
+        "latitude": 43.652873,
+        "longitude": -79.43258
+      }
+    },
+    {
+      "id": "2098",
+      "name": "Dufferin St at Sylvan Ave North Side",
+      "location": {
+        "latitude": 43.655107,
+        "longitude": -79.433431
+      }
+    },
+    {
+      "id": "2040",
+      "name": "Dufferin St at Dufferin Park Ave",
+      "location": {
+        "latitude": 43.656933,
+        "longitude": -79.434122
+      }
+    },
+    {
+      "id": "2020",
+      "name": "Dufferin St at Bloor St West - Dufferin Station",
+      "location": {
+        "latitude": 43.660199,
+        "longitude": -79.435337
+      }
+    },
+    {
+      "id": "2045",
+      "name": "Dufferin St at Dupont St",
+      "location": {
+        "latitude": 43.668259,
+        "longitude": -79.438833
+      }
+    },
+    {
+      "id": "2038",
+      "name": "Dufferin St at Davenport Rd North Side",
+      "location": {
+        "latitude": 43.673384,
+        "longitude": -79.441066
+      }
+    },
+    {
+      "id": "2093",
+      "name": "Dufferin St at St Clair Ave West",
+      "location": {
+        "latitude": 43.677768,
+        "longitude": -79.442907
+      }
+    },
+    {
+      "id": "2082",
+      "name": "Dufferin St at Rogers Rd",
+      "location": {
+        "latitude": 43.685461,
+        "longitude": -79.445973
+      }
+    },
+    {
+      "id": "16367",
+      "name": "Dufferin St at Eglinton Ave West",
+      "location": {
+        "latitude": 43.695556,
+        "longitude": -79.450105
+      }
+    },
+    {
+      "id": "2025",
+      "name": "Dufferin St at Castlefield Ave",
+      "location": {
+        "latitude": 43.700622,
+        "longitude": -79.45155
+      }
+    },
+    {
+      "id": "2053",
+      "name": "Dufferin St at Glencairn Ave",
+      "location": {
+        "latitude": 43.706896,
+        "longitude": -79.453031
+      }
+    },
+    {
+      "id": "2069",
+      "name": "Dufferin St at Lawrence Ave West North Side",
+      "location": {
+        "latitude": 43.714493,
+        "longitude": -79.454638
+      }
+    },
+    {
+      "id": "2091",
+      "name": "Dufferin St at Orfus Rd",
+      "location": {
+        "latitude": 43.720389,
+        "longitude": -79.455958
+      }
+    },
+    {
+      "id": "985",
+      "name": "Dufferin St at Jane Osler Blvd - Yorkdale Shopping Centre",
+      "location": {
+        "latitude": 43.725083,
+        "longitude": -79.456993
+      }
+    },
+    {
+      "id": "2108",
+      "name": "Dufferin St at Wilson Ave",
+      "location": {
+        "latitude": 43.731811,
+        "longitude": -79.458665
+      }
+    },
+    {
+      "id": "14799",
+      "name": "Wilson Station",
+      "location": {
+        "latitude": 43.734475,
+        "longitude": -79.45092
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "2066",
+      "next_station": "2081",
+      "value": 0.628,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "2033",
+      "next_station": "2098",
+      "value": 0.353,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "2020",
+      "next_station": "2045",
+      "value": 0.777,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "2093",
+      "next_station": "2082",
+      "value": 0.187,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "2082",
+      "next_station": "16367",
+      "value": 0.649,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "2025",
+      "next_station": "2053",
+      "value": 0.702,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "2069",
+      "next_station": "2091",
+      "value": 0.628,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "985",
+      "next_station": "2108",
+      "value": 0.931,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "2108",
+      "next_station": "985",
+      "value": 0.069,
+      "direction": "to Dufferin Gate Loop"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "2091",
+      "next_station": "2069",
+      "value": 0.372,
+      "direction": "to Dufferin Gate Loop"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "2053",
+      "next_station": "2025",
+      "value": 0.298,
+      "direction": "to Dufferin Gate Loop"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "16367",
+      "next_station": "2082",
+      "value": 0.351,
+      "direction": "to Dufferin Gate Loop"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "2082",
+      "next_station": "2093",
+      "value": 0.813,
+      "direction": "to Dufferin Gate Loop"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "2045",
+      "next_station": "2020",
+      "value": 0.223,
+      "direction": "to Dufferin Gate Loop"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "2098",
+      "next_station": "2033",
+      "value": 0.647,
+      "direction": "to Dufferin Gate Loop"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "2081",
+      "next_station": "2066",
+      "value": 0.372,
+      "direction": "to Dufferin Gate Loop"
+    }
+  ]
+}

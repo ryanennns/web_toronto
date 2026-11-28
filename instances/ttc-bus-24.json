@@ -1,0 +1,580 @@
+{
+  "id": "ttc-bus-24",
+  "name": "Victoria Park",
+  "short_name": "24",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 17.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "7946",
+      "name": "Victoria Park Ave Loop at Steeles Ave East",
+      "location": {
+        "latitude": 43.81662,
+        "longitude": -79.341413
+      }
+    },
+    {
+      "id": "8509",
+      "name": "Victoria Park Ave at Steeles Ave East",
+      "location": {
+        "latitude": 43.815913,
+        "longitude": -79.341584
+      }
+    },
+    {
+      "id": "8510",
+      "name": "Victoria Park Ave at Steeles Ave East South Side",
+      "location": {
+        "latitude": 43.815023,
+        "longitude": -79.341245
+      }
+    },
+    {
+      "id": "9523",
+      "name": "3900 Victoria Park Ave",
+      "location": {
+        "latitude": 43.812907,
+        "longitude": -79.340264
+      }
+    },
+    {
+      "id": "8465",
+      "name": "Victoria Park Ave at Gordon Baker Rd",
+      "location": {
+        "latitude": 43.81076,
+        "longitude": -79.339383
+      }
+    },
+    {
+      "id": "8503",
+      "name": "Victoria Park Ave at Sparks Ave",
+      "location": {
+        "latitude": 43.808645,
+        "longitude": -79.33851
+      }
+    },
+    {
+      "id": "8516",
+      "name": "Victoria Park Ave at Tempo Ave",
+      "location": {
+        "latitude": 43.806522,
+        "longitude": -79.337577
+      }
+    },
+    {
+      "id": "8479",
+      "name": "Victoria Park Ave at McNicoll Ave",
+      "location": {
+        "latitude": 43.804226,
+        "longitude": -79.336567
+      }
+    },
+    {
+      "id": "8487",
+      "name": "Victoria Park Ave at Navaho Dr",
+      "location": {
+        "latitude": 43.800546,
+        "longitude": -79.334889
+      }
+    },
+    {
+      "id": "8492",
+      "name": "Victoria Park Ave at Pawnee Ave",
+      "location": {
+        "latitude": 43.798178,
+        "longitude": -79.333828
+      }
+    },
+    {
+      "id": "8468",
+      "name": "Victoria Park Ave at Hare Gate",
+      "location": {
+        "latitude": 43.796089,
+        "longitude": -79.332897
+      }
+    },
+    {
+      "id": "8461",
+      "name": "Victoria Park Ave at Finch Ave East",
+      "location": {
+        "latitude": 43.793262,
+        "longitude": -79.331663
+      }
+    },
+    {
+      "id": "8458",
+      "name": "Victoria Park Ave at Ernest Ave",
+      "location": {
+        "latitude": 43.791872,
+        "longitude": -79.330958
+      }
+    },
+    {
+      "id": "8521",
+      "name": "Victoria Park Ave at Van Horne Ave",
+      "location": {
+        "latitude": 43.789331,
+        "longitude": -79.329793
+      }
+    },
+    {
+      "id": "7421",
+      "name": "Victoria Park Ave at Pleasant View Dr",
+      "location": {
+        "latitude": 43.785815,
+        "longitude": -79.328126
+      }
+    },
+    {
+      "id": "8438",
+      "name": "Victoria Park Ave at Clydesdale Dr",
+      "location": {
+        "latitude": 43.783948,
+        "longitude": -79.327253
+      }
+    },
+    {
+      "id": "8489",
+      "name": "Opposite 2791 Victoria Park Ave",
+      "location": {
+        "latitude": 43.782185,
+        "longitude": -79.326411
+      }
+    },
+    {
+      "id": "8488",
+      "name": "Victoria Park Ave at Old Sheppard Ave",
+      "location": {
+        "latitude": 43.78047,
+        "longitude": -79.325602
+      }
+    },
+    {
+      "id": "7420",
+      "name": "Victoria Park Ave at Patrick Blvd",
+      "location": {
+        "latitude": 43.777828,
+        "longitude": -79.324375
+      }
+    },
+    {
+      "id": "7426",
+      "name": "Victoria Park Ave at Sheppard Ave East",
+      "location": {
+        "latitude": 43.775507,
+        "longitude": -79.323318
+      }
+    },
+    {
+      "id": "7413",
+      "name": "Victoria Park Ave at Lansing Sq",
+      "location": {
+        "latitude": 43.773567,
+        "longitude": -79.32242
+      }
+    },
+    {
+      "id": "7411",
+      "name": "Victoria Park Ave at Consumers Rd",
+      "location": {
+        "latitude": 43.77212,
+        "longitude": -79.321768
+      }
+    },
+    {
+      "id": "7414",
+      "name": "Victoria Park Ave at Farm Greenway",
+      "location": {
+        "latitude": 43.764563,
+        "longitude": -79.318432
+      }
+    },
+    {
+      "id": "8523",
+      "name": "Victoria Park Ave at York Mills Rd South Side",
+      "location": {
+        "latitude": 43.762734,
+        "longitude": -79.317551
+      }
+    },
+    {
+      "id": "7418",
+      "name": "Victoria Park Ave at Paget Rd South Side",
+      "location": {
+        "latitude": 43.759737,
+        "longitude": -79.316217
+      }
+    },
+    {
+      "id": "8490",
+      "name": "Victoria Park Ave at Parkwoods Village Dr",
+      "location": {
+        "latitude": 43.758063,
+        "longitude": -79.31549
+      }
+    },
+    {
+      "id": "8439",
+      "name": "Victoria Park Ave at Combermere Dr South Side",
+      "location": {
+        "latitude": 43.7558,
+        "longitude": -79.314681
+      }
+    },
+    {
+      "id": "10730",
+      "name": "Victoria Park Ave at Cassandra Blvd",
+      "location": {
+        "latitude": 43.754442,
+        "longitude": -79.314192
+      }
+    },
+    {
+      "id": "8472",
+      "name": "Victoria Park Ave at Ivordale Cres (South) South Side",
+      "location": {
+        "latitude": 43.752862,
+        "longitude": -79.313674
+      }
+    },
+    {
+      "id": "14272",
+      "name": "Victoria Park Ave at Rowena Dr",
+      "location": {
+        "latitude": 43.751604,
+        "longitude": -79.313175
+      }
+    },
+    {
+      "id": "8445",
+      "name": "Victoria Park Ave at Curlew Dr South Side",
+      "location": {
+        "latitude": 43.747467,
+        "longitude": -79.311799
+      }
+    },
+    {
+      "id": "8448",
+      "name": "Victoria Park Ave at Deanvar Ave South Side",
+      "location": {
+        "latitude": 43.745244,
+        "longitude": -79.311028
+      }
+    },
+    {
+      "id": "8478",
+      "name": "Victoria Park Ave at Lawrence Ave East",
+      "location": {
+        "latitude": 43.742303,
+        "longitude": -79.310044
+      }
+    },
+    {
+      "id": "8500",
+      "name": "Victoria Park Ave at Sloane Ave",
+      "location": {
+        "latitude": 43.738869,
+        "longitude": -79.308634
+      }
+    },
+    {
+      "id": "8513",
+      "name": "Victoria Park Ave at Sweeney Dr South Side",
+      "location": {
+        "latitude": 43.736564,
+        "longitude": -79.307686
+      }
+    },
+    {
+      "id": "8496",
+      "name": "Victoria Park Ave at Ruscica Dr",
+      "location": {
+        "latitude": 43.734757,
+        "longitude": -79.306935
+      }
+    },
+    {
+      "id": "8450",
+      "name": "Victoria Park Ave at Draycott Dr South Side",
+      "location": {
+        "latitude": 43.731992,
+        "longitude": -79.305827
+      }
+    },
+    {
+      "id": "8457",
+      "name": "Victoria Park Ave at Elvaston Dr South Side",
+      "location": {
+        "latitude": 43.729518,
+        "longitude": -79.304809
+      }
+    },
+    {
+      "id": "8441",
+      "name": "Victoria Park Ave at Jonesville Cres South Side",
+      "location": {
+        "latitude": 43.726169,
+        "longitude": -79.303436
+      }
+    },
+    {
+      "id": "8453",
+      "name": "Victoria Park Ave at Eglinton Ave East",
+      "location": {
+        "latitude": 43.724882,
+        "longitude": -79.302914
+      }
+    },
+    {
+      "id": "8427",
+      "name": "Victoria Park Ave at O'Connor Dr South Side",
+      "location": {
+        "latitude": 43.722825,
+        "longitude": -79.302043
+      }
+    },
+    {
+      "id": "16695",
+      "name": "Victoria Park Ave at Sunrise Ave",
+      "location": {
+        "latitude": 43.719833,
+        "longitude": -79.300704
+      }
+    },
+    {
+      "id": "8520",
+      "name": "Victoria Park Ave at Valdane Dr",
+      "location": {
+        "latitude": 43.718719,
+        "longitude": -79.300284
+      }
+    },
+    {
+      "id": "8491",
+      "name": "Victoria Park Ave at Parma Crt South Side",
+      "location": {
+        "latitude": 43.716414,
+        "longitude": -79.299315
+      }
+    },
+    {
+      "id": "8429",
+      "name": "Victoria Park Ave at Amsterdam Ave South Side",
+      "location": {
+        "latitude": 43.714867,
+        "longitude": -79.298659
+      }
+    },
+    {
+      "id": "8522",
+      "name": "Victoria Park Ave at Yardley Ave",
+      "location": {
+        "latitude": 43.713877,
+        "longitude": -79.298218
+      }
+    },
+    {
+      "id": "8463",
+      "name": "Victoria Park Ave at Furnival Rd",
+      "location": {
+        "latitude": 43.712557,
+        "longitude": -79.297658
+      }
+    },
+    {
+      "id": "8493",
+      "name": "Victoria Park Ave at Peard Rd",
+      "location": {
+        "latitude": 43.710775,
+        "longitude": -79.296911
+      }
+    },
+    {
+      "id": "8504",
+      "name": "Victoria Park Ave at St Clair Ave East",
+      "location": {
+        "latitude": 43.708984,
+        "longitude": -79.296257
+      }
+    },
+    {
+      "id": "8447",
+      "name": "Victoria Park Ave at Dawes Rd South Side",
+      "location": {
+        "latitude": 43.70621,
+        "longitude": -79.29498
+      }
+    },
+    {
+      "id": "8495",
+      "name": "Victoria Park Ave at Ripon Rd",
+      "location": {
+        "latitude": 43.703874,
+        "longitude": -79.293941
+      }
+    },
+    {
+      "id": "16463",
+      "name": "Victoria Park Ave at Conroy Ave",
+      "location": {
+        "latitude": 43.701697,
+        "longitude": -79.293013
+      }
+    },
+    {
+      "id": "15026",
+      "name": "Victoria Park Ave at Crescent Town Rd South Side",
+      "location": {
+        "latitude": 43.696117,
+        "longitude": -79.290419
+      }
+    },
+    {
+      "id": "14963",
+      "name": "Victoria Park Ave at Victoria Park Station",
+      "location": {
+        "latitude": 43.694409,
+        "longitude": -79.289812
+      }
+    },
+    {
+      "id": "14962",
+      "name": "Victoria Park Ave at Denton Ave",
+      "location": {
+        "latitude": 43.692935,
+        "longitude": -79.289196
+      }
+    },
+    {
+      "id": "4690",
+      "name": "Victoria Park Ave at Danforth Ave",
+      "location": {
+        "latitude": 43.691357,
+        "longitude": -79.288525
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8465",
+      "next_station": "8503",
+      "value": 0.725,
+      "direction": "to Danforth"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "8468",
+      "next_station": "8461",
+      "value": 0.547,
+      "direction": "to Danforth"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "8488",
+      "next_station": "7420",
+      "value": 0.2,
+      "direction": "to Danforth"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "7411",
+      "next_station": "7414",
+      "value": 0.906,
+      "direction": "to Danforth"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "14272",
+      "next_station": "8445",
+      "value": 0.273,
+      "direction": "to Danforth"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "8513",
+      "next_station": "8496",
+      "value": 0.543,
+      "direction": "to Danforth"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "8427",
+      "next_station": "16695",
+      "value": 0.672,
+      "direction": "to Danforth"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "8447",
+      "next_station": "8495",
+      "value": 0.062,
+      "direction": "to Danforth"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "4690",
+      "next_station": "14962",
+      "value": 0.0,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "8495",
+      "next_station": "8447",
+      "value": 0.938,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "16695",
+      "next_station": "8427",
+      "value": 0.328,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "8496",
+      "next_station": "8513",
+      "value": 0.457,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "8445",
+      "next_station": "14272",
+      "value": 0.727,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "7414",
+      "next_station": "7411",
+      "value": 0.094,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "7420",
+      "next_station": "8488",
+      "value": 0.8,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "8461",
+      "next_station": "8468",
+      "value": 0.453,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "8503",
+      "next_station": "8465",
+      "value": 0.275,
+      "direction": "to Victoria Park Ave Loop at Steeles Ave East"
+    }
+  ]
+}

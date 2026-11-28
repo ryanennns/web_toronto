@@ -1,0 +1,163 @@
+{
+  "id": "ttc-bus-33",
+  "name": "Forest Hill",
+  "short_name": "33",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 2.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "2327",
+      "name": "Eglinton Ave West at Bathurst St",
+      "location": {
+        "latitude": 43.701254,
+        "longitude": -79.424599
+      }
+    },
+    {
+      "id": "214",
+      "name": "Bathurst St at Vesta Dr",
+      "location": {
+        "latitude": 43.703148,
+        "longitude": -79.425728
+      }
+    },
+    {
+      "id": "4584",
+      "name": "Roselawn Ave at Bathurst St East Side",
+      "location": {
+        "latitude": 43.70525,
+        "longitude": -79.425724
+      }
+    },
+    {
+      "id": "4586",
+      "name": "Roselawn Ave at Chaplin Cres",
+      "location": {
+        "latitude": 43.705564,
+        "longitude": -79.424184
+      }
+    },
+    {
+      "id": "16119",
+      "name": "340 Chaplin Cres",
+      "location": {
+        "latitude": 43.70385,
+        "longitude": -79.420774
+      }
+    },
+    {
+      "id": "3411",
+      "name": "Chaplin Cres at Eglinton Ave West",
+      "location": {
+        "latitude": 43.702794,
+        "longitude": -79.417758
+      }
+    },
+    {
+      "id": "4604",
+      "name": "Spadina Rd at Eglinton Ave West South Side",
+      "location": {
+        "latitude": 43.702077,
+        "longitude": -79.418877
+      }
+    },
+    {
+      "id": "4605",
+      "name": "Spadina Rd at Old Forest Hill Rd",
+      "location": {
+        "latitude": 43.699106,
+        "longitude": -79.417129
+      }
+    },
+    {
+      "id": "14062",
+      "name": "Spadina Rd at Elderwood Dr",
+      "location": {
+        "latitude": 43.696785,
+        "longitude": -79.416161
+      }
+    },
+    {
+      "id": "4607",
+      "name": "Spadina Rd at Ardmore Rd",
+      "location": {
+        "latitude": 43.695334,
+        "longitude": -79.415549
+      }
+    },
+    {
+      "id": "4608",
+      "name": "Spadina Rd at Burton Rd",
+      "location": {
+        "latitude": 43.69299,
+        "longitude": -79.414567
+      }
+    },
+    {
+      "id": "4616",
+      "name": "Spadina Rd at Strathearn Blvd South Side",
+      "location": {
+        "latitude": 43.690717,
+        "longitude": -79.413623
+      }
+    },
+    {
+      "id": "4614",
+      "name": "Spadina Rd at Lonsdale Rd",
+      "location": {
+        "latitude": 43.688713,
+        "longitude": -79.412799
+      }
+    },
+    {
+      "id": "4611",
+      "name": "Spadina Rd at Heath St West",
+      "location": {
+        "latitude": 43.686854,
+        "longitude": -79.412167
+      }
+    },
+    {
+      "id": "4615",
+      "name": "Spadina Rd at St Clair Ave West",
+      "location": {
+        "latitude": 43.684783,
+        "longitude": -79.411333
+      }
+    },
+    {
+      "id": "4632",
+      "name": "St Clair Ave West at Tweedsmuir Ave West Side",
+      "location": {
+        "latitude": 43.684089,
+        "longitude": -79.41371
+      }
+    },
+    {
+      "id": "14783",
+      "name": "St Clair West Station",
+      "location": {
+        "latitude": 43.68437,
+        "longitude": -79.415255
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "4605",
+      "next_station": "14062",
+      "value": 0.593,
+      "direction": "to St Clair West Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14062",
+      "next_station": "4605",
+      "value": 0.407,
+      "direction": "to Eglinton Ave West at Bathurst St"
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "id": "ttc-bus-17",
+  "name": "Birchmount",
+  "short_name": "17",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "15557",
+      "name": "Rougeside Promenade at Uptown Dr",
+      "location": {
+        "latitude": 43.856324,
+        "longitude": -79.324977
+      }
+    },
+    {
+      "id": "15558",
+      "name": "Uptown Dr at Highway 7",
+      "location": {
+        "latitude": 43.8574,
+        "longitude": -79.32581
+      }
+    },
+    {
+      "id": "15556",
+      "name": "Highway 7 at Birchmount Rd",
+      "location": {
+        "latitude": 43.857688,
+        "longitude": -79.324653
+      }
+    },
+    {
+      "id": "15559",
+      "name": "Birchmount Rd at Rougeside Promenade",
+      "location": {
+        "latitude": 43.856419,
+        "longitude": -79.324148
+      }
+    },
+    {
+      "id": "15417",
+      "name": "Birchmount Rd at Rougeside Promenade South Side",
+      "location": {
+        "latitude": 43.855767,
+        "longitude": -79.324092
+      }
+    },
+    {
+      "id": "15418",
+      "name": "Birchmount Rd at Verdale Crossing",
+      "location": {
+        "latitude": 43.852091,
+        "longitude": -79.325465
+      }
+    },
+    {
+      "id": "15419",
+      "name": "Birchmount Rd at Enterprise Blvd",
+      "location": {
+        "latitude": 43.849554,
+        "longitude": -79.325046
+      }
+    },
+    {
+      "id": "16629",
+      "name": "Birchmount Rd at Aviva Way",
+      "location": {
+        "latitude": 43.848358,
+        "longitude": -79.324457
+      }
+    },
+    {
+      "id": "15420",
+      "name": "Birchmount Rd at Royal Crest Crt",
+      "location": {
+        "latitude": 43.842307,
+        "longitude": -79.321578
+      }
+    },
+    {
+      "id": "415",
+      "name": "Birchmount Rd at 14th Ave South Side",
+      "location": {
+        "latitude": 43.839298,
+        "longitude": -79.320309
+      }
+    },
+    {
+      "id": "15806",
+      "name": "Birchmount Rd at McNabb St",
+      "location": {
+        "latitude": 43.837105,
+        "longitude": -79.319634
+      }
+    },
+    {
+      "id": "15807",
+      "name": "Birchmount Rd at McNabb St South Side",
+      "location": {
+        "latitude": 43.834783,
+        "longitude": -79.319487
+      }
+    },
+    {
+      "id": "401",
+      "name": "Birchmount Rd at Denison St",
+      "location": {
+        "latitude": 43.832967,
+        "longitude": -79.318991
+      }
+    },
+    {
+      "id": "410",
+      "name": "Birchmount Rd at Ferguson Gate",
+      "location": {
+        "latitude": 43.829894,
+        "longitude": -79.317913
+      }
+    },
+    {
+      "id": "9172",
+      "name": "Birchmount Rd at Risebrough Circt (North)",
+      "location": {
+        "latitude": 43.826823,
+        "longitude": -79.317703
+      }
+    },
+    {
+      "id": "9173",
+      "name": "Birchmount Rd at Risebrough Circt (South)",
+      "location": {
+        "latitude": 43.824208,
+        "longitude": -79.318211
+      }
+    },
+    {
+      "id": "456",
+      "name": "Birchmount Rd at Steeles Ave East",
+      "location": {
+        "latitude": 43.821616,
+        "longitude": -79.317153
+      }
+    },
+    {
+      "id": "9720",
+      "name": "Birchmount Rd at Steeles Ave South Side",
+      "location": {
+        "latitude": 43.820861,
+        "longitude": -79.316825
+      }
+    },
+    {
+      "id": "458",
+      "name": "Birchmount Rd at Walkway to River Grove Dr",
+      "location": {
+        "latitude": 43.818466,
+        "longitude": -79.315655
+      }
+    },
+    {
+      "id": "469",
+      "name": "Birchmount Rd at Wintermute Blvd",
+      "location": {
+        "latitude": 43.816283,
+        "longitude": -79.314742
+      }
+    },
+    {
+      "id": "466",
+      "name": "Birchmount Rd at Walkway to Ambercroft Blvd",
+      "location": {
+        "latitude": 43.813872,
+        "longitude": -79.313644
+      }
+    },
+    {
+      "id": "418",
+      "name": "Birchmount Rd at Fundy Bay Blvd",
+      "location": {
+        "latitude": 43.810951,
+        "longitude": -79.312305
+      }
+    },
+    {
+      "id": "434",
+      "name": "Birchmount Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.808754,
+        "longitude": -79.311362
+      }
+    },
+    {
+      "id": "454",
+      "name": "Birchmount Rd at Staley Ter",
+      "location": {
+        "latitude": 43.807046,
+        "longitude": -79.310572
+      }
+    },
+    {
+      "id": "9748",
+      "name": "3030 Birchmount Rd - Scarborough Health Network Birchmount Hospital",
+      "location": {
+        "latitude": 43.802862,
+        "longitude": -79.308625
+      }
+    },
+    {
+      "id": "428",
+      "name": "Birchmount Rd at L'Amoreaux Dr",
+      "location": {
+        "latitude": 43.800672,
+        "longitude": -79.307267
+      }
+    },
+    {
+      "id": "1740",
+      "name": "Birchmount Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.799148,
+        "longitude": -79.306217
+      }
+    },
+    {
+      "id": "459",
+      "name": "Birchmount Rd at Timberbank Blvd",
+      "location": {
+        "latitude": 43.797215,
+        "longitude": -79.305331
+      }
+    },
+    {
+      "id": "392",
+      "name": "Birchmount Rd at Chaldean St",
+      "location": {
+        "latitude": 43.793417,
+        "longitude": -79.303706
+      }
+    },
+    {
+      "id": "426",
+      "name": "Birchmount Rd at Huntingwood Dr",
+      "location": {
+        "latitude": 43.790601,
+        "longitude": -79.302489
+      }
+    },
+    {
+      "id": "431",
+      "name": "2450 Birchmount Rd - Stephen Leacock Collegiate",
+      "location": {
+        "latitude": 43.786076,
+        "longitude": -79.300578
+      }
+    },
+    {
+      "id": "378",
+      "name": "Birchmount Rd at Bay Mills Blvd",
+      "location": {
+        "latitude": 43.783702,
+        "longitude": -79.299549
+      }
+    },
+    {
+      "id": "449",
+      "name": "Birchmount Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.781222,
+        "longitude": -79.298411
+      }
+    },
+    {
+      "id": "391",
+      "name": "Birchmount Rd at Cass Ave",
+      "location": {
+        "latitude": 43.779043,
+        "longitude": -79.297223
+      }
+    },
+    {
+      "id": "389",
+      "name": "Birchmount Rd at Carncastle Gate",
+      "location": {
+        "latitude": 43.777111,
+        "longitude": -79.296393
+      }
+    },
+    {
+      "id": "447",
+      "name": "Birchmount Rd at Scarden Ave",
+      "location": {
+        "latitude": 43.774297,
+        "longitude": -79.295184
+      }
+    },
+    {
+      "id": "446",
+      "name": "Birchmount Rd at Rolark Dr",
+      "location": {
+        "latitude": 43.767899,
+        "longitude": -79.292518
+      }
+    },
+    {
+      "id": "377",
+      "name": "1792 Birchmount Rd",
+      "location": {
+        "latitude": 43.765388,
+        "longitude": -79.291431
+      }
+    },
+    {
+      "id": "407",
+      "name": "Birchmount Rd at Ellesmere Rd",
+      "location": {
+        "latitude": 43.763616,
+        "longitude": -79.291569
+      }
+    },
+    {
+      "id": "387",
+      "name": "Birchmount Rd at Canadian Rd",
+      "location": {
+        "latitude": 43.761471,
+        "longitude": -79.290724
+      }
+    },
+    {
+      "id": "16721",
+      "name": "Birchmount Rd at Burcana Rd South Side",
+      "location": {
+        "latitude": 43.75869,
+        "longitude": -79.289539
+      }
+    },
+    {
+      "id": "409",
+      "name": "Birchmount Rd at Exford Dr",
+      "location": {
+        "latitude": 43.755068,
+        "longitude": -79.288083
+      }
+    },
+    {
+      "id": "436",
+      "name": "Birchmount Rd at Merryfield Dr",
+      "location": {
+        "latitude": 43.752111,
+        "longitude": -79.286846
+      }
+    },
+    {
+      "id": "421",
+      "name": "1360 Birchmount Rd",
+      "location": {
+        "latitude": 43.749748,
+        "longitude": -79.285884
+      }
+    },
+    {
+      "id": "430",
+      "name": "Birchmount Rd at Lawrence Ave East",
+      "location": {
+        "latitude": 43.747757,
+        "longitude": -79.285096
+      }
+    },
+    {
+      "id": "437",
+      "name": "Birchmount Rd at Modern Rd",
+      "location": {
+        "latitude": 43.744265,
+        "longitude": -79.283661
+      }
+    },
+    {
+      "id": "414",
+      "name": "Birchmount Rd at Flora Dr",
+      "location": {
+        "latitude": 43.742233,
+        "longitude": -79.28283
+      }
+    },
+    {
+      "id": "398",
+      "name": "Birchmount Rd at Crouse Rd",
+      "location": {
+        "latitude": 43.740861,
+        "longitude": -79.282287
+      }
+    },
+    {
+      "id": "442",
+      "name": "Birchmount Rd at Ranstone Gardens",
+      "location": {
+        "latitude": 43.738819,
+        "longitude": -79.281447
+      }
+    },
+    {
+      "id": "376",
+      "name": "1120 Birchmount Rd",
+      "location": {
+        "latitude": 43.736931,
+        "longitude": -79.280673
+      }
+    },
+    {
+      "id": "380",
+      "name": "Birchmount Rd at Bertrand Ave",
+      "location": {
+        "latitude": 43.735389,
+        "longitude": -79.280047
+      }
+    },
+    {
+      "id": "374",
+      "name": "Birchmount Rd at Ashtonbee Rd",
+      "location": {
+        "latitude": 43.733018,
+        "longitude": -79.279087
+      }
+    },
+    {
+      "id": "404",
+      "name": "Birchmount Rd at Eglinton Ave East",
+      "location": {
+        "latitude": 43.730225,
+        "longitude": -79.278075
+      }
+    },
+    {
+      "id": "383",
+      "name": "Birchmount Rd at Bonniewood Rd South Side",
+      "location": {
+        "latitude": 43.72737,
+        "longitude": -79.277056
+      }
+    },
+    {
+      "id": "393",
+      "name": "Birchmount Rd at Chelwood Rd",
+      "location": {
+        "latitude": 43.725505,
+        "longitude": -79.27619
+      }
+    },
+    {
+      "id": "396",
+      "name": "Birchmount Rd at Comstock Rd",
+      "location": {
+        "latitude": 43.723821,
+        "longitude": -79.275484
+      }
+    },
+    {
+      "id": "416",
+      "name": "Birchmount Rd at Foxridge Dr South Side",
+      "location": {
+        "latitude": 43.721543,
+        "longitude": -79.274496
+      }
+    },
+    {
+      "id": "15652",
+      "name": "Birchmount Rd at Anaconda Ave",
+      "location": {
+        "latitude": 43.718676,
+        "longitude": -79.273241
+      }
+    },
+    {
+      "id": "7560",
+      "name": "Birchmount Rd at St Clair Ave East South Side",
+      "location": {
+        "latitude": 43.713521,
+        "longitude": -79.270951
+      }
+    },
+    {
+      "id": "7562",
+      "name": "Birchmount Rd at Zenith Dr",
+      "location": {
+        "latitude": 43.711213,
+        "longitude": -79.269937
+      }
+    },
+    {
+      "id": "14142",
+      "name": "Birchmount Rd at Newlands Ave",
+      "location": {
+        "latitude": 43.710031,
+        "longitude": -79.269463
+      }
+    },
+    {
+      "id": "7548",
+      "name": "Birchmount Rd at Danforth Rd",
+      "location": {
+        "latitude": 43.707213,
+        "longitude": -79.26833
+      }
+    },
+    {
+      "id": "16794",
+      "name": "Danforth Rd at Pilkington Dr",
+      "location": {
+        "latitude": 43.704584,
+        "longitude": -79.269724
+      }
+    },
+    {
+      "id": "16795",
+      "name": "Danforth Rd at Seminoff St",
+      "location": {
+        "latitude": 43.702918,
+        "longitude": -79.270835
+      }
+    },
+    {
+      "id": "1853",
+      "name": "Danforth Rd at Mack Ave",
+      "location": {
+        "latitude": 43.700261,
+        "longitude": -79.272824
+      }
+    },
+    {
+      "id": "1625",
+      "name": "Warden Ave at Mack Ave",
+      "location": {
+        "latitude": 43.700133,
+        "longitude": -79.275932
+      }
+    },
+    {
+      "id": "1622",
+      "name": "Warden Ave at Cataraqui Cres",
+      "location": {
+        "latitude": 43.702311,
+        "longitude": -79.276824
+      }
+    },
+    {
+      "id": "15013",
+      "name": "Warden Ave at Firvalley Crt",
+      "location": {
+        "latitude": 43.703967,
+        "longitude": -79.277518
+      }
+    },
+    {
+      "id": "1626",
+      "name": "673 Warden Ave",
+      "location": {
+        "latitude": 43.705637,
+        "longitude": -79.278232
+      }
+    },
+    {
+      "id": "1621",
+      "name": "689 Warden Ave",
+      "location": {
+        "latitude": 43.707412,
+        "longitude": -79.278973
+      }
+    },
+    {
+      "id": "16641",
+      "name": "Warden Station",
+      "location": {
+        "latitude": 43.710346,
+        "longitude": -79.280206
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16629",
+      "next_station": "15420",
+      "value": 0.33,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "9720",
+      "next_station": "458",
+      "value": 0.56,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "392",
+      "next_station": "426",
+      "value": 0.006,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "446",
+      "next_station": "377",
+      "value": 0.343,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "398",
+      "next_station": "442",
+      "value": 0.201,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "15652",
+      "next_station": "7560",
+      "value": 0.915,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "16641",
+      "next_station": "1621",
+      "value": 0.0,
+      "direction": "to Rougeside Promenade at Uptown Dr"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "7560",
+      "next_station": "15652",
+      "value": 0.085,
+      "direction": "to Rougeside Promenade at Uptown Dr"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "442",
+      "next_station": "398",
+      "value": 0.799,
+      "direction": "to Rougeside Promenade at Uptown Dr"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "377",
+      "next_station": "446",
+      "value": 0.657,
+      "direction": "to Rougeside Promenade at Uptown Dr"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "426",
+      "next_station": "392",
+      "value": 0.994,
+      "direction": "to Rougeside Promenade at Uptown Dr"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "458",
+      "next_station": "9720",
+      "value": 0.44,
+      "direction": "to Rougeside Promenade at Uptown Dr"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "15420",
+      "next_station": "16629",
+      "value": 0.67,
+      "direction": "to Rougeside Promenade at Uptown Dr"
+    }
+  ]
+}

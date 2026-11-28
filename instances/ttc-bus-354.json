@@ -1,0 +1,651 @@
+{
+  "id": "ttc-bus-354",
+  "name": "Lawrence East",
+  "short_name": "354",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "14673",
+      "name": "Eglinton Station",
+      "location": {
+        "latitude": 43.705532,
+        "longitude": -79.399237
+      }
+    },
+    {
+      "id": "13898",
+      "name": "Duplex Ave at Eglinton Ave West",
+      "location": {
+        "latitude": 43.70623,
+        "longitude": -79.400108
+      }
+    },
+    {
+      "id": "16331",
+      "name": "Eglinton Ave West at Yonge St",
+      "location": {
+        "latitude": 43.706643,
+        "longitude": -79.398574
+      }
+    },
+    {
+      "id": "15702",
+      "name": "Eglinton Ave East at Dunfield Ave",
+      "location": {
+        "latitude": 43.707208,
+        "longitude": -79.395605
+      }
+    },
+    {
+      "id": "2304",
+      "name": "Eglinton Ave East at Redpath Ave",
+      "location": {
+        "latitude": 43.707755,
+        "longitude": -79.392936
+      }
+    },
+    {
+      "id": "16332",
+      "name": "Eglinton Ave East at Mount Pleasant Rd",
+      "location": {
+        "latitude": 43.708284,
+        "longitude": -79.390426
+      }
+    },
+    {
+      "id": "2270",
+      "name": "Eglinton Ave East at Forman Ave",
+      "location": {
+        "latitude": 43.709106,
+        "longitude": -79.38633
+      }
+    },
+    {
+      "id": "2234",
+      "name": "Eglinton Ave East at Banff Rd",
+      "location": {
+        "latitude": 43.709914,
+        "longitude": -79.382341
+      }
+    },
+    {
+      "id": "2238",
+      "name": "Eglinton Ave East at Bayview Ave",
+      "location": {
+        "latitude": 43.710886,
+        "longitude": -79.377428
+      }
+    },
+    {
+      "id": "16123",
+      "name": "Eglinton Ave East at Donlea Dr",
+      "location": {
+        "latitude": 43.711708,
+        "longitude": -79.373605
+      }
+    },
+    {
+      "id": "2308",
+      "name": "Eglinton Ave East at Rumsey Rd",
+      "location": {
+        "latitude": 43.712456,
+        "longitude": -79.369755
+      }
+    },
+    {
+      "id": "2312",
+      "name": "Eglinton Ave East at Sutherland Dr",
+      "location": {
+        "latitude": 43.712965,
+        "longitude": -79.367323
+      }
+    },
+    {
+      "id": "2284",
+      "name": "Eglinton Ave East at Laird Dr East Side",
+      "location": {
+        "latitude": 43.713677,
+        "longitude": -79.363762
+      }
+    },
+    {
+      "id": "2252",
+      "name": "Eglinton Ave East at Brentcliffe Rd",
+      "location": {
+        "latitude": 43.714457,
+        "longitude": -79.359905
+      }
+    },
+    {
+      "id": "15965",
+      "name": "Eglinton Ave East at Leslie St",
+      "location": {
+        "latitude": 43.716868,
+        "longitude": -79.350353
+      }
+    },
+    {
+      "id": "16117",
+      "name": "Don Mills Rd at Eglinton Ave East",
+      "location": {
+        "latitude": 43.721149,
+        "longitude": -79.338886
+      }
+    },
+    {
+      "id": "1977",
+      "name": "Don Mills Rd at Wynford Dr",
+      "location": {
+        "latitude": 43.722851,
+        "longitude": -79.339326
+      }
+    },
+    {
+      "id": "1942",
+      "name": "Don Mills Rd at Green Belt Dr North Side",
+      "location": {
+        "latitude": 43.727486,
+        "longitude": -79.340618
+      }
+    },
+    {
+      "id": "1922",
+      "name": "Don Mills Rd at The Donway East (South) North Side",
+      "location": {
+        "latitude": 43.732636,
+        "longitude": -79.342026
+      }
+    },
+    {
+      "id": "1961",
+      "name": "Don Mills Rd at Clock Tower Rd",
+      "location": {
+        "latitude": 43.73428,
+        "longitude": -79.342483
+      }
+    },
+    {
+      "id": "1946",
+      "name": "Don Mills Rd at Lawrence Ave East",
+      "location": {
+        "latitude": 43.736801,
+        "longitude": -79.34314
+      }
+    },
+    {
+      "id": "5259",
+      "name": "Lawrence Ave East at The Donway East",
+      "location": {
+        "latitude": 43.737567,
+        "longitude": -79.341124
+      }
+    },
+    {
+      "id": "5275",
+      "name": "Lawrence Ave East at Greenland Rd East Side",
+      "location": {
+        "latitude": 43.738331,
+        "longitude": -79.337526
+      }
+    },
+    {
+      "id": "5313",
+      "name": "Lawrence Ave East at Railside Rd (West) East Side",
+      "location": {
+        "latitude": 43.740739,
+        "longitude": -79.323821
+      }
+    },
+    {
+      "id": "5312",
+      "name": "Lawrence Ave East at Railside Rd (East)",
+      "location": {
+        "latitude": 43.741041,
+        "longitude": -79.319697
+      }
+    },
+    {
+      "id": "5245",
+      "name": "Lawrence Ave East at Carnforth Rd East Side",
+      "location": {
+        "latitude": 43.741391,
+        "longitude": -79.313816
+      }
+    },
+    {
+      "id": "5328",
+      "name": "Lawrence Ave East at Victoria Park Ave",
+      "location": {
+        "latitude": 43.741897,
+        "longitude": -79.310081
+      }
+    },
+    {
+      "id": "16527",
+      "name": "Lawrence Ave East at Townley Ave",
+      "location": {
+        "latitude": 43.742522,
+        "longitude": -79.30756
+      }
+    },
+    {
+      "id": "5305",
+      "name": "Lawrence Ave East at Pharmacy Ave",
+      "location": {
+        "latitude": 43.743031,
+        "longitude": -79.304863
+      }
+    },
+    {
+      "id": "16526",
+      "name": "Lawrence Ave East at Elinor Ave",
+      "location": {
+        "latitude": 43.743935,
+        "longitude": -79.300902
+      }
+    },
+    {
+      "id": "5330",
+      "name": "Lawrence Ave East at Warden Ave",
+      "location": {
+        "latitude": 43.745187,
+        "longitude": -79.295013
+      }
+    },
+    {
+      "id": "5255",
+      "name": "Lawrence Ave East at Crockford Blvd",
+      "location": {
+        "latitude": 43.745931,
+        "longitude": -79.291536
+      }
+    },
+    {
+      "id": "5325",
+      "name": "Lawrence Ave East at Underwriters Rd",
+      "location": {
+        "latitude": 43.746625,
+        "longitude": -79.288269
+      }
+    },
+    {
+      "id": "11676",
+      "name": "Lawrence Ave East at Birchmount Rd",
+      "location": {
+        "latitude": 43.747291,
+        "longitude": -79.285133
+      }
+    },
+    {
+      "id": "16611",
+      "name": "2231 Lawrence Ave East",
+      "location": {
+        "latitude": 43.748429,
+        "longitude": -79.279828
+      }
+    },
+    {
+      "id": "5279",
+      "name": "Lawrence Ave East at Kennedy Rd East Side",
+      "location": {
+        "latitude": 43.74948,
+        "longitude": -79.274276
+      }
+    },
+    {
+      "id": "5311",
+      "name": "Lawrence Ave East at Prudential Dr East Side",
+      "location": {
+        "latitude": 43.751064,
+        "longitude": -79.266658
+      }
+    },
+    {
+      "id": "5294",
+      "name": "Lawrence Ave East at Midland Ave East Side",
+      "location": {
+        "latitude": 43.751579,
+        "longitude": -79.264207
+      }
+    },
+    {
+      "id": "9930",
+      "name": "Lawrence Ave East at Brockley Dr East Side",
+      "location": {
+        "latitude": 43.752153,
+        "longitude": -79.261408
+      }
+    },
+    {
+      "id": "5286",
+      "name": "Lawrence Ave East at Marcos Blvd",
+      "location": {
+        "latitude": 43.752704,
+        "longitude": -79.258639
+      }
+    },
+    {
+      "id": "5239",
+      "name": "Lawrence Ave East at Brimley Rd",
+      "location": {
+        "latitude": 43.753319,
+        "longitude": -79.255596
+      }
+    },
+    {
+      "id": "5229",
+      "name": "Lawrence Ave East at Barrymore Rd",
+      "location": {
+        "latitude": 43.754129,
+        "longitude": -79.251669
+      }
+    },
+    {
+      "id": "16865",
+      "name": "Lawrence Ave E at Valparaiso Ave - Scarborough General Hospital",
+      "location": {
+        "latitude": 43.755141,
+        "longitude": -79.24689
+      }
+    },
+    {
+      "id": "5242",
+      "name": "Lawrence Ave East at Burnview Cres East Side",
+      "location": {
+        "latitude": 43.756645,
+        "longitude": -79.239711
+      }
+    },
+    {
+      "id": "5235",
+      "name": "Lawrence Ave East at Ben Stanton Blvd East Side",
+      "location": {
+        "latitude": 43.756956,
+        "longitude": -79.238185
+      }
+    },
+    {
+      "id": "5233",
+      "name": "Lawrence Ave East at Bellamy Rd North",
+      "location": {
+        "latitude": 43.757514,
+        "longitude": -79.23561
+      }
+    },
+    {
+      "id": "5273",
+      "name": "Lawrence Ave East at Greencedar Circt East Side",
+      "location": {
+        "latitude": 43.758141,
+        "longitude": -79.232683
+      }
+    },
+    {
+      "id": "5307",
+      "name": "Lawrence Ave East at Cedarbrae Mall",
+      "location": {
+        "latitude": 43.758704,
+        "longitude": -79.229975
+      }
+    },
+    {
+      "id": "9503",
+      "name": "Lawrence Ave East at Markham Rd",
+      "location": {
+        "latitude": 43.759631,
+        "longitude": -79.225553
+      }
+    },
+    {
+      "id": "5274",
+      "name": "Lawrence Ave East at Greencrest Circt East Side",
+      "location": {
+        "latitude": 43.760144,
+        "longitude": -79.223083
+      }
+    },
+    {
+      "id": "5264",
+      "name": "Lawrence Ave East at Fortune Gate East Side",
+      "location": {
+        "latitude": 43.760842,
+        "longitude": -79.219824
+      }
+    },
+    {
+      "id": "5316",
+      "name": "Lawrence Ave East at Scarborough Golf Club Rd",
+      "location": {
+        "latitude": 43.761645,
+        "longitude": -79.216118
+      }
+    },
+    {
+      "id": "5297",
+      "name": "Lawrence Ave East at Mossbank Dr",
+      "location": {
+        "latitude": 43.762725,
+        "longitude": -79.211184
+      }
+    },
+    {
+      "id": "5319",
+      "name": "Lawrence Ave East at Susan St",
+      "location": {
+        "latitude": 43.763163,
+        "longitude": -79.209074
+      }
+    },
+    {
+      "id": "5299",
+      "name": "Lawrence Ave East at Orton Park Rd",
+      "location": {
+        "latitude": 43.763877,
+        "longitude": -79.205766
+      }
+    },
+    {
+      "id": "5302",
+      "name": "Lawrence Ave East at Overture Rd",
+      "location": {
+        "latitude": 43.765307,
+        "longitude": -79.199552
+      }
+    },
+    {
+      "id": "5266",
+      "name": "Lawrence Ave East at Galloway Rd",
+      "location": {
+        "latitude": 43.765979,
+        "longitude": -79.196566
+      }
+    },
+    {
+      "id": "5228",
+      "name": "4121 Lawrence Ave East",
+      "location": {
+        "latitude": 43.766708,
+        "longitude": -79.193248
+      }
+    },
+    {
+      "id": "5281",
+      "name": "Lawrence Ave East at Kingston Rd",
+      "location": {
+        "latitude": 43.767433,
+        "longitude": -79.190127
+      }
+    },
+    {
+      "id": "4423",
+      "name": "Lawrence Ave East at Morningside Ave",
+      "location": {
+        "latitude": 43.76821,
+        "longitude": -79.186546
+      }
+    },
+    {
+      "id": "4419",
+      "name": "Lawrence Ave East at Ling Rd",
+      "location": {
+        "latitude": 43.769003,
+        "longitude": -79.18293
+      }
+    },
+    {
+      "id": "4418",
+      "name": "Lawrence Ave East at Homestead Rd",
+      "location": {
+        "latitude": 43.769641,
+        "longitude": -79.180335
+      }
+    },
+    {
+      "id": "5284",
+      "name": "Lawrence Ave East at Manse Rd East Side",
+      "location": {
+        "latitude": 43.770643,
+        "longitude": -79.175848
+      }
+    },
+    {
+      "id": "4425",
+      "name": "Lawrence Ave East at Valia Rd",
+      "location": {
+        "latitude": 43.771392,
+        "longitude": -79.172549
+      }
+    },
+    {
+      "id": "4422",
+      "name": "Lawrence Ave East at Megan Ave",
+      "location": {
+        "latitude": 43.771806,
+        "longitude": -79.170693
+      }
+    },
+    {
+      "id": "11185",
+      "name": "Lawrence Ave East at Morning Dew Rd",
+      "location": {
+        "latitude": 43.772188,
+        "longitude": -79.169034
+      }
+    },
+    {
+      "id": "4414",
+      "name": "Lawrence Ave East at Bennett Rd",
+      "location": {
+        "latitude": 43.772716,
+        "longitude": -79.16665
+      }
+    },
+    {
+      "id": "4413",
+      "name": "Lawrence Ave East at Beechgrove Dr",
+      "location": {
+        "latitude": 43.7737,
+        "longitude": -79.161987
+      }
+    },
+    {
+      "id": "5291",
+      "name": "Lawrence Ave East at Meadowvale Rd East Side",
+      "location": {
+        "latitude": 43.775069,
+        "longitude": -79.156041
+      }
+    },
+    {
+      "id": "5303",
+      "name": "Lawrence Ave East at Paulander Ave",
+      "location": {
+        "latitude": 43.775814,
+        "longitude": -79.15299
+      }
+    },
+    {
+      "id": "5251",
+      "name": "Lawrence Ave East at Cherryhill Ave",
+      "location": {
+        "latitude": 43.776343,
+        "longitude": -79.150675
+      }
+    },
+    {
+      "id": "16250",
+      "name": "Lawrence Ave East at Centennial Rd East Side",
+      "location": {
+        "latitude": 43.777376,
+        "longitude": -79.146048
+      }
+    },
+    {
+      "id": "5250",
+      "name": "Lawrence Ave East at Bridgeport Dr",
+      "location": {
+        "latitude": 43.778477,
+        "longitude": -79.140996
+      }
+    },
+    {
+      "id": "5310",
+      "name": "Lawrence Ave East at Port Union Rd",
+      "location": {
+        "latitude": 43.779434,
+        "longitude": -79.136915
+      }
+    },
+    {
+      "id": "6530",
+      "name": "Rouge Hill GO Station Loop",
+      "location": {
+        "latitude": 43.780905,
+        "longitude": -79.129822
+      }
+    },
+    {
+      "id": "9967",
+      "name": "Lawrence Ave East at Stotts Ter",
+      "location": {
+        "latitude": 43.782983,
+        "longitude": -79.128003
+      }
+    },
+    {
+      "id": "9969",
+      "name": "Lawrence Ave East at Opposite Walkway to Ridgewood Rd",
+      "location": {
+        "latitude": 43.786215,
+        "longitude": -79.12498
+      }
+    },
+    {
+      "id": "9970",
+      "name": "Starspray Loop at Lawrence Ave East",
+      "location": {
+        "latitude": 43.788634,
+        "longitude": -79.123111
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1961",
+      "next_station": "1946",
+      "value": 0.42,
+      "direction": "to Starspray"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "5281",
+      "next_station": "5228",
+      "value": 0.08,
+      "direction": "to Eglinton Station"
+    }
+  ]
+}

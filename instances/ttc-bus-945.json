@@ -1,0 +1,291 @@
+{
+  "id": "ttc-bus-945",
+  "name": "Kipling Express",
+  "short_name": "945",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 10.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14718",
+      "name": "Kipling Station",
+      "location": {
+        "latitude": 43.637465,
+        "longitude": -79.53581
+      }
+    },
+    {
+      "id": "4294",
+      "name": "Kipling Ave at Burnhamthorpe Rd",
+      "location": {
+        "latitude": 43.650777,
+        "longitude": -79.539101
+      }
+    },
+    {
+      "id": "4364",
+      "name": "Kipling Ave at Rathburn Rd",
+      "location": {
+        "latitude": 43.659757,
+        "longitude": -79.542992
+      }
+    },
+    {
+      "id": "4304",
+      "name": "Kipling Ave at Eglinton Ave West",
+      "location": {
+        "latitude": 43.677048,
+        "longitude": -79.550647
+      }
+    },
+    {
+      "id": "4387",
+      "name": "Kipling Ave at The Westway",
+      "location": {
+        "latitude": 43.685484,
+        "longitude": -79.554422
+      }
+    },
+    {
+      "id": "4303",
+      "name": "Kipling Ave at Dixon Rd North Side",
+      "location": {
+        "latitude": 43.694765,
+        "longitude": -79.558658
+      }
+    },
+    {
+      "id": "4285",
+      "name": "Kipling Ave at Belfield Rd - Etobicoke North GO Station",
+      "location": {
+        "latitude": 43.704725,
+        "longitude": -79.56316
+      }
+    },
+    {
+      "id": "4287",
+      "name": "Kipling Ave at Bethridge Rd",
+      "location": {
+        "latitude": 43.708973,
+        "longitude": -79.565222
+      }
+    },
+    {
+      "id": "4370",
+      "name": "Kipling Ave at Rexdale Blvd",
+      "location": {
+        "latitude": 43.711534,
+        "longitude": -79.566413
+      }
+    },
+    {
+      "id": "4368",
+      "name": "Kipling Ave at Redwater Dr",
+      "location": {
+        "latitude": 43.715401,
+        "longitude": -79.568295
+      }
+    },
+    {
+      "id": "15747",
+      "name": "Kipling Ave at Taber Rd",
+      "location": {
+        "latitude": 43.719316,
+        "longitude": -79.570212
+      }
+    },
+    {
+      "id": "4373",
+      "name": "Kipling Ave at Snaresbrook Dr",
+      "location": {
+        "latitude": 43.721647,
+        "longitude": -79.571298
+      }
+    },
+    {
+      "id": "4312",
+      "name": "Kipling Ave at Genthorn Ave North Side",
+      "location": {
+        "latitude": 43.723684,
+        "longitude": -79.57228
+      }
+    },
+    {
+      "id": "4322",
+      "name": "Kipling Ave at Hinton Rd",
+      "location": {
+        "latitude": 43.725707,
+        "longitude": -79.573246
+      }
+    },
+    {
+      "id": "4293",
+      "name": "Kipling Ave at Brookmere Rd",
+      "location": {
+        "latitude": 43.72804,
+        "longitude": -79.574378
+      }
+    },
+    {
+      "id": "15749",
+      "name": "Kipling Ave at Henley Cres",
+      "location": {
+        "latitude": 43.730431,
+        "longitude": -79.57561
+      }
+    },
+    {
+      "id": "4329",
+      "name": "Kipling Ave at John Garland Blvd North Side",
+      "location": {
+        "latitude": 43.735777,
+        "longitude": -79.578231
+      }
+    },
+    {
+      "id": "4276",
+      "name": "Kipling Ave at Albion Rd",
+      "location": {
+        "latitude": 43.739168,
+        "longitude": -79.579932
+      }
+    },
+    {
+      "id": "4355",
+      "name": "Kipling Ave at Penlea Ave",
+      "location": {
+        "latitude": 43.740301,
+        "longitude": -79.58042
+      }
+    },
+    {
+      "id": "11043",
+      "name": "Kipling Ave at Finch Ave West",
+      "location": {
+        "latitude": 43.743074,
+        "longitude": -79.581786
+      }
+    },
+    {
+      "id": "4309",
+      "name": "Kipling Ave at Farr Ave North Side",
+      "location": {
+        "latitude": 43.744337,
+        "longitude": -79.582407
+      }
+    },
+    {
+      "id": "4354",
+      "name": "Kipling Ave at Panorama Crt",
+      "location": {
+        "latitude": 43.746663,
+        "longitude": -79.583501
+      }
+    },
+    {
+      "id": "16248",
+      "name": "Kipling Ave at Rowntree Rd North Side",
+      "location": {
+        "latitude": 43.751231,
+        "longitude": -79.585822
+      }
+    },
+    {
+      "id": "4281",
+      "name": "Kipling Ave at Beaconhill Rd",
+      "location": {
+        "latitude": 43.753495,
+        "longitude": -79.586852
+      }
+    },
+    {
+      "id": "4331",
+      "name": "Kipling Ave at Kidron Valley Dr",
+      "location": {
+        "latitude": 43.756076,
+        "longitude": -79.588057
+      }
+    },
+    {
+      "id": "9878",
+      "name": "Kipling Ave at Steeles Ave West",
+      "location": {
+        "latitude": 43.759381,
+        "longitude": -79.58961
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "14718",
+      "next_station": "4294",
+      "value": 0.947,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4364",
+      "next_station": "4304",
+      "value": 0.854,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4303",
+      "next_station": "4285",
+      "value": 0.413,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "4373",
+      "next_station": "4312",
+      "value": 0.721,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "4354",
+      "next_station": "16248",
+      "value": 0.134,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "16248",
+      "next_station": "4354",
+      "value": 0.866,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "4312",
+      "next_station": "4373",
+      "value": 0.279,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "4285",
+      "next_station": "4303",
+      "value": 0.587,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "4304",
+      "next_station": "4364",
+      "value": 0.146,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "4294",
+      "next_station": "14718",
+      "value": 0.053,
+      "direction": "to Kipling Station"
+    }
+  ]
+}

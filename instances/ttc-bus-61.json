@@ -1,0 +1,241 @@
+{
+  "id": "ttc-bus-61",
+  "name": "Avenue Rd North",
+  "short_name": "61",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 4.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14189",
+      "name": "Bombay Loop at Avenue Rd",
+      "location": {
+        "latitude": 43.743614,
+        "longitude": -79.424182
+      }
+    },
+    {
+      "id": "72",
+      "name": "Avenue Rd at Wilson Ave South Side",
+      "location": {
+        "latitude": 43.739264,
+        "longitude": -79.421518
+      }
+    },
+    {
+      "id": "54",
+      "name": "Avenue Rd at Carmichael Ave",
+      "location": {
+        "latitude": 43.73762,
+        "longitude": -79.420776
+      }
+    },
+    {
+      "id": "60",
+      "name": "Avenue Rd at Dunblaine Ave",
+      "location": {
+        "latitude": 43.736019,
+        "longitude": -79.420228
+      }
+    },
+    {
+      "id": "53",
+      "name": "Avenue Rd at Brooke Ave",
+      "location": {
+        "latitude": 43.733318,
+        "longitude": -79.419645
+      }
+    },
+    {
+      "id": "11238",
+      "name": "Avenue Rd at Old Orchard Grove",
+      "location": {
+        "latitude": 43.731855,
+        "longitude": -79.419461
+      }
+    },
+    {
+      "id": "4790",
+      "name": "Avenue Rd at Melrose Ave",
+      "location": {
+        "latitude": 43.729983,
+        "longitude": -79.41884
+      }
+    },
+    {
+      "id": "4777",
+      "name": "Avenue Rd at Fairlawn Ave",
+      "location": {
+        "latitude": 43.727986,
+        "longitude": -79.418035
+      }
+    },
+    {
+      "id": "4798",
+      "name": "Avenue Rd at Woburn Ave",
+      "location": {
+        "latitude": 43.725543,
+        "longitude": -79.417052
+      }
+    },
+    {
+      "id": "4771",
+      "name": "Avenue Rd at Douglas Ave",
+      "location": {
+        "latitude": 43.72381,
+        "longitude": -79.416345
+      }
+    },
+    {
+      "id": "4785",
+      "name": "Avenue Rd at Lawrence Ave West South Side",
+      "location": {
+        "latitude": 43.721943,
+        "longitude": -79.415656
+      }
+    },
+    {
+      "id": "4791",
+      "name": "Opposite 1451 Avenue Rd - Havergal College",
+      "location": {
+        "latitude": 43.720427,
+        "longitude": -79.415189
+      }
+    },
+    {
+      "id": "4792",
+      "name": "Avenue Rd at Otter Cres",
+      "location": {
+        "latitude": 43.718289,
+        "longitude": -79.41469
+      }
+    },
+    {
+      "id": "4780",
+      "name": "Avenue Rd at Glengrove Ave West",
+      "location": {
+        "latitude": 43.717016,
+        "longitude": -79.41366
+      }
+    },
+    {
+      "id": "4778",
+      "name": "Avenue Rd at Glencairn Ave",
+      "location": {
+        "latitude": 43.716059,
+        "longitude": -79.41251
+      }
+    },
+    {
+      "id": "4788",
+      "name": "Avenue Rd at Lytton Blvd",
+      "location": {
+        "latitude": 43.714068,
+        "longitude": -79.411966
+      }
+    },
+    {
+      "id": "4784",
+      "name": "Avenue Rd at Hillhurst Blvd",
+      "location": {
+        "latitude": 43.712201,
+        "longitude": -79.411793
+      }
+    },
+    {
+      "id": "4796",
+      "name": "Avenue Rd at St Clements Ave",
+      "location": {
+        "latitude": 43.710415,
+        "longitude": -79.411259
+      }
+    },
+    {
+      "id": "4793",
+      "name": "Avenue Rd at Roselawn Ave South Side",
+      "location": {
+        "latitude": 43.708388,
+        "longitude": -79.410473
+      }
+    },
+    {
+      "id": "11488",
+      "name": "Eglinton Ave West at Avenue Rd East Side",
+      "location": {
+        "latitude": 43.704641,
+        "longitude": -79.407957
+      }
+    },
+    {
+      "id": "2394",
+      "name": "Eglinton Ave West at Oriole Pkwy East Side",
+      "location": {
+        "latitude": 43.705148,
+        "longitude": -79.405541
+      }
+    },
+    {
+      "id": "2374",
+      "name": "Eglinton Ave West at Lascelles Blvd East Side",
+      "location": {
+        "latitude": 43.705641,
+        "longitude": -79.403203
+      }
+    },
+    {
+      "id": "2342",
+      "name": "Eglinton Ave West at Duplex Ave",
+      "location": {
+        "latitude": 43.706175,
+        "longitude": -79.400656
+      }
+    },
+    {
+      "id": "14950",
+      "name": "2190 Yonge St",
+      "location": {
+        "latitude": 43.705096,
+        "longitude": -79.398103
+      }
+    },
+    {
+      "id": "14954",
+      "name": "Eglinton Station",
+      "location": {
+        "latitude": 43.704931,
+        "longitude": -79.398536
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "53",
+      "next_station": "11238",
+      "value": 0.953,
+      "direction": "to Eglinton Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4796",
+      "next_station": "4793",
+      "value": 0.945,
+      "direction": "to Eglinton Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4793",
+      "next_station": "4796",
+      "value": 0.055,
+      "direction": "to Bombay Loop at Avenue Rd"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "11238",
+      "next_station": "53",
+      "value": 0.047,
+      "direction": "to Bombay Loop at Avenue Rd"
+    }
+  ]
+}

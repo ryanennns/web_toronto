@@ -1,0 +1,375 @@
+{
+  "id": "ttc-bus-20",
+  "name": "Cliffside",
+  "short_name": "20",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 6.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14737",
+      "name": "Main Street Station",
+      "location": {
+        "latitude": 43.689096,
+        "longitude": -79.301708
+      }
+    },
+    {
+      "id": "15924",
+      "name": "2615 Danforth Ave",
+      "location": {
+        "latitude": 43.688554,
+        "longitude": -79.299681
+      }
+    },
+    {
+      "id": "15925",
+      "name": "Danforth Ave at Dawes Rd",
+      "location": {
+        "latitude": 43.689287,
+        "longitude": -79.296466
+      }
+    },
+    {
+      "id": "910",
+      "name": "Danforth Ave at Sibley Ave",
+      "location": {
+        "latitude": 43.690091,
+        "longitude": -79.292815
+      }
+    },
+    {
+      "id": "911",
+      "name": "Danforth Ave at Victoria Park Ave",
+      "location": {
+        "latitude": 43.691046,
+        "longitude": -79.288739
+      }
+    },
+    {
+      "id": "16740",
+      "name": "Danforth Ave at Pharmacy Ave East Side",
+      "location": {
+        "latitude": 43.692352,
+        "longitude": -79.282897
+      }
+    },
+    {
+      "id": "872",
+      "name": "Danforth Ave at Byng Ave",
+      "location": {
+        "latitude": 43.692932,
+        "longitude": -79.280266
+      }
+    },
+    {
+      "id": "897",
+      "name": "Danforth Ave at Leyton Ave",
+      "location": {
+        "latitude": 43.693398,
+        "longitude": -79.278057
+      }
+    },
+    {
+      "id": "919",
+      "name": "3555 Danforth Ave",
+      "location": {
+        "latitude": 43.69403,
+        "longitude": -79.274904
+      }
+    },
+    {
+      "id": "923",
+      "name": "Danforth Ave at Warden Ave",
+      "location": {
+        "latitude": 43.694206,
+        "longitude": -79.273978
+      }
+    },
+    {
+      "id": "921",
+      "name": "Danforth Ave at Eastwood Ave East Side",
+      "location": {
+        "latitude": 43.695211,
+        "longitude": -79.268979
+      }
+    },
+    {
+      "id": "1450",
+      "name": "Parkette Pl at Birchmount Rd",
+      "location": {
+        "latitude": 43.696348,
+        "longitude": -79.263987
+      }
+    },
+    {
+      "id": "7547",
+      "name": "Birchmount Rd at Danforth Ave",
+      "location": {
+        "latitude": 43.696844,
+        "longitude": -79.263822
+      }
+    },
+    {
+      "id": "440",
+      "name": "Birchmount Rd at Pinegrove Ave",
+      "location": {
+        "latitude": 43.698101,
+        "longitude": -79.264342
+      }
+    },
+    {
+      "id": "16867",
+      "name": "Aylesworth Ave at Highview Ave",
+      "location": {
+        "latitude": 43.700054,
+        "longitude": -79.264025
+      }
+    },
+    {
+      "id": "1147",
+      "name": "Highview Ave at South Edgely Ave",
+      "location": {
+        "latitude": 43.700554,
+        "longitude": -79.262195
+      }
+    },
+    {
+      "id": "1144",
+      "name": "Highview Ave at Anneke Rd",
+      "location": {
+        "latitude": 43.701075,
+        "longitude": -79.260018
+      }
+    },
+    {
+      "id": "16691",
+      "name": "Highview Ave at Pinegrove Ave",
+      "location": {
+        "latitude": 43.701822,
+        "longitude": -79.25722
+      }
+    },
+    {
+      "id": "1208",
+      "name": "Kennedy Rd at Malta St North Side",
+      "location": {
+        "latitude": 43.704334,
+        "longitude": -79.256392
+      }
+    },
+    {
+      "id": "1207",
+      "name": "Kennedy Rd at Craiglee Dr",
+      "location": {
+        "latitude": 43.705502,
+        "longitude": -79.256904
+      }
+    },
+    {
+      "id": "1209",
+      "name": "Kennedy Rd at Mewburn Ave",
+      "location": {
+        "latitude": 43.707574,
+        "longitude": -79.257757
+      }
+    },
+    {
+      "id": "1210",
+      "name": "Kennedy Rd at Park St",
+      "location": {
+        "latitude": 43.70938,
+        "longitude": -79.258513
+      }
+    },
+    {
+      "id": "1448",
+      "name": "Park St at Claremore Ave",
+      "location": {
+        "latitude": 43.710071,
+        "longitude": -79.256611
+      }
+    },
+    {
+      "id": "1449",
+      "name": "Park St at Natal Ave",
+      "location": {
+        "latitude": 43.710853,
+        "longitude": -79.253393
+      }
+    },
+    {
+      "id": "1443",
+      "name": "Park St at Atlee Ave",
+      "location": {
+        "latitude": 43.711332,
+        "longitude": -79.250949
+      }
+    },
+    {
+      "id": "10434",
+      "name": "Park St at Midland Ave",
+      "location": {
+        "latitude": 43.711833,
+        "longitude": -79.248658
+      }
+    },
+    {
+      "id": "1328",
+      "name": "419 Midland Ave North Side",
+      "location": {
+        "latitude": 43.712292,
+        "longitude": -79.248584
+      }
+    },
+    {
+      "id": "1323",
+      "name": "Midland Ave at Aylesworth Ave North Side",
+      "location": {
+        "latitude": 43.714067,
+        "longitude": -79.249318
+      }
+    },
+    {
+      "id": "1326",
+      "name": "Midland Ave at Hagley Rd",
+      "location": {
+        "latitude": 43.715707,
+        "longitude": -79.249999
+      }
+    },
+    {
+      "id": "1329",
+      "name": "Midland Ave at St Clair Ave East",
+      "location": {
+        "latitude": 43.718432,
+        "longitude": -79.251018
+      }
+    },
+    {
+      "id": "1330",
+      "name": "Midland Ave at St Clair Ave East North Side",
+      "location": {
+        "latitude": 43.719303,
+        "longitude": -79.251364
+      }
+    },
+    {
+      "id": "1325",
+      "name": "Midland Ave at Danforth Rd",
+      "location": {
+        "latitude": 43.724738,
+        "longitude": -79.253779
+      }
+    },
+    {
+      "id": "1332",
+      "name": "Midland Ave at Wolfe Ave",
+      "location": {
+        "latitude": 43.727054,
+        "longitude": -79.254847
+      }
+    },
+    {
+      "id": "1331",
+      "name": "Midland Ave at Verdun Ave",
+      "location": {
+        "latitude": 43.728826,
+        "longitude": -79.255599
+      }
+    },
+    {
+      "id": "1327",
+      "name": "Midland Ave at Lorraine Ave",
+      "location": {
+        "latitude": 43.730662,
+        "longitude": -79.256386
+      }
+    },
+    {
+      "id": "1324",
+      "name": "Midland Ave at Brussels Rd",
+      "location": {
+        "latitude": 43.732556,
+        "longitude": -79.257169
+      }
+    },
+    {
+      "id": "1036",
+      "name": "Eglinton Ave East at Midland Ave West Side",
+      "location": {
+        "latitude": 43.734493,
+        "longitude": -79.258911
+      }
+    },
+    {
+      "id": "1038",
+      "name": "North Service Rd at Eglinton Ave East",
+      "location": {
+        "latitude": 43.733029,
+        "longitude": -79.265477
+      }
+    },
+    {
+      "id": "16453",
+      "name": "Kennedy Station Drop-off Platform",
+      "location": {
+        "latitude": 43.732229,
+        "longitude": -79.263511
+      }
+    },
+    {
+      "id": "16391",
+      "name": "Kennedy Station - Platform B",
+      "location": {
+        "latitude": 43.732014,
+        "longitude": -79.263424
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "911",
+      "next_station": "16740",
+      "value": 0.927,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1207",
+      "next_station": "1209",
+      "value": 0.24,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "1332",
+      "next_station": "1331",
+      "value": 0.499,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "1331",
+      "next_station": "1332",
+      "value": 0.501,
+      "direction": "to Main Street Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "1209",
+      "next_station": "1207",
+      "value": 0.76,
+      "direction": "to Main Street Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "16740",
+      "next_station": "911",
+      "value": 0.073,
+      "direction": "to Main Street Station"
+    }
+  ]
+}

@@ -1,0 +1,715 @@
+{
+  "id": "ttc-bus-385",
+  "name": "Sheppard East",
+  "short_name": "385",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "5519",
+      "name": "Rouge Hill GO Station Loop",
+      "location": {
+        "latitude": 43.780719,
+        "longitude": -79.130474
+      }
+    },
+    {
+      "id": "13068",
+      "name": "Lawrence Ave East at East Ave - Rouge Hill GO Station",
+      "location": {
+        "latitude": 43.780829,
+        "longitude": -79.131368
+      }
+    },
+    {
+      "id": "5043",
+      "name": "East Ave at Wheeling Dr",
+      "location": {
+        "latitude": 43.782809,
+        "longitude": -79.132408
+      }
+    },
+    {
+      "id": "6357",
+      "name": "East Ave at Maberley Cres (North)",
+      "location": {
+        "latitude": 43.785051,
+        "longitude": -79.133342
+      }
+    },
+    {
+      "id": "6355",
+      "name": "East Ave at East Willow Gate",
+      "location": {
+        "latitude": 43.787304,
+        "longitude": -79.134296
+      }
+    },
+    {
+      "id": "6354",
+      "name": "East Ave at Clark Secor Pl North Side",
+      "location": {
+        "latitude": 43.78995,
+        "longitude": -79.135406
+      }
+    },
+    {
+      "id": "5041",
+      "name": "East Ave at Ridgewood Rd North Side",
+      "location": {
+        "latitude": 43.792319,
+        "longitude": -79.136383
+      }
+    },
+    {
+      "id": "5038",
+      "name": "East Ave at Kirkdene Dr",
+      "location": {
+        "latitude": 43.794901,
+        "longitude": -79.137471
+      }
+    },
+    {
+      "id": "5123",
+      "name": "East Ave at Island Rd",
+      "location": {
+        "latitude": 43.797824,
+        "longitude": -79.138695
+      }
+    },
+    {
+      "id": "14357",
+      "name": "70 Island Rd",
+      "location": {
+        "latitude": 43.797478,
+        "longitude": -79.141049
+      }
+    },
+    {
+      "id": "6472",
+      "name": "Island Rd at Port Union Rd",
+      "location": {
+        "latitude": 43.796153,
+        "longitude": -79.143056
+      }
+    },
+    {
+      "id": "7198",
+      "name": "Sheppard Ave East at Kingston Rd North Side",
+      "location": {
+        "latitude": 43.799459,
+        "longitude": -79.146775
+      }
+    },
+    {
+      "id": "7180",
+      "name": "Sheppard Ave East at Atrium Lane",
+      "location": {
+        "latitude": 43.800904,
+        "longitude": -79.150306
+      }
+    },
+    {
+      "id": "9813",
+      "name": "Sheppard Ave East at Vandorf St",
+      "location": {
+        "latitude": 43.802813,
+        "longitude": -79.154995
+      }
+    },
+    {
+      "id": "7158",
+      "name": "Sheppard Ave East at Boydwood Lane",
+      "location": {
+        "latitude": 43.80462,
+        "longitude": -79.15811
+      }
+    },
+    {
+      "id": "7182",
+      "name": "Sheppard Ave East at Grand River Blvd North Side",
+      "location": {
+        "latitude": 43.806161,
+        "longitude": -79.160781
+      }
+    },
+    {
+      "id": "13887",
+      "name": "Sheppard Ave East at Rainbow Ridge Ave",
+      "location": {
+        "latitude": 43.807286,
+        "longitude": -79.162715
+      }
+    },
+    {
+      "id": "13888",
+      "name": "Sheppard Ave East at Twyn Rivers Dr North Side",
+      "location": {
+        "latitude": 43.809216,
+        "longitude": -79.166608
+      }
+    },
+    {
+      "id": "7213",
+      "name": "Sheppard Ave East at Meadowvale Rd",
+      "location": {
+        "latitude": 43.808525,
+        "longitude": -79.170563
+      }
+    },
+    {
+      "id": "11670",
+      "name": "Sheppard Ave East at Meadowvale Rd West Side",
+      "location": {
+        "latitude": 43.808291,
+        "longitude": -79.171598
+      }
+    },
+    {
+      "id": "7195",
+      "name": "Sheppard Ave East at Idagrove Gate",
+      "location": {
+        "latitude": 43.807471,
+        "longitude": -79.175429
+      }
+    },
+    {
+      "id": "7176",
+      "name": "Sheppard Ave East at Rouge River Dr (East)",
+      "location": {
+        "latitude": 43.806486,
+        "longitude": -79.180046
+      }
+    },
+    {
+      "id": "14123",
+      "name": "Sheppard Ave East at Ecopark Gate",
+      "location": {
+        "latitude": 43.805824,
+        "longitude": -79.183075
+      }
+    },
+    {
+      "id": "7236",
+      "name": "8800 Sheppard Ave East",
+      "location": {
+        "latitude": 43.804962,
+        "longitude": -79.187062
+      }
+    },
+    {
+      "id": "15245",
+      "name": "Sheppard Ave East at Conlins Rd",
+      "location": {
+        "latitude": 43.804369,
+        "longitude": -79.189886
+      }
+    },
+    {
+      "id": "7239",
+      "name": "8270 Sheppard Ave East",
+      "location": {
+        "latitude": 43.803942,
+        "longitude": -79.191817
+      }
+    },
+    {
+      "id": "9779",
+      "name": "Sheppard Ave East at Water Tower Gate",
+      "location": {
+        "latitude": 43.803267,
+        "longitude": -79.194779
+      }
+    },
+    {
+      "id": "10676",
+      "name": "8150 Sheppard Ave East",
+      "location": {
+        "latitude": 43.802762,
+        "longitude": -79.196983
+      }
+    },
+    {
+      "id": "9319",
+      "name": "Sheppard Ave East at Morningside Ave West Side",
+      "location": {
+        "latitude": 43.801976,
+        "longitude": -79.200526
+      }
+    },
+    {
+      "id": "13902",
+      "name": "Sheppard Ave East at Opposite Walkway to Murison Blvd",
+      "location": {
+        "latitude": 43.801275,
+        "longitude": -79.20352
+      }
+    },
+    {
+      "id": "7160",
+      "name": "Sheppard Ave East at Brenyon Way West Side",
+      "location": {
+        "latitude": 43.800473,
+        "longitude": -79.207625
+      }
+    },
+    {
+      "id": "7134",
+      "name": "Sheppard Ave East at Walkway to Winstanly Cres",
+      "location": {
+        "latitude": 43.799917,
+        "longitude": -79.210176
+      }
+    },
+    {
+      "id": "7137",
+      "name": "Sheppard Ave East at Murison Blvd West Side",
+      "location": {
+        "latitude": 43.798969,
+        "longitude": -79.214298
+      }
+    },
+    {
+      "id": "7223",
+      "name": "Sheppard Ave East at Neilson Rd",
+      "location": {
+        "latitude": 43.798313,
+        "longitude": -79.217426
+      }
+    },
+    {
+      "id": "7135",
+      "name": "Sheppard Ave East at Walkway to Hutcherson Sq",
+      "location": {
+        "latitude": 43.797653,
+        "longitude": -79.220285
+      }
+    },
+    {
+      "id": "7138",
+      "name": "Sheppard Ave East at Walkway to Howell Sq",
+      "location": {
+        "latitude": 43.797075,
+        "longitude": -79.22322
+      }
+    },
+    {
+      "id": "7256",
+      "name": "Sheppard Ave East at Washburn Way",
+      "location": {
+        "latitude": 43.796344,
+        "longitude": -79.227343
+      }
+    },
+    {
+      "id": "9965",
+      "name": "Sheppard Ave East at Gateforth Dr",
+      "location": {
+        "latitude": 43.79572,
+        "longitude": -79.230168
+      }
+    },
+    {
+      "id": "4592",
+      "name": "Sheppard Ave East at Malvern St",
+      "location": {
+        "latitude": 43.794789,
+        "longitude": -79.234821
+      }
+    },
+    {
+      "id": "7207",
+      "name": "Sheppard Ave East at Markham Rd",
+      "location": {
+        "latitude": 43.794017,
+        "longitude": -79.238525
+      }
+    },
+    {
+      "id": "9859",
+      "name": "Sheppard Ave East at Markham Rd West Side",
+      "location": {
+        "latitude": 43.793838,
+        "longitude": -79.239638
+      }
+    },
+    {
+      "id": "11258",
+      "name": "Sheppard Ave East at Scunthorpe Rd West Side",
+      "location": {
+        "latitude": 43.793243,
+        "longitude": -79.24221
+      }
+    },
+    {
+      "id": "7208",
+      "name": "Sheppard Ave East at Massie St West Side",
+      "location": {
+        "latitude": 43.792506,
+        "longitude": -79.245714
+      }
+    },
+    {
+      "id": "7248",
+      "name": "Sheppard Ave East at Shorting Rd",
+      "location": {
+        "latitude": 43.791888,
+        "longitude": -79.24873
+      }
+    },
+    {
+      "id": "7193",
+      "name": "4770 Sheppard Ave East",
+      "location": {
+        "latitude": 43.790724,
+        "longitude": -79.25407
+      }
+    },
+    {
+      "id": "7211",
+      "name": "Sheppard Ave East at McCowan Rd",
+      "location": {
+        "latitude": 43.789822,
+        "longitude": -79.258623
+      }
+    },
+    {
+      "id": "7166",
+      "name": "Sheppard Ave East at Brownspring Rd",
+      "location": {
+        "latitude": 43.788997,
+        "longitude": -79.262392
+      }
+    },
+    {
+      "id": "7164",
+      "name": "Sheppard Ave East at Brimley Rd",
+      "location": {
+        "latitude": 43.787766,
+        "longitude": -79.268187
+      }
+    },
+    {
+      "id": "7187",
+      "name": "Sheppard Ave East at Harrisfarm Gate",
+      "location": {
+        "latitude": 43.787278,
+        "longitude": -79.270339
+      }
+    },
+    {
+      "id": "6054",
+      "name": "Sheppard Ave East at Glen Watford Dr",
+      "location": {
+        "latitude": 43.786094,
+        "longitude": -79.275891
+      }
+    },
+    {
+      "id": "7218",
+      "name": "Sheppard Ave East at Midland Ave",
+      "location": {
+        "latitude": 43.785496,
+        "longitude": -79.278393
+      }
+    },
+    {
+      "id": "15244",
+      "name": "Sheppard Ave East at Midland Ave",
+      "location": {
+        "latitude": 43.78523,
+        "longitude": -79.279671
+      }
+    },
+    {
+      "id": "14974",
+      "name": "Sheppard Ave East at Lamont Ave",
+      "location": {
+        "latitude": 43.785,
+        "longitude": -79.280872
+      }
+    },
+    {
+      "id": "15018",
+      "name": "Sheppard Ave East at Reidmount Ave - Agincourt GO Station",
+      "location": {
+        "latitude": 43.784251,
+        "longitude": -79.284671
+      }
+    },
+    {
+      "id": "7197",
+      "name": "Sheppard Ave East at Kennedy Rd",
+      "location": {
+        "latitude": 43.783432,
+        "longitude": -79.288075
+      }
+    },
+    {
+      "id": "16768",
+      "name": "Sheppard Ave East at Allanford Rd",
+      "location": {
+        "latitude": 43.782311,
+        "longitude": -79.293126
+      }
+    },
+    {
+      "id": "7155",
+      "name": "Sheppard Ave East at Birchmount Rd",
+      "location": {
+        "latitude": 43.781231,
+        "longitude": -79.297891
+      }
+    },
+    {
+      "id": "16771",
+      "name": "3530 Sheppard Ave East",
+      "location": {
+        "latitude": 43.780407,
+        "longitude": -79.301372
+      }
+    },
+    {
+      "id": "7149",
+      "name": "Sheppard Ave East at Bay Mills Blvd",
+      "location": {
+        "latitude": 43.77973,
+        "longitude": -79.304265
+      }
+    },
+    {
+      "id": "7255",
+      "name": "Sheppard Ave East at Warden Ave",
+      "location": {
+        "latitude": 43.778938,
+        "longitude": -79.307608
+      }
+    },
+    {
+      "id": "16731",
+      "name": "Sheppard Ave East at Palmdale Dr",
+      "location": {
+        "latitude": 43.778108,
+        "longitude": -79.311141
+      }
+    },
+    {
+      "id": "7229",
+      "name": "Sheppard Ave East at Pharmacy Ave",
+      "location": {
+        "latitude": 43.776681,
+        "longitude": -79.317566
+      }
+    },
+    {
+      "id": "7251",
+      "name": "Sheppard Ave East at Victoria Park Ave",
+      "location": {
+        "latitude": 43.775457,
+        "longitude": -79.322733
+      }
+    },
+    {
+      "id": "9513",
+      "name": "Sheppard Ave East at Victoria Park Ave West Side",
+      "location": {
+        "latitude": 43.775213,
+        "longitude": -79.323709
+      }
+    },
+    {
+      "id": "7245",
+      "name": "Sheppard Ave East at Settlers Rd",
+      "location": {
+        "latitude": 43.774798,
+        "longitude": -79.326438
+      }
+    },
+    {
+      "id": "7161",
+      "name": "Sheppard Ave East at Brian Dr West Side",
+      "location": {
+        "latitude": 43.775295,
+        "longitude": -79.331712
+      }
+    },
+    {
+      "id": "7191",
+      "name": "1900 Sheppard Ave East",
+      "location": {
+        "latitude": 43.775751,
+        "longitude": -79.335749
+      }
+    },
+    {
+      "id": "7226",
+      "name": "Sheppard Ave East at Parkway Forest Dr West Side",
+      "location": {
+        "latitude": 43.775632,
+        "longitude": -79.34516
+      }
+    },
+    {
+      "id": "7178",
+      "name": "Sheppard Ave East at Don Mills Rd West Side",
+      "location": {
+        "latitude": 43.775075,
+        "longitude": -79.347844
+      }
+    },
+    {
+      "id": "7247",
+      "name": "Sheppard Ave East at Shaughnessy Blvd",
+      "location": {
+        "latitude": 43.77391,
+        "longitude": -79.353107
+      }
+    },
+    {
+      "id": "7168",
+      "name": "Sheppard Ave East at Buchan Crt",
+      "location": {
+        "latitude": 43.772734,
+        "longitude": -79.358533
+      }
+    },
+    {
+      "id": "7215",
+      "name": "Sheppard Ave East at Maris Shepway",
+      "location": {
+        "latitude": 43.772118,
+        "longitude": -79.361499
+      }
+    },
+    {
+      "id": "7204",
+      "name": "Sheppard Ave East at Leslie St - Leslie Station",
+      "location": {
+        "latitude": 43.771847,
+        "longitude": -79.363688
+      }
+    },
+    {
+      "id": "7143",
+      "name": "Sheppard Ave East at Ambrose Rd",
+      "location": {
+        "latitude": 43.770526,
+        "longitude": -79.371147
+      }
+    },
+    {
+      "id": "7156",
+      "name": "Sheppard Ave East at Blue Ridge Rd West Side",
+      "location": {
+        "latitude": 43.76977,
+        "longitude": -79.374553
+      }
+    },
+    {
+      "id": "13678",
+      "name": "Sheppard Ave East at Burbank Dr - Bessarion Station",
+      "location": {
+        "latitude": 43.769432,
+        "longitude": -79.375993
+      }
+    },
+    {
+      "id": "7185",
+      "name": "Sheppard Ave East at Greenbriar Rd",
+      "location": {
+        "latitude": 43.76856,
+        "longitude": -79.380202
+      }
+    },
+    {
+      "id": "7189",
+      "name": "Sheppard Ave East at Hawksbury Dr",
+      "location": {
+        "latitude": 43.767965,
+        "longitude": -79.383021
+      }
+    },
+    {
+      "id": "7148",
+      "name": "Sheppard Ave East at Barberry Pl West Side",
+      "location": {
+        "latitude": 43.767462,
+        "longitude": -79.385448
+      }
+    },
+    {
+      "id": "7151",
+      "name": "Sheppard Ave East at Bayview Ave - Bayview Station",
+      "location": {
+        "latitude": 43.766886,
+        "longitude": -79.387704
+      }
+    },
+    {
+      "id": "15730",
+      "name": "Sheppard Ave East at Wilfred Ave",
+      "location": {
+        "latitude": 43.765222,
+        "longitude": -79.39456
+      }
+    },
+    {
+      "id": "1545",
+      "name": "Sheppard Ave East at Willowdale Ave",
+      "location": {
+        "latitude": 43.76413,
+        "longitude": -79.399503
+      }
+    },
+    {
+      "id": "16647",
+      "name": "Sheppard Ave East at Kenneth Ave",
+      "location": {
+        "latitude": 43.76301,
+        "longitude": -79.404502
+      }
+    },
+    {
+      "id": "1535",
+      "name": "Sheppard Ave East at Doris Ave",
+      "location": {
+        "latitude": 43.762274,
+        "longitude": -79.408102
+      }
+    },
+    {
+      "id": "7258",
+      "name": "Sheppard Ave East at Yonge St",
+      "location": {
+        "latitude": 43.761655,
+        "longitude": -79.410599
+      }
+    },
+    {
+      "id": "14772",
+      "name": "Sheppard-Yonge Station",
+      "location": {
+        "latitude": 43.761886,
+        "longitude": -79.412127
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7176",
+      "next_station": "14123",
+      "value": 0.42,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7245",
+      "next_station": "9513",
+      "value": 0.08,
+      "direction": "to Rouge Hill GO Station Loop"
+    }
+  ]
+}

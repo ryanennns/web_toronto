@@ -1,0 +1,457 @@
+{
+  "id": "ttc-bus-160",
+  "name": "Bathurst North",
+  "short_name": "160",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 4.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "15466",
+      "name": "Wilson Station",
+      "location": {
+        "latitude": 43.734302,
+        "longitude": -79.450724
+      }
+    },
+    {
+      "id": "1658",
+      "name": "Wilson Ave at Faywood Blvd East Side",
+      "location": {
+        "latitude": 43.734763,
+        "longitude": -79.445833
+      }
+    },
+    {
+      "id": "1660",
+      "name": "Wilson Ave at King High Ave",
+      "location": {
+        "latitude": 43.735406,
+        "longitude": -79.442947
+      }
+    },
+    {
+      "id": "15234",
+      "name": "379 Wilson Ave",
+      "location": {
+        "latitude": 43.736466,
+        "longitude": -79.437971
+      }
+    },
+    {
+      "id": "220",
+      "name": "Bathurst St at Southbourne Ave",
+      "location": {
+        "latitude": 43.738382,
+        "longitude": -79.434132
+      }
+    },
+    {
+      "id": "15196",
+      "name": "Bathurst St at Invermay Ave",
+      "location": {
+        "latitude": 43.741398,
+        "longitude": -79.434877
+      }
+    },
+    {
+      "id": "188",
+      "name": "Bathurst St at Raeburn Ave",
+      "location": {
+        "latitude": 43.744162,
+        "longitude": -79.435564
+      }
+    },
+    {
+      "id": "227",
+      "name": "Bathurst St at York Downs Dr",
+      "location": {
+        "latitude": 43.747065,
+        "longitude": -79.436285
+      }
+    },
+    {
+      "id": "16095",
+      "name": "Bathurst St at Danby Ave",
+      "location": {
+        "latitude": 43.74881,
+        "longitude": -79.436735
+      }
+    },
+    {
+      "id": "89",
+      "name": "Bathurst St at Raoul Wallenberg Rd",
+      "location": {
+        "latitude": 43.750654,
+        "longitude": -79.437155
+      }
+    },
+    {
+      "id": "174",
+      "name": "Bathurst St at Mcallister Rd North Side",
+      "location": {
+        "latitude": 43.753514,
+        "longitude": -79.437841
+      }
+    },
+    {
+      "id": "199",
+      "name": "Bathurst St at Sheppard Ave West",
+      "location": {
+        "latitude": 43.755214,
+        "longitude": -79.43823
+      }
+    },
+    {
+      "id": "108",
+      "name": "Bathurst St at Codsell Ave",
+      "location": {
+        "latitude": 43.758401,
+        "longitude": -79.43901
+      }
+    },
+    {
+      "id": "226",
+      "name": "Opposite 4600 Bathurst St",
+      "location": {
+        "latitude": 43.762333,
+        "longitude": -79.439959
+      }
+    },
+    {
+      "id": "133",
+      "name": "Bathurst St at Ellerslie Ave North Side",
+      "location": {
+        "latitude": 43.765906,
+        "longitude": -79.440833
+      }
+    },
+    {
+      "id": "155",
+      "name": "Bathurst St at Horsham Ave",
+      "location": {
+        "latitude": 43.768449,
+        "longitude": -79.441504
+      }
+    },
+    {
+      "id": "205",
+      "name": "Bathurst St at Stafford Rd",
+      "location": {
+        "latitude": 43.7703,
+        "longitude": -79.441951
+      }
+    },
+    {
+      "id": "230",
+      "name": "Bathurst St at Yorkview Dr",
+      "location": {
+        "latitude": 43.772251,
+        "longitude": -79.442408
+      }
+    },
+    {
+      "id": "136",
+      "name": "Bathurst St at Finch Ave West",
+      "location": {
+        "latitude": 43.773623,
+        "longitude": -79.44272
+      }
+    },
+    {
+      "id": "85",
+      "name": "4979 Bathurst St",
+      "location": {
+        "latitude": 43.775615,
+        "longitude": -79.443268
+      }
+    },
+    {
+      "id": "15813",
+      "name": "Opposite 5720 Bathurst St",
+      "location": {
+        "latitude": 43.777364,
+        "longitude": -79.443767
+      }
+    },
+    {
+      "id": "125",
+      "name": "Bathurst St at Drewry Ave",
+      "location": {
+        "latitude": 43.780932,
+        "longitude": -79.444599
+      }
+    },
+    {
+      "id": "184",
+      "name": "Bathurst St at Patricia Ave North Side",
+      "location": {
+        "latitude": 43.78418,
+        "longitude": -79.44541
+      }
+    },
+    {
+      "id": "122",
+      "name": "Bathurst St at Dewlane Dr",
+      "location": {
+        "latitude": 43.78586,
+        "longitude": -79.445832
+      }
+    },
+    {
+      "id": "183",
+      "name": "6101 Bathurst St",
+      "location": {
+        "latitude": 43.787443,
+        "longitude": -79.446244
+      }
+    },
+    {
+      "id": "147",
+      "name": "Bathurst St at Greenwin Village Rd",
+      "location": {
+        "latitude": 43.790692,
+        "longitude": -79.445237
+      }
+    },
+    {
+      "id": "9719",
+      "name": "Bathurst St at Steeles Ave West",
+      "location": {
+        "latitude": 43.792055,
+        "longitude": -79.445475
+      }
+    },
+    {
+      "id": "206",
+      "name": "Bathurst St at Steeles Ave West North Side",
+      "location": {
+        "latitude": 43.793044,
+        "longitude": -79.44571
+      }
+    },
+    {
+      "id": "11872",
+      "name": "Bathurst St at Townsgate Dr",
+      "location": {
+        "latitude": 43.794221,
+        "longitude": -79.44598
+      }
+    },
+    {
+      "id": "9525",
+      "name": "Bathurst St at Walkway to Crown Heights Cres",
+      "location": {
+        "latitude": 43.796726,
+        "longitude": -79.44669
+      }
+    },
+    {
+      "id": "106",
+      "name": "Bathurst St at Chabad Gate",
+      "location": {
+        "latitude": 43.799281,
+        "longitude": -79.447256
+      }
+    },
+    {
+      "id": "9421",
+      "name": "Bathurst St at Clark Ave West",
+      "location": {
+        "latitude": 43.803316,
+        "longitude": -79.448213
+      }
+    },
+    {
+      "id": "11927",
+      "name": "Promenade Cir at East Promenade North Side - Mall East Entrance",
+      "location": {
+        "latitude": 43.807581,
+        "longitude": -79.450171
+      }
+    },
+    {
+      "id": "11928",
+      "name": "Promenade Bus Terminal at Bus Bay 6",
+      "location": {
+        "latitude": 43.809255,
+        "longitude": -79.454201
+      }
+    },
+    {
+      "id": "11929",
+      "name": "West Promenade at New Westminster Dr",
+      "location": {
+        "latitude": 43.80618,
+        "longitude": -79.455443
+      }
+    },
+    {
+      "id": "11930",
+      "name": "New Westminster Dr at Centre St",
+      "location": {
+        "latitude": 43.809212,
+        "longitude": -79.457135
+      }
+    },
+    {
+      "id": "11931",
+      "name": "New Westminster Dr at Katerina Ave",
+      "location": {
+        "latitude": 43.811469,
+        "longitude": -79.457406
+      }
+    },
+    {
+      "id": "11932",
+      "name": "New Westminster Dr at Beverley Glen Blvd",
+      "location": {
+        "latitude": 43.813935,
+        "longitude": -79.45661
+      }
+    },
+    {
+      "id": "13894",
+      "name": "Opposite 1000 New Westminster Dr",
+      "location": {
+        "latitude": 43.816059,
+        "longitude": -79.455099
+      }
+    },
+    {
+      "id": "11933",
+      "name": "New Westminster Dr at Bathurst St",
+      "location": {
+        "latitude": 43.817037,
+        "longitude": -79.452049
+      }
+    },
+    {
+      "id": "10707",
+      "name": "Atkinson Ave at Rosedale Heights Dr (North)",
+      "location": {
+        "latitude": 43.817483,
+        "longitude": -79.450148
+      }
+    },
+    {
+      "id": "10709",
+      "name": "Atkinson Ave at Dundurn Cres (North) East Side",
+      "location": {
+        "latitude": 43.818131,
+        "longitude": -79.446538
+      }
+    },
+    {
+      "id": "10710",
+      "name": "Atkinson Ave at Dundurn Cres (South)",
+      "location": {
+        "latitude": 43.81725,
+        "longitude": -79.444709
+      }
+    },
+    {
+      "id": "11873",
+      "name": "300 Atkinson Ave",
+      "location": {
+        "latitude": 43.815481,
+        "longitude": -79.443674
+      }
+    },
+    {
+      "id": "10711",
+      "name": "Atkinson Ave at Rosedale Heights Dr (South)",
+      "location": {
+        "latitude": 43.813694,
+        "longitude": -79.443633
+      }
+    },
+    {
+      "id": "12161",
+      "name": "Atkinson Ave at Centre St",
+      "location": {
+        "latitude": 43.812489,
+        "longitude": -79.443473
+      }
+    },
+    {
+      "id": "9425",
+      "name": "Atkinson Ave at Campbell Ave",
+      "location": {
+        "latitude": 43.811103,
+        "longitude": -79.443114
+      }
+    },
+    {
+      "id": "8",
+      "name": "Atkinson Ave at Rodeo Dr",
+      "location": {
+        "latitude": 43.808739,
+        "longitude": -79.442506
+      }
+    },
+    {
+      "id": "10",
+      "name": "Atkinson Rd at Spring Gate Blvd South Side",
+      "location": {
+        "latitude": 43.806428,
+        "longitude": -79.44158
+      }
+    },
+    {
+      "id": "118",
+      "name": "Atkinson Ave at Clark Ave West",
+      "location": {
+        "latitude": 43.805029,
+        "longitude": -79.440924
+      }
+    },
+    {
+      "id": "277",
+      "name": "Clark Ave West at York Hill Blvd",
+      "location": {
+        "latitude": 43.804157,
+        "longitude": -79.44469
+      }
+    },
+    {
+      "id": "259",
+      "name": "Bathurst St at Clark Ave West South Side",
+      "location": {
+        "latitude": 43.8029,
+        "longitude": -79.448396
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "199",
+      "next_station": "108",
+      "value": 0.546,
+      "direction": "to Centre Street"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "11930",
+      "next_station": "11931",
+      "value": 0.887,
+      "direction": "to Centre Street"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "11931",
+      "next_station": "11930",
+      "value": 0.113,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "108",
+      "next_station": "199",
+      "value": 0.454,
+      "direction": "to Wilson Station"
+    }
+  ]
+}

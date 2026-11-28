@@ -1,0 +1,305 @@
+{
+  "id": "ttc-bus-109",
+  "name": "Ranee",
+  "short_name": "109",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 4.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14682",
+      "name": "Cedarvale Station",
+      "location": {
+        "latitude": 43.699302,
+        "longitude": -79.435846
+      }
+    },
+    {
+      "id": "13440",
+      "name": "Eglinton Ave West at Marlee Ave",
+      "location": {
+        "latitude": 43.698177,
+        "longitude": -79.438962
+      }
+    },
+    {
+      "id": "6557",
+      "name": "Marlee Ave at Whitmore Ave",
+      "location": {
+        "latitude": 43.699828,
+        "longitude": -79.440014
+      }
+    },
+    {
+      "id": "6550",
+      "name": "Marlee Ave at Roselawn Ave",
+      "location": {
+        "latitude": 43.702027,
+        "longitude": -79.440878
+      }
+    },
+    {
+      "id": "6548",
+      "name": "Marlee Ave at Ridelle Ave",
+      "location": {
+        "latitude": 43.703758,
+        "longitude": -79.441573
+      }
+    },
+    {
+      "id": "6552",
+      "name": "Marlee Ave at Stayner Ave",
+      "location": {
+        "latitude": 43.705048,
+        "longitude": -79.4421
+      }
+    },
+    {
+      "id": "6555",
+      "name": "Marlee Ave at Viewmount Ave",
+      "location": {
+        "latitude": 43.706986,
+        "longitude": -79.442835
+      }
+    },
+    {
+      "id": "16921",
+      "name": "Marlee Ave at Glencairn Ave",
+      "location": {
+        "latitude": 43.709272,
+        "longitude": -79.443803
+      }
+    },
+    {
+      "id": "6543",
+      "name": "Marlee Ave at Glengrove Ave North Side",
+      "location": {
+        "latitude": 43.711158,
+        "longitude": -79.444575
+      }
+    },
+    {
+      "id": "6540",
+      "name": "Marlee Ave at Elway Crt",
+      "location": {
+        "latitude": 43.712336,
+        "longitude": -79.445054
+      }
+    },
+    {
+      "id": "6538",
+      "name": "Marlee Ave at Dell Park Ave",
+      "location": {
+        "latitude": 43.71406,
+        "longitude": -79.445731
+      }
+    },
+    {
+      "id": "6546",
+      "name": "Marlee Ave at Lawrence Ave West",
+      "location": {
+        "latitude": 43.71525,
+        "longitude": -79.446207
+      }
+    },
+    {
+      "id": "14731",
+      "name": "Lawrence West Station",
+      "location": {
+        "latitude": 43.715672,
+        "longitude": -79.443696
+      }
+    },
+    {
+      "id": "5407",
+      "name": "Lawrence Ave West at Shermount Ave East Side",
+      "location": {
+        "latitude": 43.71665,
+        "longitude": -79.441023
+      }
+    },
+    {
+      "id": "7404",
+      "name": "Varna Dr at Lawrence Ave West North Side",
+      "location": {
+        "latitude": 43.718066,
+        "longitude": -79.437792
+      }
+    },
+    {
+      "id": "7406",
+      "name": "Varna Dr at Tundra Lane",
+      "location": {
+        "latitude": 43.719278,
+        "longitude": -79.439099
+      }
+    },
+    {
+      "id": "7403",
+      "name": "Varna Dr at Flemington Rd",
+      "location": {
+        "latitude": 43.720078,
+        "longitude": -79.4406
+      }
+    },
+    {
+      "id": "6386",
+      "name": "Flemington Rd at Replin Rd",
+      "location": {
+        "latitude": 43.719546,
+        "longitude": -79.442806
+      }
+    },
+    {
+      "id": "6380",
+      "name": "Flemington Rd at Dynasty Lane",
+      "location": {
+        "latitude": 43.718973,
+        "longitude": -79.446589
+      }
+    },
+    {
+      "id": "16049",
+      "name": "Flemington Rd at Blossomfield Dr",
+      "location": {
+        "latitude": 43.71912,
+        "longitude": -79.448037
+      }
+    },
+    {
+      "id": "6387",
+      "name": "Flemington Rd at Stockton Rd North Side",
+      "location": {
+        "latitude": 43.721156,
+        "longitude": -79.449119
+      }
+    },
+    {
+      "id": "6390",
+      "name": "Flemington Rd at Ranee Ave South Side",
+      "location": {
+        "latitude": 43.722887,
+        "longitude": -79.448571
+      }
+    },
+    {
+      "id": "6384",
+      "name": "Flemington Rd at Ranee Ave",
+      "location": {
+        "latitude": 43.723165,
+        "longitude": -79.448483
+      }
+    },
+    {
+      "id": "6931",
+      "name": "Ranee Ave at Varna Dr - Yorkdale Station",
+      "location": {
+        "latitude": 43.723727,
+        "longitude": -79.446059
+      }
+    },
+    {
+      "id": "6928",
+      "name": "Ranee Ave at Mikado Ave",
+      "location": {
+        "latitude": 43.724461,
+        "longitude": -79.44284
+      }
+    },
+    {
+      "id": "6927",
+      "name": "Ranee Ave at Ameer Ave",
+      "location": {
+        "latitude": 43.725147,
+        "longitude": -79.439662
+      }
+    },
+    {
+      "id": "6239",
+      "name": "Ameer Ave at Sultana Ave",
+      "location": {
+        "latitude": 43.726863,
+        "longitude": -79.440154
+      }
+    },
+    {
+      "id": "6234",
+      "name": "Ameer Ave at Baycrest Ave",
+      "location": {
+        "latitude": 43.727738,
+        "longitude": -79.440511
+      }
+    },
+    {
+      "id": "6616",
+      "name": "Opposite 130 Neptune Dr East Side",
+      "location": {
+        "latitude": 43.729902,
+        "longitude": -79.440744
+      }
+    },
+    {
+      "id": "6617",
+      "name": "Neptune Dr at Rajah St",
+      "location": {
+        "latitude": 43.731733,
+        "longitude": -79.438991
+      }
+    },
+    {
+      "id": "7435",
+      "name": "Wasdale Cres at Rajah St East Side",
+      "location": {
+        "latitude": 43.730287,
+        "longitude": -79.437748
+      }
+    },
+    {
+      "id": "7434",
+      "name": "Wasdale Cres at Neptune Dr",
+      "location": {
+        "latitude": 43.731087,
+        "longitude": -79.434667
+      }
+    },
+    {
+      "id": "6613",
+      "name": "Neptune Dr at Bathurst St",
+      "location": {
+        "latitude": 43.731285,
+        "longitude": -79.4334
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16921",
+      "next_station": "6543",
+      "value": 0.238,
+      "direction": "to Neptune via Flemington"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "6931",
+      "next_station": "6928",
+      "value": 0.928,
+      "direction": "to Neptune via Flemington"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "6928",
+      "next_station": "6931",
+      "value": 0.072,
+      "direction": "to Cedarvale Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "6543",
+      "next_station": "16921",
+      "value": 0.762,
+      "direction": "to Cedarvale Station"
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "id": "ttc-bus-336",
+  "name": "Finch West",
+  "short_name": "336",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "14686",
+      "name": "Finch Station",
+      "location": {
+        "latitude": 43.78029,
+        "longitude": -79.414537
+      }
+    },
+    {
+      "id": "9130",
+      "name": "Finch Ave West at Yonge St West Side",
+      "location": {
+        "latitude": 43.779729,
+        "longitude": -79.416164
+      }
+    },
+    {
+      "id": "3595",
+      "name": "Finch Ave West at Greenview Ave",
+      "location": {
+        "latitude": 43.779237,
+        "longitude": -79.418329
+      }
+    },
+    {
+      "id": "15313",
+      "name": "Finch Ave West at Talbot Rd",
+      "location": {
+        "latitude": 43.778263,
+        "longitude": -79.422806
+      }
+    },
+    {
+      "id": "3584",
+      "name": "Finch Ave West at Carney Rd",
+      "location": {
+        "latitude": 43.777198,
+        "longitude": -79.427696
+      }
+    },
+    {
+      "id": "3594",
+      "name": "Finch Ave West at Grantbrook St West Side",
+      "location": {
+        "latitude": 43.776224,
+        "longitude": -79.432093
+      }
+    },
+    {
+      "id": "15785",
+      "name": "Finch Ave West at Glenborough Park Cres West Side",
+      "location": {
+        "latitude": 43.775707,
+        "longitude": -79.434316
+      }
+    },
+    {
+      "id": "3578",
+      "name": "Finch Ave West at Ancona St",
+      "location": {
+        "latitude": 43.774869,
+        "longitude": -79.438068
+      }
+    },
+    {
+      "id": "16062",
+      "name": "Finch Ave West at Bathurst St",
+      "location": {
+        "latitude": 43.773841,
+        "longitude": -79.443841
+      }
+    },
+    {
+      "id": "3619",
+      "name": "Finch Ave West at Virgilwood Dr West Side - North York General Finch Branson",
+      "location": {
+        "latitude": 43.772898,
+        "longitude": -79.448603
+      }
+    },
+    {
+      "id": "3618",
+      "name": "Finch Ave West at Torresdale Ave West Side",
+      "location": {
+        "latitude": 43.772336,
+        "longitude": -79.451367
+      }
+    },
+    {
+      "id": "3609",
+      "name": "Opposite 625 Finch Ave West",
+      "location": {
+        "latitude": 43.771704,
+        "longitude": -79.454303
+      }
+    },
+    {
+      "id": "3615",
+      "name": "Opposite 685 Finch Ave West - St Bernard's Residence",
+      "location": {
+        "latitude": 43.771053,
+        "longitude": -79.457455
+      }
+    },
+    {
+      "id": "3623",
+      "name": "Finch Ave West at Wilmington Ave",
+      "location": {
+        "latitude": 43.770363,
+        "longitude": -79.46065
+      }
+    },
+    {
+      "id": "3588",
+      "name": "Finch Ave West at Dufferin St",
+      "location": {
+        "latitude": 43.769131,
+        "longitude": -79.466342
+      }
+    },
+    {
+      "id": "2582",
+      "name": "Finch Ave West at Alness St",
+      "location": {
+        "latitude": 43.768021,
+        "longitude": -79.471197
+      }
+    },
+    {
+      "id": "3580",
+      "name": "1118 Finch Ave West",
+      "location": {
+        "latitude": 43.767126,
+        "longitude": -79.475169
+      }
+    },
+    {
+      "id": "2591",
+      "name": "Finch Ave West at Chesswood Dr West Side",
+      "location": {
+        "latitude": 43.766502,
+        "longitude": -79.478024
+      }
+    },
+    {
+      "id": "2603",
+      "name": "1150 Finch Ave West",
+      "location": {
+        "latitude": 43.765283,
+        "longitude": -79.483642
+      }
+    },
+    {
+      "id": "2635",
+      "name": "Finch Ave West at Tangiers Rd",
+      "location": {
+        "latitude": 43.764272,
+        "longitude": -79.488069
+      }
+    },
+    {
+      "id": "2611",
+      "name": "Finch Ave West at Keele St",
+      "location": {
+        "latitude": 43.763686,
+        "longitude": -79.490698
+      }
+    },
+    {
+      "id": "2626",
+      "name": "Finch Ave West at Romfield Lane",
+      "location": {
+        "latitude": 43.762721,
+        "longitude": -79.493586
+      }
+    },
+    {
+      "id": "2629",
+      "name": "Finch Ave West at Sentinel Rd",
+      "location": {
+        "latitude": 43.761191,
+        "longitude": -79.499797
+      }
+    },
+    {
+      "id": "2633",
+      "name": "Opposite 1685 Finch Ave West - St Wilfred Catholic School",
+      "location": {
+        "latitude": 43.760411,
+        "longitude": -79.503238
+      }
+    },
+    {
+      "id": "2637",
+      "name": "Finch Ave West at Tobermory Dr",
+      "location": {
+        "latitude": 43.759379,
+        "longitude": -79.507788
+      }
+    },
+    {
+      "id": "2594",
+      "name": "Finch Ave West at Driftwood Ave",
+      "location": {
+        "latitude": 43.758188,
+        "longitude": -79.513256
+      }
+    },
+    {
+      "id": "16517",
+      "name": "Finch Ave West at Jane St",
+      "location": {
+        "latitude": 43.757452,
+        "longitude": -79.517439
+      }
+    },
+    {
+      "id": "16513",
+      "name": "Finch Ave West at York Gate Blvd",
+      "location": {
+        "latitude": 43.756776,
+        "longitude": -79.52119
+      }
+    },
+    {
+      "id": "2621",
+      "name": "Finch Ave West at Norfinch Dr - Humber Reactivation Care",
+      "location": {
+        "latitude": 43.756133,
+        "longitude": -79.524087
+      }
+    },
+    {
+      "id": "16570",
+      "name": "Finch Ave West at Signet Dr",
+      "location": {
+        "latitude": 43.75347,
+        "longitude": -79.53612
+      }
+    },
+    {
+      "id": "2643",
+      "name": "Finch Ave West at Weston Rd",
+      "location": {
+        "latitude": 43.752276,
+        "longitude": -79.542034
+      }
+    },
+    {
+      "id": "7761",
+      "name": "Finch Ave West at Weston Rd West Side",
+      "location": {
+        "latitude": 43.752093,
+        "longitude": -79.542932
+      }
+    },
+    {
+      "id": "2608",
+      "name": "Finch Ave West at Jayzel Dr",
+      "location": {
+        "latitude": 43.75079,
+        "longitude": -79.548836
+      }
+    },
+    {
+      "id": "2620",
+      "name": "Finch Ave West at Milvan Dr",
+      "location": {
+        "latitude": 43.750105,
+        "longitude": -79.552105
+      }
+    },
+    {
+      "id": "2596",
+      "name": "Finch Ave West at Duncanwoods Dr",
+      "location": {
+        "latitude": 43.748959,
+        "longitude": -79.557477
+      }
+    },
+    {
+      "id": "2624",
+      "name": "Finch Ave West at Pearldale Ave",
+      "location": {
+        "latitude": 43.747924,
+        "longitude": -79.562184
+      }
+    },
+    {
+      "id": "16518",
+      "name": "Finch Ave West at Islington Ave",
+      "location": {
+        "latitude": 43.746498,
+        "longitude": -79.568292
+      }
+    },
+    {
+      "id": "11250",
+      "name": "Finch Ave West at Walkway to Farr Ave",
+      "location": {
+        "latitude": 43.743726,
+        "longitude": -79.579543
+      }
+    },
+    {
+      "id": "11029",
+      "name": "Finch Ave West at Kipling Ave West Side",
+      "location": {
+        "latitude": 43.743324,
+        "longitude": -79.582681
+      }
+    },
+    {
+      "id": "11041",
+      "name": "Finch Ave West at Opposite Albion Centre",
+      "location": {
+        "latitude": 43.743183,
+        "longitude": -79.587564
+      }
+    },
+    {
+      "id": "12452",
+      "name": "Finch Ave West at Albion Rd",
+      "location": {
+        "latitude": 43.741331,
+        "longitude": -79.589319
+      }
+    },
+    {
+      "id": "2617",
+      "name": "Finch Ave West at Martin Grove Rd",
+      "location": {
+        "latitude": 43.736947,
+        "longitude": -79.591363
+      }
+    },
+    {
+      "id": "12146",
+      "name": "John Garland Blvd at Finch Ave West South Side",
+      "location": {
+        "latitude": 43.73531,
+        "longitude": -79.594657
+      }
+    },
+    {
+      "id": "7862",
+      "name": "Humber College Blvd at John Garland Blvd West Side",
+      "location": {
+        "latitude": 43.733587,
+        "longitude": -79.594019
+      }
+    },
+    {
+      "id": "7865",
+      "name": "Humber College Blvd at Lynmont Rd",
+      "location": {
+        "latitude": 43.732113,
+        "longitude": -79.595869
+      }
+    },
+    {
+      "id": "7867",
+      "name": "Humber College Blvd at Westmore Dr - William Osler Health",
+      "location": {
+        "latitude": 43.731137,
+        "longitude": -79.598867
+      }
+    },
+    {
+      "id": "11272",
+      "name": "Humber College Blvd at Highway 27",
+      "location": {
+        "latitude": 43.730352,
+        "longitude": -79.602333
+      }
+    },
+    {
+      "id": "15405",
+      "name": "Humber College Bus Terminal",
+      "location": {
+        "latitude": 43.728683,
+        "longitude": -79.605058
+      }
+    },
+    {
+      "id": "12064",
+      "name": "Humberline Dr at Humber College Blvd West Side",
+      "location": {
+        "latitude": 43.731956,
+        "longitude": -79.609689
+      }
+    },
+    {
+      "id": "11030",
+      "name": "Humberline Dr at Holyoake Cres (East) West Side",
+      "location": {
+        "latitude": 43.731879,
+        "longitude": -79.612198
+      }
+    },
+    {
+      "id": "11032",
+      "name": "Humberline Dr at Woodlot Cres (West)",
+      "location": {
+        "latitude": 43.732149,
+        "longitude": -79.614745
+      }
+    },
+    {
+      "id": "13473",
+      "name": "Humberline Dr at Viewcrest Cir",
+      "location": {
+        "latitude": 43.732276,
+        "longitude": -79.617211
+      }
+    },
+    {
+      "id": "11417",
+      "name": "Humberwood Blvd at Honeyview Pl",
+      "location": {
+        "latitude": 43.733402,
+        "longitude": -79.619198
+      }
+    },
+    {
+      "id": "12199",
+      "name": "Humberwood Blvd at Topbank Dr",
+      "location": {
+        "latitude": 43.730432,
+        "longitude": -79.619758
+      }
+    },
+    {
+      "id": "11848",
+      "name": "Humberwood Blvd at Pinecone Dr",
+      "location": {
+        "latitude": 43.729112,
+        "longitude": -79.620083
+      }
+    },
+    {
+      "id": "14514",
+      "name": "Humberwood Blvd at Morning Star Dr",
+      "location": {
+        "latitude": 43.726267,
+        "longitude": -79.622332
+      }
+    },
+    {
+      "id": "11289",
+      "name": "Humberwood Blvd Loop at View Green Cres",
+      "location": {
+        "latitude": 43.724472,
+        "longitude": -79.621226
+      }
+    },
+    {
+      "id": "11290",
+      "name": "Humberwood Blvd at Arborwood Dr East Side",
+      "location": {
+        "latitude": 43.72349,
+        "longitude": -79.618315
+      }
+    },
+    {
+      "id": "11295",
+      "name": "Humberwood Blvd at Kingsplate Cres",
+      "location": {
+        "latitude": 43.723814,
+        "longitude": -79.616068
+      }
+    },
+    {
+      "id": "11291",
+      "name": "Humberwood Blvd at Hullrick Dr (South)",
+      "location": {
+        "latitude": 43.722003,
+        "longitude": -79.613032
+      }
+    },
+    {
+      "id": "13921",
+      "name": "Woodbine Race Track Loop (Main Entrance)",
+      "location": {
+        "latitude": 43.716054,
+        "longitude": -79.603623
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "2582",
+      "next_station": "3580",
+      "value": 0.17,
+      "direction": "to Woodbine Race Track"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "11272",
+      "next_station": "7867",
+      "value": 0.83,
+      "direction": "to Finch Station"
+    }
+  ]
+}

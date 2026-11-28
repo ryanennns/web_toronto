@@ -1,0 +1,201 @@
+{
+  "id": "ttc-bus-18",
+  "name": "Caledonia",
+  "short_name": "18",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 4.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "1677",
+      "name": "Yorkdale Rd at GO Terminal - Yorkdale Station",
+      "location": {
+        "latitude": 43.72589,
+        "longitude": -79.448763
+      }
+    },
+    {
+      "id": "985",
+      "name": "Dufferin St at Jane Osler Blvd - Yorkdale Shopping Centre",
+      "location": {
+        "latitude": 43.725083,
+        "longitude": -79.456993
+      }
+    },
+    {
+      "id": "613",
+      "name": "Bridgeland Ave at Dufferin St West Side",
+      "location": {
+        "latitude": 43.727162,
+        "longitude": -79.45834
+      }
+    },
+    {
+      "id": "604",
+      "name": "100 Bridgeland Ave",
+      "location": {
+        "latitude": 43.726123,
+        "longitude": -79.461156
+      }
+    },
+    {
+      "id": "606",
+      "name": "150 Bridgeland Ave",
+      "location": {
+        "latitude": 43.725465,
+        "longitude": -79.464062
+      }
+    },
+    {
+      "id": "610",
+      "name": "240 Bridgeland Ave",
+      "location": {
+        "latitude": 43.724511,
+        "longitude": -79.468281
+      }
+    },
+    {
+      "id": "705",
+      "name": "Caledonia Rd at Bridgeland Ave South Side",
+      "location": {
+        "latitude": 43.723356,
+        "longitude": -79.469773
+      }
+    },
+    {
+      "id": "709",
+      "name": "Caledonia Rd at Cartwright Ave",
+      "location": {
+        "latitude": 43.721696,
+        "longitude": -79.469256
+      }
+    },
+    {
+      "id": "702",
+      "name": "Caledonia Rd at Bentworth Ave",
+      "location": {
+        "latitude": 43.719708,
+        "longitude": -79.468754
+      }
+    },
+    {
+      "id": "736",
+      "name": "Caledonia Rd at Orfus Rd South Side",
+      "location": {
+        "latitude": 43.717344,
+        "longitude": -79.468129
+      }
+    },
+    {
+      "id": "732",
+      "name": "Caledonia Rd at Leswyn Rd",
+      "location": {
+        "latitude": 43.7159,
+        "longitude": -79.467783
+      }
+    },
+    {
+      "id": "730",
+      "name": "Caledonia Rd at Lawrence Ave West",
+      "location": {
+        "latitude": 43.711656,
+        "longitude": -79.466725
+      }
+    },
+    {
+      "id": "738",
+      "name": "Caledonia Rd at Playfair Ave",
+      "location": {
+        "latitude": 43.708349,
+        "longitude": -79.465873
+      }
+    },
+    {
+      "id": "720",
+      "name": "Caledonia Rd at Glengrove Ave",
+      "location": {
+        "latitude": 43.706807,
+        "longitude": -79.465457
+      }
+    },
+    {
+      "id": "718",
+      "name": "Caledonia Rd at Glencairn Ave",
+      "location": {
+        "latitude": 43.704857,
+        "longitude": -79.464897
+      }
+    },
+    {
+      "id": "739",
+      "name": "Caledonia Rd at Raitherm Rd South Side",
+      "location": {
+        "latitude": 43.701623,
+        "longitude": -79.46431
+      }
+    },
+    {
+      "id": "711",
+      "name": "Caledonia Rd at Castlefield Ave",
+      "location": {
+        "latitude": 43.698567,
+        "longitude": -79.463624
+      }
+    },
+    {
+      "id": "704",
+      "name": "Caledonia Rd at Bowie Ave",
+      "location": {
+        "latitude": 43.695042,
+        "longitude": -79.462882
+      }
+    },
+    {
+      "id": "716",
+      "name": "Caledonia Rd at Eglinton Ave West",
+      "location": {
+        "latitude": 43.693187,
+        "longitude": -79.462242
+      }
+    },
+    {
+      "id": "16599",
+      "name": "Caledonia Station",
+      "location": {
+        "latitude": 43.692295,
+        "longitude": -79.465057
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "604",
+      "next_station": "606",
+      "value": 0.922,
+      "direction": "to Caledonia Station via Bridgeland"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "718",
+      "next_station": "739",
+      "value": 0.443,
+      "direction": "to Caledonia Station via Bridgeland"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "739",
+      "next_station": "718",
+      "value": 0.557,
+      "direction": "to Yorkdale Rd at GO Terminal - Yorkdale Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "606",
+      "next_station": "604",
+      "value": 0.078,
+      "direction": "to Yorkdale Rd at GO Terminal - Yorkdale Station"
+    }
+  ]
+}

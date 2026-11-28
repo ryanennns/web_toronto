@@ -1,0 +1,43 @@
+{
+  "id": "ttc-bus-200",
+  "name": "Toronto Zoo",
+  "short_name": "200",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "kennedy-station",
+      "name": "Kennedy Station",
+      "location": {
+        "latitude": 43.732502,
+        "longitude": -79.263315
+      }
+    },
+    {
+      "id": "toronto-zoo",
+      "name": "Toronto Zoo",
+      "location": {
+        "latitude": 43.819735,
+        "longitude": -79.179955
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "kennedy-station",
+      "next_station": "toronto-zoo",
+      "value": 0.42,
+      "direction": "to Toronto Zoo"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "toronto-zoo",
+      "next_station": "kennedy-station",
+      "value": 0.08,
+      "direction": "to Kennedy Station"
+    }
+  ]
+}

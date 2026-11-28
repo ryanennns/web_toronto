@@ -1,0 +1,484 @@
+{
+  "id": "ttc-bus-72",
+  "name": "Pape",
+  "short_name": "72",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 17.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "16604",
+      "name": "Don Valley Station",
+      "location": {
+        "latitude": 43.721549,
+        "longitude": -79.337937
+      }
+    },
+    {
+      "id": "9126",
+      "name": "Don Mills Rd at Eglinton Ave East - Don Valley Station",
+      "location": {
+        "latitude": 43.720012,
+        "longitude": -79.338948
+      }
+    },
+    {
+      "id": "1973",
+      "name": "Don Mills Rd at St Dennis Dr",
+      "location": {
+        "latitude": 43.716659,
+        "longitude": -79.337512
+      }
+    },
+    {
+      "id": "16197",
+      "name": "Gateway Blvd North at Grenoble Dr North",
+      "location": {
+        "latitude": 43.714803,
+        "longitude": -79.334354
+      }
+    },
+    {
+      "id": "3634",
+      "name": "Gateway Blvd South Side at Sunny Glenway East Side",
+      "location": {
+        "latitude": 43.71162,
+        "longitude": -79.330353
+      }
+    },
+    {
+      "id": "9508",
+      "name": "Gateway Blvd at Sunny Glenway (West) West Side",
+      "location": {
+        "latitude": 43.710687,
+        "longitude": -79.331693
+      }
+    },
+    {
+      "id": "3689",
+      "name": "Gateway Blvd at Don Mills Rd",
+      "location": {
+        "latitude": 43.710173,
+        "longitude": -79.334116
+      }
+    },
+    {
+      "id": "2978",
+      "name": "Overlea Blvd at Don Mills Rd West Side",
+      "location": {
+        "latitude": 43.709806,
+        "longitude": -79.335392
+      }
+    },
+    {
+      "id": "2986",
+      "name": "Overlea Blvd at William Morgan Dr West Side",
+      "location": {
+        "latitude": 43.708042,
+        "longitude": -79.341737
+      }
+    },
+    {
+      "id": "8361",
+      "name": "Thorncliffe Park Dr East at Overlea Blvd South Side",
+      "location": {
+        "latitude": 43.707006,
+        "longitude": -79.343507
+      }
+    },
+    {
+      "id": "8362",
+      "name": "56 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.704541,
+        "longitude": -79.341784
+      }
+    },
+    {
+      "id": "8345",
+      "name": "44 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.702448,
+        "longitude": -79.342715
+      }
+    },
+    {
+      "id": "8357",
+      "name": "38 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.702133,
+        "longitude": -79.34446
+      }
+    },
+    {
+      "id": "8347",
+      "name": "26 Thorncliffe Park Dr at Grandstand Pl",
+      "location": {
+        "latitude": 43.703125,
+        "longitude": -79.346257
+      }
+    },
+    {
+      "id": "8348",
+      "name": "12 Thorncliffe Park Dr",
+      "location": {
+        "latitude": 43.704579,
+        "longitude": -79.348905
+      }
+    },
+    {
+      "id": "12127",
+      "name": "Overlea Blvd at Leaside Park Dr",
+      "location": {
+        "latitude": 43.703546,
+        "longitude": -79.351559
+      }
+    },
+    {
+      "id": "16696",
+      "name": "Pape Ave at Hopedale Ave",
+      "location": {
+        "latitude": 43.696837,
+        "longitude": -79.349451
+      }
+    },
+    {
+      "id": "5988",
+      "name": "Pape Ave at O'Connor Dr",
+      "location": {
+        "latitude": 43.693358,
+        "longitude": -79.350465
+      }
+    },
+    {
+      "id": "15149",
+      "name": "Pape Ave at Gamble Ave",
+      "location": {
+        "latitude": 43.690502,
+        "longitude": -79.349323
+      }
+    },
+    {
+      "id": "2994",
+      "name": "Pape Ave at Floyd Ave",
+      "location": {
+        "latitude": 43.687582,
+        "longitude": -79.348221
+      }
+    },
+    {
+      "id": "3000",
+      "name": "Pape Ave at Mortimer Ave",
+      "location": {
+        "latitude": 43.685846,
+        "longitude": -79.347563
+      }
+    },
+    {
+      "id": "2989",
+      "name": "Pape Ave at Fulton Ave South Side",
+      "location": {
+        "latitude": 43.683787,
+        "longitude": -79.346784
+      }
+    },
+    {
+      "id": "2990",
+      "name": "Pape Ave at Canning Ave",
+      "location": {
+        "latitude": 43.682431,
+        "longitude": -79.346265
+      }
+    },
+    {
+      "id": "15150",
+      "name": "Pape Station",
+      "location": {
+        "latitude": 43.680066,
+        "longitude": -79.344974
+      }
+    },
+    {
+      "id": "6628",
+      "name": "Pape Ave at Danforth Ave",
+      "location": {
+        "latitude": 43.679055,
+        "longitude": -79.344994
+      }
+    },
+    {
+      "id": "6629",
+      "name": "Pape Ave at Harcourt Ave",
+      "location": {
+        "latitude": 43.677622,
+        "longitude": -79.344439
+      }
+    },
+    {
+      "id": "6631",
+      "name": "Pape Ave at Wroxeter Ave",
+      "location": {
+        "latitude": 43.675223,
+        "longitude": -79.343439
+      }
+    },
+    {
+      "id": "6627",
+      "name": "Pape Ave at Bain Ave",
+      "location": {
+        "latitude": 43.673043,
+        "longitude": -79.342537
+      }
+    },
+    {
+      "id": "6952",
+      "name": "Riverdale Ave at Pape Ave West Side",
+      "location": {
+        "latitude": 43.671147,
+        "longitude": -79.342275
+      }
+    },
+    {
+      "id": "15881",
+      "name": "Carlaw Ave at Langley Ave South Side",
+      "location": {
+        "latitude": 43.669815,
+        "longitude": -79.343771
+      }
+    },
+    {
+      "id": "6289",
+      "name": "Carlaw Ave at Gerrard St East",
+      "location": {
+        "latitude": 43.667707,
+        "longitude": -79.342879
+      }
+    },
+    {
+      "id": "6287",
+      "name": "Carlaw Ave at Dundas St East",
+      "location": {
+        "latitude": 43.66513,
+        "longitude": -79.341846
+      }
+    },
+    {
+      "id": "6284",
+      "name": "250 Carlaw Ave",
+      "location": {
+        "latitude": 43.662884,
+        "longitude": -79.340914
+      }
+    },
+    {
+      "id": "6292",
+      "name": "Carlaw Ave at Queen St East",
+      "location": {
+        "latitude": 43.661324,
+        "longitude": -79.340284
+      }
+    },
+    {
+      "id": "5058",
+      "name": "Carlaw Ave at Eastern Ave North Side",
+      "location": {
+        "latitude": 43.658753,
+        "longitude": -79.339024
+      }
+    },
+    {
+      "id": "6288",
+      "name": "Carlaw Ave at Eastern Ave",
+      "location": {
+        "latitude": 43.658457,
+        "longitude": -79.339088
+      }
+    },
+    {
+      "id": "6291",
+      "name": "12 Carlaw Avenue",
+      "location": {
+        "latitude": 43.655953,
+        "longitude": -79.338055
+      }
+    },
+    {
+      "id": "6290",
+      "name": "Carlaw Ave at Lake Shore Blvd East South Side",
+      "location": {
+        "latitude": 43.654374,
+        "longitude": -79.337065
+      }
+    },
+    {
+      "id": "6286",
+      "name": "Carlaw Ave at Commissioners St",
+      "location": {
+        "latitude": 43.652706,
+        "longitude": -79.335714
+      }
+    },
+    {
+      "id": "6317",
+      "name": "Commissioners St at Logan Ave",
+      "location": {
+        "latitude": 43.651835,
+        "longitude": -79.337506
+      }
+    },
+    {
+      "id": "6314",
+      "name": "Commissioners St at Bouchette St",
+      "location": {
+        "latitude": 43.650831,
+        "longitude": -79.339932
+      }
+    },
+    {
+      "id": "6319",
+      "name": "Commissioners St at Saulter St",
+      "location": {
+        "latitude": 43.649851,
+        "longitude": -79.342232
+      }
+    },
+    {
+      "id": "16443",
+      "name": "Commissioners St at Don Roadway",
+      "location": {
+        "latitude": 43.648791,
+        "longitude": -79.344715
+      }
+    },
+    {
+      "id": "4892",
+      "name": "Commissioners St at Bouchette St",
+      "location": {
+        "latitude": 43.650492,
+        "longitude": -79.340069
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1973",
+      "next_station": "16197",
+      "value": 0.236,
+      "direction": "to Commissioners via Pape Stn"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "2978",
+      "next_station": "2986",
+      "value": 0.224,
+      "direction": "to Commissioners via Pape Stn"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "8357",
+      "next_station": "8347",
+      "value": 0.058,
+      "direction": "to Commissioners via Pape Stn"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "12127",
+      "next_station": "16696",
+      "value": 0.827,
+      "direction": "to Commissioners via Pape Stn"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "2994",
+      "next_station": "3000",
+      "value": 0.594,
+      "direction": "to Commissioners via Pape Stn"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "6629",
+      "next_station": "6631",
+      "value": 0.997,
+      "direction": "to Commissioners via Pape Stn"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "6287",
+      "next_station": "6284",
+      "value": 0.435,
+      "direction": "to Commissioners via Pape Stn"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "6290",
+      "next_station": "6286",
+      "value": 0.77,
+      "direction": "to Commissioners via Pape Stn"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "4892",
+      "next_station": "16443",
+      "value": 0.0,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "6286",
+      "next_station": "6290",
+      "value": 0.23,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "6284",
+      "next_station": "6287",
+      "value": 0.565,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "6631",
+      "next_station": "6629",
+      "value": 0.003,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "3000",
+      "next_station": "2994",
+      "value": 0.406,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "16696",
+      "next_station": "12127",
+      "value": 0.173,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "8347",
+      "next_station": "8357",
+      "value": 0.942,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "2986",
+      "next_station": "2978",
+      "value": 0.776,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "16197",
+      "next_station": "1973",
+      "value": 0.764,
+      "direction": "to Don Valley Station"
+    }
+  ]
+}

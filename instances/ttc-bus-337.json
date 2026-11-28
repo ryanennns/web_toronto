@@ -1,0 +1,531 @@
+{
+  "id": "ttc-bus-337",
+  "name": "Islington",
+  "short_name": "337",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "3543",
+      "name": "Eighth St at Lake Shore Blvd West North Side",
+      "location": {
+        "latitude": 43.60078,
+        "longitude": -79.506431
+      }
+    },
+    {
+      "id": "11506",
+      "name": "Eighth St at Birmingham St",
+      "location": {
+        "latitude": 43.602795,
+        "longitude": -79.507259
+      }
+    },
+    {
+      "id": "3769",
+      "name": "Islington Ave at Birmingham St North Side",
+      "location": {
+        "latitude": 43.603813,
+        "longitude": -79.506396
+      }
+    },
+    {
+      "id": "3821",
+      "name": "Islington Ave at New Toronto St",
+      "location": {
+        "latitude": 43.60655,
+        "longitude": -79.506452
+      }
+    },
+    {
+      "id": "3804",
+      "name": "Islington Ave at Judson St North Side",
+      "location": {
+        "latitude": 43.614039,
+        "longitude": -79.508392
+      }
+    },
+    {
+      "id": "13922",
+      "name": "791 Islington Ave",
+      "location": {
+        "latitude": 43.616802,
+        "longitude": -79.510286
+      }
+    },
+    {
+      "id": "3787",
+      "name": "Islington Ave at Evans Ave",
+      "location": {
+        "latitude": 43.618201,
+        "longitude": -79.510979
+      }
+    },
+    {
+      "id": "2728",
+      "name": "Islington Ave at The Queensway North Side",
+      "location": {
+        "latitude": 43.624047,
+        "longitude": -79.514742
+      }
+    },
+    {
+      "id": "2714",
+      "name": "Islington Ave at Athol Ave",
+      "location": {
+        "latitude": 43.626717,
+        "longitude": -79.51594
+      }
+    },
+    {
+      "id": "2713",
+      "name": "Islington Ave at Ambleside Ave",
+      "location": {
+        "latitude": 43.629214,
+        "longitude": -79.51696
+      }
+    },
+    {
+      "id": "3849",
+      "name": "Islington Ave at Titan Rd",
+      "location": {
+        "latitude": 43.630726,
+        "longitude": -79.51757
+      }
+    },
+    {
+      "id": "2726",
+      "name": "Islington Ave at Norseman St",
+      "location": {
+        "latitude": 43.634118,
+        "longitude": -79.51889
+      }
+    },
+    {
+      "id": "2730",
+      "name": "Islington Ave at Saybrook Ave",
+      "location": {
+        "latitude": 43.636325,
+        "longitude": -79.519856
+      }
+    },
+    {
+      "id": "2718",
+      "name": "Islington Ave at Bering Ave North Side",
+      "location": {
+        "latitude": 43.639611,
+        "longitude": -79.521176
+      }
+    },
+    {
+      "id": "2733",
+      "name": "Islington Ave at Van Dusen Blvd",
+      "location": {
+        "latitude": 43.641412,
+        "longitude": -79.521938
+      }
+    },
+    {
+      "id": "13363",
+      "name": "Islington Ave at Bloor St West",
+      "location": {
+        "latitude": 43.644497,
+        "longitude": -79.523193
+      }
+    },
+    {
+      "id": "9901",
+      "name": "Islington Ave at Bloor St West North Side",
+      "location": {
+        "latitude": 43.64541,
+        "longitude": -79.523592
+      }
+    },
+    {
+      "id": "3775",
+      "name": "Islington Ave at Cordova Ave North Side",
+      "location": {
+        "latitude": 43.648767,
+        "longitude": -79.525097
+      }
+    },
+    {
+      "id": "3780",
+      "name": "Islington Ave at Dundas St West",
+      "location": {
+        "latitude": 43.651252,
+        "longitude": -79.526155
+      }
+    },
+    {
+      "id": "3773",
+      "name": "Islington Ave at Chestnut Hills Cres",
+      "location": {
+        "latitude": 43.653052,
+        "longitude": -79.527003
+      }
+    },
+    {
+      "id": "3788",
+      "name": "Islington Ave at Fairway Rd North Side",
+      "location": {
+        "latitude": 43.655037,
+        "longitude": -79.527877
+      }
+    },
+    {
+      "id": "3793",
+      "name": "Islington Ave at Finchley Rd",
+      "location": {
+        "latitude": 43.656734,
+        "longitude": -79.528602
+      }
+    },
+    {
+      "id": "3801",
+      "name": "Islington Ave at Hilldowntree Rd",
+      "location": {
+        "latitude": 43.659199,
+        "longitude": -79.529676
+      }
+    },
+    {
+      "id": "3829",
+      "name": "Islington Ave at Rathburn Rd",
+      "location": {
+        "latitude": 43.662257,
+        "longitude": -79.530948
+      }
+    },
+    {
+      "id": "1162",
+      "name": "Islington Ave at Anglesey Blvd",
+      "location": {
+        "latitude": 43.66386,
+        "longitude": -79.531702
+      }
+    },
+    {
+      "id": "3760",
+      "name": "Islington Ave at Aylesbury Rd",
+      "location": {
+        "latitude": 43.666259,
+        "longitude": -79.532744
+      }
+    },
+    {
+      "id": "3808",
+      "name": "Islington Ave at The Kingsway North Side",
+      "location": {
+        "latitude": 43.668756,
+        "longitude": -79.533874
+      }
+    },
+    {
+      "id": "3833",
+      "name": "Islington Ave at Ridgevalley Cres North Side",
+      "location": {
+        "latitude": 43.67211,
+        "longitude": -79.535377
+      }
+    },
+    {
+      "id": "3825",
+      "name": "Islington Ave at Poplar Heights Dr",
+      "location": {
+        "latitude": 43.675562,
+        "longitude": -79.536919
+      }
+    },
+    {
+      "id": "3782",
+      "name": "Islington Ave at Eglinton Ave West",
+      "location": {
+        "latitude": 43.67969,
+        "longitude": -79.538744
+      }
+    },
+    {
+      "id": "3845",
+      "name": "Islington Ave at Summitcrest Dr",
+      "location": {
+        "latitude": 43.683125,
+        "longitude": -79.54029
+      }
+    },
+    {
+      "id": "3776",
+      "name": "Islington Ave at Deerfoot Rd",
+      "location": {
+        "latitude": 43.685138,
+        "longitude": -79.541182
+      }
+    },
+    {
+      "id": "3854",
+      "name": "Islington Ave at The Westway",
+      "location": {
+        "latitude": 43.688485,
+        "longitude": -79.542629
+      }
+    },
+    {
+      "id": "3855",
+      "name": "Islington Ave at Winnipeg Rd",
+      "location": {
+        "latitude": 43.692368,
+        "longitude": -79.544377
+      }
+    },
+    {
+      "id": "3777",
+      "name": "Islington Ave at Dixon Rd",
+      "location": {
+        "latitude": 43.696716,
+        "longitude": -79.546347
+      }
+    },
+    {
+      "id": "3806",
+      "name": "Islington Ave at Kingsview Blvd",
+      "location": {
+        "latitude": 43.699602,
+        "longitude": -79.547712
+      }
+    },
+    {
+      "id": "3840",
+      "name": "Islington Ave at St Andrews Blvd",
+      "location": {
+        "latitude": 43.701229,
+        "longitude": -79.548498
+      }
+    },
+    {
+      "id": "3841",
+      "name": "Islington Ave at St Georges Blvd",
+      "location": {
+        "latitude": 43.703263,
+        "longitude": -79.54944
+      }
+    },
+    {
+      "id": "3815",
+      "name": "Islington Ave at Monogram Pl",
+      "location": {
+        "latitude": 43.70478,
+        "longitude": -79.550106
+      }
+    },
+    {
+      "id": "9509",
+      "name": "Islington Ave at Resources Rd North Side",
+      "location": {
+        "latitude": 43.708432,
+        "longitude": -79.551717
+      }
+    },
+    {
+      "id": "3755",
+      "name": "Islington Ave at Allenby Ave",
+      "location": {
+        "latitude": 43.711273,
+        "longitude": -79.553078
+      }
+    },
+    {
+      "id": "14120",
+      "name": "Islington Ave at Rexdale Blvd North Side",
+      "location": {
+        "latitude": 43.715356,
+        "longitude": -79.555092
+      }
+    },
+    {
+      "id": "3767",
+      "name": "Islington Ave at Bergamot Ave",
+      "location": {
+        "latitude": 43.716748,
+        "longitude": -79.555736
+      }
+    },
+    {
+      "id": "3813",
+      "name": "Islington Ave at Leduc Dr North Side",
+      "location": {
+        "latitude": 43.718689,
+        "longitude": -79.556614
+      }
+    },
+    {
+      "id": "3797",
+      "name": "Islington Ave at Golfdown Dr",
+      "location": {
+        "latitude": 43.720786,
+        "longitude": -79.557601
+      }
+    },
+    {
+      "id": "3785",
+      "name": "Islington Ave at Elmhurst Dr",
+      "location": {
+        "latitude": 43.723031,
+        "longitude": -79.558639
+      }
+    },
+    {
+      "id": "3750",
+      "name": "Islington Ave at Gosfield Gate",
+      "location": {
+        "latitude": 43.725737,
+        "longitude": -79.559925
+      }
+    },
+    {
+      "id": "3795",
+      "name": "Islington Ave at Fordwich Cres",
+      "location": {
+        "latitude": 43.726961,
+        "longitude": -79.560498
+      }
+    },
+    {
+      "id": "3762",
+      "name": "Islington Ave at Barker Ave",
+      "location": {
+        "latitude": 43.73177,
+        "longitude": -79.562725
+      }
+    },
+    {
+      "id": "3836",
+      "name": "Islington Ave at Sandhill Dr North Side",
+      "location": {
+        "latitude": 43.734502,
+        "longitude": -79.563903
+      }
+    },
+    {
+      "id": "3754",
+      "name": "Islington Ave at Albion Rd",
+      "location": {
+        "latitude": 43.736655,
+        "longitude": -79.56489
+      }
+    },
+    {
+      "id": "2711",
+      "name": "Islington Ave at Barkwin Dr",
+      "location": {
+        "latitude": 43.738105,
+        "longitude": -79.565505
+      }
+    },
+    {
+      "id": "2723",
+      "name": "Islington Ave at Kingsmoor Gate North Side",
+      "location": {
+        "latitude": 43.741105,
+        "longitude": -79.56691
+      }
+    },
+    {
+      "id": "2716",
+      "name": "Islington Ave at Beaumonde Heights Dr North Side",
+      "location": {
+        "latitude": 43.742858,
+        "longitude": -79.567695
+      }
+    },
+    {
+      "id": "3791",
+      "name": "Islington Ave at Finch Ave West",
+      "location": {
+        "latitude": 43.745841,
+        "longitude": -79.568376
+      }
+    },
+    {
+      "id": "3847",
+      "name": "2825 Islington Ave",
+      "location": {
+        "latitude": 43.748941,
+        "longitude": -79.567999
+      }
+    },
+    {
+      "id": "3816",
+      "name": "Islington Ave at Milady Rd",
+      "location": {
+        "latitude": 43.752168,
+        "longitude": -79.568109
+      }
+    },
+    {
+      "id": "3779",
+      "name": "Islington Ave at Duncanwoods Dr North Side",
+      "location": {
+        "latitude": 43.754994,
+        "longitude": -79.568713
+      }
+    },
+    {
+      "id": "3851",
+      "name": "Islington Ave at Vanhill Ave",
+      "location": {
+        "latitude": 43.75723,
+        "longitude": -79.569647
+      }
+    },
+    {
+      "id": "3818",
+      "name": "Islington Ave at Millwick Dr",
+      "location": {
+        "latitude": 43.759961,
+        "longitude": -79.571556
+      }
+    },
+    {
+      "id": "3848",
+      "name": "Islington Ave at Thorold Gate North Side",
+      "location": {
+        "latitude": 43.762953,
+        "longitude": -79.573647
+      }
+    },
+    {
+      "id": "9170",
+      "name": "Steeles Ave West Loop at Islington Ave",
+      "location": {
+        "latitude": 43.764093,
+        "longitude": -79.576584
+      }
+    },
+    {
+      "id": "15789",
+      "name": "Kipling Ave at Steeles Ave West South Side",
+      "location": {
+        "latitude": 43.759079,
+        "longitude": -79.589794
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "13363",
+      "next_station": "9901",
+      "value": 0.67,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3795",
+      "next_station": "3750",
+      "value": 0.33,
+      "direction": "to Eighth St at Lake Shore Blvd West North Side"
+    }
+  ]
+}

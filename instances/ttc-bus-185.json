@@ -1,0 +1,187 @@
+{
+  "id": "ttc-bus-185",
+  "name": "Sheppard Central",
+  "short_name": "185",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 2.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14772",
+      "name": "Sheppard-Yonge Station",
+      "location": {
+        "latitude": 43.761886,
+        "longitude": -79.412127
+      }
+    },
+    {
+      "id": "8093",
+      "name": "Sheppard Ave East at Yonge St East Side",
+      "location": {
+        "latitude": 43.761625,
+        "longitude": -79.409843
+      }
+    },
+    {
+      "id": "13563",
+      "name": "Sheppard Ave East at Doris Ave",
+      "location": {
+        "latitude": 43.761942,
+        "longitude": -79.408411
+      }
+    },
+    {
+      "id": "1540",
+      "name": "Sheppard Ave East at Leona Dr",
+      "location": {
+        "latitude": 43.762778,
+        "longitude": -79.404772
+      }
+    },
+    {
+      "id": "1544",
+      "name": "Sheppard Ave East at Willowdale Ave",
+      "location": {
+        "latitude": 43.763809,
+        "longitude": -79.399985
+      }
+    },
+    {
+      "id": "1543",
+      "name": "Sheppard Ave East at Wilfred Ave",
+      "location": {
+        "latitude": 43.764976,
+        "longitude": -79.394809
+      }
+    },
+    {
+      "id": "7152",
+      "name": "Sheppard Ave East at Bayview Ave East Side - Bayview Station",
+      "location": {
+        "latitude": 43.766665,
+        "longitude": -79.387427
+      }
+    },
+    {
+      "id": "13561",
+      "name": "Sheppard Ave East at Barberry Pl",
+      "location": {
+        "latitude": 43.767239,
+        "longitude": -79.385106
+      }
+    },
+    {
+      "id": "7233",
+      "name": "Sheppard Ave East at Rean Dr",
+      "location": {
+        "latitude": 43.767639,
+        "longitude": -79.38331
+      }
+    },
+    {
+      "id": "7184",
+      "name": "Sheppard Ave East at Greenbriar Rd",
+      "location": {
+        "latitude": 43.768237,
+        "longitude": -79.38048
+      }
+    },
+    {
+      "id": "13677",
+      "name": "Sheppard Ave East at Bessarion Rd East Side - Bessarion Station",
+      "location": {
+        "latitude": 43.769184,
+        "longitude": -79.376076
+      }
+    },
+    {
+      "id": "7157",
+      "name": "Sheppard Ave East at Blue Ridge Rd",
+      "location": {
+        "latitude": 43.769539,
+        "longitude": -79.374392
+      }
+    },
+    {
+      "id": "7230",
+      "name": "Sheppard Ave East at Provost Dr East Side",
+      "location": {
+        "latitude": 43.770333,
+        "longitude": -79.370641
+      }
+    },
+    {
+      "id": "7242",
+      "name": "Sheppard Ave East at Old Leslie St - Leslie Station",
+      "location": {
+        "latitude": 43.771198,
+        "longitude": -79.366681
+      }
+    },
+    {
+      "id": "7203",
+      "name": "Sheppard Ave East at Leslie St East Side - North York General Hospital",
+      "location": {
+        "latitude": 43.771591,
+        "longitude": -79.363431
+      }
+    },
+    {
+      "id": "7214",
+      "name": "Sheppard Ave East at Maris Shepway East Side",
+      "location": {
+        "latitude": 43.771924,
+        "longitude": -79.360843
+      }
+    },
+    {
+      "id": "13454",
+      "name": "Sheppard Ave East at Buchan Crt",
+      "location": {
+        "latitude": 43.772377,
+        "longitude": -79.358775
+      }
+    },
+    {
+      "id": "7246",
+      "name": "Sheppard Ave East at Shaughnessy Blvd",
+      "location": {
+        "latitude": 43.773531,
+        "longitude": -79.353473
+      }
+    },
+    {
+      "id": "6349",
+      "name": "Don Mills Rd at Sheppard Ave East North Side",
+      "location": {
+        "latitude": 43.775794,
+        "longitude": -79.347104
+      }
+    },
+    {
+      "id": "14633",
+      "name": "Don Mills Station",
+      "location": {
+        "latitude": 43.775988,
+        "longitude": -79.346987
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7184",
+      "next_station": "13677",
+      "value": 0.254,
+      "direction": "to Don Mills Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "13677",
+      "next_station": "7184",
+      "value": 0.746,
+      "direction": "to Sheppard-Yonge Station"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "ttc-streetcar-507",
+  "name": "Long Branch",
+  "short_name": "507",
+  "mode": "streetcar",
+  "color": "#ED1C24",
+  "max_active_vehicles": 8.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "15155",
+      "name": "Humber Loop at The Queensway",
+      "location": {
+        "latitude": 43.63105,
+        "longitude": -79.479051
+      }
+    },
+    {
+      "id": "5200",
+      "name": "Opposite 2111 Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.628942,
+        "longitude": -79.478392
+      }
+    },
+    {
+      "id": "15746",
+      "name": "2155 Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.626148,
+        "longitude": -79.479707
+      }
+    },
+    {
+      "id": "5196",
+      "name": "Lake Shore Blvd West at Park Lawn Rd West Side",
+      "location": {
+        "latitude": 43.622602,
+        "longitude": -79.481558
+      }
+    },
+    {
+      "id": "5186",
+      "name": "Lake Shore Blvd West at Legion Rd",
+      "location": {
+        "latitude": 43.620622,
+        "longitude": -79.483163
+      }
+    },
+    {
+      "id": "5190",
+      "name": "Lake Shore Blvd West at Louisa St",
+      "location": {
+        "latitude": 43.619048,
+        "longitude": -79.486446
+      }
+    },
+    {
+      "id": "5174",
+      "name": "Lake Shore Blvd West at Burlington St",
+      "location": {
+        "latitude": 43.617446,
+        "longitude": -79.48738
+      }
+    },
+    {
+      "id": "5202",
+      "name": "Lake Shore Blvd West at Superior Ave",
+      "location": {
+        "latitude": 43.615096,
+        "longitude": -79.48869
+      }
+    },
+    {
+      "id": "5193",
+      "name": "Lake Shore Blvd West at Mimico Ave",
+      "location": {
+        "latitude": 43.613855,
+        "longitude": -79.489387
+      }
+    },
+    {
+      "id": "5179",
+      "name": "Lake Shore Blvd West at Hillside Ave",
+      "location": {
+        "latitude": 43.611265,
+        "longitude": -79.490136
+      }
+    },
+    {
+      "id": "5203",
+      "name": "Lake Shore Blvd West at Symons St",
+      "location": {
+        "latitude": 43.608629,
+        "longitude": -79.490452
+      }
+    },
+    {
+      "id": "5198",
+      "name": "Lake Shore Blvd West at Royal York Rd",
+      "location": {
+        "latitude": 43.60382,
+        "longitude": -79.493033
+      }
+    },
+    {
+      "id": "13947",
+      "name": "Lake Shore Blvd West at First St",
+      "location": {
+        "latitude": 43.602383,
+        "longitude": -79.498357
+      }
+    },
+    {
+      "id": "5168",
+      "name": "Lake Shore Blvd West at Third St",
+      "location": {
+        "latitude": 43.601881,
+        "longitude": -79.500644
+      }
+    },
+    {
+      "id": "5171",
+      "name": "Lake Shore Blvd West at Fifth St",
+      "location": {
+        "latitude": 43.601388,
+        "longitude": -79.502863
+      }
+    },
+    {
+      "id": "5180",
+      "name": "Lake Shore Blvd West at Islington Ave",
+      "location": {
+        "latitude": 43.600896,
+        "longitude": -79.505092
+      }
+    },
+    {
+      "id": "5151",
+      "name": "Lake Shore Blvd West at Tenth St",
+      "location": {
+        "latitude": 43.600155,
+        "longitude": -79.508496
+      }
+    },
+    {
+      "id": "5153",
+      "name": "Lake Shore Blvd West at Thirteenth St",
+      "location": {
+        "latitude": 43.599445,
+        "longitude": -79.511706
+      }
+    },
+    {
+      "id": "5181",
+      "name": "Lake Shore Blvd West at Kipling Ave",
+      "location": {
+        "latitude": 43.598331,
+        "longitude": -79.516749
+      }
+    },
+    {
+      "id": "5156",
+      "name": "Lake Shore Blvd West at Twenty Second St",
+      "location": {
+        "latitude": 43.597338,
+        "longitude": -79.521251
+      }
+    },
+    {
+      "id": "5158",
+      "name": "Lake Shore Blvd West at Twenty Sixth St",
+      "location": {
+        "latitude": 43.596668,
+        "longitude": -79.524268
+      }
+    },
+    {
+      "id": "5161",
+      "name": "Lake Shore Blvd West at Twenty Ninth St",
+      "location": {
+        "latitude": 43.595809,
+        "longitude": -79.528185
+      }
+    },
+    {
+      "id": "5162",
+      "name": "Lake Shore Blvd West at Thirtieth St",
+      "location": {
+        "latitude": 43.595472,
+        "longitude": -79.52966
+      }
+    },
+    {
+      "id": "5188",
+      "name": "Lake Shore Blvd West at Long Branch Ave",
+      "location": {
+        "latitude": 43.594693,
+        "longitude": -79.53303
+      }
+    },
+    {
+      "id": "5165",
+      "name": "Lake Shore Blvd West at Thirty Seventh St",
+      "location": {
+        "latitude": 43.593494,
+        "longitude": -79.537978
+      }
+    },
+    {
+      "id": "5511",
+      "name": "Long Branch Loop - Long Branch GO Station",
+      "location": {
+        "latitude": 43.591811,
+        "longitude": -79.544124
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "15746",
+      "next_station": "5196",
+      "value": 0.927,
+      "direction": "to Long Branch"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "5203",
+      "next_station": "5198",
+      "value": 0.18,
+      "direction": "to Long Branch"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "5151",
+      "next_station": "5153",
+      "value": 0.51,
+      "direction": "to Long Branch"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "5162",
+      "next_station": "5188",
+      "value": 0.965,
+      "direction": "to Long Branch"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "5188",
+      "next_station": "5162",
+      "value": 0.035,
+      "direction": "to Humber Loop at The Queensway"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "5153",
+      "next_station": "5151",
+      "value": 0.49,
+      "direction": "to Humber Loop at The Queensway"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "5198",
+      "next_station": "5203",
+      "value": 0.82,
+      "direction": "to Humber Loop at The Queensway"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "5196",
+      "next_station": "15746",
+      "value": 0.073,
+      "direction": "to Humber Loop at The Queensway"
+    }
+  ]
+}

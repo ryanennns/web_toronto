@@ -1,0 +1,282 @@
+{
+  "id": "ttc-bus-107",
+  "name": "Alness-Chesswood",
+  "short_name": "107",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14657",
+      "name": "Sheppard West Station",
+      "location": {
+        "latitude": 43.748718,
+        "longitude": -79.461907
+      }
+    },
+    {
+      "id": "7275",
+      "name": "Sheppard Ave West at Dufferin St - Sheppard West Station",
+      "location": {
+        "latitude": 43.750543,
+        "longitude": -79.462607
+      }
+    },
+    {
+      "id": "4596",
+      "name": "Sheppard Ave West at Kodiak Cres (South)",
+      "location": {
+        "latitude": 43.751865,
+        "longitude": -79.466919
+      }
+    },
+    {
+      "id": "9093",
+      "name": "23 Kodiak Cres",
+      "location": {
+        "latitude": 43.75418,
+        "longitude": -79.466081
+      }
+    },
+    {
+      "id": "9094",
+      "name": "Kodiak Cres at Whitehorse Rd",
+      "location": {
+        "latitude": 43.754826,
+        "longitude": -79.468832
+      }
+    },
+    {
+      "id": "9095",
+      "name": "Whitehorse Rd at Rimrock Rd",
+      "location": {
+        "latitude": 43.756138,
+        "longitude": -79.471076
+      }
+    },
+    {
+      "id": "9096",
+      "name": "Whitehorse Rd at Steeprock Dr",
+      "location": {
+        "latitude": 43.758263,
+        "longitude": -79.472177
+      }
+    },
+    {
+      "id": "9097",
+      "name": "Steeprock Dr at Chesswood Dr",
+      "location": {
+        "latitude": 43.75741,
+        "longitude": -79.474874
+      }
+    },
+    {
+      "id": "3434",
+      "name": "Chesswood Dr at Vanley Cres (South)",
+      "location": {
+        "latitude": 43.759446,
+        "longitude": -79.477988
+      }
+    },
+    {
+      "id": "16425",
+      "name": "4425 Chesswood Dr",
+      "location": {
+        "latitude": 43.76146,
+        "longitude": -79.477471
+      }
+    },
+    {
+      "id": "3426",
+      "name": "Chesswood Dr at Champagne Dr",
+      "location": {
+        "latitude": 43.764125,
+        "longitude": -79.476417
+      }
+    },
+    {
+      "id": "16666",
+      "name": "335 Champagne Dr",
+      "location": {
+        "latitude": 43.765075,
+        "longitude": -79.47285
+      }
+    },
+    {
+      "id": "15626",
+      "name": "Champagne Dr at Finch Ave West",
+      "location": {
+        "latitude": 43.767311,
+        "longitude": -79.471206
+      }
+    },
+    {
+      "id": "16659",
+      "name": "Alness St at York Univeristy Busway",
+      "location": {
+        "latitude": 43.771108,
+        "longitude": -79.47206
+      }
+    },
+    {
+      "id": "14840",
+      "name": "Martin Ross Ave at Alness St West Side",
+      "location": {
+        "latitude": 43.774145,
+        "longitude": -79.4742
+      }
+    },
+    {
+      "id": "1280",
+      "name": "Martin Ross Ave at Brisbane Rd (West)",
+      "location": {
+        "latitude": 43.773686,
+        "longitude": -79.476268
+      }
+    },
+    {
+      "id": "1284",
+      "name": "Martin Ross Ave at Flint Rd",
+      "location": {
+        "latitude": 43.77284,
+        "longitude": -79.480089
+      }
+    },
+    {
+      "id": "1065",
+      "name": "Flint Rd at Supertest Rd",
+      "location": {
+        "latitude": 43.775121,
+        "longitude": -79.481022
+      }
+    },
+    {
+      "id": "15630",
+      "name": "Opposite 660 Supertest Rd",
+      "location": {
+        "latitude": 43.776047,
+        "longitude": -79.477592
+      }
+    },
+    {
+      "id": "16662",
+      "name": "Alness St at Supertest Rd",
+      "location": {
+        "latitude": 43.777076,
+        "longitude": -79.474463
+      }
+    },
+    {
+      "id": "1",
+      "name": "Alness St at Dolomite Dr",
+      "location": {
+        "latitude": 43.779379,
+        "longitude": -79.475402
+      }
+    },
+    {
+      "id": "3",
+      "name": "Alness St at Flint Rd",
+      "location": {
+        "latitude": 43.781744,
+        "longitude": -79.477584
+      }
+    },
+    {
+      "id": "16419",
+      "name": "Steeles Ave West at Alness St West Side",
+      "location": {
+        "latitude": 43.784591,
+        "longitude": -79.481821
+      }
+    },
+    {
+      "id": "8264",
+      "name": "Steeles Ave West at Capstan Gate",
+      "location": {
+        "latitude": 43.783447,
+        "longitude": -79.487039
+      }
+    },
+    {
+      "id": "4529",
+      "name": "Petrolia Rd at Steeles Ave West South Side",
+      "location": {
+        "latitude": 43.781756,
+        "longitude": -79.489815
+      }
+    },
+    {
+      "id": "4530",
+      "name": "Petrolia Rd at Wildcat Rd",
+      "location": {
+        "latitude": 43.778354,
+        "longitude": -79.488489
+      }
+    },
+    {
+      "id": "4527",
+      "name": "Petrolia Rd at Canarctic Dr",
+      "location": {
+        "latitude": 43.776388,
+        "longitude": -79.488995
+      }
+    },
+    {
+      "id": "3401",
+      "name": "Canarctic Dr at Keele St",
+      "location": {
+        "latitude": 43.775507,
+        "longitude": -79.493063
+      }
+    },
+    {
+      "id": "13374",
+      "name": "Keele St at The Pond Rd South Side",
+      "location": {
+        "latitude": 43.771671,
+        "longitude": -79.493292
+      }
+    },
+    {
+      "id": "4014",
+      "name": "Keele St at Murray Ross Pkwy",
+      "location": {
+        "latitude": 43.767461,
+        "longitude": -79.492384
+      }
+    },
+    {
+      "id": "15568",
+      "name": "Finch West Station",
+      "location": {
+        "latitude": 43.764723,
+        "longitude": -79.49081
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16666",
+      "next_station": "15626",
+      "value": 0.488,
+      "direction": "to Finch West Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "15568",
+      "next_station": "4014",
+      "value": 0.0,
+      "direction": "to Sheppard West Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "15626",
+      "next_station": "16666",
+      "value": 0.512,
+      "direction": "to Sheppard West Station"
+    }
+  ]
+}

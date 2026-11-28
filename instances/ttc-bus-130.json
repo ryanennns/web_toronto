@@ -1,0 +1,258 @@
+{
+  "id": "ttc-bus-130",
+  "name": "Middlefield",
+  "short_name": "130",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 2.5,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14769",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774322,
+        "longitude": -79.257944
+      }
+    },
+    {
+      "id": "16529",
+      "name": "McCowan Rd at 300 Consilium Pl",
+      "location": {
+        "latitude": 43.778273,
+        "longitude": -79.253618
+      }
+    },
+    {
+      "id": "12078",
+      "name": "McCowan Rd at Highway 401",
+      "location": {
+        "latitude": 43.782557,
+        "longitude": -79.255208
+      }
+    },
+    {
+      "id": "1308",
+      "name": "McCowan Rd at Milner Ave North Side",
+      "location": {
+        "latitude": 43.785961,
+        "longitude": -79.256495
+      }
+    },
+    {
+      "id": "1300",
+      "name": "McCowan Rd at Invergordon Ave",
+      "location": {
+        "latitude": 43.787318,
+        "longitude": -79.257047
+      }
+    },
+    {
+      "id": "1317",
+      "name": "McCowan Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.789465,
+        "longitude": -79.258561
+      }
+    },
+    {
+      "id": "1310",
+      "name": "McCowan Rd at Nugget Ave",
+      "location": {
+        "latitude": 43.791895,
+        "longitude": -79.259599
+      }
+    },
+    {
+      "id": "1289",
+      "name": "McCowan Rd at Commander Blvd North Side",
+      "location": {
+        "latitude": 43.796506,
+        "longitude": -79.261528
+      }
+    },
+    {
+      "id": "1307",
+      "name": "McCowan Rd at Middlefield Rd",
+      "location": {
+        "latitude": 43.798532,
+        "longitude": -79.262287
+      }
+    },
+    {
+      "id": "6599",
+      "name": "Middlefield Rd at Opposite Walkway to Bushcroft Grove",
+      "location": {
+        "latitude": 43.799133,
+        "longitude": -79.260164
+      }
+    },
+    {
+      "id": "6583",
+      "name": "Middlefield Rd at Compass Crt",
+      "location": {
+        "latitude": 43.801894,
+        "longitude": -79.256693
+      }
+    },
+    {
+      "id": "6601",
+      "name": "Middlefield Rd at Opposite Walkway to Buckhurst Cres",
+      "location": {
+        "latitude": 43.805305,
+        "longitude": -79.254551
+      }
+    },
+    {
+      "id": "13896",
+      "name": "Middlefield Rd at Orator Gate North Side",
+      "location": {
+        "latitude": 43.808245,
+        "longitude": -79.256455
+      }
+    },
+    {
+      "id": "6585",
+      "name": "Middlefield Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.809741,
+        "longitude": -79.257418
+      }
+    },
+    {
+      "id": "15539",
+      "name": "Middlefield Rd at Arbor Low Gate",
+      "location": {
+        "latitude": 43.81158,
+        "longitude": -79.258298
+      }
+    },
+    {
+      "id": "6597",
+      "name": "Middlefield Rd at Richmond Park Blvd",
+      "location": {
+        "latitude": 43.814165,
+        "longitude": -79.259442
+      }
+    },
+    {
+      "id": "6589",
+      "name": "Middlefield Rd at Nashdene Rd North Side",
+      "location": {
+        "latitude": 43.817581,
+        "longitude": -79.260909
+      }
+    },
+    {
+      "id": "6587",
+      "name": "Middlefield Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.81994,
+        "longitude": -79.261898
+      }
+    },
+    {
+      "id": "6562",
+      "name": "McNicoll Ave at Tiffield Rd East Side",
+      "location": {
+        "latitude": 43.820863,
+        "longitude": -79.259952
+      }
+    },
+    {
+      "id": "10833",
+      "name": "Maybrook Dr at McNicoll Ave North Side",
+      "location": {
+        "latitude": 43.822016,
+        "longitude": -79.259554
+      }
+    },
+    {
+      "id": "6559",
+      "name": "61 Maybrook Dr",
+      "location": {
+        "latitude": 43.823488,
+        "longitude": -79.260369
+      }
+    },
+    {
+      "id": "10237",
+      "name": "Maybrook Dr at Newmill Gate",
+      "location": {
+        "latitude": 43.825459,
+        "longitude": -79.261236
+      }
+    },
+    {
+      "id": "10236",
+      "name": "Maybrook Dr at Passmore Ave",
+      "location": {
+        "latitude": 43.827861,
+        "longitude": -79.261674
+      }
+    },
+    {
+      "id": "11601",
+      "name": "Passmore Ave at Middlefield Rd",
+      "location": {
+        "latitude": 43.827482,
+        "longitude": -79.265057
+      }
+    },
+    {
+      "id": "16422",
+      "name": "Middlefield Rd at Select Ave North Side",
+      "location": {
+        "latitude": 43.829747,
+        "longitude": -79.266431
+      }
+    },
+    {
+      "id": "11605",
+      "name": "Middlefield Rd at Steeles Ave East",
+      "location": {
+        "latitude": 43.832509,
+        "longitude": -79.267626
+      }
+    },
+    {
+      "id": "10921",
+      "name": "Middlefield Rd at Steeles Ave East North Side",
+      "location": {
+        "latitude": 43.833459,
+        "longitude": -79.267992
+      }
+    },
+    {
+      "id": "10920",
+      "name": "Middlefield Rd Loop at Steeles Ave East",
+      "location": {
+        "latitude": 43.835135,
+        "longitude": -79.268277
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1310",
+      "next_station": "1289",
+      "value": 0.855,
+      "direction": "to Steeles via Maybrook"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "10920",
+      "next_station": "10921",
+      "value": 0.0,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "1289",
+      "next_station": "1310",
+      "value": 0.145,
+      "direction": "to Scarborough Centre Station"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "ttc-bus-90",
+  "name": "Vaughan",
+  "short_name": "90",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 5.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14779",
+      "name": "St Clair West Station",
+      "location": {
+        "latitude": 43.684231,
+        "longitude": -79.415227
+      }
+    },
+    {
+      "id": "14337",
+      "name": "St Clair Ave West at Bathurst St West Side",
+      "location": {
+        "latitude": 43.683061,
+        "longitude": -79.418852
+      }
+    },
+    {
+      "id": "8421",
+      "name": "Vaughan Rd at St Clair Ave West North Side",
+      "location": {
+        "latitude": 43.683145,
+        "longitude": -79.420586
+      }
+    },
+    {
+      "id": "8415",
+      "name": "Vaughan Rd at Louise Ave",
+      "location": {
+        "latitude": 43.684178,
+        "longitude": -79.421198
+      }
+    },
+    {
+      "id": "8418",
+      "name": "Vaughan Rd at Maplewood Ave",
+      "location": {
+        "latitude": 43.685654,
+        "longitude": -79.421833
+      }
+    },
+    {
+      "id": "8413",
+      "name": "Vaughan Rd at Kenwood Ave",
+      "location": {
+        "latitude": 43.68762,
+        "longitude": -79.423454
+      }
+    },
+    {
+      "id": "8411",
+      "name": "Vaughan Rd at Humewood Dr",
+      "location": {
+        "latitude": 43.688858,
+        "longitude": -79.428144
+      }
+    },
+    {
+      "id": "8404",
+      "name": "Vaughan Rd at Arlington Ave",
+      "location": {
+        "latitude": 43.688873,
+        "longitude": -79.431524
+      }
+    },
+    {
+      "id": "8423",
+      "name": "Vaughan Rd at Winona Dr West Side",
+      "location": {
+        "latitude": 43.690283,
+        "longitude": -79.43633
+      }
+    },
+    {
+      "id": "11830",
+      "name": "Vaughan Rd at Glenora Ave",
+      "location": {
+        "latitude": 43.691416,
+        "longitude": -79.438569
+      }
+    },
+    {
+      "id": "11831",
+      "name": "Vaughan Rd at Oakwood Ave",
+      "location": {
+        "latitude": 43.692555,
+        "longitude": -79.440589
+      }
+    },
+    {
+      "id": "5896",
+      "name": "Oakwood Ave at Clovelly Ave",
+      "location": {
+        "latitude": 43.694727,
+        "longitude": -79.441622
+      }
+    },
+    {
+      "id": "5903",
+      "name": "Oakwood Ave at Eglinton Ave West",
+      "location": {
+        "latitude": 43.696886,
+        "longitude": -79.442511
+      }
+    },
+    {
+      "id": "2379",
+      "name": "Eglinton Ave West at Marlee Ave",
+      "location": {
+        "latitude": 43.697932,
+        "longitude": -79.439508
+      }
+    },
+    {
+      "id": "14679",
+      "name": "Cedarvale Station",
+      "location": {
+        "latitude": 43.6997,
+        "longitude": -79.436081
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8415",
+      "next_station": "8418",
+      "value": 0.837,
+      "direction": "to Cedarvale Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "8423",
+      "next_station": "11830",
+      "value": 0.376,
+      "direction": "to Cedarvale Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "14679",
+      "next_station": "2379",
+      "value": 0.0,
+      "direction": "to St Clair West Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "11830",
+      "next_station": "8423",
+      "value": 0.624,
+      "direction": "to St Clair West Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "8418",
+      "next_station": "8415",
+      "value": 0.163,
+      "direction": "to St Clair West Station"
+    }
+  ]
+}

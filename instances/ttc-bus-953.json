@@ -1,0 +1,457 @@
+{
+  "id": "ttc-bus-953",
+  "name": "Steeles East Express",
+  "short_name": "953",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 20.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14990",
+      "name": "Morningside Ave at Staines Rd North Side",
+      "location": {
+        "latitude": 43.819734,
+        "longitude": -79.221875
+      }
+    },
+    {
+      "id": "14991",
+      "name": "Morningside Ave at Plantain Way",
+      "location": {
+        "latitude": 43.82109,
+        "longitude": -79.226349
+      }
+    },
+    {
+      "id": "13906",
+      "name": "Nightstar Rd at Morningside Ave North Side",
+      "location": {
+        "latitude": 43.823402,
+        "longitude": -79.230475
+      }
+    },
+    {
+      "id": "14104",
+      "name": "2851 Morningside Ave Walkway to Raponi Cir",
+      "location": {
+        "latitude": 43.826549,
+        "longitude": -79.232874
+      }
+    },
+    {
+      "id": "13907",
+      "name": "Oasis Blvd at Seasons Dr",
+      "location": {
+        "latitude": 43.829031,
+        "longitude": -79.233701
+      }
+    },
+    {
+      "id": "14105",
+      "name": "Seasons Dr at Canoe Cres (West)",
+      "location": {
+        "latitude": 43.829267,
+        "longitude": -79.228259
+      }
+    },
+    {
+      "id": "14989",
+      "name": "Staines Rd at Seasons Dr North Side",
+      "location": {
+        "latitude": 43.830857,
+        "longitude": -79.223769
+      }
+    },
+    {
+      "id": "14987",
+      "name": "Staines Rd at Rivendell Trail",
+      "location": {
+        "latitude": 43.833283,
+        "longitude": -79.224968
+      }
+    },
+    {
+      "id": "14986",
+      "name": "Staines Rd at Hepatica St",
+      "location": {
+        "latitude": 43.834895,
+        "longitude": -79.22975
+      }
+    },
+    {
+      "id": "14983",
+      "name": "Staines Rd at Quietbrook Cres (South)",
+      "location": {
+        "latitude": 43.837151,
+        "longitude": -79.231588
+      }
+    },
+    {
+      "id": "14423",
+      "name": "Staines Rd at Palk Lane North Side",
+      "location": {
+        "latitude": 43.840107,
+        "longitude": -79.231969
+      }
+    },
+    {
+      "id": "14379",
+      "name": "Steeles Ave East at Eastvale Rd",
+      "location": {
+        "latitude": 43.83816,
+        "longitude": -79.245033
+      }
+    },
+    {
+      "id": "15193",
+      "name": "Tapscott Rd at Select Ave",
+      "location": {
+        "latitude": 43.833518,
+        "longitude": -79.246834
+      }
+    },
+    {
+      "id": "16256",
+      "name": "Morningside Ave at Passmore Ave",
+      "location": {
+        "latitude": 43.833489,
+        "longitude": -79.241136
+      }
+    },
+    {
+      "id": "16252",
+      "name": "Morningside Ave at Passmore Ave - Amazon Fulfillment Centre",
+      "location": {
+        "latitude": 43.835793,
+        "longitude": -79.242093
+      }
+    },
+    {
+      "id": "14379-2",
+      "name": "Steeles Ave East at Eastvale Rd",
+      "location": {
+        "latitude": 43.83816,
+        "longitude": -79.245033
+      }
+    },
+    {
+      "id": "11611",
+      "name": "Steeles Ave East at Markham Rd West Side",
+      "location": {
+        "latitude": 43.836512,
+        "longitude": -79.25219
+      }
+    },
+    {
+      "id": "14603",
+      "name": "Steeles Ave East at Marydale Ave",
+      "location": {
+        "latitude": 43.83606,
+        "longitude": -79.254107
+      }
+    },
+    {
+      "id": "11612",
+      "name": "Steeles Ave East at Walkway to Irenemount Cres",
+      "location": {
+        "latitude": 43.835243,
+        "longitude": -79.257531
+      }
+    },
+    {
+      "id": "11613",
+      "name": "Steeles Ave East at Shadlock St",
+      "location": {
+        "latitude": 43.834486,
+        "longitude": -79.260884
+      }
+    },
+    {
+      "id": "11614",
+      "name": "Steeles Ave East at Walkway to Joycedale St",
+      "location": {
+        "latitude": 43.833683,
+        "longitude": -79.264264
+      }
+    },
+    {
+      "id": "11615",
+      "name": "Steeles Ave East at Middlefield Rd",
+      "location": {
+        "latitude": 43.832924,
+        "longitude": -79.267602
+      }
+    },
+    {
+      "id": "12077",
+      "name": "Steeles Ave East at Walkway to Norn Cres",
+      "location": {
+        "latitude": 43.832317,
+        "longitude": -79.270029
+      }
+    },
+    {
+      "id": "16669",
+      "name": "Steeles Ave East at McCowan Rd West Side",
+      "location": {
+        "latitude": 43.830858,
+        "longitude": -79.27639
+      }
+    },
+    {
+      "id": "9833",
+      "name": "Steeles Ave East at Brimley Rd",
+      "location": {
+        "latitude": 43.828448,
+        "longitude": -79.286833
+      }
+    },
+    {
+      "id": "9787",
+      "name": "Steeles Ave East at Midland Ave",
+      "location": {
+        "latitude": 43.826099,
+        "longitude": -79.297089
+      }
+    },
+    {
+      "id": "10479",
+      "name": "Steeles Ave East at Milliken GO Station",
+      "location": {
+        "latitude": 43.824833,
+        "longitude": -79.302471
+      }
+    },
+    {
+      "id": "13448",
+      "name": "Steeles Ave East at Kennedy Rd",
+      "location": {
+        "latitude": 43.823904,
+        "longitude": -79.306817
+      }
+    },
+    {
+      "id": "9355",
+      "name": "Steeles Ave East at Birchmount Rd",
+      "location": {
+        "latitude": 43.821577,
+        "longitude": -79.316703
+      }
+    },
+    {
+      "id": "9357",
+      "name": "Steeles Ave East at Warden Ave",
+      "location": {
+        "latitude": 43.819848,
+        "longitude": -79.324123
+      }
+    },
+    {
+      "id": "8218",
+      "name": "Steeles Ave East at Esna Park Dr",
+      "location": {
+        "latitude": 43.817107,
+        "longitude": -79.336038
+      }
+    },
+    {
+      "id": "8241",
+      "name": "Steeles Ave East at Victoria Park Ave West Side",
+      "location": {
+        "latitude": 43.815581,
+        "longitude": -79.342182
+      }
+    },
+    {
+      "id": "8250",
+      "name": "Steeles Ave East at Woodbine Ave",
+      "location": {
+        "latitude": 43.814178,
+        "longitude": -79.348291
+      }
+    },
+    {
+      "id": "8215",
+      "name": "Steeles Ave East at Don Mills Rd",
+      "location": {
+        "latitude": 43.811361,
+        "longitude": -79.360551
+      }
+    },
+    {
+      "id": "8229",
+      "name": "Steeles Ave East at Leslie St",
+      "location": {
+        "latitude": 43.808687,
+        "longitude": -79.372445
+      }
+    },
+    {
+      "id": "8210",
+      "name": "Steeles Ave East at Bayview Ave West Side",
+      "location": {
+        "latitude": 43.803048,
+        "longitude": -79.397598
+      }
+    },
+    {
+      "id": "9059",
+      "name": "Yonge St at Steeles Ave West South Side",
+      "location": {
+        "latitude": 43.79729,
+        "longitude": -79.42005
+      }
+    },
+    {
+      "id": "14683",
+      "name": "Finch Station",
+      "location": {
+        "latitude": 43.780942,
+        "longitude": -79.414829
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "13906",
+      "next_station": "14104",
+      "value": 0.852,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14983",
+      "next_station": "14423",
+      "value": 0.347,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "16256",
+      "next_station": "16252",
+      "value": 0.07,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "11614",
+      "next_station": "11615",
+      "value": 0.264,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "9833",
+      "next_station": "9787",
+      "value": 0.544,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "9355",
+      "next_station": "9357",
+      "value": 0.402,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "8241",
+      "next_station": "8250",
+      "value": 0.774,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "8229",
+      "next_station": "8210",
+      "value": 0.07,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "8210",
+      "next_station": "9059",
+      "value": 0.174,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "9059",
+      "next_station": "14683",
+      "value": 0.384,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "14683",
+      "next_station": "9059",
+      "value": 0.616,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "9059",
+      "next_station": "8210",
+      "value": 0.826,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "8210",
+      "next_station": "8229",
+      "value": 0.93,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "8250",
+      "next_station": "8241",
+      "value": 0.226,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "9357",
+      "next_station": "9355",
+      "value": 0.598,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "9787",
+      "next_station": "9833",
+      "value": 0.456,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "11615",
+      "next_station": "11614",
+      "value": 0.736,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "16252",
+      "next_station": "16256",
+      "value": 0.93,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "14423",
+      "next_station": "14983",
+      "value": 0.653,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "14104",
+      "next_station": "13906",
+      "value": 0.148,
+      "direction": "to Morningside Ave at Staines Rd North Side"
+    }
+  ]
+}

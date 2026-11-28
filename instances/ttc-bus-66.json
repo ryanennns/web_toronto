@@ -1,0 +1,277 @@
+{
+  "id": "ttc-bus-66",
+  "name": "Prince Edward",
+  "short_name": "66",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 8.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14742",
+      "name": "Old Mill Station",
+      "location": {
+        "latitude": 43.650156,
+        "longitude": -79.495072
+      }
+    },
+    {
+      "id": "16408",
+      "name": "Bloor St West at The Kingsway West Side",
+      "location": {
+        "latitude": 43.650065,
+        "longitude": -79.499803
+      }
+    },
+    {
+      "id": "6771",
+      "name": "Prince Edward Dr South at Bloor St West South Side",
+      "location": {
+        "latitude": 43.648017,
+        "longitude": -79.505305
+      }
+    },
+    {
+      "id": "6767",
+      "name": "Prince Edward Dr South at Ashton Manor",
+      "location": {
+        "latitude": 43.64608,
+        "longitude": -79.504461
+      }
+    },
+    {
+      "id": "6778",
+      "name": "Prince Edward Dr South at Glenroy Ave",
+      "location": {
+        "latitude": 43.643687,
+        "longitude": -79.503444
+      }
+    },
+    {
+      "id": "6794",
+      "name": "Prince Edward Dr South at Sunnylea Ave West",
+      "location": {
+        "latitude": 43.641652,
+        "longitude": -79.502575
+      }
+    },
+    {
+      "id": "6777",
+      "name": "Prince Edward Dr South at Glenellen Dr West",
+      "location": {
+        "latitude": 43.639644,
+        "longitude": -79.501717
+      }
+    },
+    {
+      "id": "6775",
+      "name": "Prince Edward Dr South at Fairmar Ave",
+      "location": {
+        "latitude": 43.637559,
+        "longitude": -79.500826
+      }
+    },
+    {
+      "id": "13426",
+      "name": "Prince Edward Dr South at Berry Rd",
+      "location": {
+        "latitude": 43.634976,
+        "longitude": -79.499704
+      }
+    },
+    {
+      "id": "6260",
+      "name": "Berry Rd at Minstrel Dr",
+      "location": {
+        "latitude": 43.635106,
+        "longitude": -79.497939
+      }
+    },
+    {
+      "id": "6259",
+      "name": "Berry Rd at Glenn Murray Dr",
+      "location": {
+        "latitude": 43.635583,
+        "longitude": -79.495793
+      }
+    },
+    {
+      "id": "11091",
+      "name": "Berry Rd at Park Lawn Rd",
+      "location": {
+        "latitude": 43.635915,
+        "longitude": -79.494083
+      }
+    },
+    {
+      "id": "10124",
+      "name": "Park Lawn Rd at Keywell Crt",
+      "location": {
+        "latitude": 43.634822,
+        "longitude": -79.492952
+      }
+    },
+    {
+      "id": "10125",
+      "name": "Park Lawn Rd at Park Lane",
+      "location": {
+        "latitude": 43.633116,
+        "longitude": -79.492224
+      }
+    },
+    {
+      "id": "10126",
+      "name": "Park Lawn Rd at Lorne Ave",
+      "location": {
+        "latitude": 43.630874,
+        "longitude": -79.491255
+      }
+    },
+    {
+      "id": "10127",
+      "name": "Park Lawn Rd at The Queensway South Side",
+      "location": {
+        "latitude": 43.628662,
+        "longitude": -79.490031
+      }
+    },
+    {
+      "id": "10128",
+      "name": "134 Park Lawn Rd",
+      "location": {
+        "latitude": 43.626778,
+        "longitude": -79.487561
+      }
+    },
+    {
+      "id": "13697",
+      "name": "Park Lawn Rd at Gardiner Expressway WB On Ramp)",
+      "location": {
+        "latitude": 43.625856,
+        "longitude": -79.486331
+      }
+    },
+    {
+      "id": "10129",
+      "name": "88 Park Lawn Rd",
+      "location": {
+        "latitude": 43.624275,
+        "longitude": -79.48426
+      }
+    },
+    {
+      "id": "10130",
+      "name": "Park Lawn Rd at Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.622987,
+        "longitude": -79.481651
+      }
+    },
+    {
+      "id": "10116",
+      "name": "Marine Parade Dr Loop at Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.622551,
+        "longitude": -79.480911
+      }
+    },
+    {
+      "id": "14542",
+      "name": "Opposite 2155 Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.625719,
+        "longitude": -79.479637
+      }
+    },
+    {
+      "id": "14543",
+      "name": "Lake Shore Blvd West at Brookers Lane",
+      "location": {
+        "latitude": 43.62699,
+        "longitude": -79.479017
+      }
+    },
+    {
+      "id": "14544",
+      "name": "Marine Parade Dr (East) at Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.62998,
+        "longitude": -79.476401
+      }
+    },
+    {
+      "id": "14545",
+      "name": "58 Marine Parade Dr",
+      "location": {
+        "latitude": 43.626687,
+        "longitude": -79.476853
+      }
+    },
+    {
+      "id": "16403",
+      "name": "Marine Parade Dr at Silver Moon Dr",
+      "location": {
+        "latitude": 43.624651,
+        "longitude": -79.477619
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16408",
+      "next_station": "6771",
+      "value": 0.806,
+      "direction": "to Lake Shore"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "6775",
+      "next_station": "13426",
+      "value": 0.832,
+      "direction": "to Lake Shore"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "10127",
+      "next_station": "10128",
+      "value": 0.592,
+      "direction": "to Lake Shore"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "14543",
+      "next_station": "14544",
+      "value": 0.544,
+      "direction": "to Lake Shore"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "14544",
+      "next_station": "14543",
+      "value": 0.456,
+      "direction": "to Old Mill Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "10128",
+      "next_station": "10127",
+      "value": 0.408,
+      "direction": "to Old Mill Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "13426",
+      "next_station": "6775",
+      "value": 0.168,
+      "direction": "to Old Mill Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "6771",
+      "next_station": "16408",
+      "value": 0.194,
+      "direction": "to Old Mill Station"
+    }
+  ]
+}

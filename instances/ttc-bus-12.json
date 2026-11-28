@@ -1,0 +1,499 @@
+{
+  "id": "ttc-bus-12",
+  "name": "Kingston Rd",
+  "short_name": "12",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 10.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14788",
+      "name": "Victoria Park Station",
+      "location": {
+        "latitude": 43.694329,
+        "longitude": -79.288637
+      }
+    },
+    {
+      "id": "14962",
+      "name": "Victoria Park Ave at Denton Ave",
+      "location": {
+        "latitude": 43.692935,
+        "longitude": -79.289196
+      }
+    },
+    {
+      "id": "4690",
+      "name": "Victoria Park Ave at Danforth Ave",
+      "location": {
+        "latitude": 43.691357,
+        "longitude": -79.288525
+      }
+    },
+    {
+      "id": "4692",
+      "name": "Victoria Park Ave at Gerrard St East",
+      "location": {
+        "latitude": 43.687541,
+        "longitude": -79.286934
+      }
+    },
+    {
+      "id": "4696",
+      "name": "Victoria Park Ave at Swanwick Ave",
+      "location": {
+        "latitude": 43.685254,
+        "longitude": -79.285963
+      }
+    },
+    {
+      "id": "9414",
+      "name": "Victoria Park Ave at Woodale Ave",
+      "location": {
+        "latitude": 43.683422,
+        "longitude": -79.28521
+      }
+    },
+    {
+      "id": "9415",
+      "name": "Victoria Park Ave at Meadow Ave",
+      "location": {
+        "latitude": 43.681801,
+        "longitude": -79.28454
+      }
+    },
+    {
+      "id": "3344",
+      "name": "Kingston Rd at Victoria Park Ave East Side",
+      "location": {
+        "latitude": 43.680773,
+        "longitude": -79.28358
+      }
+    },
+    {
+      "id": "11840",
+      "name": "Kingston Rd at Blantyre Ave",
+      "location": {
+        "latitude": 43.681329,
+        "longitude": -79.281449
+      }
+    },
+    {
+      "id": "4221",
+      "name": "Kingston Rd at Fallingbrook Rd",
+      "location": {
+        "latitude": 43.682141,
+        "longitude": -79.27935
+      }
+    },
+    {
+      "id": "4270",
+      "name": "Kingston Rd at Wood Glen Rd",
+      "location": {
+        "latitude": 43.684071,
+        "longitude": -79.27612
+      }
+    },
+    {
+      "id": "15211",
+      "name": "Kingston Rd at Queensbury Ave",
+      "location": {
+        "latitude": 43.685301,
+        "longitude": -79.274394
+      }
+    },
+    {
+      "id": "4267",
+      "name": "Kingston Rd at Warden Ave",
+      "location": {
+        "latitude": 43.687592,
+        "longitude": -79.271014
+      }
+    },
+    {
+      "id": "4235",
+      "name": "Kingston Rd at Manderley Dr",
+      "location": {
+        "latitude": 43.688668,
+        "longitude": -79.269367
+      }
+    },
+    {
+      "id": "4232",
+      "name": "Kingston Rd at Kildonan Dr",
+      "location": {
+        "latitude": 43.689961,
+        "longitude": -79.267336
+      }
+    },
+    {
+      "id": "4205",
+      "name": "Kingston Rd at Birchcliff Ave",
+      "location": {
+        "latitude": 43.691339,
+        "longitude": -79.264814
+      }
+    },
+    {
+      "id": "4207",
+      "name": "Kingston Rd at Birchmount Rd East Side",
+      "location": {
+        "latitude": 43.693239,
+        "longitude": -79.261882
+      }
+    },
+    {
+      "id": "4243",
+      "name": "1859 Kingston Rd",
+      "location": {
+        "latitude": 43.695079,
+        "longitude": -79.259393
+      }
+    },
+    {
+      "id": "4233",
+      "name": "Kingston Rd at Lakehurst Dr",
+      "location": {
+        "latitude": 43.696163,
+        "longitude": -79.258001
+      }
+    },
+    {
+      "id": "4227",
+      "name": "Kingston Rd at Glen Everest Rd East Side",
+      "location": {
+        "latitude": 43.69801,
+        "longitude": -79.256199
+      }
+    },
+    {
+      "id": "4230",
+      "name": "2121 Kingston Rd",
+      "location": {
+        "latitude": 43.700849,
+        "longitude": -79.254485
+      }
+    },
+    {
+      "id": "16851",
+      "name": "Kingston Rd at Cliffside Dr East Side",
+      "location": {
+        "latitude": 43.704175,
+        "longitude": -79.252507
+      }
+    },
+    {
+      "id": "4259",
+      "name": "Kingston Rd at Ridgemoor Ave",
+      "location": {
+        "latitude": 43.706146,
+        "longitude": -79.251174
+      }
+    },
+    {
+      "id": "4260",
+      "name": "Kingston Rd at Sandown Ave",
+      "location": {
+        "latitude": 43.70858,
+        "longitude": -79.249674
+      }
+    },
+    {
+      "id": "4246",
+      "name": "Kingston Rd at Midland Ave",
+      "location": {
+        "latitude": 43.710777,
+        "longitude": -79.248216
+      }
+    },
+    {
+      "id": "4214",
+      "name": "Kingston Rd at Chine Dr",
+      "location": {
+        "latitude": 43.713921,
+        "longitude": -79.245046
+      }
+    },
+    {
+      "id": "16719",
+      "name": "2661 Kingston Rd",
+      "location": {
+        "latitude": 43.715423,
+        "longitude": -79.243365
+      }
+    },
+    {
+      "id": "12540",
+      "name": "Kingston Rd at Brimley Rd",
+      "location": {
+        "latitude": 43.717955,
+        "longitude": -79.240455
+      }
+    },
+    {
+      "id": "15744",
+      "name": "Kingston Rd at St Clair Ave East",
+      "location": {
+        "latitude": 43.721614,
+        "longitude": -79.23625
+      }
+    },
+    {
+      "id": "4247",
+      "name": "Kingston Rd at Neilson Ave",
+      "location": {
+        "latitude": 43.72337,
+        "longitude": -79.234227
+      }
+    },
+    {
+      "id": "4211",
+      "name": "Kingston Rd at Cathedral Bluffs Dr",
+      "location": {
+        "latitude": 43.724857,
+        "longitude": -79.232508
+      }
+    },
+    {
+      "id": "4223",
+      "name": "Kingston Rd at Fenwood Heights",
+      "location": {
+        "latitude": 43.727269,
+        "longitude": -79.229715
+      }
+    },
+    {
+      "id": "4241",
+      "name": "Kingston Rd at McNab Blvd East Side",
+      "location": {
+        "latitude": 43.728894,
+        "longitude": -79.227864
+      }
+    },
+    {
+      "id": "4253",
+      "name": "Kingston Rd at Pine Ridge Dr",
+      "location": {
+        "latitude": 43.730112,
+        "longitude": -79.226453
+      }
+    },
+    {
+      "id": "4258",
+      "name": "Kingston Rd at Ravine Dr",
+      "location": {
+        "latitude": 43.731626,
+        "longitude": -79.224812
+      }
+    },
+    {
+      "id": "4269",
+      "name": "Kingston Rd at Whitecap Blvd East Side",
+      "location": {
+        "latitude": 43.734323,
+        "longitude": -79.221794
+      }
+    },
+    {
+      "id": "4250",
+      "name": "Kingston Rd at Parkcrest Dr",
+      "location": {
+        "latitude": 43.73564,
+        "longitude": -79.220356
+      }
+    },
+    {
+      "id": "12549",
+      "name": "Kingston Rd at Markham Rd",
+      "location": {
+        "latitude": 43.738337,
+        "longitude": -79.217329
+      }
+    },
+    {
+      "id": "12543",
+      "name": "Kingston Rd at Eglinton Ave East",
+      "location": {
+        "latitude": 43.74353,
+        "longitude": -79.211648
+      }
+    },
+    {
+      "id": "15904",
+      "name": "Kingston Rd at Scarborough Golf Club Rd East Side",
+      "location": {
+        "latitude": 43.746198,
+        "longitude": -79.208997
+      }
+    },
+    {
+      "id": "4229",
+      "name": "Kingston Rd at Guildwood Pkwy East Side",
+      "location": {
+        "latitude": 43.74987,
+        "longitude": -79.205505
+      }
+    },
+    {
+      "id": "15906",
+      "name": "Kingston Rd at Celeste Dr East Side - Guildwood GO Station",
+      "location": {
+        "latitude": 43.757245,
+        "longitude": -79.198945
+      }
+    },
+    {
+      "id": "15908",
+      "name": "Kingston Rd at Galloway Rd East Side",
+      "location": {
+        "latitude": 43.762214,
+        "longitude": -79.194368
+      }
+    },
+    {
+      "id": "4255",
+      "name": "Kingston Rd at Poplar Rd",
+      "location": {
+        "latitude": 43.765656,
+        "longitude": -79.191177
+      }
+    },
+    {
+      "id": "6488",
+      "name": "Kingston Rd at Lawrence Ave East",
+      "location": {
+        "latitude": 43.767363,
+        "longitude": -79.189589
+      }
+    },
+    {
+      "id": "15280",
+      "name": "Morningside Ave at Kingston Rd",
+      "location": {
+        "latitude": 43.771286,
+        "longitude": -79.187002
+      }
+    },
+    {
+      "id": "2968",
+      "name": "Morningside Ave at Tefft Rd",
+      "location": {
+        "latitude": 43.772365,
+        "longitude": -79.187508
+      }
+    },
+    {
+      "id": "2932",
+      "name": "345 Morningside Ave",
+      "location": {
+        "latitude": 43.775468,
+        "longitude": -79.188826
+      }
+    },
+    {
+      "id": "2962",
+      "name": "Morningside Ave at Opposite Morningside Park",
+      "location": {
+        "latitude": 43.780882,
+        "longitude": -79.19135
+      }
+    },
+    {
+      "id": "2942",
+      "name": "Morningside Ave at Ellesmere Rd",
+      "location": {
+        "latitude": 43.785187,
+        "longitude": -79.193109
+      }
+    },
+    {
+      "id": "15281",
+      "name": "Military Trail at Pan Am Dr",
+      "location": {
+        "latitude": 43.787767,
+        "longitude": -79.190398
+      }
+    },
+    {
+      "id": "11415",
+      "name": "Military Trail at Morningside Ave",
+      "location": {
+        "latitude": 43.789009,
+        "longitude": -79.193257
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3344",
+      "next_station": "11840",
+      "value": 0.424,
+      "direction": "to U of T Scarborough"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4230",
+      "next_station": "16851",
+      "value": 0.313,
+      "direction": "to U of T Scarborough"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4211",
+      "next_station": "4223",
+      "value": 0.687,
+      "direction": "to U of T Scarborough"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "4229",
+      "next_station": "15906",
+      "value": 0.052,
+      "direction": "to U of T Scarborough"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "2932",
+      "next_station": "2962",
+      "value": 0.145,
+      "direction": "to U of T Scarborough"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "2962",
+      "next_station": "2932",
+      "value": 0.855,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "15906",
+      "next_station": "4229",
+      "value": 0.948,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "4223",
+      "next_station": "4211",
+      "value": 0.313,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "16851",
+      "next_station": "4230",
+      "value": 0.687,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "11840",
+      "next_station": "3344",
+      "value": 0.576,
+      "direction": "to Victoria Park Station"
+    }
+  ]
+}

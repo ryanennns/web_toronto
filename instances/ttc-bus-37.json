@@ -1,0 +1,560 @@
+{
+  "id": "ttc-bus-37",
+  "name": "Islington",
+  "short_name": "37",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "16047",
+      "name": "Islington Station",
+      "location": {
+        "latitude": 43.644905,
+        "longitude": -79.524316
+      }
+    },
+    {
+      "id": "9901",
+      "name": "Islington Ave at Bloor St West North Side",
+      "location": {
+        "latitude": 43.64541,
+        "longitude": -79.523592
+      }
+    },
+    {
+      "id": "3775",
+      "name": "Islington Ave at Cordova Ave North Side",
+      "location": {
+        "latitude": 43.648767,
+        "longitude": -79.525097
+      }
+    },
+    {
+      "id": "3780",
+      "name": "Islington Ave at Dundas St West",
+      "location": {
+        "latitude": 43.651252,
+        "longitude": -79.526155
+      }
+    },
+    {
+      "id": "3773",
+      "name": "Islington Ave at Chestnut Hills Cres",
+      "location": {
+        "latitude": 43.653052,
+        "longitude": -79.527003
+      }
+    },
+    {
+      "id": "3788",
+      "name": "Islington Ave at Fairway Rd North Side",
+      "location": {
+        "latitude": 43.655037,
+        "longitude": -79.527877
+      }
+    },
+    {
+      "id": "3793",
+      "name": "Islington Ave at Finchley Rd",
+      "location": {
+        "latitude": 43.656734,
+        "longitude": -79.528602
+      }
+    },
+    {
+      "id": "3801",
+      "name": "Islington Ave at Hilldowntree Rd",
+      "location": {
+        "latitude": 43.659199,
+        "longitude": -79.529676
+      }
+    },
+    {
+      "id": "3829",
+      "name": "Islington Ave at Rathburn Rd",
+      "location": {
+        "latitude": 43.662257,
+        "longitude": -79.530948
+      }
+    },
+    {
+      "id": "1162",
+      "name": "Islington Ave at Anglesey Blvd",
+      "location": {
+        "latitude": 43.66386,
+        "longitude": -79.531702
+      }
+    },
+    {
+      "id": "3760",
+      "name": "Islington Ave at Aylesbury Rd",
+      "location": {
+        "latitude": 43.666259,
+        "longitude": -79.532744
+      }
+    },
+    {
+      "id": "3808",
+      "name": "Islington Ave at The Kingsway North Side",
+      "location": {
+        "latitude": 43.668756,
+        "longitude": -79.533874
+      }
+    },
+    {
+      "id": "3833",
+      "name": "Islington Ave at Ridgevalley Cres North Side",
+      "location": {
+        "latitude": 43.67211,
+        "longitude": -79.535377
+      }
+    },
+    {
+      "id": "3825",
+      "name": "Islington Ave at Poplar Heights Dr",
+      "location": {
+        "latitude": 43.675562,
+        "longitude": -79.536919
+      }
+    },
+    {
+      "id": "3782",
+      "name": "Islington Ave at Eglinton Ave West",
+      "location": {
+        "latitude": 43.67969,
+        "longitude": -79.538744
+      }
+    },
+    {
+      "id": "3845",
+      "name": "Islington Ave at Summitcrest Dr",
+      "location": {
+        "latitude": 43.683125,
+        "longitude": -79.54029
+      }
+    },
+    {
+      "id": "3776",
+      "name": "Islington Ave at Deerfoot Rd",
+      "location": {
+        "latitude": 43.685138,
+        "longitude": -79.541182
+      }
+    },
+    {
+      "id": "3854",
+      "name": "Islington Ave at The Westway",
+      "location": {
+        "latitude": 43.688485,
+        "longitude": -79.542629
+      }
+    },
+    {
+      "id": "3855",
+      "name": "Islington Ave at Winnipeg Rd",
+      "location": {
+        "latitude": 43.692368,
+        "longitude": -79.544377
+      }
+    },
+    {
+      "id": "3777",
+      "name": "Islington Ave at Dixon Rd",
+      "location": {
+        "latitude": 43.696716,
+        "longitude": -79.546347
+      }
+    },
+    {
+      "id": "3806",
+      "name": "Islington Ave at Kingsview Blvd",
+      "location": {
+        "latitude": 43.699602,
+        "longitude": -79.547712
+      }
+    },
+    {
+      "id": "3840",
+      "name": "Islington Ave at St Andrews Blvd",
+      "location": {
+        "latitude": 43.701229,
+        "longitude": -79.548498
+      }
+    },
+    {
+      "id": "3841",
+      "name": "Islington Ave at St Georges Blvd",
+      "location": {
+        "latitude": 43.703263,
+        "longitude": -79.54944
+      }
+    },
+    {
+      "id": "3815",
+      "name": "Islington Ave at Monogram Pl",
+      "location": {
+        "latitude": 43.70478,
+        "longitude": -79.550106
+      }
+    },
+    {
+      "id": "9509",
+      "name": "Islington Ave at Resources Rd North Side",
+      "location": {
+        "latitude": 43.708432,
+        "longitude": -79.551717
+      }
+    },
+    {
+      "id": "3755",
+      "name": "Islington Ave at Allenby Ave",
+      "location": {
+        "latitude": 43.711273,
+        "longitude": -79.553078
+      }
+    },
+    {
+      "id": "14120",
+      "name": "Islington Ave at Rexdale Blvd North Side",
+      "location": {
+        "latitude": 43.715356,
+        "longitude": -79.555092
+      }
+    },
+    {
+      "id": "9267",
+      "name": "Bergamot Ave at Islington Ave West Side",
+      "location": {
+        "latitude": 43.716837,
+        "longitude": -79.556758
+      }
+    },
+    {
+      "id": "9268",
+      "name": "Bergamot Ave at Rexdale Blvd",
+      "location": {
+        "latitude": 43.713511,
+        "longitude": -79.55992
+      }
+    },
+    {
+      "id": "6942",
+      "name": "Rexdale Blvd at Frost St",
+      "location": {
+        "latitude": 43.71244,
+        "longitude": -79.564054
+      }
+    },
+    {
+      "id": "6945",
+      "name": "Rexdale Blvd at Kipling Ave",
+      "location": {
+        "latitude": 43.71191,
+        "longitude": -79.566462
+      }
+    },
+    {
+      "id": "6938",
+      "name": "Rexdale Blvd at Brydon Dr",
+      "location": {
+        "latitude": 43.711667,
+        "longitude": -79.57103
+      }
+    },
+    {
+      "id": "6939",
+      "name": "Opposite 225 Rexdale Blvd",
+      "location": {
+        "latitude": 43.712498,
+        "longitude": -79.574726
+      }
+    },
+    {
+      "id": "6935",
+      "name": "240 Rexdale Blvd",
+      "location": {
+        "latitude": 43.713177,
+        "longitude": -79.577655
+      }
+    },
+    {
+      "id": "6947",
+      "name": "Rexdale Blvd at Martin Grove Rd",
+      "location": {
+        "latitude": 43.713892,
+        "longitude": -79.58083
+      }
+    },
+    {
+      "id": "6949",
+      "name": "Rexdale Blvd at Tidemore Ave West Side",
+      "location": {
+        "latitude": 43.714999,
+        "longitude": -79.585487
+      }
+    },
+    {
+      "id": "9669",
+      "name": "Rexdale Blvd at Precision Rd",
+      "location": {
+        "latitude": 43.715782,
+        "longitude": -79.588989
+      }
+    },
+    {
+      "id": "10614",
+      "name": "Rexdale Blvd at Queen's Plate Dr (East)",
+      "location": {
+        "latitude": 43.716605,
+        "longitude": -79.592338
+      }
+    },
+    {
+      "id": "15915",
+      "name": "Queens Plate Dr at Harness Rd North Side",
+      "location": {
+        "latitude": 43.720618,
+        "longitude": -79.594389
+      }
+    },
+    {
+      "id": "12037",
+      "name": "Queen's Plate Dr at Highway 27",
+      "location": {
+        "latitude": 43.722879,
+        "longitude": -79.597436
+      }
+    },
+    {
+      "id": "12038",
+      "name": "Queen's Plate Dr (West) at Janda Crt",
+      "location": {
+        "latitude": 43.723155,
+        "longitude": -79.600731
+      }
+    },
+    {
+      "id": "13485",
+      "name": "Queen's Plate Dr (West) at Triple Crown Ave West Side",
+      "location": {
+        "latitude": 43.722703,
+        "longitude": -79.602657
+      }
+    },
+    {
+      "id": "9670",
+      "name": "Queen's Plate Dr (West) at Rexdale Blvd",
+      "location": {
+        "latitude": 43.719441,
+        "longitude": -79.603448
+      }
+    },
+    {
+      "id": "13938",
+      "name": "Woodbine Racetrack Loop (Main Entrance)",
+      "location": {
+        "latitude": 43.716178,
+        "longitude": -79.603632
+      }
+    },
+    {
+      "id": "11841",
+      "name": "Rexdale Blvd at Humberwood Blvd",
+      "location": {
+        "latitude": 43.720614,
+        "longitude": -79.612281
+      }
+    },
+    {
+      "id": "11286",
+      "name": "Humberwood Blvd at Hullrick Dr (South)",
+      "location": {
+        "latitude": 43.721747,
+        "longitude": -79.61282
+      }
+    },
+    {
+      "id": "11287",
+      "name": "Humberwood Blvd at Kingsplate Cres West Side",
+      "location": {
+        "latitude": 43.723892,
+        "longitude": -79.616434
+      }
+    },
+    {
+      "id": "11288",
+      "name": "Humberwood Blvd at Arborwood Dr",
+      "location": {
+        "latitude": 43.723541,
+        "longitude": -79.618849
+      }
+    },
+    {
+      "id": "14513",
+      "name": "Humberwood Blvd at Morning Star Dr",
+      "location": {
+        "latitude": 43.726047,
+        "longitude": -79.622058
+      }
+    },
+    {
+      "id": "11851",
+      "name": "Humberwood Blvd at Pinecone Dr North Side",
+      "location": {
+        "latitude": 43.729041,
+        "longitude": -79.619904
+      }
+    },
+    {
+      "id": "12200",
+      "name": "Humberwood Blvd at Topbank Dr North Side",
+      "location": {
+        "latitude": 43.730593,
+        "longitude": -79.619596
+      }
+    },
+    {
+      "id": "11508",
+      "name": "Humberwood Blvd at Humberline Dr",
+      "location": {
+        "latitude": 43.733428,
+        "longitude": -79.618516
+      }
+    },
+    {
+      "id": "13472",
+      "name": "Humberline Dr at Viewcrest Cir East Side",
+      "location": {
+        "latitude": 43.7322,
+        "longitude": -79.617339
+      }
+    },
+    {
+      "id": "11047",
+      "name": "Humberline Dr at Woodlot Cres (West) East Side",
+      "location": {
+        "latitude": 43.731957,
+        "longitude": -79.61503
+      }
+    },
+    {
+      "id": "11048",
+      "name": "Humberline Dr at Holyoake Cres (East)",
+      "location": {
+        "latitude": 43.731737,
+        "longitude": -79.612174
+      }
+    },
+    {
+      "id": "11049",
+      "name": "Humberline Dr at Humber College Blvd",
+      "location": {
+        "latitude": 43.731861,
+        "longitude": -79.609562
+      }
+    },
+    {
+      "id": "15405",
+      "name": "Humber College Bus Terminal",
+      "location": {
+        "latitude": 43.728683,
+        "longitude": -79.605058
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3788",
+      "next_station": "3793",
+      "value": 0.808,
+      "direction": "to Humber College via Rexdale Blvd and Woodbine Racetrack"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3782",
+      "next_station": "3845",
+      "value": 0.031,
+      "direction": "to Humber College via Rexdale Blvd and Woodbine Racetrack"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "3840",
+      "next_station": "3841",
+      "value": 0.934,
+      "direction": "to Humber College via Rexdale Blvd and Woodbine Racetrack"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "6945",
+      "next_station": "6938",
+      "value": 0.214,
+      "direction": "to Humber College via Rexdale Blvd and Woodbine Racetrack"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "15915",
+      "next_station": "12037",
+      "value": 0.475,
+      "direction": "to Humber College via Rexdale Blvd and Woodbine Racetrack"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "11287",
+      "next_station": "11288",
+      "value": 0.122,
+      "direction": "to Humber College via Rexdale Blvd and Woodbine Racetrack"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "15405",
+      "next_station": "11049",
+      "value": 0.0,
+      "direction": "to Islington Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "11288",
+      "next_station": "11287",
+      "value": 0.878,
+      "direction": "to Islington Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "12037",
+      "next_station": "15915",
+      "value": 0.525,
+      "direction": "to Islington Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "6938",
+      "next_station": "6945",
+      "value": 0.786,
+      "direction": "to Islington Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "3841",
+      "next_station": "3840",
+      "value": 0.066,
+      "direction": "to Islington Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "3845",
+      "next_station": "3782",
+      "value": 0.969,
+      "direction": "to Islington Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "3793",
+      "next_station": "3788",
+      "value": 0.192,
+      "direction": "to Islington Station"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": "ttc-bus-19",
+  "name": "Bay",
+  "short_name": "19",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 4.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "940",
+      "name": "Davenport Rd at Dupont St",
+      "location": {
+        "latitude": 43.675511,
+        "longitude": -79.401938
+      }
+    },
+    {
+      "id": "998",
+      "name": "Dupont St at Bedford Rd",
+      "location": {
+        "latitude": 43.676176,
+        "longitude": -79.400835
+      }
+    },
+    {
+      "id": "334",
+      "name": "Bedford Rd at Davenport Rd",
+      "location": {
+        "latitude": 43.674533,
+        "longitude": -79.399915
+      }
+    },
+    {
+      "id": "926",
+      "name": "Davenport Rd at Avenue Rd",
+      "location": {
+        "latitude": 43.674582,
+        "longitude": -79.396689
+      }
+    },
+    {
+      "id": "948",
+      "name": "Davenport Rd at New St",
+      "location": {
+        "latitude": 43.6747,
+        "longitude": -79.39311
+      }
+    },
+    {
+      "id": "16259",
+      "name": "Bay St at Scollard St",
+      "location": {
+        "latitude": 43.672256,
+        "longitude": -79.39068
+      }
+    },
+    {
+      "id": "235",
+      "name": "Bay St at Bloor St West - Bay Station",
+      "location": {
+        "latitude": 43.670012,
+        "longitude": -79.389721
+      }
+    },
+    {
+      "id": "236",
+      "name": "Bay St at Charles St West South Side",
+      "location": {
+        "latitude": 43.667981,
+        "longitude": -79.388876
+      }
+    },
+    {
+      "id": "265",
+      "name": "Bay St at St Joseph St",
+      "location": {
+        "latitude": 43.665791,
+        "longitude": -79.387868
+      }
+    },
+    {
+      "id": "267",
+      "name": "Bay St at Wellesley St West South Side",
+      "location": {
+        "latitude": 43.663965,
+        "longitude": -79.387105
+      }
+    },
+    {
+      "id": "251",
+      "name": "Bay St at Grosvenor St",
+      "location": {
+        "latitude": 43.662647,
+        "longitude": -79.386557
+      }
+    },
+    {
+      "id": "239",
+      "name": "Bay St at College St",
+      "location": {
+        "latitude": 43.660921,
+        "longitude": -79.386005
+      }
+    },
+    {
+      "id": "249",
+      "name": "Bay St at Gerrard St West",
+      "location": {
+        "latitude": 43.6586,
+        "longitude": -79.38502
+      }
+    },
+    {
+      "id": "245",
+      "name": "Bay St at Elm St",
+      "location": {
+        "latitude": 43.657387,
+        "longitude": -79.384516
+      }
+    },
+    {
+      "id": "242",
+      "name": "Bay St at Dundas St West",
+      "location": {
+        "latitude": 43.655825,
+        "longitude": -79.383879
+      }
+    },
+    {
+      "id": "253",
+      "name": "Bay St at Hagerman St",
+      "location": {
+        "latitude": 43.654565,
+        "longitude": -79.383369
+      }
+    },
+    {
+      "id": "234",
+      "name": "Bay St at Albert St",
+      "location": {
+        "latitude": 43.653029,
+        "longitude": -79.38278
+      }
+    },
+    {
+      "id": "260",
+      "name": "Bay St at Queen St West",
+      "location": {
+        "latitude": 43.651901,
+        "longitude": -79.382172
+      }
+    },
+    {
+      "id": "232",
+      "name": "Bay St at Adelaide St West",
+      "location": {
+        "latitude": 43.649997,
+        "longitude": -79.380909
+      }
+    },
+    {
+      "id": "16524",
+      "name": "300 Bay St",
+      "location": {
+        "latitude": 43.649243,
+        "longitude": -79.380617
+      }
+    },
+    {
+      "id": "3247",
+      "name": "Yonge St at Wellington St West",
+      "location": {
+        "latitude": 43.648025,
+        "longitude": -79.377521
+      }
+    },
+    {
+      "id": "1671",
+      "name": "Yonge St at Front St West",
+      "location": {
+        "latitude": 43.647003,
+        "longitude": -79.377086
+      }
+    },
+    {
+      "id": "1069",
+      "name": "Front St West at Bay St",
+      "location": {
+        "latitude": 43.64617,
+        "longitude": -79.37883
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "948",
+      "next_station": "16259",
+      "value": 0.756,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "253",
+      "next_station": "234",
+      "value": 0.514,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "234",
+      "next_station": "253",
+      "value": 0.486,
+      "direction": "to Davenport Rd at Dupont St"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "16259",
+      "next_station": "948",
+      "value": 0.244,
+      "direction": "to Davenport Rd at Dupont St"
+    }
+  ]
+}

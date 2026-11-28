@@ -1,0 +1,620 @@
+{
+  "id": "ttc-bus-112",
+  "name": "West Mall",
+  "short_name": "112",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 9.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14721",
+      "name": "Kipling Station",
+      "location": {
+        "latitude": 43.637851,
+        "longitude": -79.535345
+      }
+    },
+    {
+      "id": "4699",
+      "name": "St Albans Rd at West Service Rd",
+      "location": {
+        "latitude": 43.639057,
+        "longitude": -79.534403
+      }
+    },
+    {
+      "id": "2138",
+      "name": "Dundas St West at Acorn Ave",
+      "location": {
+        "latitude": 43.637518,
+        "longitude": -79.539041
+      }
+    },
+    {
+      "id": "5022",
+      "name": "Dundas St West at Poplar Ave",
+      "location": {
+        "latitude": 43.636297,
+        "longitude": -79.54012
+      }
+    },
+    {
+      "id": "2196",
+      "name": "Dundas St West at Wilmar Rd",
+      "location": {
+        "latitude": 43.634928,
+        "longitude": -79.541384
+      }
+    },
+    {
+      "id": "2184",
+      "name": "Dundas St West at Shaver Ave South",
+      "location": {
+        "latitude": 43.632336,
+        "longitude": -79.544636
+      }
+    },
+    {
+      "id": "2178",
+      "name": "Dundas St West at Paulart Dr",
+      "location": {
+        "latitude": 43.631321,
+        "longitude": -79.546629
+      }
+    },
+    {
+      "id": "2149",
+      "name": "Dundas St West at East Mall Cres",
+      "location": {
+        "latitude": 43.630726,
+        "longitude": -79.549041
+      }
+    },
+    {
+      "id": "5014",
+      "name": "Dundas St West at East Mall Cres West Side",
+      "location": {
+        "latitude": 43.630229,
+        "longitude": -79.551376
+      }
+    },
+    {
+      "id": "9721",
+      "name": "Dundas St West at Highway 427",
+      "location": {
+        "latitude": 43.629242,
+        "longitude": -79.554797
+      }
+    },
+    {
+      "id": "1642",
+      "name": "West Mall Cres at Dundas St West South Side",
+      "location": {
+        "latitude": 43.626881,
+        "longitude": -79.562135
+      }
+    },
+    {
+      "id": "1644",
+      "name": "West Mall Cres at The West Mall",
+      "location": {
+        "latitude": 43.627091,
+        "longitude": -79.559674
+      }
+    },
+    {
+      "id": "8659",
+      "name": "211 The West Mall",
+      "location": {
+        "latitude": 43.630067,
+        "longitude": -79.559337
+      }
+    },
+    {
+      "id": "8662",
+      "name": "247 The West Mall",
+      "location": {
+        "latitude": 43.632068,
+        "longitude": -79.560219
+      }
+    },
+    {
+      "id": "8664",
+      "name": "The West Mall at Leavenworth Cres",
+      "location": {
+        "latitude": 43.634096,
+        "longitude": -79.561061
+      }
+    },
+    {
+      "id": "8667",
+      "name": "The West Mall at Bloor St West",
+      "location": {
+        "latitude": 43.635254,
+        "longitude": -79.56188
+      }
+    },
+    {
+      "id": "8669",
+      "name": "The West Mall at Bloor St West North Side",
+      "location": {
+        "latitude": 43.636021,
+        "longitude": -79.562345
+      }
+    },
+    {
+      "id": "8666",
+      "name": "339 The West Mall",
+      "location": {
+        "latitude": 43.637935,
+        "longitude": -79.564062
+      }
+    },
+    {
+      "id": "8674",
+      "name": "The West Mall at Eva Rd",
+      "location": {
+        "latitude": 43.639177,
+        "longitude": -79.564597
+      }
+    },
+    {
+      "id": "9992",
+      "name": "361 The West Mall",
+      "location": {
+        "latitude": 43.640811,
+        "longitude": -79.565235
+      }
+    },
+    {
+      "id": "8672",
+      "name": "The West Mall at Civic Centre Crt",
+      "location": {
+        "latitude": 43.642068,
+        "longitude": -79.56573
+      }
+    },
+    {
+      "id": "8681",
+      "name": "399 The West Mall - Etobicoke Civic Centre",
+      "location": {
+        "latitude": 43.643275,
+        "longitude": -79.566528
+      }
+    },
+    {
+      "id": "8670",
+      "name": "The West Mall at Burnhamthorpe Rd",
+      "location": {
+        "latitude": 43.644355,
+        "longitude": -79.566955
+      }
+    },
+    {
+      "id": "8685",
+      "name": "451 The West Mall",
+      "location": {
+        "latitude": 43.646775,
+        "longitude": -79.567698
+      }
+    },
+    {
+      "id": "8679",
+      "name": "The West Mall at Holiday Dr",
+      "location": {
+        "latitude": 43.649229,
+        "longitude": -79.568483
+      }
+    },
+    {
+      "id": "8676",
+      "name": "551 The West Mall",
+      "location": {
+        "latitude": 43.651749,
+        "longitude": -79.569746
+      }
+    },
+    {
+      "id": "8683",
+      "name": "The West Mall at Rathburn Rd",
+      "location": {
+        "latitude": 43.652803,
+        "longitude": -79.572344
+      }
+    },
+    {
+      "id": "8648",
+      "name": "Wellesworth Dr at Dixfield Dr (South)",
+      "location": {
+        "latitude": 43.655349,
+        "longitude": -79.572883
+      }
+    },
+    {
+      "id": "8652",
+      "name": "Wellesworth Dr at Torrington Dr North Side",
+      "location": {
+        "latitude": 43.655378,
+        "longitude": -79.5766
+      }
+    },
+    {
+      "id": "8647",
+      "name": "Wellesworth Dr at Dixfield Dr (North)",
+      "location": {
+        "latitude": 43.656904,
+        "longitude": -79.577284
+      }
+    },
+    {
+      "id": "8650",
+      "name": "Wellesworth Dr at Faversham Cres North Side",
+      "location": {
+        "latitude": 43.658794,
+        "longitude": -79.57939
+      }
+    },
+    {
+      "id": "8649",
+      "name": "Wellesworth Dr at Eringate Dr",
+      "location": {
+        "latitude": 43.660683,
+        "longitude": -79.580662
+      }
+    },
+    {
+      "id": "7739",
+      "name": "Eringate Dr at Sigmont Rd",
+      "location": {
+        "latitude": 43.661924,
+        "longitude": -79.577148
+      }
+    },
+    {
+      "id": "8063",
+      "name": "Rangoon Rd at Hagersville Crt North Side",
+      "location": {
+        "latitude": 43.664001,
+        "longitude": -79.577509
+      }
+    },
+    {
+      "id": "8643",
+      "name": "Wellesworth Dr at Rangoon Rd West Side",
+      "location": {
+        "latitude": 43.666198,
+        "longitude": -79.579569
+      }
+    },
+    {
+      "id": "8642",
+      "name": "Wellesworth Dr at Gentian Dr",
+      "location": {
+        "latitude": 43.665383,
+        "longitude": -79.581455
+      }
+    },
+    {
+      "id": "7772",
+      "name": "Gentian Dr at Renforth Dr",
+      "location": {
+        "latitude": 43.665005,
+        "longitude": -79.58541
+      }
+    },
+    {
+      "id": "8069",
+      "name": "Renforth Dr at Eglinton Ave West",
+      "location": {
+        "latitude": 43.666096,
+        "longitude": -79.587166
+      }
+    },
+    {
+      "id": "15599",
+      "name": "Renforth Station at Bus Bay 3",
+      "location": {
+        "latitude": 43.663613,
+        "longitude": -79.590482
+      }
+    },
+    {
+      "id": "15594",
+      "name": "Renforth Station at Bus Bay 6",
+      "location": {
+        "latitude": 43.66359,
+        "longitude": -79.590572
+      }
+    },
+    {
+      "id": "8066",
+      "name": "Renforth Dr at Convair Dr",
+      "location": {
+        "latitude": 43.672064,
+        "longitude": -79.59309
+      }
+    },
+    {
+      "id": "9294",
+      "name": "International Blvd at Carlingview Dr East Side",
+      "location": {
+        "latitude": 43.676924,
+        "longitude": -79.5905
+      }
+    },
+    {
+      "id": "9295",
+      "name": "International Blvd at Voyager Crt South",
+      "location": {
+        "latitude": 43.677487,
+        "longitude": -79.588184
+      }
+    },
+    {
+      "id": "9296",
+      "name": "International Blvd at Galaxy Blvd",
+      "location": {
+        "latitude": 43.678068,
+        "longitude": -79.585698
+      }
+    },
+    {
+      "id": "9297",
+      "name": "Opposite 195 Galaxy Blvd",
+      "location": {
+        "latitude": 43.677121,
+        "longitude": -79.583776
+      }
+    },
+    {
+      "id": "9298",
+      "name": "Skyway Ave at Meridian Rd (South)",
+      "location": {
+        "latitude": 43.682479,
+        "longitude": -79.581726
+      }
+    },
+    {
+      "id": "9299",
+      "name": "115 Skyway Ave",
+      "location": {
+        "latitude": 43.683855,
+        "longitude": -79.583031
+      }
+    },
+    {
+      "id": "10752",
+      "name": "87 Skyway Ave",
+      "location": {
+        "latitude": 43.685402,
+        "longitude": -79.58405
+      }
+    },
+    {
+      "id": "9300",
+      "name": "65 Skyway Ave",
+      "location": {
+        "latitude": 43.686617,
+        "longitude": -79.5857
+      }
+    },
+    {
+      "id": "9301",
+      "name": "Skyway Ave at Dixon Rd",
+      "location": {
+        "latitude": 43.687681,
+        "longitude": -79.586549
+      }
+    },
+    {
+      "id": "9302",
+      "name": "Attwell Dr at Carlson Crt",
+      "location": {
+        "latitude": 43.68919,
+        "longitude": -79.587189
+      }
+    },
+    {
+      "id": "9303",
+      "name": "Attwell Dr at Farnboro Rd",
+      "location": {
+        "latitude": 43.691339,
+        "longitude": -79.587417
+      }
+    },
+    {
+      "id": "11196",
+      "name": "Attwell Dr at McLachlan Dr North Side",
+      "location": {
+        "latitude": 43.693563,
+        "longitude": -79.588478
+      }
+    },
+    {
+      "id": "16650",
+      "name": "Opposite 272 Attwell Dr",
+      "location": {
+        "latitude": 43.696496,
+        "longitude": -79.59151
+      }
+    },
+    {
+      "id": "3323",
+      "name": "Belfield Rd at Attwell Dr East Side",
+      "location": {
+        "latitude": 43.697942,
+        "longitude": -79.59228
+      }
+    },
+    {
+      "id": "11696",
+      "name": "Brockport Dr at Belfield Rd North Side",
+      "location": {
+        "latitude": 43.699977,
+        "longitude": -79.587936
+      }
+    },
+    {
+      "id": "11697",
+      "name": "Opposite 200 Brockport Dr",
+      "location": {
+        "latitude": 43.701588,
+        "longitude": -79.588513
+      }
+    },
+    {
+      "id": "11698",
+      "name": "Disco Rd at Brockport Dr West Side",
+      "location": {
+        "latitude": 43.702435,
+        "longitude": -79.590215
+      }
+    },
+    {
+      "id": "11699",
+      "name": "10 Disco Rd",
+      "location": {
+        "latitude": 43.701867,
+        "longitude": -79.592678
+      }
+    },
+    {
+      "id": "11700",
+      "name": "Disco Rd at Attwell Dr",
+      "location": {
+        "latitude": 43.701362,
+        "longitude": -79.594843
+      }
+    },
+    {
+      "id": "3482",
+      "name": "Opposite 111 Disco Rd",
+      "location": {
+        "latitude": 43.700349,
+        "longitude": -79.599302
+      }
+    },
+    {
+      "id": "7575",
+      "name": "Carlingview Dr at Disco Rd South Side",
+      "location": {
+        "latitude": 43.699305,
+        "longitude": -79.601374
+      }
+    },
+    {
+      "id": "16665",
+      "name": "Carlingview Dr at Worcester Rd",
+      "location": {
+        "latitude": 43.693831,
+        "longitude": -79.598864
+      }
+    },
+    {
+      "id": "7580",
+      "name": "Carlingview Dr at Fasken Dr South Side",
+      "location": {
+        "latitude": 43.691115,
+        "longitude": -79.597649
+      }
+    },
+    {
+      "id": "7578",
+      "name": "Carlingview Dr at Dixon Rd",
+      "location": {
+        "latitude": 43.68704,
+        "longitude": -79.595817
+      }
+    },
+    {
+      "id": "7585",
+      "name": "Opposite 215 Carlingview Dr",
+      "location": {
+        "latitude": 43.683178,
+        "longitude": -79.594033
+      }
+    },
+    {
+      "id": "7583",
+      "name": "Carlingview Dr at Meteor Dr South Side",
+      "location": {
+        "latitude": 43.680524,
+        "longitude": -79.592833
+      }
+    },
+    {
+      "id": "7582",
+      "name": "Carlingview Dr at Renforth Dr",
+      "location": {
+        "latitude": 43.677093,
+        "longitude": -79.5913
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "5014",
+      "next_station": "9721",
+      "value": 0.507,
+      "direction": "to Disco Rd via Renforth Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "8676",
+      "next_station": "8683",
+      "value": 0.836,
+      "direction": "to Disco Rd via Renforth Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "15594",
+      "next_station": "8066",
+      "value": 0.899,
+      "direction": "to Disco Rd via Renforth Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "3323",
+      "next_station": "11696",
+      "value": 0.588,
+      "direction": "to Disco Rd via Renforth Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "7582",
+      "next_station": "7583",
+      "value": 0.0,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "11696",
+      "next_station": "3323",
+      "value": 0.412,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "8066",
+      "next_station": "15594",
+      "value": 0.101,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "8683",
+      "next_station": "8676",
+      "value": 0.164,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "9721",
+      "next_station": "5014",
+      "value": 0.493,
+      "direction": "to Kipling Station"
+    }
+  ]
+}

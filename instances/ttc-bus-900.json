@@ -1,0 +1,87 @@
+{
+  "id": "ttc-bus-900",
+  "name": "Airport Express",
+  "short_name": "900",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 6.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14719",
+      "name": "Kipling Station",
+      "location": {
+        "latitude": 43.637582,
+        "longitude": -79.535677
+      }
+    },
+    {
+      "id": "2149",
+      "name": "Dundas St West at East Mall Cres",
+      "location": {
+        "latitude": 43.630726,
+        "longitude": -79.549041
+      }
+    },
+    {
+      "id": "15144",
+      "name": "Jetliner Rd at Airport Rd South Side",
+      "location": {
+        "latitude": 43.685321,
+        "longitude": -79.607296
+      }
+    },
+    {
+      "id": "14092",
+      "name": "Pearson Airport Terminal 1 - Ground Level Column R4",
+      "location": {
+        "latitude": 43.681739,
+        "longitude": -79.611041
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "2149",
+      "next_station": "15144",
+      "value": 0.034,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "2149",
+      "next_station": "15144",
+      "value": 0.447,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "2149",
+      "next_station": "15144",
+      "value": 0.859,
+      "direction": "to Pearson Airport"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "15144",
+      "next_station": "2149",
+      "value": 0.141,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "15144",
+      "next_station": "2149",
+      "value": 0.553,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "15144",
+      "next_station": "2149",
+      "value": 0.966,
+      "direction": "to Kipling Station"
+    }
+  ]
+}

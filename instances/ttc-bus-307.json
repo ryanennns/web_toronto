@@ -1,0 +1,627 @@
+{
+  "id": "ttc-bus-307",
+  "name": "Bathurst",
+  "short_name": "307",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "12584",
+      "name": "Exhibition Loop",
+      "location": {
+        "latitude": 43.636331,
+        "longitude": -79.415373
+      }
+    },
+    {
+      "id": "1062",
+      "name": "Manitoba Dr at Strachan Ave",
+      "location": {
+        "latitude": 43.636172,
+        "longitude": -79.410145
+      }
+    },
+    {
+      "id": "16870",
+      "name": "Fort York Blvd at Fleet St",
+      "location": {
+        "latitude": 43.636219,
+        "longitude": -79.406729
+      }
+    },
+    {
+      "id": "15503",
+      "name": "Fort York Blvd at Bastion St East Side",
+      "location": {
+        "latitude": 43.63749,
+        "longitude": -79.403513
+      }
+    },
+    {
+      "id": "15864",
+      "name": "Fort York Blvd at Iannuzzi St East Side",
+      "location": {
+        "latitude": 43.638389,
+        "longitude": -79.40154
+      }
+    },
+    {
+      "id": "15362",
+      "name": "Bathurst St at Niagara St",
+      "location": {
+        "latitude": 43.641713,
+        "longitude": -79.401665
+      }
+    },
+    {
+      "id": "15364",
+      "name": "Bathurst St at King St West",
+      "location": {
+        "latitude": 43.643803,
+        "longitude": -79.402497
+      }
+    },
+    {
+      "id": "15230",
+      "name": "Bathurst St at Queen St West",
+      "location": {
+        "latitude": 43.64709,
+        "longitude": -79.403831
+      }
+    },
+    {
+      "id": "15335",
+      "name": "Bathurst St at Carr St",
+      "location": {
+        "latitude": 43.648599,
+        "longitude": -79.404431
+      }
+    },
+    {
+      "id": "126",
+      "name": "Bathurst St at Dundas St West - Toronto Western Hospital",
+      "location": {
+        "latitude": 43.652178,
+        "longitude": -79.405874
+      }
+    },
+    {
+      "id": "16454",
+      "name": "Bathurst St at Nassau St - Toronto Western Hospital",
+      "location": {
+        "latitude": 43.654724,
+        "longitude": -79.406874
+      }
+    },
+    {
+      "id": "110",
+      "name": "Bathurst St at College St",
+      "location": {
+        "latitude": 43.656244,
+        "longitude": -79.407513
+      }
+    },
+    {
+      "id": "212",
+      "name": "Bathurst St at Ulster St",
+      "location": {
+        "latitude": 43.65973,
+        "longitude": -79.408924
+      }
+    },
+    {
+      "id": "148",
+      "name": "Bathurst St at Harbord St",
+      "location": {
+        "latitude": 43.66142,
+        "longitude": -79.409618
+      }
+    },
+    {
+      "id": "167",
+      "name": "Bathurst St at Lennox St",
+      "location": {
+        "latitude": 43.663726,
+        "longitude": -79.410537
+      }
+    },
+    {
+      "id": "96",
+      "name": "Bathurst St at Bloor St West",
+      "location": {
+        "latitude": 43.665012,
+        "longitude": -79.411065
+      }
+    },
+    {
+      "id": "14617",
+      "name": "Bathurst Station",
+      "location": {
+        "latitude": 43.666061,
+        "longitude": -79.411065
+      }
+    },
+    {
+      "id": "92",
+      "name": "Bathurst St at Barton Ave",
+      "location": {
+        "latitude": 43.668015,
+        "longitude": -79.412233
+      }
+    },
+    {
+      "id": "219",
+      "name": "Bathurst St at Wells St",
+      "location": {
+        "latitude": 43.670003,
+        "longitude": -79.413019
+      }
+    },
+    {
+      "id": "128",
+      "name": "Bathurst St at Dupont St",
+      "location": {
+        "latitude": 43.67305,
+        "longitude": -79.41422
+      }
+    },
+    {
+      "id": "153",
+      "name": "Bathurst St at Bridgman Ave",
+      "location": {
+        "latitude": 43.674989,
+        "longitude": -79.414992
+      }
+    },
+    {
+      "id": "117",
+      "name": "Bathurst St at Davenport Rd",
+      "location": {
+        "latitude": 43.676508,
+        "longitude": -79.415591
+      }
+    },
+    {
+      "id": "180",
+      "name": "Bathurst St at Nina St",
+      "location": {
+        "latitude": 43.679716,
+        "longitude": -79.416855
+      }
+    },
+    {
+      "id": "9951",
+      "name": "Bathurst Street at St Clair Ave West",
+      "location": {
+        "latitude": 43.682754,
+        "longitude": -79.41807
+      }
+    },
+    {
+      "id": "211",
+      "name": "Bathurst St at Tichester Rd",
+      "location": {
+        "latitude": 43.685297,
+        "longitude": -79.41907
+      }
+    },
+    {
+      "id": "168",
+      "name": "Bathurst St at Lonsdale Rd",
+      "location": {
+        "latitude": 43.68686,
+        "longitude": -79.419702
+      }
+    },
+    {
+      "id": "101",
+      "name": "Bathurst St at Burton Rd",
+      "location": {
+        "latitude": 43.691765,
+        "longitude": -79.421687
+      }
+    },
+    {
+      "id": "132",
+      "name": "Bathurst St at Elderwood Dr",
+      "location": {
+        "latitude": 43.695157,
+        "longitude": -79.423089
+      }
+    },
+    {
+      "id": "87",
+      "name": "Bathurst St at Ava Rd",
+      "location": {
+        "latitude": 43.697848,
+        "longitude": -79.424179
+      }
+    },
+    {
+      "id": "130",
+      "name": "Bathurst St at Eglinton Ave West North Side",
+      "location": {
+        "latitude": 43.701447,
+        "longitude": -79.425469
+      }
+    },
+    {
+      "id": "214",
+      "name": "Bathurst St at Vesta Dr",
+      "location": {
+        "latitude": 43.703148,
+        "longitude": -79.425728
+      }
+    },
+    {
+      "id": "195",
+      "name": "Bathurst St at Roselawn Ave",
+      "location": {
+        "latitude": 43.705064,
+        "longitude": -79.426195
+      }
+    },
+    {
+      "id": "98",
+      "name": "Bathurst St at Briar Hill Ave",
+      "location": {
+        "latitude": 43.707753,
+        "longitude": -79.426888
+      }
+    },
+    {
+      "id": "171",
+      "name": "Bathurst St at Lytton Blvd",
+      "location": {
+        "latitude": 43.71038,
+        "longitude": -79.427533
+      }
+    },
+    {
+      "id": "143",
+      "name": "Bathurst St at Glencairn Ave",
+      "location": {
+        "latitude": 43.71225,
+        "longitude": -79.427979
+      }
+    },
+    {
+      "id": "145",
+      "name": "Bathurst St at Glengrove Ave",
+      "location": {
+        "latitude": 43.714109,
+        "longitude": -79.428447
+      }
+    },
+    {
+      "id": "197",
+      "name": "Bathurst St at Shelborne Ave",
+      "location": {
+        "latitude": 43.715842,
+        "longitude": -79.428833
+      }
+    },
+    {
+      "id": "102",
+      "name": "Bathurst St at Caribou Rd",
+      "location": {
+        "latitude": 43.71753,
+        "longitude": -79.429253
+      }
+    },
+    {
+      "id": "165",
+      "name": "Bathurst St at Lawrence Ave West",
+      "location": {
+        "latitude": 43.719105,
+        "longitude": -79.42961
+      }
+    },
+    {
+      "id": "124",
+      "name": "Bathurst St at Douglas Ave",
+      "location": {
+        "latitude": 43.720714,
+        "longitude": -79.429983
+      }
+    },
+    {
+      "id": "224",
+      "name": "Bathurst St at Woburn Ave",
+      "location": {
+        "latitude": 43.722434,
+        "longitude": -79.430385
+      }
+    },
+    {
+      "id": "135",
+      "name": "Bathurst St at Fairlawn Ave",
+      "location": {
+        "latitude": 43.724694,
+        "longitude": -79.430905
+      }
+    },
+    {
+      "id": "175",
+      "name": "Bathurst St at Melrose Ave",
+      "location": {
+        "latitude": 43.727244,
+        "longitude": -79.431501
+      }
+    },
+    {
+      "id": "94",
+      "name": "Bathurst St at Baycrest Ave",
+      "location": {
+        "latitude": 43.729521,
+        "longitude": -79.432022
+      }
+    },
+    {
+      "id": "91",
+      "name": "Bathurst St at Bannockburn Ave",
+      "location": {
+        "latitude": 43.731194,
+        "longitude": -79.43241
+      }
+    },
+    {
+      "id": "158",
+      "name": "Bathurst St at Joicey Blvd",
+      "location": {
+        "latitude": 43.733827,
+        "longitude": -79.433052
+      }
+    },
+    {
+      "id": "221",
+      "name": "Bathurst St at Wilson Ave",
+      "location": {
+        "latitude": 43.737188,
+        "longitude": -79.433814
+      }
+    },
+    {
+      "id": "1654",
+      "name": "Wilson Ave at Bathurst St West Side",
+      "location": {
+        "latitude": 43.737389,
+        "longitude": -79.434643
+      }
+    },
+    {
+      "id": "220",
+      "name": "Bathurst St at Southbourne Ave",
+      "location": {
+        "latitude": 43.738382,
+        "longitude": -79.434132
+      }
+    },
+    {
+      "id": "15196",
+      "name": "Bathurst St at Invermay Ave",
+      "location": {
+        "latitude": 43.741398,
+        "longitude": -79.434877
+      }
+    },
+    {
+      "id": "188",
+      "name": "Bathurst St at Raeburn Ave",
+      "location": {
+        "latitude": 43.744162,
+        "longitude": -79.435564
+      }
+    },
+    {
+      "id": "227",
+      "name": "Bathurst St at York Downs Dr",
+      "location": {
+        "latitude": 43.747065,
+        "longitude": -79.436285
+      }
+    },
+    {
+      "id": "16095",
+      "name": "Bathurst St at Danby Ave",
+      "location": {
+        "latitude": 43.74881,
+        "longitude": -79.436735
+      }
+    },
+    {
+      "id": "89",
+      "name": "Bathurst St at Raoul Wallenberg Rd",
+      "location": {
+        "latitude": 43.750654,
+        "longitude": -79.437155
+      }
+    },
+    {
+      "id": "174",
+      "name": "Bathurst St at Mcallister Rd North Side",
+      "location": {
+        "latitude": 43.753514,
+        "longitude": -79.437841
+      }
+    },
+    {
+      "id": "199",
+      "name": "Bathurst St at Sheppard Ave West",
+      "location": {
+        "latitude": 43.755214,
+        "longitude": -79.43823
+      }
+    },
+    {
+      "id": "108",
+      "name": "Bathurst St at Codsell Ave",
+      "location": {
+        "latitude": 43.758401,
+        "longitude": -79.43901
+      }
+    },
+    {
+      "id": "226",
+      "name": "Opposite 4600 Bathurst St",
+      "location": {
+        "latitude": 43.762333,
+        "longitude": -79.439959
+      }
+    },
+    {
+      "id": "133",
+      "name": "Bathurst St at Ellerslie Ave North Side",
+      "location": {
+        "latitude": 43.765906,
+        "longitude": -79.440833
+      }
+    },
+    {
+      "id": "155",
+      "name": "Bathurst St at Horsham Ave",
+      "location": {
+        "latitude": 43.768449,
+        "longitude": -79.441504
+      }
+    },
+    {
+      "id": "205",
+      "name": "Bathurst St at Stafford Rd",
+      "location": {
+        "latitude": 43.7703,
+        "longitude": -79.441951
+      }
+    },
+    {
+      "id": "230",
+      "name": "Bathurst St at Yorkview Dr",
+      "location": {
+        "latitude": 43.772251,
+        "longitude": -79.442408
+      }
+    },
+    {
+      "id": "136",
+      "name": "Bathurst St at Finch Ave West",
+      "location": {
+        "latitude": 43.773623,
+        "longitude": -79.44272
+      }
+    },
+    {
+      "id": "85",
+      "name": "4979 Bathurst St",
+      "location": {
+        "latitude": 43.775615,
+        "longitude": -79.443268
+      }
+    },
+    {
+      "id": "15813",
+      "name": "Opposite 5720 Bathurst St",
+      "location": {
+        "latitude": 43.777364,
+        "longitude": -79.443767
+      }
+    },
+    {
+      "id": "125",
+      "name": "Bathurst St at Drewry Ave",
+      "location": {
+        "latitude": 43.780932,
+        "longitude": -79.444599
+      }
+    },
+    {
+      "id": "184",
+      "name": "Bathurst St at Patricia Ave North Side",
+      "location": {
+        "latitude": 43.78418,
+        "longitude": -79.44541
+      }
+    },
+    {
+      "id": "122",
+      "name": "Bathurst St at Dewlane Dr",
+      "location": {
+        "latitude": 43.78586,
+        "longitude": -79.445832
+      }
+    },
+    {
+      "id": "183",
+      "name": "6101 Bathurst St",
+      "location": {
+        "latitude": 43.787443,
+        "longitude": -79.446244
+      }
+    },
+    {
+      "id": "147",
+      "name": "Bathurst St at Greenwin Village Rd",
+      "location": {
+        "latitude": 43.790692,
+        "longitude": -79.445237
+      }
+    },
+    {
+      "id": "1585",
+      "name": "Steeles Ave West at Bathurst St East Side",
+      "location": {
+        "latitude": 43.792559,
+        "longitude": -79.444561
+      }
+    },
+    {
+      "id": "1617",
+      "name": "Village Gate at Steeles Ave West",
+      "location": {
+        "latitude": 43.792558,
+        "longitude": -79.440731
+      }
+    },
+    {
+      "id": "1138",
+      "name": "Greenwin Village Rd at Elise Ter (West)",
+      "location": {
+        "latitude": 43.791763,
+        "longitude": -79.442132
+      }
+    },
+    {
+      "id": "1139",
+      "name": "Greenwin Village Rd at Regatta Cres",
+      "location": {
+        "latitude": 43.791195,
+        "longitude": -79.442929
+      }
+    },
+    {
+      "id": "1136",
+      "name": "Greenwin Village Rd at Bathurst St",
+      "location": {
+        "latitude": 43.790855,
+        "longitude": -79.444642
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "219",
+      "next_station": "128",
+      "value": 0.67,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "108",
+      "next_station": "199",
+      "value": 0.33,
+      "direction": "to Exhibition Loop"
+    }
+  ]
+}

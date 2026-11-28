@@ -1,0 +1,412 @@
+{
+  "id": "ttc-bus-131",
+  "name": "Nugget",
+  "short_name": "131",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 9.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16391",
+      "name": "Kennedy Station - Platform B",
+      "location": {
+        "latitude": 43.732014,
+        "longitude": -79.263424
+      }
+    },
+    {
+      "id": "16912",
+      "name": "Tara Mooregate",
+      "location": {
+        "latitude": 43.742683,
+        "longitude": -79.267034
+      }
+    },
+    {
+      "id": "16914",
+      "name": "Lawrence East",
+      "location": {
+        "latitude": 43.74964,
+        "longitude": -79.269965
+      }
+    },
+    {
+      "id": "16916",
+      "name": "Ellesmere",
+      "location": {
+        "latitude": 43.766819,
+        "longitude": -79.27646
+      }
+    },
+    {
+      "id": "16374",
+      "name": "Ellesmere Rd at Midland Ave East Side",
+      "location": {
+        "latitude": 43.767989,
+        "longitude": -79.270397
+      }
+    },
+    {
+      "id": "1613",
+      "name": "Triton Rd at Borough Dr",
+      "location": {
+        "latitude": 43.773482,
+        "longitude": -79.261427
+      }
+    },
+    {
+      "id": "14762",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774436,
+        "longitude": -79.258212
+      }
+    },
+    {
+      "id": "16529",
+      "name": "McCowan Rd at 300 Consilium Pl",
+      "location": {
+        "latitude": 43.778273,
+        "longitude": -79.253618
+      }
+    },
+    {
+      "id": "12078",
+      "name": "McCowan Rd at Highway 401",
+      "location": {
+        "latitude": 43.782557,
+        "longitude": -79.255208
+      }
+    },
+    {
+      "id": "1308",
+      "name": "McCowan Rd at Milner Ave North Side",
+      "location": {
+        "latitude": 43.785961,
+        "longitude": -79.256495
+      }
+    },
+    {
+      "id": "1300",
+      "name": "McCowan Rd at Invergordon Ave",
+      "location": {
+        "latitude": 43.787318,
+        "longitude": -79.257047
+      }
+    },
+    {
+      "id": "1317",
+      "name": "McCowan Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.789465,
+        "longitude": -79.258561
+      }
+    },
+    {
+      "id": "16750",
+      "name": "55 Nugget Ave",
+      "location": {
+        "latitude": 43.792306,
+        "longitude": -79.258159
+      }
+    },
+    {
+      "id": "9565",
+      "name": "105 Nugget Ave",
+      "location": {
+        "latitude": 43.793328,
+        "longitude": -79.255755
+      }
+    },
+    {
+      "id": "9648",
+      "name": "191 Nugget Ave",
+      "location": {
+        "latitude": 43.794928,
+        "longitude": -79.253156
+      }
+    },
+    {
+      "id": "9566",
+      "name": "Nugget Ave at Shorting Rd",
+      "location": {
+        "latitude": 43.796251,
+        "longitude": -79.251224
+      }
+    },
+    {
+      "id": "9567",
+      "name": "Nugget Ave at Dovedale Crt",
+      "location": {
+        "latitude": 43.796749,
+        "longitude": -79.24753
+      }
+    },
+    {
+      "id": "9568",
+      "name": "Nugget Ave at Transfer Pl",
+      "location": {
+        "latitude": 43.797902,
+        "longitude": -79.244522
+      }
+    },
+    {
+      "id": "14085",
+      "name": "Nugget Ave at Markham Rd",
+      "location": {
+        "latitude": 43.798356,
+        "longitude": -79.24176
+      }
+    },
+    {
+      "id": "9570",
+      "name": "McLevin Ave at Malvern St",
+      "location": {
+        "latitude": 43.799705,
+        "longitude": -79.237767
+      }
+    },
+    {
+      "id": "9571",
+      "name": "Opposite 120 McLevin Ave",
+      "location": {
+        "latitude": 43.801589,
+        "longitude": -79.235258
+      }
+    },
+    {
+      "id": "9572",
+      "name": "McLevin Ave at Greenspire Rd",
+      "location": {
+        "latitude": 43.802912,
+        "longitude": -79.232596
+      }
+    },
+    {
+      "id": "9574",
+      "name": "McLevin Ave at Tapscott Rd",
+      "location": {
+        "latitude": 43.80495,
+        "longitude": -79.226855
+      }
+    },
+    {
+      "id": "4665",
+      "name": "Tapscott Rd at Washburn Way",
+      "location": {
+        "latitude": 43.804389,
+        "longitude": -79.2244
+      }
+    },
+    {
+      "id": "9975",
+      "name": "Tapscott Rd at Blackwell Ave",
+      "location": {
+        "latitude": 43.805402,
+        "longitude": -79.22109
+      }
+    },
+    {
+      "id": "11949",
+      "name": "Sewells Rd at Neilson Rd",
+      "location": {
+        "latitude": 43.806301,
+        "longitude": -79.218935
+      }
+    },
+    {
+      "id": "10870",
+      "name": "Sewells Rd at Brenyon Way East Side",
+      "location": {
+        "latitude": 43.807953,
+        "longitude": -79.215028
+      }
+    },
+    {
+      "id": "9842",
+      "name": "Sewells Rd at Alford Cres",
+      "location": {
+        "latitude": 43.809182,
+        "longitude": -79.213953
+      }
+    },
+    {
+      "id": "10871",
+      "name": "Sewells Rd at McLevin Ave",
+      "location": {
+        "latitude": 43.810308,
+        "longitude": -79.213775
+      }
+    },
+    {
+      "id": "9579",
+      "name": "McLevin Ave at Empringham Dr East Side",
+      "location": {
+        "latitude": 43.809704,
+        "longitude": -79.210692
+      }
+    },
+    {
+      "id": "9580",
+      "name": "McLevin Ave at John Tabor Trail",
+      "location": {
+        "latitude": 43.80779,
+        "longitude": -79.206871
+      }
+    },
+    {
+      "id": "10947",
+      "name": "Morningside Ave at Casebridge Crt North Side",
+      "location": {
+        "latitude": 43.809256,
+        "longitude": -79.20275
+      }
+    },
+    {
+      "id": "2970",
+      "name": "1415 Morningside Ave",
+      "location": {
+        "latitude": 43.810785,
+        "longitude": -79.203418
+      }
+    },
+    {
+      "id": "2948",
+      "name": "Morningside Ave at Morningview Trail",
+      "location": {
+        "latitude": 43.813343,
+        "longitude": -79.206063
+      }
+    },
+    {
+      "id": "11241",
+      "name": "Morningview Trail at Gennela Sq",
+      "location": {
+        "latitude": 43.814468,
+        "longitude": -79.202932
+      }
+    },
+    {
+      "id": "11242",
+      "name": "Littles Rd at Grayson Cres (North)",
+      "location": {
+        "latitude": 43.815917,
+        "longitude": -79.202967
+      }
+    },
+    {
+      "id": "11243",
+      "name": "Littles Rd at Birrell Ave",
+      "location": {
+        "latitude": 43.817234,
+        "longitude": -79.204301
+      }
+    },
+    {
+      "id": "10950",
+      "name": "Littles Rd at Sewells Rd North Side",
+      "location": {
+        "latitude": 43.819188,
+        "longitude": -79.205285
+      }
+    },
+    {
+      "id": "10951",
+      "name": "Littles Rd at Old Finch Ave",
+      "location": {
+        "latitude": 43.820932,
+        "longitude": -79.206036
+      }
+    },
+    {
+      "id": "10952",
+      "name": "Old Finch Ave at Kengate Dr",
+      "location": {
+        "latitude": 43.821434,
+        "longitude": -79.204264
+      }
+    },
+    {
+      "id": "13325",
+      "name": "Morningview Trail at Old Finch Ave South Side",
+      "location": {
+        "latitude": 43.821706,
+        "longitude": -79.201763
+      }
+    },
+    {
+      "id": "13326",
+      "name": "Morningview Trail at Sewells Rd",
+      "location": {
+        "latitude": 43.819952,
+        "longitude": -79.201003
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16912",
+      "next_station": "16914",
+      "value": 0.6,
+      "direction": "to Old Finch/Morningview via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16374",
+      "next_station": "1613",
+      "value": 0.64,
+      "direction": "to Old Finch/Morningview via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "9648",
+      "next_station": "9566",
+      "value": 0.483,
+      "direction": "to Old Finch/Morningview via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "10870",
+      "next_station": "9842",
+      "value": 0.149,
+      "direction": "to Old Finch/Morningview via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "13326",
+      "next_station": "13325",
+      "value": 0.0,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "9842",
+      "next_station": "10870",
+      "value": 0.851,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "9566",
+      "next_station": "9648",
+      "value": 0.517,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "1613",
+      "next_station": "16374",
+      "value": 0.36,
+      "direction": "to Kennedy Station - Platform B"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "16914",
+      "next_station": "16912",
+      "value": 0.4,
+      "direction": "to Kennedy Station - Platform B"
+    }
+  ]
+}

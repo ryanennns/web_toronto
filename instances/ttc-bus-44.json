@@ -1,0 +1,214 @@
+{
+  "id": "ttc-bus-44",
+  "name": "Kipling South",
+  "short_name": "44",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 6.5,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "12120",
+      "name": "Colonel Samuel Smith Park Dr",
+      "location": {
+        "latitude": 43.594276,
+        "longitude": -79.51684
+      }
+    },
+    {
+      "id": "12121",
+      "name": "Colonel Samuel Park at Humber College Cottages C-M",
+      "location": {
+        "latitude": 43.595885,
+        "longitude": -79.515835
+      }
+    },
+    {
+      "id": "12122",
+      "name": "Kipling Ave at Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.598061,
+        "longitude": -79.516776
+      }
+    },
+    {
+      "id": "4289",
+      "name": "Kipling Ave at Birmingham St",
+      "location": {
+        "latitude": 43.600574,
+        "longitude": -79.517845
+      }
+    },
+    {
+      "id": "4342",
+      "name": "Kipling Ave at New Toronto St",
+      "location": {
+        "latitude": 43.603822,
+        "longitude": -79.519182
+      }
+    },
+    {
+      "id": "4326",
+      "name": "Kipling Ave at Horner Ave",
+      "location": {
+        "latitude": 43.607025,
+        "longitude": -79.520518
+      }
+    },
+    {
+      "id": "4380",
+      "name": "Kipling Ave at Torlake Cres (South)",
+      "location": {
+        "latitude": 43.611492,
+        "longitude": -79.522363
+      }
+    },
+    {
+      "id": "4378",
+      "name": "Kipling Ave at Torlake Cres (North)",
+      "location": {
+        "latitude": 43.614007,
+        "longitude": -79.523427
+      }
+    },
+    {
+      "id": "4307",
+      "name": "Kipling Ave at Evans Ave North Side",
+      "location": {
+        "latitude": 43.616344,
+        "longitude": -79.524766
+      }
+    },
+    {
+      "id": "4361",
+      "name": "Kipling Ave at The Queensway North Side",
+      "location": {
+        "latitude": 43.621363,
+        "longitude": -79.526788
+      }
+    },
+    {
+      "id": "4384",
+      "name": "Kipling Ave at Warnica Ave",
+      "location": {
+        "latitude": 43.62267,
+        "longitude": -79.527387
+      }
+    },
+    {
+      "id": "4347",
+      "name": "Kipling Ave at North Queen St",
+      "location": {
+        "latitude": 43.624878,
+        "longitude": -79.528241
+      }
+    },
+    {
+      "id": "4280",
+      "name": "Kipling Ave at Jutland Rd North Side",
+      "location": {
+        "latitude": 43.627168,
+        "longitude": -79.529046
+      }
+    },
+    {
+      "id": "4301",
+      "name": "777 Kipling Ave",
+      "location": {
+        "latitude": 43.629266,
+        "longitude": -79.529938
+      }
+    },
+    {
+      "id": "4343",
+      "name": "Kipling Ave at Norseman St",
+      "location": {
+        "latitude": 43.631305,
+        "longitude": -79.530804
+      }
+    },
+    {
+      "id": "4273",
+      "name": "Kipling Ave at Six Point Rd",
+      "location": {
+        "latitude": 43.634001,
+        "longitude": -79.531933
+      }
+    },
+    {
+      "id": "4350",
+      "name": "Kipling Ave at Olivewood Rd",
+      "location": {
+        "latitude": 43.635401,
+        "longitude": -79.532553
+      }
+    },
+    {
+      "id": "4699",
+      "name": "St Albans Rd at West Service Rd",
+      "location": {
+        "latitude": 43.639057,
+        "longitude": -79.534403
+      }
+    },
+    {
+      "id": "14723",
+      "name": "Kipling Station",
+      "location": {
+        "latitude": 43.638084,
+        "longitude": -79.535066
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "4289",
+      "next_station": "4342",
+      "value": 0.057,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4380",
+      "next_station": "4378",
+      "value": 0.964,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4347",
+      "next_station": "4280",
+      "value": 0.938,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "14723",
+      "next_station": "4699",
+      "value": 0.0,
+      "direction": "to Colonel Samuel Smith Park Dr"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "4280",
+      "next_station": "4347",
+      "value": 0.062,
+      "direction": "to Colonel Samuel Smith Park Dr"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "4378",
+      "next_station": "4380",
+      "value": 0.036,
+      "direction": "to Colonel Samuel Smith Park Dr"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "4342",
+      "next_station": "4289",
+      "value": 0.943,
+      "direction": "to Colonel Samuel Smith Park Dr"
+    }
+  ]
+}

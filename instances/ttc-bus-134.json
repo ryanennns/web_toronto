@@ -1,0 +1,432 @@
+{
+  "id": "ttc-bus-134",
+  "name": "Progress",
+  "short_name": "134",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 5.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14761",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774369,
+        "longitude": -79.25849
+      }
+    },
+    {
+      "id": "16529",
+      "name": "McCowan Rd at 300 Consilium Pl",
+      "location": {
+        "latitude": 43.778273,
+        "longitude": -79.253618
+      }
+    },
+    {
+      "id": "11362",
+      "name": "Opposite 88 Corporate Dr",
+      "location": {
+        "latitude": 43.779955,
+        "longitude": -79.24941
+      }
+    },
+    {
+      "id": "12100",
+      "name": "Corporate Dr at Lee Centre Dr (West)",
+      "location": {
+        "latitude": 43.780433,
+        "longitude": -79.247143
+      }
+    },
+    {
+      "id": "13460",
+      "name": "Progress Ave at Bellamy Rd North East Side",
+      "location": {
+        "latitude": 43.780176,
+        "longitude": -79.243159
+      }
+    },
+    {
+      "id": "4537",
+      "name": "821 Progress Ave",
+      "location": {
+        "latitude": 43.780538,
+        "longitude": -79.241416
+      }
+    },
+    {
+      "id": "4556",
+      "name": "Progress Ave at Production Dr",
+      "location": {
+        "latitude": 43.780615,
+        "longitude": -79.238949
+      }
+    },
+    {
+      "id": "4547",
+      "name": "Progress Ave at Estate Dr East Side",
+      "location": {
+        "latitude": 43.781324,
+        "longitude": -79.23551
+      }
+    },
+    {
+      "id": "11364",
+      "name": "Progress Ave at Markham Rd East Side",
+      "location": {
+        "latitude": 43.781933,
+        "longitude": -79.233259
+      }
+    },
+    {
+      "id": "6007",
+      "name": "Progress Ave at Roadway to Centennial College",
+      "location": {
+        "latitude": 43.783526,
+        "longitude": -79.231618
+      }
+    },
+    {
+      "id": "12051",
+      "name": "Progress Ave at Milner Business Crt",
+      "location": {
+        "latitude": 43.78833,
+        "longitude": -79.233194
+      }
+    },
+    {
+      "id": "12052",
+      "name": "Progress Ave at Milner Ave",
+      "location": {
+        "latitude": 43.789947,
+        "longitude": -79.23395
+      }
+    },
+    {
+      "id": "12053",
+      "name": "Progress Ave at Rosebank Dr North Side",
+      "location": {
+        "latitude": 43.792409,
+        "longitude": -79.233987
+      }
+    },
+    {
+      "id": "12054",
+      "name": "Progress Ave at Sheppard Ave East",
+      "location": {
+        "latitude": 43.794411,
+        "longitude": -79.234769
+      }
+    },
+    {
+      "id": "7252",
+      "name": "Sheppard Ave East at Gateforth Dr",
+      "location": {
+        "latitude": 43.795461,
+        "longitude": -79.230553
+      }
+    },
+    {
+      "id": "4703",
+      "name": "Washburn Way at Sheppard Ave East North Side",
+      "location": {
+        "latitude": 43.796634,
+        "longitude": -79.227621
+      }
+    },
+    {
+      "id": "4701",
+      "name": "Washburn Way at Griffen Dr",
+      "location": {
+        "latitude": 43.798171,
+        "longitude": -79.22806
+      }
+    },
+    {
+      "id": "4705",
+      "name": "Washburn Way at Berner Trail",
+      "location": {
+        "latitude": 43.800727,
+        "longitude": -79.226279
+      }
+    },
+    {
+      "id": "4702",
+      "name": "Washburn Way at Nahanni Ter",
+      "location": {
+        "latitude": 43.802274,
+        "longitude": -79.224569
+      }
+    },
+    {
+      "id": "4704",
+      "name": "Washburn Way at Tapscott Rd",
+      "location": {
+        "latitude": 43.804149,
+        "longitude": -79.224085
+      }
+    },
+    {
+      "id": "4660",
+      "name": "Tapscott Rd at McLevin Ave",
+      "location": {
+        "latitude": 43.804908,
+        "longitude": -79.225741
+      }
+    },
+    {
+      "id": "4657",
+      "name": "Tapscott Rd at Crow Trail",
+      "location": {
+        "latitude": 43.807698,
+        "longitude": -79.232416
+      }
+    },
+    {
+      "id": "4664",
+      "name": "Opposite 430 Tapscott Rd - Walkway to Tunmead Square",
+      "location": {
+        "latitude": 43.80948,
+        "longitude": -79.23493
+      }
+    },
+    {
+      "id": "4662",
+      "name": "Tapscott Rd at Lighthall Cres North Side",
+      "location": {
+        "latitude": 43.810955,
+        "longitude": -79.235578
+      }
+    },
+    {
+      "id": "4659",
+      "name": "Tapscott Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.814017,
+        "longitude": -79.236857
+      }
+    },
+    {
+      "id": "11548",
+      "name": "Finchdene Sq (East) at Finchdene Sq (South)",
+      "location": {
+        "latitude": 43.817144,
+        "longitude": -79.23213
+      }
+    },
+    {
+      "id": "11549",
+      "name": "Finchdene Sq at Torham Pl",
+      "location": {
+        "latitude": 43.819525,
+        "longitude": -79.233091
+      }
+    },
+    {
+      "id": "11550",
+      "name": "257 Finchdene Sq",
+      "location": {
+        "latitude": 43.82111,
+        "longitude": -79.23489
+      }
+    },
+    {
+      "id": "11551",
+      "name": "Finchdene Sq at Pullman Crt",
+      "location": {
+        "latitude": 43.820512,
+        "longitude": -79.23776
+      }
+    },
+    {
+      "id": "11552",
+      "name": "Newgale Gate at Finchdene Sq West Side",
+      "location": {
+        "latitude": 43.818881,
+        "longitude": -79.238096
+      }
+    },
+    {
+      "id": "16022",
+      "name": "Tapscott Rd at Newgale Gate South Side",
+      "location": {
+        "latitude": 43.818131,
+        "longitude": -79.239856
+      }
+    },
+    {
+      "id": "11554",
+      "name": "Tapscott Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.814413,
+        "longitude": -79.237381
+      }
+    },
+    {
+      "id": "2562",
+      "name": "5600 Finch Ave East",
+      "location": {
+        "latitude": 43.813699,
+        "longitude": -79.240113
+      }
+    },
+    {
+      "id": "2526",
+      "name": "Finch Ave East at Markham Rd",
+      "location": {
+        "latitude": 43.813199,
+        "longitude": -79.242764
+      }
+    },
+    {
+      "id": "12603",
+      "name": "Markham Rd at Nashdene Rd",
+      "location": {
+        "latitude": 43.820127,
+        "longitude": -79.245947
+      }
+    },
+    {
+      "id": "13629",
+      "name": "Markham Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.823823,
+        "longitude": -79.247559
+      }
+    },
+    {
+      "id": "10845",
+      "name": "Ironside Cres at McNicoll Ave North Side",
+      "location": {
+        "latitude": 43.82473,
+        "longitude": -79.246129
+      }
+    },
+    {
+      "id": "10846",
+      "name": "45 Ironside Cres",
+      "location": {
+        "latitude": 43.827009,
+        "longitude": -79.247112
+      }
+    },
+    {
+      "id": "10847",
+      "name": "105 Ironside Cres",
+      "location": {
+        "latitude": 43.828637,
+        "longitude": -79.246914
+      }
+    },
+    {
+      "id": "10849",
+      "name": "Ironside Cres at Tapscott Rd",
+      "location": {
+        "latitude": 43.829072,
+        "longitude": -79.244928
+      }
+    },
+    {
+      "id": "10850",
+      "name": "1120 Tapscott Rd",
+      "location": {
+        "latitude": 43.827823,
+        "longitude": -79.244068
+      }
+    },
+    {
+      "id": "10851",
+      "name": "Tapscott Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.826054,
+        "longitude": -79.243336
+      }
+    },
+    {
+      "id": "10844",
+      "name": "Tapscott Rd at McNicoll Ave West Side",
+      "location": {
+        "latitude": 43.825661,
+        "longitude": -79.244275
+      }
+    },
+    {
+      "id": "10841",
+      "name": "Markham Rd at Nashdene Rd",
+      "location": {
+        "latitude": 43.820321,
+        "longitude": -79.246455
+      }
+    },
+    {
+      "id": "2561",
+      "name": "Opposite 5600 Finch Ave East",
+      "location": {
+        "latitude": 43.813554,
+        "longitude": -79.239965
+      }
+    },
+    {
+      "id": "16369",
+      "name": "Finch Ave East at Tapscott Rd East Side",
+      "location": {
+        "latitude": 43.814291,
+        "longitude": -79.236357
+      }
+    },
+    {
+      "id": "2484",
+      "name": "Finch Ave East at Baldoon Rd",
+      "location": {
+        "latitude": 43.815123,
+        "longitude": -79.232554
+      }
+    },
+    {
+      "id": "9327",
+      "name": "Baldoon Rd at Finch Ave East South Side",
+      "location": {
+        "latitude": 43.814883,
+        "longitude": -79.232283
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6007",
+      "next_station": "12051",
+      "value": 0.525,
+      "direction": "to McNicoll via Tapscott"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "11552",
+      "next_station": "16022",
+      "value": 0.563,
+      "direction": "to McNicoll via Tapscott"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "9327",
+      "next_station": "2484",
+      "value": 0.0,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "16022",
+      "next_station": "11552",
+      "value": 0.437,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "12051",
+      "next_station": "6007",
+      "value": 0.475,
+      "direction": "to Scarborough Centre Station"
+    }
+  ]
+}

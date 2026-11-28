@@ -1,0 +1,437 @@
+{
+  "id": "ttc-bus-954",
+  "name": "Lawrence East Express",
+  "short_name": "954",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 16.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "9970",
+      "name": "Starspray Loop at Lawrence Ave East",
+      "location": {
+        "latitude": 43.788634,
+        "longitude": -79.123111
+      }
+    },
+    {
+      "id": "9971",
+      "name": "Lawrence Ave East at Walkway to Ridgewood Rd",
+      "location": {
+        "latitude": 43.786249,
+        "longitude": -79.125134
+      }
+    },
+    {
+      "id": "9972",
+      "name": "Lawrence Ave East at Stotts Ter West Side",
+      "location": {
+        "latitude": 43.78315,
+        "longitude": -79.128039
+      }
+    },
+    {
+      "id": "13068",
+      "name": "Lawrence Ave East at East Ave - Rouge Hill GO Station",
+      "location": {
+        "latitude": 43.780829,
+        "longitude": -79.131368
+      }
+    },
+    {
+      "id": "5309",
+      "name": "Lawrence Ave East at Port Union Rd West Side",
+      "location": {
+        "latitude": 43.779534,
+        "longitude": -79.137369
+      }
+    },
+    {
+      "id": "5249",
+      "name": "Lawrence Ave East at Charlottetown Blvd West Side",
+      "location": {
+        "latitude": 43.778635,
+        "longitude": -79.141305
+      }
+    },
+    {
+      "id": "5248",
+      "name": "Lawrence Ave East at Centennial Rd",
+      "location": {
+        "latitude": 43.777575,
+        "longitude": -79.145968
+      }
+    },
+    {
+      "id": "16653",
+      "name": "Lawrence Ave East at Bathgate Dr West Side",
+      "location": {
+        "latitude": 43.776434,
+        "longitude": -79.150915
+      }
+    },
+    {
+      "id": "5304",
+      "name": "Lawrence Ave East at Goldberry Sq",
+      "location": {
+        "latitude": 43.776098,
+        "longitude": -79.152547
+      }
+    },
+    {
+      "id": "5292",
+      "name": "Lawrence Ave East at Meadowvale Rd",
+      "location": {
+        "latitude": 43.775359,
+        "longitude": -79.156006
+      }
+    },
+    {
+      "id": "4412",
+      "name": "Lawrence Ave East at Beechgrove Dr West Side",
+      "location": {
+        "latitude": 43.77395,
+        "longitude": -79.162168
+      }
+    },
+    {
+      "id": "4415",
+      "name": "Lawrence Ave East at Bennett Rd",
+      "location": {
+        "latitude": 43.773036,
+        "longitude": -79.166039
+      }
+    },
+    {
+      "id": "4417",
+      "name": "Lawrence Ave East at Flerimac Rd",
+      "location": {
+        "latitude": 43.772426,
+        "longitude": -79.168774
+      }
+    },
+    {
+      "id": "13704",
+      "name": "Lawrence Ave East at Fern Meadow Rd",
+      "location": {
+        "latitude": 43.771784,
+        "longitude": -79.171597
+      }
+    },
+    {
+      "id": "5285",
+      "name": "Lawrence Ave East at Manse Rd West Side",
+      "location": {
+        "latitude": 43.770564,
+        "longitude": -79.176953
+      }
+    },
+    {
+      "id": "4427",
+      "name": "Lawrence Ave East at West Hill Dr",
+      "location": {
+        "latitude": 43.769932,
+        "longitude": -79.179771
+      }
+    },
+    {
+      "id": "5252",
+      "name": "Lawrence Ave East at Collinsgrove Rd",
+      "location": {
+        "latitude": 43.769269,
+        "longitude": -79.182716
+      }
+    },
+    {
+      "id": "4424",
+      "name": "Lawrence Ave East at Morningside Ave",
+      "location": {
+        "latitude": 43.768579,
+        "longitude": -79.185862
+      }
+    },
+    {
+      "id": "5282",
+      "name": "Lawrence Ave East at Kingston Rd",
+      "location": {
+        "latitude": 43.767941,
+        "longitude": -79.188877
+      }
+    },
+    {
+      "id": "5267",
+      "name": "Lawrence Ave East at Galloway Rd",
+      "location": {
+        "latitude": 43.766302,
+        "longitude": -79.196317
+      }
+    },
+    {
+      "id": "5300",
+      "name": "Lawrence Ave East at Orton Park Rd",
+      "location": {
+        "latitude": 43.764262,
+        "longitude": -79.205256
+      }
+    },
+    {
+      "id": "5317",
+      "name": "Lawrence Ave East at Scarborough Golf Club Rd",
+      "location": {
+        "latitude": 43.762057,
+        "longitude": -79.215531
+      }
+    },
+    {
+      "id": "5265",
+      "name": "Lawrence Ave East at Fortune Gate",
+      "location": {
+        "latitude": 43.76116,
+        "longitude": -79.219676
+      }
+    },
+    {
+      "id": "5272",
+      "name": "Lawrence Ave East at Greenholm Circt",
+      "location": {
+        "latitude": 43.760464,
+        "longitude": -79.222841
+      }
+    },
+    {
+      "id": "9504",
+      "name": "Lawrence Ave East at Markham Rd",
+      "location": {
+        "latitude": 43.759995,
+        "longitude": -79.225042
+      }
+    },
+    {
+      "id": "5289",
+      "name": "Lawrence Ave East at Valparaiso Ave Scarborough General Hospital",
+      "location": {
+        "latitude": 43.755437,
+        "longitude": -79.246651
+      }
+    },
+    {
+      "id": "5240",
+      "name": "Lawrence Ave East at Brockley Dr",
+      "location": {
+        "latitude": 43.752209,
+        "longitude": -79.262362
+      }
+    },
+    {
+      "id": "5293",
+      "name": "Lawrence Ave East at Midland Ave West Side",
+      "location": {
+        "latitude": 43.751534,
+        "longitude": -79.265714
+      }
+    },
+    {
+      "id": "14728",
+      "name": "Lawrence East Station",
+      "location": {
+        "latitude": 43.750347,
+        "longitude": -79.270358
+      }
+    },
+    {
+      "id": "5280",
+      "name": "Lawrence Ave East at Kennedy Rd West Side",
+      "location": {
+        "latitude": 43.749508,
+        "longitude": -79.275633
+      }
+    },
+    {
+      "id": "15243",
+      "name": "Lawrence Ave East at Birchmount Rd",
+      "location": {
+        "latitude": 43.74768,
+        "longitude": -79.284634
+      }
+    },
+    {
+      "id": "5329",
+      "name": "Lawrence Ave East at Warden Ave",
+      "location": {
+        "latitude": 43.745551,
+        "longitude": -79.294565
+      }
+    },
+    {
+      "id": "5306",
+      "name": "Lawrence Ave East at Pharmacy Ave",
+      "location": {
+        "latitude": 43.743397,
+        "longitude": -79.30447
+      }
+    },
+    {
+      "id": "5326",
+      "name": "Lawrence Ave East at Victoria Park Ave",
+      "location": {
+        "latitude": 43.742302,
+        "longitude": -79.309589
+      }
+    },
+    {
+      "id": "5324",
+      "name": "Lawrence Ave East at Underhill Dr",
+      "location": {
+        "latitude": 43.740918,
+        "longitude": -79.324491
+      }
+    },
+    {
+      "id": "5260",
+      "name": "Lawrence Ave East at The Donway East",
+      "location": {
+        "latitude": 43.737804,
+        "longitude": -79.340749
+      }
+    },
+    {
+      "id": "14255",
+      "name": "Don Mills Rd at Lawrence Ave East South Side",
+      "location": {
+        "latitude": 43.736625,
+        "longitude": -79.343442
+      }
+    },
+    {
+      "id": "15526",
+      "name": "Don Mills Rd at Barber Greene Rd South Side",
+      "location": {
+        "latitude": 43.727242,
+        "longitude": -79.340888
+      }
+    },
+    {
+      "id": "16603",
+      "name": "Don Valley Station",
+      "location": {
+        "latitude": 43.721601,
+        "longitude": -79.337678
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "13068",
+      "next_station": "5309",
+      "value": 0.375,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4412",
+      "next_station": "4415",
+      "value": 0.533,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "5282",
+      "next_station": "5267",
+      "value": 0.804,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "9504",
+      "next_station": "5289",
+      "value": 0.022,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "5289",
+      "next_station": "5240",
+      "value": 0.615,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "15243",
+      "next_station": "5329",
+      "value": 0.251,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "5326",
+      "next_station": "5324",
+      "value": 0.573,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "14255",
+      "next_station": "15526",
+      "value": 0.427,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "15526",
+      "next_station": "14255",
+      "value": 0.573,
+      "direction": "to Starspray Loop at Lawrence Ave East"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "5324",
+      "next_station": "5326",
+      "value": 0.427,
+      "direction": "to Starspray Loop at Lawrence Ave East"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "5329",
+      "next_station": "15243",
+      "value": 0.749,
+      "direction": "to Starspray Loop at Lawrence Ave East"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "5240",
+      "next_station": "5289",
+      "value": 0.385,
+      "direction": "to Starspray Loop at Lawrence Ave East"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "5289",
+      "next_station": "9504",
+      "value": 0.978,
+      "direction": "to Starspray Loop at Lawrence Ave East"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "5267",
+      "next_station": "5282",
+      "value": 0.196,
+      "direction": "to Starspray Loop at Lawrence Ave East"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "4415",
+      "next_station": "4412",
+      "value": 0.467,
+      "direction": "to Starspray Loop at Lawrence Ave East"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "5309",
+      "next_station": "13068",
+      "value": 0.625,
+      "direction": "to Starspray Loop at Lawrence Ave East"
+    }
+  ]
+}

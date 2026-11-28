@@ -1,0 +1,262 @@
+{
+  "id": "ttc-line-6",
+  "name": "Line 6 Finch West",
+  "short_name": "6",
+  "mode": "light_rail",
+  "color": "#808080",
+  "max_active_vehicles": 15.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16324",
+      "name": "Finch West Station LRT Platform",
+      "location": {
+        "latitude": 43.76334,
+        "longitude": -79.490789
+      }
+    },
+    {
+      "id": "16322",
+      "name": "Sentinel Station Westbound Platform",
+      "location": {
+        "latitude": 43.761076,
+        "longitude": -79.500232
+      }
+    },
+    {
+      "id": "16320",
+      "name": "Tobermory Station Westbound Platform",
+      "location": {
+        "latitude": 43.759356,
+        "longitude": -79.508094
+      }
+    },
+    {
+      "id": "16318",
+      "name": "Driftwood Station Westbound Platform",
+      "location": {
+        "latitude": 43.758068,
+        "longitude": -79.513549
+      }
+    },
+    {
+      "id": "16316",
+      "name": "Jane and Finch Station Westbound Platform",
+      "location": {
+        "latitude": 43.757291,
+        "longitude": -79.518004
+      }
+    },
+    {
+      "id": "16314",
+      "name": "Norfinch Oakdale Station Westbound Platform",
+      "location": {
+        "latitude": 43.755933,
+        "longitude": -79.524499
+      }
+    },
+    {
+      "id": "16312",
+      "name": "Signet Arrow Station Westbound Platform",
+      "location": {
+        "latitude": 43.753283,
+        "longitude": -79.536521
+      }
+    },
+    {
+      "id": "16310",
+      "name": "Emery Station Westbound Platform",
+      "location": {
+        "latitude": 43.752073,
+        "longitude": -79.542678
+      }
+    },
+    {
+      "id": "16308",
+      "name": "Milvan Rumike Station Westbound Platform",
+      "location": {
+        "latitude": 43.749943,
+        "longitude": -79.552589
+      }
+    },
+    {
+      "id": "16306",
+      "name": "Duncanwoods Station Westbound Platform",
+      "location": {
+        "latitude": 43.748802,
+        "longitude": -79.557768
+      }
+    },
+    {
+      "id": "16304",
+      "name": "Pearldale Station Westbound Platform",
+      "location": {
+        "latitude": 43.747762,
+        "longitude": -79.562501
+      }
+    },
+    {
+      "id": "16302",
+      "name": "Rowntree Mills Station Westbound Platform",
+      "location": {
+        "latitude": 43.746257,
+        "longitude": -79.568861
+      }
+    },
+    {
+      "id": "16300",
+      "name": "Mount Olive Station Westbound Platform",
+      "location": {
+        "latitude": 43.743335,
+        "longitude": -79.581793
+      }
+    },
+    {
+      "id": "16298",
+      "name": "Stevenson Station Westbound Platform",
+      "location": {
+        "latitude": 43.743253,
+        "longitude": -79.586955
+      }
+    },
+    {
+      "id": "16296",
+      "name": "Albion Station Westbound Platform",
+      "location": {
+        "latitude": 43.740937,
+        "longitude": -79.589332
+      }
+    },
+    {
+      "id": "16294",
+      "name": "Martin Grove Station Westbound Platform",
+      "location": {
+        "latitude": 43.736771,
+        "longitude": -79.591921
+      }
+    },
+    {
+      "id": "16292",
+      "name": "Westmore Station Westbound Platform",
+      "location": {
+        "latitude": 43.734799,
+        "longitude": -79.600708
+      }
+    },
+    {
+      "id": "16290",
+      "name": "Humber College Station LRT Platform",
+      "location": {
+        "latitude": 43.729891,
+        "longitude": -79.601616
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16324",
+      "next_station": "16322",
+      "value": 0.849,
+      "direction": "to Humber College"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16318",
+      "next_station": "16316",
+      "value": 0.313,
+      "direction": "to Humber College"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "16314",
+      "next_station": "16312",
+      "value": 0.555,
+      "direction": "to Humber College"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "16310",
+      "next_station": "16308",
+      "value": 0.476,
+      "direction": "to Humber College"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "16304",
+      "next_station": "16302",
+      "value": 0.166,
+      "direction": "to Humber College"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "16302",
+      "next_station": "16300",
+      "value": 0.834,
+      "direction": "to Humber College"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "16296",
+      "next_station": "16294",
+      "value": 0.868,
+      "direction": "to Humber College"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "16290",
+      "next_station": "16292",
+      "value": 0.0,
+      "direction": "to Finch West Station LRT Platform"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "16294",
+      "next_station": "16296",
+      "value": 0.132,
+      "direction": "to Finch West Station LRT Platform"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "16300",
+      "next_station": "16302",
+      "value": 0.166,
+      "direction": "to Finch West Station LRT Platform"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "16302",
+      "next_station": "16304",
+      "value": 0.834,
+      "direction": "to Finch West Station LRT Platform"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "16308",
+      "next_station": "16310",
+      "value": 0.524,
+      "direction": "to Finch West Station LRT Platform"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "16312",
+      "next_station": "16314",
+      "value": 0.445,
+      "direction": "to Finch West Station LRT Platform"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "16316",
+      "next_station": "16318",
+      "value": 0.687,
+      "direction": "to Finch West Station LRT Platform"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "16322",
+      "next_station": "16324",
+      "value": 0.151,
+      "direction": "to Finch West Station LRT Platform"
+    }
+  ]
+}

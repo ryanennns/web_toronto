@@ -1,0 +1,408 @@
+{
+  "id": "ttc-bus-59",
+  "name": "Maple Leaf",
+  "short_name": "59",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 5.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14732",
+      "name": "Lawrence West Station",
+      "location": {
+        "latitude": 43.715629,
+        "longitude": -79.443912
+      }
+    },
+    {
+      "id": "5390",
+      "name": "Lawrence Ave West at Marlee Ave West Side",
+      "location": {
+        "latitude": 43.715591,
+        "longitude": -79.447093
+      }
+    },
+    {
+      "id": "5344",
+      "name": "Lawrence Ave West at Bolingbroke Rd",
+      "location": {
+        "latitude": 43.715134,
+        "longitude": -79.449301
+      }
+    },
+    {
+      "id": "5354",
+      "name": "Lawrence Ave West at Via Bagnato",
+      "location": {
+        "latitude": 43.71448,
+        "longitude": -79.452245
+      }
+    },
+    {
+      "id": "5361",
+      "name": "Lawrence Ave West at Dufferin St",
+      "location": {
+        "latitude": 43.714223,
+        "longitude": -79.454377
+      }
+    },
+    {
+      "id": "5334",
+      "name": "Lawrence Ave West at Apex Rd",
+      "location": {
+        "latitude": 43.713417,
+        "longitude": -79.458406
+      }
+    },
+    {
+      "id": "5364",
+      "name": "Lawrence Ave West at Dufflaw Rd",
+      "location": {
+        "latitude": 43.712892,
+        "longitude": -79.460753
+      }
+    },
+    {
+      "id": "5404",
+      "name": "Lawrence Ave West at Sage Ave",
+      "location": {
+        "latitude": 43.712379,
+        "longitude": -79.463057
+      }
+    },
+    {
+      "id": "5351",
+      "name": "Lawrence Ave West at Caledonia Rd West Side",
+      "location": {
+        "latitude": 43.711463,
+        "longitude": -79.467181
+      }
+    },
+    {
+      "id": "9864",
+      "name": "Benton Rd at Lawrence Ave West South Side",
+      "location": {
+        "latitude": 43.709849,
+        "longitude": -79.471761
+      }
+    },
+    {
+      "id": "9865",
+      "name": "Benton Rd at Colville Rd",
+      "location": {
+        "latitude": 43.707841,
+        "longitude": -79.470907
+      }
+    },
+    {
+      "id": "9866",
+      "name": "Sheffield St at Hafis Rd",
+      "location": {
+        "latitude": 43.706257,
+        "longitude": -79.47105
+      }
+    },
+    {
+      "id": "9867",
+      "name": "Sheffield St at Densley Ave South Side",
+      "location": {
+        "latitude": 43.704666,
+        "longitude": -79.470556
+      }
+    },
+    {
+      "id": "9868",
+      "name": "2 Sheffield St",
+      "location": {
+        "latitude": 43.703371,
+        "longitude": -79.470059
+      }
+    },
+    {
+      "id": "9869",
+      "name": "Ingram Dr at Kincort St",
+      "location": {
+        "latitude": 43.700822,
+        "longitude": -79.469969
+      }
+    },
+    {
+      "id": "9870",
+      "name": "28 Ingram Dr",
+      "location": {
+        "latitude": 43.699998,
+        "longitude": -79.473545
+      }
+    },
+    {
+      "id": "5114",
+      "name": "Gulliver Rd at Keele St West Side",
+      "location": {
+        "latitude": 43.699213,
+        "longitude": -79.476584
+      }
+    },
+    {
+      "id": "16652",
+      "name": "Gulliver Rd at Comay Rd",
+      "location": {
+        "latitude": 43.6988,
+        "longitude": -79.478538
+      }
+    },
+    {
+      "id": "5112",
+      "name": "Gulliver Rd at Culford Rd",
+      "location": {
+        "latitude": 43.697844,
+        "longitude": -79.483727
+      }
+    },
+    {
+      "id": "4923",
+      "name": "Culford Rd at Flamborough Dr",
+      "location": {
+        "latitude": 43.699794,
+        "longitude": -79.484354
+      }
+    },
+    {
+      "id": "4927",
+      "name": "Culford Rd at Harrow Dr",
+      "location": {
+        "latitude": 43.701344,
+        "longitude": -79.485051
+      }
+    },
+    {
+      "id": "4924",
+      "name": "Culford Rd at George Anderson Dr",
+      "location": {
+        "latitude": 43.703148,
+        "longitude": -79.486494
+      }
+    },
+    {
+      "id": "9984",
+      "name": "Opposite 150 Culford Rd",
+      "location": {
+        "latitude": 43.705192,
+        "longitude": -79.487119
+      }
+    },
+    {
+      "id": "4928",
+      "name": "Culford Rd at Lawrence Ave West",
+      "location": {
+        "latitude": 43.706222,
+        "longitude": -79.487509
+      }
+    },
+    {
+      "id": "4929",
+      "name": "Culford Rd at Lawrence Ave West North Side",
+      "location": {
+        "latitude": 43.706888,
+        "longitude": -79.487765
+      }
+    },
+    {
+      "id": "4933",
+      "name": "Culford Rd at Valencia Cres",
+      "location": {
+        "latitude": 43.708185,
+        "longitude": -79.488379
+      }
+    },
+    {
+      "id": "4925",
+      "name": "Culford Rd at Gracefield Ave",
+      "location": {
+        "latitude": 43.709789,
+        "longitude": -79.489355
+      }
+    },
+    {
+      "id": "4931",
+      "name": "Culford Rd at Maple Leaf Dr",
+      "location": {
+        "latitude": 43.712034,
+        "longitude": -79.48988
+      }
+    },
+    {
+      "id": "5540",
+      "name": "Maple Leaf Dr at Veerland Dr West Side",
+      "location": {
+        "latitude": 43.711946,
+        "longitude": -79.492171
+      }
+    },
+    {
+      "id": "5543",
+      "name": "Maple Leaf Dr at Bourdon Ave",
+      "location": {
+        "latitude": 43.711288,
+        "longitude": -79.495864
+      }
+    },
+    {
+      "id": "5546",
+      "name": "Maple Leaf Dr at Liscombe Rd",
+      "location": {
+        "latitude": 43.7108,
+        "longitude": -79.498067
+      }
+    },
+    {
+      "id": "5548",
+      "name": "Maple Leaf Dr at Stella St",
+      "location": {
+        "latitude": 43.710329,
+        "longitude": -79.500126
+      }
+    },
+    {
+      "id": "11517",
+      "name": "Maple Leaf Dr at Opp Roadway to 290-300 Queens Dr Apartments",
+      "location": {
+        "latitude": 43.709813,
+        "longitude": -79.502456
+      }
+    },
+    {
+      "id": "5545",
+      "name": "Maple Leaf Dr at Jane St",
+      "location": {
+        "latitude": 43.709365,
+        "longitude": -79.505335
+      }
+    },
+    {
+      "id": "4886",
+      "name": "Church St at Uphill Ave",
+      "location": {
+        "latitude": 43.708692,
+        "longitude": -79.508365
+      }
+    },
+    {
+      "id": "6150",
+      "name": "Uphill Ave at Woodward Ave",
+      "location": {
+        "latitude": 43.709411,
+        "longitude": -79.508797
+      }
+    },
+    {
+      "id": "5997",
+      "name": "Pelmo Cres at Longview Dr West Side",
+      "location": {
+        "latitude": 43.710964,
+        "longitude": -79.510853
+      }
+    },
+    {
+      "id": "5099",
+      "name": "Gary Dr at Dalbeattie Ave",
+      "location": {
+        "latitude": 43.712292,
+        "longitude": -79.513791
+      }
+    },
+    {
+      "id": "5103",
+      "name": "Gary Dr at Lockerbie Ave West Side",
+      "location": {
+        "latitude": 43.711641,
+        "longitude": -79.516592
+      }
+    },
+    {
+      "id": "5101",
+      "name": "Gary Dr at Langside Ave",
+      "location": {
+        "latitude": 43.711282,
+        "longitude": -79.518289
+      }
+    },
+    {
+      "id": "15049",
+      "name": "Gary Dr at Portage Ave",
+      "location": {
+        "latitude": 43.710643,
+        "longitude": -79.521041
+      }
+    },
+    {
+      "id": "5106",
+      "name": "Gary Dr at Wendell Ave West Side",
+      "location": {
+        "latitude": 43.709852,
+        "longitude": -79.524542
+      }
+    },
+    {
+      "id": "5109",
+      "name": "Gary Dr at Meadow Oak Pl West Side",
+      "location": {
+        "latitude": 43.70907,
+        "longitude": -79.527969
+      }
+    },
+    {
+      "id": "5871",
+      "name": "Opposite 35 Oak St",
+      "location": {
+        "latitude": 43.708598,
+        "longitude": -79.530044
+      }
+    },
+    {
+      "id": "5873",
+      "name": "Oak St at Weston Rd",
+      "location": {
+        "latitude": 43.708091,
+        "longitude": -79.532567
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "5351",
+      "next_station": "9864",
+      "value": 0.114,
+      "direction": "to Weston Rd via Culford and Benton and Gary Dr"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4925",
+      "next_station": "4931",
+      "value": 0.04,
+      "direction": "to Weston Rd via Culford and Benton and Gary Dr"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "5873",
+      "next_station": "5871",
+      "value": 0.0,
+      "direction": "to Lawrence West Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "4931",
+      "next_station": "4925",
+      "value": 0.96,
+      "direction": "to Lawrence West Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "9864",
+      "next_station": "5351",
+      "value": 0.886,
+      "direction": "to Lawrence West Station"
+    }
+  ]
+}

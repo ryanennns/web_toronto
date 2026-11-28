@@ -1,0 +1,181 @@
+{
+  "id": "ttc-bus-905",
+  "name": "Eglinton East Express",
+  "short_name": "905",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 8.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "15116",
+      "name": "University of Toronto Scarborough",
+      "location": {
+        "latitude": 43.784395,
+        "longitude": -79.185665
+      }
+    },
+    {
+      "id": "15281",
+      "name": "Military Trail at Pan Am Dr",
+      "location": {
+        "latitude": 43.787767,
+        "longitude": -79.190398
+      }
+    },
+    {
+      "id": "11415",
+      "name": "Military Trail at Morningside Ave",
+      "location": {
+        "latitude": 43.789009,
+        "longitude": -79.193257
+      }
+    },
+    {
+      "id": "2943",
+      "name": "Morningside Ave at Ellesmere Rd",
+      "location": {
+        "latitude": 43.785474,
+        "longitude": -79.193594
+      }
+    },
+    {
+      "id": "2936",
+      "name": "350 Morningside Ave - West Hill Collegiate",
+      "location": {
+        "latitude": 43.776049,
+        "longitude": -79.189427
+      }
+    },
+    {
+      "id": "2951",
+      "name": "Morningside Ave at Kingston Rd",
+      "location": {
+        "latitude": 43.770709,
+        "longitude": -79.187088
+      }
+    },
+    {
+      "id": "15911",
+      "name": "Kingston Rd at Lawrence Ave East South Side",
+      "location": {
+        "latitude": 43.766896,
+        "longitude": -79.190515
+      }
+    },
+    {
+      "id": "15909",
+      "name": "Kingston Rd at Galloway Rd West Side",
+      "location": {
+        "latitude": 43.761802,
+        "longitude": -79.195118
+      }
+    },
+    {
+      "id": "15907",
+      "name": "Kingston Rd at Celeste Dr West Side - Guildwood GO Station",
+      "location": {
+        "latitude": 43.756753,
+        "longitude": -79.199757
+      }
+    },
+    {
+      "id": "6486",
+      "name": "Kingston Rd at Cromwell Rd West Side",
+      "location": {
+        "latitude": 43.749401,
+        "longitude": -79.206461
+      }
+    },
+    {
+      "id": "2288",
+      "name": "Eglinton Ave East at Markham Rd West Side",
+      "location": {
+        "latitude": 43.743168,
+        "longitude": -79.219635
+      }
+    },
+    {
+      "id": "15901",
+      "name": "Eglinton Ave East at Bellamy Rd North West Side - Eglinton GO Station",
+      "location": {
+        "latitude": 43.740238,
+        "longitude": -79.232608
+      }
+    },
+    {
+      "id": "2260",
+      "name": "Eglinton Ave East at Danforth Rd",
+      "location": {
+        "latitude": 43.737338,
+        "longitude": -79.245756
+      }
+    },
+    {
+      "id": "14711",
+      "name": "Kennedy Station - Platform A",
+      "location": {
+        "latitude": 43.732269,
+        "longitude": -79.264011
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "2943",
+      "next_station": "2936",
+      "value": 0.139,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "15911",
+      "next_station": "15909",
+      "value": 0.918,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "6486",
+      "next_station": "2288",
+      "value": 0.781,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "2260",
+      "next_station": "14711",
+      "value": 0.142,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "14711",
+      "next_station": "2260",
+      "value": 0.858,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "2288",
+      "next_station": "6486",
+      "value": 0.219,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "15909",
+      "next_station": "15911",
+      "value": 0.082,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "2936",
+      "next_station": "2943",
+      "value": 0.861,
+      "direction": "to University of Toronto Scarborough"
+    }
+  ]
+}

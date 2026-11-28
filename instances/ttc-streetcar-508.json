@@ -1,0 +1,785 @@
+{
+  "id": "ttc-streetcar-508",
+  "name": "Lake Shore",
+  "short_name": "508",
+  "mode": "streetcar",
+  "color": "#ED1C24",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "6813",
+      "name": "Queen St East at Neville Park Blvd",
+      "location": {
+        "latitude": 43.673911,
+        "longitude": -79.281723
+      }
+    },
+    {
+      "id": "6817",
+      "name": "Queen St East at Silver Birch Ave",
+      "location": {
+        "latitude": 43.673262,
+        "longitude": -79.28497
+      }
+    },
+    {
+      "id": "15347",
+      "name": "Queen St East at Beech Ave",
+      "location": {
+        "latitude": 43.672733,
+        "longitude": -79.287448
+      }
+    },
+    {
+      "id": "6804",
+      "name": "Queen St East at Glen Manor Dr",
+      "location": {
+        "latitude": 43.671698,
+        "longitude": -79.292442
+      }
+    },
+    {
+      "id": "6822",
+      "name": "Queen St East at Wineva Ave",
+      "location": {
+        "latitude": 43.671104,
+        "longitude": -79.295327
+      }
+    },
+    {
+      "id": "15339",
+      "name": "Queen St East at Bellefair Ave",
+      "location": {
+        "latitude": 43.670148,
+        "longitude": -79.299743
+      }
+    },
+    {
+      "id": "6803",
+      "name": "Queen St East at Elmer Ave",
+      "location": {
+        "latitude": 43.669336,
+        "longitude": -79.303443
+      }
+    },
+    {
+      "id": "15343",
+      "name": "Queen St East at Woodbine Ave",
+      "location": {
+        "latitude": 43.668835,
+        "longitude": -79.305659
+      }
+    },
+    {
+      "id": "6811",
+      "name": "Queen St East at Lockwood Rd",
+      "location": {
+        "latitude": 43.668108,
+        "longitude": -79.308924
+      }
+    },
+    {
+      "id": "6806",
+      "name": "Queen St East at Kingston Rd",
+      "location": {
+        "latitude": 43.667398,
+        "longitude": -79.312137
+      }
+    },
+    {
+      "id": "3045",
+      "name": "Queen St East at Coxwell Ave",
+      "location": {
+        "latitude": 43.666427,
+        "longitude": -79.316446
+      }
+    },
+    {
+      "id": "1787",
+      "name": "Coxwell Ave at Dundas St East",
+      "location": {
+        "latitude": 43.668538,
+        "longitude": -79.317395
+      }
+    },
+    {
+      "id": "1796",
+      "name": "Coxwell Ave at Robbins Ave",
+      "location": {
+        "latitude": 43.669777,
+        "longitude": -79.317896
+      }
+    },
+    {
+      "id": "1790",
+      "name": "Coxwell Ave at Eastwood Rd",
+      "location": {
+        "latitude": 43.672707,
+        "longitude": -79.319104
+      }
+    },
+    {
+      "id": "1079",
+      "name": "Gerrard St East at Ashdale Ave",
+      "location": {
+        "latitude": 43.67239,
+        "longitude": -79.321719
+      }
+    },
+    {
+      "id": "15357",
+      "name": "Gerrard St East at Woodfield Rd",
+      "location": {
+        "latitude": 43.671946,
+        "longitude": -79.323676
+      }
+    },
+    {
+      "id": "1090",
+      "name": "Gerrard St East at Greenwood Ave",
+      "location": {
+        "latitude": 43.671001,
+        "longitude": -79.327856
+      }
+    },
+    {
+      "id": "1103",
+      "name": "Gerrard St East at Prust Ave",
+      "location": {
+        "latitude": 43.670451,
+        "longitude": -79.330316
+      }
+    },
+    {
+      "id": "1095",
+      "name": "Gerrard St East at Leslie St",
+      "location": {
+        "latitude": 43.66988,
+        "longitude": -79.332933
+      }
+    },
+    {
+      "id": "1093",
+      "name": "Gerrard St East at Jones Ave",
+      "location": {
+        "latitude": 43.669327,
+        "longitude": -79.335419
+      }
+    },
+    {
+      "id": "1099",
+      "name": "Gerrard St East at Marjory Ave",
+      "location": {
+        "latitude": 43.668855,
+        "longitude": -79.337448
+      }
+    },
+    {
+      "id": "1101",
+      "name": "Gerrard St East at Pape Ave",
+      "location": {
+        "latitude": 43.668233,
+        "longitude": -79.340247
+      }
+    },
+    {
+      "id": "16906",
+      "name": "Gerrard St East at Carlaw Ave",
+      "location": {
+        "latitude": 43.66795,
+        "longitude": -79.341655
+      }
+    },
+    {
+      "id": "1097",
+      "name": "Gerrard St East at Logan Ave",
+      "location": {
+        "latitude": 43.667162,
+        "longitude": -79.345079
+      }
+    },
+    {
+      "id": "1086",
+      "name": "Gerrard St East at De Grassi St",
+      "location": {
+        "latitude": 43.66641,
+        "longitude": -79.348419
+      }
+    },
+    {
+      "id": "1082",
+      "name": "Gerrard St East at Broadview Ave",
+      "location": {
+        "latitude": 43.665547,
+        "longitude": -79.352365
+      }
+    },
+    {
+      "id": "9318",
+      "name": "Broadview Ave at Mountstephen St",
+      "location": {
+        "latitude": 43.664096,
+        "longitude": -79.35214
+      }
+    },
+    {
+      "id": "1756",
+      "name": "Broadview Ave at Dundas St East",
+      "location": {
+        "latitude": 43.6626,
+        "longitude": -79.351506
+      }
+    },
+    {
+      "id": "3374",
+      "name": "Broadview Ave at Queen St East",
+      "location": {
+        "latitude": 43.659107,
+        "longitude": -79.350021
+      }
+    },
+    {
+      "id": "3039",
+      "name": "Queen St East at Carroll St",
+      "location": {
+        "latitude": 43.658422,
+        "longitude": -79.352103
+      }
+    },
+    {
+      "id": "3067",
+      "name": "Queen St East at River St",
+      "location": {
+        "latitude": 43.657449,
+        "longitude": -79.356403
+      }
+    },
+    {
+      "id": "3074",
+      "name": "Queen St East at Sumach St",
+      "location": {
+        "latitude": 43.656918,
+        "longitude": -79.358807
+      }
+    },
+    {
+      "id": "3069",
+      "name": "Queen St East at Sackville St",
+      "location": {
+        "latitude": 43.656346,
+        "longitude": -79.361351
+      }
+    },
+    {
+      "id": "3065",
+      "name": "Queen St East at Parliament St",
+      "location": {
+        "latitude": 43.655688,
+        "longitude": -79.364283
+      }
+    },
+    {
+      "id": "3061",
+      "name": "Queen St East at Ontario St",
+      "location": {
+        "latitude": 43.655161,
+        "longitude": -79.366816
+      }
+    },
+    {
+      "id": "3071",
+      "name": "Queen St East at Sherbourne St",
+      "location": {
+        "latitude": 43.654602,
+        "longitude": -79.369316
+      }
+    },
+    {
+      "id": "3051",
+      "name": "Queen St East at Jarvis St",
+      "location": {
+        "latitude": 43.653797,
+        "longitude": -79.373076
+      }
+    },
+    {
+      "id": "803",
+      "name": "Church St at Richmond St East",
+      "location": {
+        "latitude": 43.652637,
+        "longitude": -79.375624
+      }
+    },
+    {
+      "id": "10892",
+      "name": "Richmond St West at Yonge St - Queen Station",
+      "location": {
+        "latitude": 43.651654,
+        "longitude": -79.379372
+      }
+    },
+    {
+      "id": "13874",
+      "name": "Richmond St West at York St",
+      "location": {
+        "latitude": 43.650603,
+        "longitude": -79.38422
+      }
+    },
+    {
+      "id": "6859",
+      "name": "Queen St West at University Ave - Osgoode Station",
+      "location": {
+        "latitude": 43.65097,
+        "longitude": -79.386257
+      }
+    },
+    {
+      "id": "15340",
+      "name": "Queen St West at St Patrick St",
+      "location": {
+        "latitude": 43.65048,
+        "longitude": -79.388482
+      }
+    },
+    {
+      "id": "3084",
+      "name": "Queen St West at John St",
+      "location": {
+        "latitude": 43.649947,
+        "longitude": -79.390954
+      }
+    },
+    {
+      "id": "3087",
+      "name": "Queen St West at Soho St",
+      "location": {
+        "latitude": 43.649465,
+        "longitude": -79.393288
+      }
+    },
+    {
+      "id": "3088",
+      "name": "Queen St West at Spadina Ave",
+      "location": {
+        "latitude": 43.648886,
+        "longitude": -79.396062
+      }
+    },
+    {
+      "id": "3080",
+      "name": "Queen St West at Augusta Ave",
+      "location": {
+        "latitude": 43.648153,
+        "longitude": -79.399534
+      }
+    },
+    {
+      "id": "3081",
+      "name": "Queen St West at Bathurst St",
+      "location": {
+        "latitude": 43.647313,
+        "longitude": -79.4037
+      }
+    },
+    {
+      "id": "6848",
+      "name": "Queen St West at Palmerston Ave",
+      "location": {
+        "latitude": 43.646763,
+        "longitude": -79.406434
+      }
+    },
+    {
+      "id": "6830",
+      "name": "Queen St West at Claremont St",
+      "location": {
+        "latitude": 43.646157,
+        "longitude": -79.409404
+      }
+    },
+    {
+      "id": "6855",
+      "name": "Queen St West at Strachan Ave",
+      "location": {
+        "latitude": 43.645421,
+        "longitude": -79.413052
+      }
+    },
+    {
+      "id": "6851",
+      "name": "Queen St West at Shaw St",
+      "location": {
+        "latitude": 43.64479,
+        "longitude": -79.416155
+      }
+    },
+    {
+      "id": "6847",
+      "name": "Queen St West at Ossington Ave",
+      "location": {
+        "latitude": 43.644283,
+        "longitude": -79.41869
+      }
+    },
+    {
+      "id": "6832",
+      "name": "Queen St West at Dovercourt Rd",
+      "location": {
+        "latitude": 43.643567,
+        "longitude": -79.422228
+      }
+    },
+    {
+      "id": "6838",
+      "name": "Queen St West at Gladstone Ave",
+      "location": {
+        "latitude": 43.642608,
+        "longitude": -79.427
+      }
+    },
+    {
+      "id": "16849",
+      "name": "Queen St West at Dufferin St",
+      "location": {
+        "latitude": 43.642369,
+        "longitude": -79.42834
+      }
+    },
+    {
+      "id": "6839",
+      "name": "Queen St West at Brock Ave",
+      "location": {
+        "latitude": 43.641545,
+        "longitude": -79.432245
+      }
+    },
+    {
+      "id": "6845",
+      "name": "Queen St West at O'Hara Ave",
+      "location": {
+        "latitude": 43.641174,
+        "longitude": -79.434064
+      }
+    },
+    {
+      "id": "6842",
+      "name": "Queen St West at Lansdowne Ave",
+      "location": {
+        "latitude": 43.640685,
+        "longitude": -79.436463
+      }
+    },
+    {
+      "id": "6852",
+      "name": "Queen St West at Sorauren Ave",
+      "location": {
+        "latitude": 43.639824,
+        "longitude": -79.440785
+      }
+    },
+    {
+      "id": "6857",
+      "name": "Queen St West at Triller Ave",
+      "location": {
+        "latitude": 43.639319,
+        "longitude": -79.44338
+      }
+    },
+    {
+      "id": "6849",
+      "name": "Queen St West at Roncesvalles Ave",
+      "location": {
+        "latitude": 43.638864,
+        "longitude": -79.445773
+      }
+    },
+    {
+      "id": "16402",
+      "name": "The Queensway at Glendale Ave - St Joseph's Health Centre",
+      "location": {
+        "latitude": 43.639553,
+        "longitude": -79.451838
+      }
+    },
+    {
+      "id": "6909",
+      "name": "The Queensway at Parkside Dr",
+      "location": {
+        "latitude": 43.639746,
+        "longitude": -79.454176
+      }
+    },
+    {
+      "id": "14393",
+      "name": "The Queensway at Colborne Lodge Dr West Side",
+      "location": {
+        "latitude": 43.639445,
+        "longitude": -79.460301
+      }
+    },
+    {
+      "id": "14394",
+      "name": "The Queensway at Ellis Ave West Side",
+      "location": {
+        "latitude": 43.637677,
+        "longitude": -79.467157
+      }
+    },
+    {
+      "id": "14395",
+      "name": "The Queensway at Windermere Ave West Side",
+      "location": {
+        "latitude": 43.637125,
+        "longitude": -79.470625
+      }
+    },
+    {
+      "id": "6915",
+      "name": "The Queensway at South Kingsway",
+      "location": {
+        "latitude": 43.635656,
+        "longitude": -79.473392
+      }
+    },
+    {
+      "id": "6523",
+      "name": "Humber Loop at The Queensway",
+      "location": {
+        "latitude": 43.631002,
+        "longitude": -79.47873
+      }
+    },
+    {
+      "id": "5200",
+      "name": "Opposite 2111 Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.628942,
+        "longitude": -79.478392
+      }
+    },
+    {
+      "id": "15746",
+      "name": "2155 Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.626148,
+        "longitude": -79.479707
+      }
+    },
+    {
+      "id": "5196",
+      "name": "Lake Shore Blvd West at Park Lawn Rd West Side",
+      "location": {
+        "latitude": 43.622602,
+        "longitude": -79.481558
+      }
+    },
+    {
+      "id": "5186",
+      "name": "Lake Shore Blvd West at Legion Rd",
+      "location": {
+        "latitude": 43.620622,
+        "longitude": -79.483163
+      }
+    },
+    {
+      "id": "5190",
+      "name": "Lake Shore Blvd West at Louisa St",
+      "location": {
+        "latitude": 43.619048,
+        "longitude": -79.486446
+      }
+    },
+    {
+      "id": "5174",
+      "name": "Lake Shore Blvd West at Burlington St",
+      "location": {
+        "latitude": 43.617446,
+        "longitude": -79.48738
+      }
+    },
+    {
+      "id": "5202",
+      "name": "Lake Shore Blvd West at Superior Ave",
+      "location": {
+        "latitude": 43.615096,
+        "longitude": -79.48869
+      }
+    },
+    {
+      "id": "5193",
+      "name": "Lake Shore Blvd West at Mimico Ave",
+      "location": {
+        "latitude": 43.613855,
+        "longitude": -79.489387
+      }
+    },
+    {
+      "id": "5179",
+      "name": "Lake Shore Blvd West at Hillside Ave",
+      "location": {
+        "latitude": 43.611265,
+        "longitude": -79.490136
+      }
+    },
+    {
+      "id": "5203",
+      "name": "Lake Shore Blvd West at Symons St",
+      "location": {
+        "latitude": 43.608629,
+        "longitude": -79.490452
+      }
+    },
+    {
+      "id": "5198",
+      "name": "Lake Shore Blvd West at Royal York Rd",
+      "location": {
+        "latitude": 43.60382,
+        "longitude": -79.493033
+      }
+    },
+    {
+      "id": "13947",
+      "name": "Lake Shore Blvd West at First St",
+      "location": {
+        "latitude": 43.602383,
+        "longitude": -79.498357
+      }
+    },
+    {
+      "id": "5168",
+      "name": "Lake Shore Blvd West at Third St",
+      "location": {
+        "latitude": 43.601881,
+        "longitude": -79.500644
+      }
+    },
+    {
+      "id": "5171",
+      "name": "Lake Shore Blvd West at Fifth St",
+      "location": {
+        "latitude": 43.601388,
+        "longitude": -79.502863
+      }
+    },
+    {
+      "id": "5180",
+      "name": "Lake Shore Blvd West at Islington Ave",
+      "location": {
+        "latitude": 43.600896,
+        "longitude": -79.505092
+      }
+    },
+    {
+      "id": "5151",
+      "name": "Lake Shore Blvd West at Tenth St",
+      "location": {
+        "latitude": 43.600155,
+        "longitude": -79.508496
+      }
+    },
+    {
+      "id": "5153",
+      "name": "Lake Shore Blvd West at Thirteenth St",
+      "location": {
+        "latitude": 43.599445,
+        "longitude": -79.511706
+      }
+    },
+    {
+      "id": "5181",
+      "name": "Lake Shore Blvd West at Kipling Ave",
+      "location": {
+        "latitude": 43.598331,
+        "longitude": -79.516749
+      }
+    },
+    {
+      "id": "5156",
+      "name": "Lake Shore Blvd West at Twenty Second St",
+      "location": {
+        "latitude": 43.597338,
+        "longitude": -79.521251
+      }
+    },
+    {
+      "id": "5158",
+      "name": "Lake Shore Blvd West at Twenty Sixth St",
+      "location": {
+        "latitude": 43.596668,
+        "longitude": -79.524268
+      }
+    },
+    {
+      "id": "5161",
+      "name": "Lake Shore Blvd West at Twenty Ninth St",
+      "location": {
+        "latitude": 43.595809,
+        "longitude": -79.528185
+      }
+    },
+    {
+      "id": "5162",
+      "name": "Lake Shore Blvd West at Thirtieth St",
+      "location": {
+        "latitude": 43.595472,
+        "longitude": -79.52966
+      }
+    },
+    {
+      "id": "5188",
+      "name": "Lake Shore Blvd West at Long Branch Ave",
+      "location": {
+        "latitude": 43.594693,
+        "longitude": -79.53303
+      }
+    },
+    {
+      "id": "5165",
+      "name": "Lake Shore Blvd West at Thirty Seventh St",
+      "location": {
+        "latitude": 43.593494,
+        "longitude": -79.537978
+      }
+    },
+    {
+      "id": "5511",
+      "name": "Long Branch Loop - Long Branch GO Station",
+      "location": {
+        "latitude": 43.591811,
+        "longitude": -79.544124
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1787",
+      "next_station": "1796",
+      "value": 0.67,
+      "direction": "to Long Branch Loop - Long Branch GO Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3071",
+      "next_station": "3061",
+      "value": 0.33,
+      "direction": "to Queen St East at Neville Park Blvd"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "6842",
+      "next_station": "6852",
+      "value": 0.67,
+      "direction": "to Long Branch Loop - Long Branch GO Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "5171",
+      "next_station": "5168",
+      "value": 0.33,
+      "direction": "to Queen St East at Neville Park Blvd"
+    }
+  ]
+}

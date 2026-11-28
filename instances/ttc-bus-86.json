@@ -1,0 +1,391 @@
+{
+  "id": "ttc-bus-86",
+  "name": "Scarborough",
+  "short_name": "86",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 14.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "6528",
+      "name": "Toronto Zoo",
+      "location": {
+        "latitude": 43.819735,
+        "longitude": -79.179955
+      }
+    },
+    {
+      "id": "9672",
+      "name": "Park Rd (Zoo) at Kirkhams Rd East Side",
+      "location": {
+        "latitude": 43.818209,
+        "longitude": -79.17505
+      }
+    },
+    {
+      "id": "6575",
+      "name": "Meadowvale Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.808582,
+        "longitude": -79.171055
+      }
+    },
+    {
+      "id": "6578",
+      "name": "Meadowvale Rd at Dean Park Rd",
+      "location": {
+        "latitude": 43.804327,
+        "longitude": -79.168982
+      }
+    },
+    {
+      "id": "6568",
+      "name": "Meadowvale Rd at Euclid Ave",
+      "location": {
+        "latitude": 43.796107,
+        "longitude": -79.165195
+      }
+    },
+    {
+      "id": "6566",
+      "name": "Meadowvale Rd at Ellesmere Rd",
+      "location": {
+        "latitude": 43.792656,
+        "longitude": -79.163771
+      }
+    },
+    {
+      "id": "6570",
+      "name": "Meadowvale Rd at Kingston Rd",
+      "location": {
+        "latitude": 43.788846,
+        "longitude": -79.162248
+      }
+    },
+    {
+      "id": "10914",
+      "name": "Kingston Rd at Choiceland Blvd",
+      "location": {
+        "latitude": 43.787226,
+        "longitude": -79.164653
+      }
+    },
+    {
+      "id": "16341",
+      "name": "Kingston Rd at Highland Creek Overpass",
+      "location": {
+        "latitude": 43.78471,
+        "longitude": -79.16865
+      }
+    },
+    {
+      "id": "6625",
+      "name": "Highland Creek Overpass at Kingston Rd",
+      "location": {
+        "latitude": 43.784451,
+        "longitude": -79.168491
+      }
+    },
+    {
+      "id": "6620",
+      "name": "6070 Kingston Rd",
+      "location": {
+        "latitude": 43.783338,
+        "longitude": -79.169415
+      }
+    },
+    {
+      "id": "6493",
+      "name": "Kingston Rd at Military Trail",
+      "location": {
+        "latitude": 43.781393,
+        "longitude": -79.169994
+      }
+    },
+    {
+      "id": "6484",
+      "name": "Kingston Rd at Beechgrove Dr",
+      "location": {
+        "latitude": 43.776782,
+        "longitude": -79.173522
+      }
+    },
+    {
+      "id": "6491",
+      "name": "Kingston Rd at Manse Rd",
+      "location": {
+        "latitude": 43.775016,
+        "longitude": -79.177804
+      }
+    },
+    {
+      "id": "13694",
+      "name": "Kingston Rd at Old Kingston Rd",
+      "location": {
+        "latitude": 43.774223,
+        "longitude": -79.182991
+      }
+    },
+    {
+      "id": "6495",
+      "name": "Kingston Rd at Morningside Ave",
+      "location": {
+        "latitude": 43.770998,
+        "longitude": -79.186736
+      }
+    },
+    {
+      "id": "15911",
+      "name": "Kingston Rd at Lawrence Ave East South Side",
+      "location": {
+        "latitude": 43.766896,
+        "longitude": -79.190515
+      }
+    },
+    {
+      "id": "15910",
+      "name": "Kingston Rd at Poplar Rd West Side",
+      "location": {
+        "latitude": 43.765768,
+        "longitude": -79.191466
+      }
+    },
+    {
+      "id": "15909",
+      "name": "Kingston Rd at Galloway Rd West Side",
+      "location": {
+        "latitude": 43.761802,
+        "longitude": -79.195118
+      }
+    },
+    {
+      "id": "15907",
+      "name": "Kingston Rd at Celeste Dr West Side - Guildwood GO Station",
+      "location": {
+        "latitude": 43.756753,
+        "longitude": -79.199757
+      }
+    },
+    {
+      "id": "6486",
+      "name": "Kingston Rd at Cromwell Rd West Side",
+      "location": {
+        "latitude": 43.749401,
+        "longitude": -79.206461
+      }
+    },
+    {
+      "id": "15905",
+      "name": "Kingston Rd at Scarborough Golf Club Rd West Side",
+      "location": {
+        "latitude": 43.745786,
+        "longitude": -79.209733
+      }
+    },
+    {
+      "id": "2282",
+      "name": "Eglinton Ave East at Kingston Rd West Side",
+      "location": {
+        "latitude": 43.744079,
+        "longitude": -79.212339
+      }
+    },
+    {
+      "id": "2257",
+      "name": "Eglinton Ave East at Cedar Dr",
+      "location": {
+        "latitude": 43.744094,
+        "longitude": -79.215486
+      }
+    },
+    {
+      "id": "2288",
+      "name": "Eglinton Ave East at Markham Rd West Side",
+      "location": {
+        "latitude": 43.743168,
+        "longitude": -79.219635
+      }
+    },
+    {
+      "id": "2242",
+      "name": "Eglinton Ave East at Beachell St",
+      "location": {
+        "latitude": 43.742641,
+        "longitude": -79.221935
+      }
+    },
+    {
+      "id": "15902",
+      "name": "Eglinton Ave East at Mason Rd West Side",
+      "location": {
+        "latitude": 43.741773,
+        "longitude": -79.225961
+      }
+    },
+    {
+      "id": "15901",
+      "name": "Eglinton Ave East at Bellamy Rd North West Side - Eglinton GO Station",
+      "location": {
+        "latitude": 43.740238,
+        "longitude": -79.232608
+      }
+    },
+    {
+      "id": "1040",
+      "name": "Eglinton Ave East at Torrance Rd West Side",
+      "location": {
+        "latitude": 43.739553,
+        "longitude": -79.235824
+      }
+    },
+    {
+      "id": "2293",
+      "name": "Eglinton Ave East at McCowan Rd",
+      "location": {
+        "latitude": 43.73901,
+        "longitude": -79.238255
+      }
+    },
+    {
+      "id": "2260",
+      "name": "Eglinton Ave East at Danforth Rd",
+      "location": {
+        "latitude": 43.737338,
+        "longitude": -79.245756
+      }
+    },
+    {
+      "id": "1033",
+      "name": "Eglinton Ave East at Gilder Dr",
+      "location": {
+        "latitude": 43.735775,
+        "longitude": -79.25309
+      }
+    },
+    {
+      "id": "15278",
+      "name": "Eglinton Ave East at Midland Ave",
+      "location": {
+        "latitude": 43.734823,
+        "longitude": -79.257997
+      }
+    },
+    {
+      "id": "1038",
+      "name": "North Service Rd at Eglinton Ave East",
+      "location": {
+        "latitude": 43.733029,
+        "longitude": -79.265477
+      }
+    },
+    {
+      "id": "14710",
+      "name": "Kennedy Station - Platform A",
+      "location": {
+        "latitude": 43.732361,
+        "longitude": -79.26374
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "9672",
+      "next_station": "6575",
+      "value": 0.58,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "6568",
+      "next_station": "6566",
+      "value": 0.544,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "6493",
+      "next_station": "6484",
+      "value": 0.754,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "15910",
+      "next_station": "15909",
+      "value": 0.045,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "15907",
+      "next_station": "6486",
+      "value": 0.994,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "15902",
+      "next_station": "15901",
+      "value": 0.447,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "1033",
+      "next_station": "15278",
+      "value": 0.302,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "15278",
+      "next_station": "1033",
+      "value": 0.698,
+      "direction": "to Toronto Zoo"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "15901",
+      "next_station": "15902",
+      "value": 0.553,
+      "direction": "to Toronto Zoo"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "6486",
+      "next_station": "15907",
+      "value": 0.006,
+      "direction": "to Toronto Zoo"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "15909",
+      "next_station": "15910",
+      "value": 0.955,
+      "direction": "to Toronto Zoo"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "6484",
+      "next_station": "6493",
+      "value": 0.246,
+      "direction": "to Toronto Zoo"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "6566",
+      "next_station": "6568",
+      "value": 0.456,
+      "direction": "to Toronto Zoo"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "6575",
+      "next_station": "9672",
+      "value": 0.42,
+      "direction": "to Toronto Zoo"
+    }
+  ]
+}

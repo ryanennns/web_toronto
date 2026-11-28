@@ -1,0 +1,274 @@
+{
+  "id": "ttc-bus-117",
+  "name": "Birchmount South",
+  "short_name": "117",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16898",
+      "name": "Warden Station",
+      "location": {
+        "latitude": 43.712541,
+        "longitude": -79.278521
+      }
+    },
+    {
+      "id": "4629",
+      "name": "St Clair Ave East at Santamonica Blvd",
+      "location": {
+        "latitude": 43.712912,
+        "longitude": -79.276699
+      }
+    },
+    {
+      "id": "1559",
+      "name": "St Clair Ave East at Elfreda Blvd",
+      "location": {
+        "latitude": 43.713659,
+        "longitude": -79.273123
+      }
+    },
+    {
+      "id": "7560",
+      "name": "Birchmount Rd at St Clair Ave East South Side",
+      "location": {
+        "latitude": 43.713521,
+        "longitude": -79.270951
+      }
+    },
+    {
+      "id": "7562",
+      "name": "Birchmount Rd at Zenith Dr",
+      "location": {
+        "latitude": 43.711213,
+        "longitude": -79.269937
+      }
+    },
+    {
+      "id": "14142",
+      "name": "Birchmount Rd at Newlands Ave",
+      "location": {
+        "latitude": 43.710031,
+        "longitude": -79.269463
+      }
+    },
+    {
+      "id": "7548",
+      "name": "Birchmount Rd at Danforth Rd",
+      "location": {
+        "latitude": 43.707213,
+        "longitude": -79.26833
+      }
+    },
+    {
+      "id": "7555",
+      "name": "Birchmount Rd at Parnell Ave South Side",
+      "location": {
+        "latitude": 43.705135,
+        "longitude": -79.267462
+      }
+    },
+    {
+      "id": "16868",
+      "name": "Birchmount Rd at Raleigh Ave",
+      "location": {
+        "latitude": 43.702969,
+        "longitude": -79.266612
+      }
+    },
+    {
+      "id": "7549",
+      "name": "Birchmount Rd at Highview Ave South Side",
+      "location": {
+        "latitude": 43.69976,
+        "longitude": -79.265226
+      }
+    },
+    {
+      "id": "1739",
+      "name": "Birchmount Rd at Danforth Ave",
+      "location": {
+        "latitude": 43.697222,
+        "longitude": -79.26419
+      }
+    },
+    {
+      "id": "15010",
+      "name": "Birchmount Rd at Parkette Pl",
+      "location": {
+        "latitude": 43.696184,
+        "longitude": -79.263708
+      }
+    },
+    {
+      "id": "16702",
+      "name": "Birchmount Rd at Hollis Ave",
+      "location": {
+        "latitude": 43.695115,
+        "longitude": -79.263286
+      }
+    },
+    {
+      "id": "7553",
+      "name": "Birchmount Rd at Kingston Rd",
+      "location": {
+        "latitude": 43.693136,
+        "longitude": -79.26245
+      }
+    },
+    {
+      "id": "4206",
+      "name": "Kingston Rd at Birchcliff Ave",
+      "location": {
+        "latitude": 43.691611,
+        "longitude": -79.264661
+      }
+    },
+    {
+      "id": "4218",
+      "name": "Kingston Rd at Eastwood Ave",
+      "location": {
+        "latitude": 43.690304,
+        "longitude": -79.267035
+      }
+    },
+    {
+      "id": "7904",
+      "name": "Kingston Rd at Manderley Dr",
+      "location": {
+        "latitude": 43.689073,
+        "longitude": -79.269114
+      }
+    },
+    {
+      "id": "4268",
+      "name": "Kingston Rd at Warden Ave",
+      "location": {
+        "latitude": 43.688019,
+        "longitude": -79.27067
+      }
+    },
+    {
+      "id": "15212",
+      "name": "Kingston Rd at Queensbury Ave",
+      "location": {
+        "latitude": 43.685572,
+        "longitude": -79.274292
+      }
+    },
+    {
+      "id": "4231",
+      "name": "Kingston Rd at Hunt Club Dr",
+      "location": {
+        "latitude": 43.68369,
+        "longitude": -79.276978
+      }
+    },
+    {
+      "id": "4222",
+      "name": "Kingston Rd at Fallingbrook Rd",
+      "location": {
+        "latitude": 43.682406,
+        "longitude": -79.279087
+      }
+    },
+    {
+      "id": "4209",
+      "name": "Kingston Rd at Blantyre Ave",
+      "location": {
+        "latitude": 43.681534,
+        "longitude": -79.281335
+      }
+    },
+    {
+      "id": "4266",
+      "name": "Kingston Rd at Victoria Park Ave",
+      "location": {
+        "latitude": 43.6809,
+        "longitude": -79.283931
+      }
+    },
+    {
+      "id": "13519",
+      "name": "Bingham Loop",
+      "location": {
+        "latitude": 43.681533,
+        "longitude": -79.284747
+      }
+    },
+    {
+      "id": "4698",
+      "name": "Victoria Park Ave at Winston Ave",
+      "location": {
+        "latitude": 43.683693,
+        "longitude": -79.285161
+      }
+    },
+    {
+      "id": "4695",
+      "name": "Victoria Park Ave at Swanwick Ave",
+      "location": {
+        "latitude": 43.684926,
+        "longitude": -79.285674
+      }
+    },
+    {
+      "id": "4691",
+      "name": "Victoria Park Ave at Gerrard St East North Side",
+      "location": {
+        "latitude": 43.687474,
+        "longitude": -79.286664
+      }
+    },
+    {
+      "id": "4689",
+      "name": "Victoria Park Ave at Danforth Ave",
+      "location": {
+        "latitude": 43.691077,
+        "longitude": -79.288182
+      }
+    },
+    {
+      "id": "11348",
+      "name": "Victoria Park Ave at Denton Ave",
+      "location": {
+        "latitude": 43.692631,
+        "longitude": -79.288768
+      }
+    },
+    {
+      "id": "14787",
+      "name": "Victoria Park Station",
+      "location": {
+        "latitude": 43.694134,
+        "longitude": -79.288543
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7549",
+      "next_station": "1739",
+      "value": 0.093,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14787",
+      "next_station": "11348",
+      "value": 0.0,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "1739",
+      "next_station": "7549",
+      "value": 0.907,
+      "direction": "to Warden Station"
+    }
+  ]
+}

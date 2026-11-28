@@ -1,0 +1,811 @@
+{
+  "id": "ttc-bus-96",
+  "name": "Wilson",
+  "short_name": "96",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 26.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14807",
+      "name": "York Mills Station",
+      "location": {
+        "latitude": 43.745136,
+        "longitude": -79.406134
+      }
+    },
+    {
+      "id": "8891",
+      "name": "Wilson Ave at Yonge St West Side",
+      "location": {
+        "latitude": 43.743958,
+        "longitude": -79.407534
+      }
+    },
+    {
+      "id": "8890",
+      "name": "Wilson Ave at Yonge Blvd",
+      "location": {
+        "latitude": 43.741435,
+        "longitude": -79.415154
+      }
+    },
+    {
+      "id": "8841",
+      "name": "Wilson Ave at Belgrave Ave West Side",
+      "location": {
+        "latitude": 43.740676,
+        "longitude": -79.418495
+      }
+    },
+    {
+      "id": "8838",
+      "name": "Wilson Ave at Avenue Rd",
+      "location": {
+        "latitude": 43.740088,
+        "longitude": -79.421033
+      }
+    },
+    {
+      "id": "8883",
+      "name": "Wilson Ave at Ridley Blvd",
+      "location": {
+        "latitude": 43.739512,
+        "longitude": -79.423604
+      }
+    },
+    {
+      "id": "8846",
+      "name": "Wilson Ave at Clyde Ave West Side",
+      "location": {
+        "latitude": 43.738736,
+        "longitude": -79.427049
+      }
+    },
+    {
+      "id": "8840",
+      "name": "Wilson Ave at Bathurst St",
+      "location": {
+        "latitude": 43.737481,
+        "longitude": -79.433762
+      }
+    },
+    {
+      "id": "1654",
+      "name": "Wilson Ave at Bathurst St West Side",
+      "location": {
+        "latitude": 43.737389,
+        "longitude": -79.434643
+      }
+    },
+    {
+      "id": "15235",
+      "name": "340 Wilson Ave",
+      "location": {
+        "latitude": 43.736699,
+        "longitude": -79.437684
+      }
+    },
+    {
+      "id": "1661",
+      "name": "Wilson Ave at King High Ave",
+      "location": {
+        "latitude": 43.735702,
+        "longitude": -79.442466
+      }
+    },
+    {
+      "id": "1659",
+      "name": "Wilson Ave at Faywood Blvd",
+      "location": {
+        "latitude": 43.734883,
+        "longitude": -79.446263
+      }
+    },
+    {
+      "id": "14800",
+      "name": "Wilson Station",
+      "location": {
+        "latitude": 43.734574,
+        "longitude": -79.450945
+      }
+    },
+    {
+      "id": "13470",
+      "name": "Opposite 675 Wilson Ave",
+      "location": {
+        "latitude": 43.733006,
+        "longitude": -79.455114
+      }
+    },
+    {
+      "id": "1656",
+      "name": "Wilson Ave at Dufferin St West Side",
+      "location": {
+        "latitude": 43.732143,
+        "longitude": -79.459421
+      }
+    },
+    {
+      "id": "8870",
+      "name": "Wilson Ave at Lady York Ave",
+      "location": {
+        "latitude": 43.731296,
+        "longitude": -79.464343
+      }
+    },
+    {
+      "id": "8857",
+      "name": "Wilson Ave at Garratt Blvd",
+      "location": {
+        "latitude": 43.730462,
+        "longitude": -79.468017
+      }
+    },
+    {
+      "id": "8876",
+      "name": "Wilson Ave at Murray Rd",
+      "location": {
+        "latitude": 43.729711,
+        "longitude": -79.471403
+      }
+    },
+    {
+      "id": "8843",
+      "name": "Wilson Ave at Apex Lane",
+      "location": {
+        "latitude": 43.728721,
+        "longitude": -79.475772
+      }
+    },
+    {
+      "id": "8851",
+      "name": "Wilson Ave at Dubray Ave",
+      "location": {
+        "latitude": 43.728331,
+        "longitude": -79.4775
+      }
+    },
+    {
+      "id": "8869",
+      "name": "Wilson Ave at Keele St",
+      "location": {
+        "latitude": 43.726925,
+        "longitude": -79.481737
+      }
+    },
+    {
+      "id": "8833",
+      "name": "Wilson Ave at Agate Rd West Side",
+      "location": {
+        "latitude": 43.725812,
+        "longitude": -79.486393
+      }
+    },
+    {
+      "id": "8866",
+      "name": "Wilson Ave at Julian Rd West Side - Humber River Hospital",
+      "location": {
+        "latitude": 43.724669,
+        "longitude": -79.491492
+      }
+    },
+    {
+      "id": "8881",
+      "name": "Wilson Ave at Ridge Rd West Side",
+      "location": {
+        "latitude": 43.723931,
+        "longitude": -79.494594
+      }
+    },
+    {
+      "id": "8872",
+      "name": "Wilson Ave at Lexfield Ave West Side",
+      "location": {
+        "latitude": 43.723418,
+        "longitude": -79.497052
+      }
+    },
+    {
+      "id": "8888",
+      "name": "Wilson Ave at William Cragg Dr",
+      "location": {
+        "latitude": 43.722678,
+        "longitude": -79.500338
+      }
+    },
+    {
+      "id": "8856",
+      "name": "Wilson Ave at Epic Lane Rd",
+      "location": {
+        "latitude": 43.72139,
+        "longitude": -79.506142
+      }
+    },
+    {
+      "id": "8862",
+      "name": "Wilson Ave at Jane St",
+      "location": {
+        "latitude": 43.721071,
+        "longitude": -79.508391
+      }
+    },
+    {
+      "id": "16830",
+      "name": "1700 Wilson Ave",
+      "location": {
+        "latitude": 43.720315,
+        "longitude": -79.512079
+      }
+    },
+    {
+      "id": "15755",
+      "name": "Wilson Ave at Beverly Hills Dr",
+      "location": {
+        "latitude": 43.71926,
+        "longitude": -79.516618
+      }
+    },
+    {
+      "id": "8844",
+      "name": "Wilson Ave at Clayson Rd West Side",
+      "location": {
+        "latitude": 43.717719,
+        "longitude": -79.523505
+      }
+    },
+    {
+      "id": "8854",
+      "name": "Wilson Ave at Wendell Ave",
+      "location": {
+        "latitude": 43.716951,
+        "longitude": -79.526937
+      }
+    },
+    {
+      "id": "8885",
+      "name": "Wilson Ave at Walsh Ave",
+      "location": {
+        "latitude": 43.716009,
+        "longitude": -79.531191
+      }
+    },
+    {
+      "id": "8524",
+      "name": "Walsh Ave at Weston Rd",
+      "location": {
+        "latitude": 43.717159,
+        "longitude": -79.537219
+      }
+    },
+    {
+      "id": "6233",
+      "name": "Albion Rd at Weston Rd West Side",
+      "location": {
+        "latitude": 43.717594,
+        "longitude": -79.538481
+      }
+    },
+    {
+      "id": "6217",
+      "name": "Albion Rd at Armel Crt",
+      "location": {
+        "latitude": 43.721252,
+        "longitude": -79.545458
+      }
+    },
+    {
+      "id": "14315",
+      "name": "Albion Rd at Shendale Dr",
+      "location": {
+        "latitude": 43.722506,
+        "longitude": -79.547278
+      }
+    },
+    {
+      "id": "6225",
+      "name": "Albion Rd at Golfdown Dr West Side",
+      "location": {
+        "latitude": 43.72375,
+        "longitude": -79.548765
+      }
+    },
+    {
+      "id": "7723",
+      "name": "Elmhurst Dr at Albion Rd West Side",
+      "location": {
+        "latitude": 43.725017,
+        "longitude": -79.551193
+      }
+    },
+    {
+      "id": "7735",
+      "name": "Elmhurst Dr at Muncey Ave",
+      "location": {
+        "latitude": 43.724516,
+        "longitude": -79.553251
+      }
+    },
+    {
+      "id": "7732",
+      "name": "Elmhurst Dr at Islington Ave",
+      "location": {
+        "latitude": 43.723235,
+        "longitude": -79.558658
+      }
+    },
+    {
+      "id": "3548",
+      "name": "Elmhurst Dr at Redwater Dr West Side",
+      "location": {
+        "latitude": 43.722909,
+        "longitude": -79.560199
+      }
+    },
+    {
+      "id": "3546",
+      "name": "Elmhurst Dr at Cromarty Dr",
+      "location": {
+        "latitude": 43.723439,
+        "longitude": -79.562484
+      }
+    },
+    {
+      "id": "7727",
+      "name": "Elmhurst Dr at Genthorn Ave",
+      "location": {
+        "latitude": 43.725054,
+        "longitude": -79.564692
+      }
+    },
+    {
+      "id": "7730",
+      "name": "Elmhurst Dr at Hinton Rd",
+      "location": {
+        "latitude": 43.727442,
+        "longitude": -79.566076
+      }
+    },
+    {
+      "id": "7823",
+      "name": "Hinton Rd at Harefield Dr",
+      "location": {
+        "latitude": 43.726737,
+        "longitude": -79.569095
+      }
+    },
+    {
+      "id": "7820",
+      "name": "Harefield Dr at Elmhurst Dr",
+      "location": {
+        "latitude": 43.727709,
+        "longitude": -79.569248
+      }
+    },
+    {
+      "id": "7729",
+      "name": "Elmhurst Dr at Henley Cres West Side",
+      "location": {
+        "latitude": 43.728728,
+        "longitude": -79.571792
+      }
+    },
+    {
+      "id": "7569",
+      "name": "Brookmere Rd at Kipling Ave",
+      "location": {
+        "latitude": 43.728245,
+        "longitude": -79.57441
+      }
+    },
+    {
+      "id": "15749",
+      "name": "Kipling Ave at Henley Cres",
+      "location": {
+        "latitude": 43.730431,
+        "longitude": -79.57561
+      }
+    },
+    {
+      "id": "11540",
+      "name": "John Garland Blvd at Kipling Ave West Side",
+      "location": {
+        "latitude": 43.73536,
+        "longitude": -79.579129
+      }
+    },
+    {
+      "id": "11541",
+      "name": "John Garland Blvd at Jamestown Cres (East)",
+      "location": {
+        "latitude": 43.734243,
+        "longitude": -79.582442
+      }
+    },
+    {
+      "id": "16624",
+      "name": "John Garland Blvd at Jamestown Cres West",
+      "location": {
+        "latitude": 43.732561,
+        "longitude": -79.586226
+      }
+    },
+    {
+      "id": "11577",
+      "name": "John Garland Blvd at Martin Grove Rd",
+      "location": {
+        "latitude": 43.732198,
+        "longitude": -79.589061
+      }
+    },
+    {
+      "id": "7875",
+      "name": "John Garland Blvd at Martin Grove Rd West Side",
+      "location": {
+        "latitude": 43.732009,
+        "longitude": -79.589827
+      }
+    },
+    {
+      "id": "7877",
+      "name": "John Garland Blvd at Mosque Cres (North) North Side",
+      "location": {
+        "latitude": 43.73258,
+        "longitude": -79.592318
+      }
+    },
+    {
+      "id": "7862",
+      "name": "Humber College Blvd at John Garland Blvd West Side",
+      "location": {
+        "latitude": 43.733587,
+        "longitude": -79.594019
+      }
+    },
+    {
+      "id": "7865",
+      "name": "Humber College Blvd at Lynmont Rd",
+      "location": {
+        "latitude": 43.732113,
+        "longitude": -79.595869
+      }
+    },
+    {
+      "id": "7867",
+      "name": "Humber College Blvd at Westmore Dr - William Osler Health",
+      "location": {
+        "latitude": 43.731137,
+        "longitude": -79.598867
+      }
+    },
+    {
+      "id": "11272",
+      "name": "Humber College Blvd at Highway 27",
+      "location": {
+        "latitude": 43.730352,
+        "longitude": -79.602333
+      }
+    },
+    {
+      "id": "15403",
+      "name": "Humber College Bus Terminal",
+      "location": {
+        "latitude": 43.728964,
+        "longitude": -79.604532
+      }
+    },
+    {
+      "id": "7860",
+      "name": "Humber College Blvd at Humberline Dr",
+      "location": {
+        "latitude": 43.732116,
+        "longitude": -79.60889
+      }
+    },
+    {
+      "id": "14254",
+      "name": "Finch Ave West at Humber College Blvd East Side",
+      "location": {
+        "latitude": 43.733914,
+        "longitude": -79.609339
+      }
+    },
+    {
+      "id": "2600",
+      "name": "Finch Ave West at Halesia Dr",
+      "location": {
+        "latitude": 43.733636,
+        "longitude": -79.606898
+      }
+    },
+    {
+      "id": "11292",
+      "name": "Finch Ave West at Highway 27",
+      "location": {
+        "latitude": 43.73388,
+        "longitude": -79.603867
+      }
+    },
+    {
+      "id": "14564",
+      "name": "Westmore Dr at Finch Ave West North Side",
+      "location": {
+        "latitude": 43.735251,
+        "longitude": -79.601116
+      }
+    },
+    {
+      "id": "14565",
+      "name": "91 Westmore Dr",
+      "location": {
+        "latitude": 43.737778,
+        "longitude": -79.602234
+      }
+    },
+    {
+      "id": "14566",
+      "name": "Carrier Dr at Highway 27",
+      "location": {
+        "latitude": 43.739261,
+        "longitude": -79.605103
+      }
+    },
+    {
+      "id": "14567",
+      "name": "Carrier Dr at Woodbine Downs Blvd",
+      "location": {
+        "latitude": 43.738845,
+        "longitude": -79.60679
+      }
+    },
+    {
+      "id": "14568",
+      "name": "Carrier Dr at Humber College Blvd",
+      "location": {
+        "latitude": 43.738033,
+        "longitude": -79.610213
+      }
+    },
+    {
+      "id": "11085",
+      "name": "100 Carrier Dr",
+      "location": {
+        "latitude": 43.739353,
+        "longitude": -79.61271
+      }
+    },
+    {
+      "id": "11086",
+      "name": "160 Carrier Dr",
+      "location": {
+        "latitude": 43.741681,
+        "longitude": -79.613749
+      }
+    },
+    {
+      "id": "11087",
+      "name": "Carrier Dr at Dansk Crt",
+      "location": {
+        "latitude": 43.743832,
+        "longitude": -79.614549
+      }
+    },
+    {
+      "id": "11088",
+      "name": "Carrier Dr at Albion Rd",
+      "location": {
+        "latitude": 43.745234,
+        "longitude": -79.614192
+      }
+    },
+    {
+      "id": "11089",
+      "name": "Opposite 209 Carrier Dr",
+      "location": {
+        "latitude": 43.747076,
+        "longitude": -79.614869
+      }
+    },
+    {
+      "id": "11090",
+      "name": "Opposite 225 Carrier Dr",
+      "location": {
+        "latitude": 43.749175,
+        "longitude": -79.615811
+      }
+    },
+    {
+      "id": "11074",
+      "name": "263 Carrier Dr",
+      "location": {
+        "latitude": 43.750876,
+        "longitude": -79.614251
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8890",
+      "next_station": "8841",
+      "value": 0.015,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1654",
+      "next_station": "15235",
+      "value": 0.291,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "13470",
+      "next_station": "1656",
+      "value": 0.126,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8843",
+      "next_station": "8851",
+      "value": 0.126,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "8881",
+      "next_station": "8872",
+      "value": 0.551,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "16830",
+      "next_station": "15755",
+      "value": 0.917,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "8885",
+      "next_station": "8524",
+      "value": 0.884,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "7735",
+      "next_station": "7732",
+      "value": 0.082,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "7820",
+      "next_station": "7729",
+      "value": 0.235,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "11541",
+      "next_station": "16624",
+      "value": 0.372,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "11272",
+      "next_station": "15403",
+      "value": 0.068,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "14564",
+      "next_station": "14565",
+      "value": 0.241,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "11086",
+      "next_station": "11087",
+      "value": 0.969,
+      "direction": "to Carrier Dr via John Garland and Westmore Dr"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "11087",
+      "next_station": "11086",
+      "value": 0.031,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "14565",
+      "next_station": "14564",
+      "value": 0.759,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "15403",
+      "next_station": "11272",
+      "value": 0.932,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "16624",
+      "next_station": "11541",
+      "value": 0.628,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "7729",
+      "next_station": "7820",
+      "value": 0.765,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "7732",
+      "next_station": "7735",
+      "value": 0.918,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "8524",
+      "next_station": "8885",
+      "value": 0.116,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-21",
+      "current_station": "15755",
+      "next_station": "16830",
+      "value": 0.083,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-22",
+      "current_station": "8872",
+      "next_station": "8881",
+      "value": 0.449,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-23",
+      "current_station": "8851",
+      "next_station": "8843",
+      "value": 0.874,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-24",
+      "current_station": "1656",
+      "next_station": "13470",
+      "value": 0.874,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-25",
+      "current_station": "15235",
+      "next_station": "1654",
+      "value": 0.709,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-26",
+      "current_station": "8841",
+      "next_station": "8890",
+      "value": 0.985,
+      "direction": "to York Mills Station"
+    }
+  ]
+}

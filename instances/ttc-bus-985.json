@@ -1,0 +1,301 @@
+{
+  "id": "ttc-bus-985",
+  "name": "Sheppard East Express",
+  "short_name": "985",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 8.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "9343",
+      "name": "Meadowvale Loop at Sheppard Ave East",
+      "location": {
+        "latitude": 43.809148,
+        "longitude": -79.170722
+      }
+    },
+    {
+      "id": "11670",
+      "name": "Sheppard Ave East at Meadowvale Rd West Side",
+      "location": {
+        "latitude": 43.808291,
+        "longitude": -79.171598
+      }
+    },
+    {
+      "id": "7195",
+      "name": "Sheppard Ave East at Idagrove Gate",
+      "location": {
+        "latitude": 43.807471,
+        "longitude": -79.175429
+      }
+    },
+    {
+      "id": "7176",
+      "name": "Sheppard Ave East at Rouge River Dr (East)",
+      "location": {
+        "latitude": 43.806486,
+        "longitude": -79.180046
+      }
+    },
+    {
+      "id": "14123",
+      "name": "Sheppard Ave East at Ecopark Gate",
+      "location": {
+        "latitude": 43.805824,
+        "longitude": -79.183075
+      }
+    },
+    {
+      "id": "7236",
+      "name": "8800 Sheppard Ave East",
+      "location": {
+        "latitude": 43.804962,
+        "longitude": -79.187062
+      }
+    },
+    {
+      "id": "15245",
+      "name": "Sheppard Ave East at Conlins Rd",
+      "location": {
+        "latitude": 43.804369,
+        "longitude": -79.189886
+      }
+    },
+    {
+      "id": "7239",
+      "name": "8270 Sheppard Ave East",
+      "location": {
+        "latitude": 43.803942,
+        "longitude": -79.191817
+      }
+    },
+    {
+      "id": "9779",
+      "name": "Sheppard Ave East at Water Tower Gate",
+      "location": {
+        "latitude": 43.803267,
+        "longitude": -79.194779
+      }
+    },
+    {
+      "id": "10676",
+      "name": "8150 Sheppard Ave East",
+      "location": {
+        "latitude": 43.802762,
+        "longitude": -79.196983
+      }
+    },
+    {
+      "id": "9319",
+      "name": "Sheppard Ave East at Morningside Ave West Side",
+      "location": {
+        "latitude": 43.801976,
+        "longitude": -79.200526
+      }
+    },
+    {
+      "id": "7160",
+      "name": "Sheppard Ave East at Brenyon Way West Side",
+      "location": {
+        "latitude": 43.800473,
+        "longitude": -79.207625
+      }
+    },
+    {
+      "id": "7223",
+      "name": "Sheppard Ave East at Neilson Rd",
+      "location": {
+        "latitude": 43.798313,
+        "longitude": -79.217426
+      }
+    },
+    {
+      "id": "7256",
+      "name": "Sheppard Ave East at Washburn Way",
+      "location": {
+        "latitude": 43.796344,
+        "longitude": -79.227343
+      }
+    },
+    {
+      "id": "4592",
+      "name": "Sheppard Ave East at Malvern St",
+      "location": {
+        "latitude": 43.794789,
+        "longitude": -79.234821
+      }
+    },
+    {
+      "id": "9859",
+      "name": "Sheppard Ave East at Markham Rd West Side",
+      "location": {
+        "latitude": 43.793838,
+        "longitude": -79.239638
+      }
+    },
+    {
+      "id": "7248",
+      "name": "Sheppard Ave East at Shorting Rd",
+      "location": {
+        "latitude": 43.791888,
+        "longitude": -79.24873
+      }
+    },
+    {
+      "id": "7211",
+      "name": "Sheppard Ave East at McCowan Rd",
+      "location": {
+        "latitude": 43.789822,
+        "longitude": -79.258623
+      }
+    },
+    {
+      "id": "7164",
+      "name": "Sheppard Ave East at Brimley Rd",
+      "location": {
+        "latitude": 43.787766,
+        "longitude": -79.268187
+      }
+    },
+    {
+      "id": "15244",
+      "name": "Sheppard Ave East at Midland Ave",
+      "location": {
+        "latitude": 43.78523,
+        "longitude": -79.279671
+      }
+    },
+    {
+      "id": "15018",
+      "name": "Sheppard Ave East at Reidmount Ave - Agincourt GO Station",
+      "location": {
+        "latitude": 43.784251,
+        "longitude": -79.284671
+      }
+    },
+    {
+      "id": "7197",
+      "name": "Sheppard Ave East at Kennedy Rd",
+      "location": {
+        "latitude": 43.783432,
+        "longitude": -79.288075
+      }
+    },
+    {
+      "id": "16768",
+      "name": "Sheppard Ave East at Allanford Rd",
+      "location": {
+        "latitude": 43.782311,
+        "longitude": -79.293126
+      }
+    },
+    {
+      "id": "7155",
+      "name": "Sheppard Ave East at Birchmount Rd",
+      "location": {
+        "latitude": 43.781231,
+        "longitude": -79.297891
+      }
+    },
+    {
+      "id": "7255",
+      "name": "Sheppard Ave East at Warden Ave",
+      "location": {
+        "latitude": 43.778938,
+        "longitude": -79.307608
+      }
+    },
+    {
+      "id": "7229",
+      "name": "Sheppard Ave East at Pharmacy Ave",
+      "location": {
+        "latitude": 43.776681,
+        "longitude": -79.317566
+      }
+    },
+    {
+      "id": "9513",
+      "name": "Sheppard Ave East at Victoria Park Ave West Side",
+      "location": {
+        "latitude": 43.775213,
+        "longitude": -79.323709
+      }
+    },
+    {
+      "id": "7161",
+      "name": "Sheppard Ave East at Brian Dr West Side",
+      "location": {
+        "latitude": 43.775295,
+        "longitude": -79.331712
+      }
+    },
+    {
+      "id": "14630",
+      "name": "Don Mills Station",
+      "location": {
+        "latitude": 43.775711,
+        "longitude": -79.345959
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7239",
+      "next_station": "9779",
+      "value": 0.084,
+      "direction": "to Don Mills Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4592",
+      "next_station": "9859",
+      "value": 0.217,
+      "direction": "to Don Mills Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7164",
+      "next_station": "15244",
+      "value": 0.998,
+      "direction": "to Don Mills Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "7229",
+      "next_station": "9513",
+      "value": 0.914,
+      "direction": "to Don Mills Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "9513",
+      "next_station": "7229",
+      "value": 0.086,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "15244",
+      "next_station": "7164",
+      "value": 0.002,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "9859",
+      "next_station": "4592",
+      "value": 0.783,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "9779",
+      "next_station": "7239",
+      "value": 0.916,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    }
+  ]
+}

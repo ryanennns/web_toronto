@@ -1,0 +1,239 @@
+{
+  "id": "ttc-bus-158",
+  "name": "Trethewey",
+  "short_name": "158",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 6.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16583",
+      "name": "Keelesdale Station",
+      "location": {
+        "latitude": 43.690763,
+        "longitude": -79.474988
+      }
+    },
+    {
+      "id": "16199",
+      "name": "Trethewey Dr at Clearview Hts",
+      "location": {
+        "latitude": 43.693225,
+        "longitude": -79.47833
+      }
+    },
+    {
+      "id": "3147",
+      "name": "Trethewey Dr at Paulson Rd",
+      "location": {
+        "latitude": 43.693882,
+        "longitude": -79.482066
+      }
+    },
+    {
+      "id": "3142",
+      "name": "Trethewey Dr at Todd Baylis Blvd",
+      "location": {
+        "latitude": 43.695244,
+        "longitude": -79.487345
+      }
+    },
+    {
+      "id": "3132",
+      "name": "572 Trethewey Dr",
+      "location": {
+        "latitude": 43.696832,
+        "longitude": -79.491399
+      }
+    },
+    {
+      "id": "3134",
+      "name": "Trethewey Dr at Brookhaven Dr",
+      "location": {
+        "latitude": 43.696992,
+        "longitude": -79.493473
+      }
+    },
+    {
+      "id": "15678",
+      "name": "665 Trethewey Dr",
+      "location": {
+        "latitude": 43.697287,
+        "longitude": -79.49767
+      }
+    },
+    {
+      "id": "3145",
+      "name": "Trethewey Dr at Jane St",
+      "location": {
+        "latitude": 43.697693,
+        "longitude": -79.502135
+      }
+    },
+    {
+      "id": "2736",
+      "name": "Jane St at Harding Ave",
+      "location": {
+        "latitude": 43.699462,
+        "longitude": -79.50268
+      }
+    },
+    {
+      "id": "15045",
+      "name": "Jane St at Wright Ave",
+      "location": {
+        "latitude": 43.700676,
+        "longitude": -79.503047
+      }
+    },
+    {
+      "id": "16133",
+      "name": "Lawrence Ave West at Jane St West Side",
+      "location": {
+        "latitude": 43.7029,
+        "longitude": -79.504744
+      }
+    },
+    {
+      "id": "5396",
+      "name": "Lawrence Ave West at Pine St",
+      "location": {
+        "latitude": 43.702096,
+        "longitude": -79.508129
+      }
+    },
+    {
+      "id": "5398",
+      "name": "Lawrence Ave West at Ralph St West Side",
+      "location": {
+        "latitude": 43.70106,
+        "longitude": -79.512602
+      }
+    },
+    {
+      "id": "5415",
+      "name": "Lawrence Ave West at Weston Rd - Weston GO Station",
+      "location": {
+        "latitude": 43.700276,
+        "longitude": -79.516006
+      }
+    },
+    {
+      "id": "16056",
+      "name": "Weston Rd at Elsmere Ave",
+      "location": {
+        "latitude": 43.701048,
+        "longitude": -79.519092
+      }
+    },
+    {
+      "id": "6176",
+      "name": "Weston Rd at Fern Ave",
+      "location": {
+        "latitude": 43.702351,
+        "longitude": -79.523516
+      }
+    },
+    {
+      "id": "8704",
+      "name": "Weston Rd at Church St",
+      "location": {
+        "latitude": 43.702978,
+        "longitude": -79.525105
+      }
+    },
+    {
+      "id": "8711",
+      "name": "Weston Rd at Coulter Ave North Side",
+      "location": {
+        "latitude": 43.704727,
+        "longitude": -79.528464
+      }
+    },
+    {
+      "id": "16053",
+      "name": "Weston Rd at St Phillips Rd",
+      "location": {
+        "latitude": 43.706366,
+        "longitude": -79.532048
+      }
+    },
+    {
+      "id": "7443",
+      "name": "Weston Rd at Oak St North Side",
+      "location": {
+        "latitude": 43.708152,
+        "longitude": -79.533625
+      }
+    },
+    {
+      "id": "14262",
+      "name": "Weston Rd at Cardell Ave",
+      "location": {
+        "latitude": 43.709503,
+        "longitude": -79.5343
+      }
+    },
+    {
+      "id": "9931",
+      "name": "Knob Hill Dr at Weston Rd",
+      "location": {
+        "latitude": 43.71131,
+        "longitude": -79.534253
+      }
+    },
+    {
+      "id": "5873",
+      "name": "Oak St at Weston Rd",
+      "location": {
+        "latitude": 43.708091,
+        "longitude": -79.532567
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3147",
+      "next_station": "3142",
+      "value": 0.83,
+      "direction": "to Weston Rd and Oak"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16133",
+      "next_station": "5396",
+      "value": 0.683,
+      "direction": "to Weston Rd and Oak"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "8711",
+      "next_station": "16053",
+      "value": 0.743,
+      "direction": "to Weston Rd and Oak"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "16053",
+      "next_station": "8711",
+      "value": 0.257,
+      "direction": "to Keelesdale Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "5396",
+      "next_station": "16133",
+      "value": 0.317,
+      "direction": "to Keelesdale Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "3142",
+      "next_station": "3147",
+      "value": 0.17,
+      "direction": "to Keelesdale Station"
+    }
+  ]
+}

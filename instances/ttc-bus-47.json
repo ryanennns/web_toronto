@@ -1,0 +1,351 @@
+{
+  "id": "ttc-bus-47",
+  "name": "Lansdowne",
+  "short_name": "47",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 14.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "5218",
+      "name": "Lansdowne Ave at Queen St West",
+      "location": {
+        "latitude": 43.640886,
+        "longitude": -79.436848
+      }
+    },
+    {
+      "id": "5527",
+      "name": "MacDonell Ave at Queen St West North Side",
+      "location": {
+        "latitude": 43.640726,
+        "longitude": -79.437986
+      }
+    },
+    {
+      "id": "5528",
+      "name": "MacDonell Ave at Seaforth Ave",
+      "location": {
+        "latitude": 43.642144,
+        "longitude": -79.438522
+      }
+    },
+    {
+      "id": "15191",
+      "name": "Lansdowne Ave at Seaforth Ave North Side",
+      "location": {
+        "latitude": 43.643088,
+        "longitude": -79.437541
+      }
+    },
+    {
+      "id": "5204",
+      "name": "Opposite 104 Lansdowne Ave",
+      "location": {
+        "latitude": 43.644009,
+        "longitude": -79.437865
+      }
+    },
+    {
+      "id": "5220",
+      "name": "Lansdowne Ave at Rideau Ave",
+      "location": {
+        "latitude": 43.646627,
+        "longitude": -79.438911
+      }
+    },
+    {
+      "id": "5215",
+      "name": "Lansdowne Ave at Dundas St West",
+      "location": {
+        "latitude": 43.649963,
+        "longitude": -79.439556
+      }
+    },
+    {
+      "id": "5211",
+      "name": "Lansdowne Ave at College St",
+      "location": {
+        "latitude": 43.650661,
+        "longitude": -79.439813
+      }
+    },
+    {
+      "id": "5225",
+      "name": "Lansdowne Ave at Whytock Ave",
+      "location": {
+        "latitude": 43.653613,
+        "longitude": -79.440973
+      }
+    },
+    {
+      "id": "5209",
+      "name": "533 Lansdowne Ave",
+      "location": {
+        "latitude": 43.655682,
+        "longitude": -79.441766
+      }
+    },
+    {
+      "id": "5210",
+      "name": "Lansdowne Ave at Bloor St West",
+      "location": {
+        "latitude": 43.658219,
+        "longitude": -79.442624
+      }
+    },
+    {
+      "id": "4408",
+      "name": "Lansdowne Ave at Wade Ave - Lansdowne Station",
+      "location": {
+        "latitude": 43.659077,
+        "longitude": -79.442882
+      }
+    },
+    {
+      "id": "16556",
+      "name": "Lansdowne Ave at Paton Rd North Side",
+      "location": {
+        "latitude": 43.660913,
+        "longitude": -79.443619
+      }
+    },
+    {
+      "id": "4410",
+      "name": "Lansdowne Ave at Wallace Ave",
+      "location": {
+        "latitude": 43.662225,
+        "longitude": -79.444175
+      }
+    },
+    {
+      "id": "4404",
+      "name": "Lansdowne Ave at Lappin Ave",
+      "location": {
+        "latitude": 43.664789,
+        "longitude": -79.445593
+      }
+    },
+    {
+      "id": "4401",
+      "name": "Lansdowne Ave at Dupont St",
+      "location": {
+        "latitude": 43.666612,
+        "longitude": -79.446297
+      }
+    },
+    {
+      "id": "4399",
+      "name": "Lansdowne Ave at Brandon Ave North Side",
+      "location": {
+        "latitude": 43.669248,
+        "longitude": -79.447348
+      }
+    },
+    {
+      "id": "5214",
+      "name": "Lansdowne Ave at Davenport Rd",
+      "location": {
+        "latitude": 43.671426,
+        "longitude": -79.448192
+      }
+    },
+    {
+      "id": "5207",
+      "name": "1325 Lansdowne Ave",
+      "location": {
+        "latitude": 43.673292,
+        "longitude": -79.449246
+      }
+    },
+    {
+      "id": "11578",
+      "name": "Lansdowne Ave at St Clair Ave West",
+      "location": {
+        "latitude": 43.676123,
+        "longitude": -79.450405
+      }
+    },
+    {
+      "id": "11715",
+      "name": "St Clair Ave West at Caledonia Rd",
+      "location": {
+        "latitude": 43.675536,
+        "longitude": -79.454364
+      }
+    },
+    {
+      "id": "733",
+      "name": "Caledonia Rd at Norman Ave",
+      "location": {
+        "latitude": 43.677577,
+        "longitude": -79.45562
+      }
+    },
+    {
+      "id": "699",
+      "name": "175 Caledonia Rd",
+      "location": {
+        "latitude": 43.680022,
+        "longitude": -79.456679
+      }
+    },
+    {
+      "id": "721",
+      "name": "Caledonia Rd at Innes Ave North Side",
+      "location": {
+        "latitude": 43.681242,
+        "longitude": -79.45715
+      }
+    },
+    {
+      "id": "741",
+      "name": "Caledonia Rd at Rogers Rd",
+      "location": {
+        "latitude": 43.68288,
+        "longitude": -79.457838
+      }
+    },
+    {
+      "id": "713",
+      "name": "Caledonia Rd at Corby Ave",
+      "location": {
+        "latitude": 43.684568,
+        "longitude": -79.458579
+      }
+    },
+    {
+      "id": "747",
+      "name": "Caledonia Rd at Summit Ave",
+      "location": {
+        "latitude": 43.686657,
+        "longitude": -79.459454
+      }
+    },
+    {
+      "id": "727",
+      "name": "Caledonia Rd at Kitchener Ave",
+      "location": {
+        "latitude": 43.688899,
+        "longitude": -79.460424
+      }
+    },
+    {
+      "id": "725",
+      "name": "Caledonia Rd at Keith Ave",
+      "location": {
+        "latitude": 43.690575,
+        "longitude": -79.461131
+      }
+    },
+    {
+      "id": "16600",
+      "name": "Caledonia Station",
+      "location": {
+        "latitude": 43.692169,
+        "longitude": -79.465706
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "15191",
+      "next_station": "5204",
+      "value": 0.86,
+      "direction": "to Caledonia Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "5211",
+      "next_station": "5225",
+      "value": 0.542,
+      "direction": "to Caledonia Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4408",
+      "next_station": "16556",
+      "value": 0.823,
+      "direction": "to Caledonia Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "4401",
+      "next_station": "4399",
+      "value": 0.82,
+      "direction": "to Caledonia Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "11578",
+      "next_station": "11715",
+      "value": 0.304,
+      "direction": "to Caledonia Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "721",
+      "next_station": "741",
+      "value": 0.302,
+      "direction": "to Caledonia Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "727",
+      "next_station": "725",
+      "value": 0.638,
+      "direction": "to Caledonia Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "725",
+      "next_station": "727",
+      "value": 0.362,
+      "direction": "to Lansdowne Ave at Queen St West"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "741",
+      "next_station": "721",
+      "value": 0.698,
+      "direction": "to Lansdowne Ave at Queen St West"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "11715",
+      "next_station": "11578",
+      "value": 0.696,
+      "direction": "to Lansdowne Ave at Queen St West"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "4399",
+      "next_station": "4401",
+      "value": 0.18,
+      "direction": "to Lansdowne Ave at Queen St West"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "16556",
+      "next_station": "4408",
+      "value": 0.177,
+      "direction": "to Lansdowne Ave at Queen St West"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "5225",
+      "next_station": "5211",
+      "value": 0.458,
+      "direction": "to Lansdowne Ave at Queen St West"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "5204",
+      "next_station": "15191",
+      "value": 0.14,
+      "direction": "to Lansdowne Ave at Queen St West"
+    }
+  ]
+}

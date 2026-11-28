@@ -1,0 +1,545 @@
+{
+  "id": "ttc-bus-35",
+  "name": "Jane",
+  "short_name": "35",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 20.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "15577",
+      "name": "Pioneer Village Station",
+      "location": {
+        "latitude": 43.777064,
+        "longitude": -79.50966
+      }
+    },
+    {
+      "id": "1602",
+      "name": "Steeles Ave West at Northwest Gate",
+      "location": {
+        "latitude": 43.777918,
+        "longitude": -79.510766
+      }
+    },
+    {
+      "id": "1593",
+      "name": "Steeles Ave West at Murray Ross Pkwy",
+      "location": {
+        "latitude": 43.776613,
+        "longitude": -79.516784
+      }
+    },
+    {
+      "id": "1173",
+      "name": "Jane St at Steeles Ave West South Side",
+      "location": {
+        "latitude": 43.774891,
+        "longitude": -79.521862
+      }
+    },
+    {
+      "id": "3904",
+      "name": "Jane St at Hullmar Dr",
+      "location": {
+        "latitude": 43.773357,
+        "longitude": -79.521585
+      }
+    },
+    {
+      "id": "1159",
+      "name": "Hullmar Dr at Wheelwright Cres (East)",
+      "location": {
+        "latitude": 43.773332,
+        "longitude": -79.524072
+      }
+    },
+    {
+      "id": "1158",
+      "name": "Hullmar Dr at Peter Kaiser Gate",
+      "location": {
+        "latitude": 43.773259,
+        "longitude": -79.525938
+      }
+    },
+    {
+      "id": "3736",
+      "name": "Hullmar Dr at Hisey Cres (North)",
+      "location": {
+        "latitude": 43.772535,
+        "longitude": -79.528627
+      }
+    },
+    {
+      "id": "3739",
+      "name": "Hullmar Dr at Hisey Cres (South)",
+      "location": {
+        "latitude": 43.769975,
+        "longitude": -79.530139
+      }
+    },
+    {
+      "id": "3730",
+      "name": "Hullmar Dr at Bamford Cres",
+      "location": {
+        "latitude": 43.768561,
+        "longitude": -79.529198
+      }
+    },
+    {
+      "id": "3745",
+      "name": "Hullmar Dr at Shoreham Dr",
+      "location": {
+        "latitude": 43.767097,
+        "longitude": -79.528588
+      }
+    },
+    {
+      "id": "3740",
+      "name": "Hullmar Dr at Monaco Crt",
+      "location": {
+        "latitude": 43.76526,
+        "longitude": -79.527908
+      }
+    },
+    {
+      "id": "3741",
+      "name": "Hullmar Dr at Ruthmar Cres (North)",
+      "location": {
+        "latitude": 43.763868,
+        "longitude": -79.526664
+      }
+    },
+    {
+      "id": "3743",
+      "name": "Hullmar Dr at Ruthmar Cres (South)",
+      "location": {
+        "latitude": 43.762157,
+        "longitude": -79.526239
+      }
+    },
+    {
+      "id": "3733",
+      "name": "Hullmar Dr at Bloomington Cres (East)",
+      "location": {
+        "latitude": 43.761282,
+        "longitude": -79.523517
+      }
+    },
+    {
+      "id": "16759",
+      "name": "Jane St at York Gate Blvd",
+      "location": {
+        "latitude": 43.761601,
+        "longitude": -79.518819
+      }
+    },
+    {
+      "id": "9146",
+      "name": "4148 Jane St",
+      "location": {
+        "latitude": 43.75959,
+        "longitude": -79.518409
+      }
+    },
+    {
+      "id": "3891",
+      "name": "Jane St at Finch Ave West South Side",
+      "location": {
+        "latitude": 43.756377,
+        "longitude": -79.517646
+      }
+    },
+    {
+      "id": "3892",
+      "name": "Jane St at Firgrove Cres (North) South Side",
+      "location": {
+        "latitude": 43.754548,
+        "longitude": -79.517122
+      }
+    },
+    {
+      "id": "3893",
+      "name": "Jane St at Firgrove Cres (South) South Side",
+      "location": {
+        "latitude": 43.750435,
+        "longitude": -79.516103
+      }
+    },
+    {
+      "id": "3885",
+      "name": "Jane St at Eddystone Ave",
+      "location": {
+        "latitude": 43.749223,
+        "longitude": -79.515798
+      }
+    },
+    {
+      "id": "16885",
+      "name": "Jane St at Grandravine Dr",
+      "location": {
+        "latitude": 43.747219,
+        "longitude": -79.515249
+      }
+    },
+    {
+      "id": "3876",
+      "name": "Jane St at Courage Ave South Side",
+      "location": {
+        "latitude": 43.744734,
+        "longitude": -79.514671
+      }
+    },
+    {
+      "id": "3930",
+      "name": "Jane St at Stanley Rd",
+      "location": {
+        "latitude": 43.743153,
+        "longitude": -79.514309
+      }
+    },
+    {
+      "id": "3873",
+      "name": "Jane St at Clair Rd",
+      "location": {
+        "latitude": 43.741335,
+        "longitude": -79.513842
+      }
+    },
+    {
+      "id": "3921",
+      "name": "Jane St at Sheppard Ave West",
+      "location": {
+        "latitude": 43.739514,
+        "longitude": -79.513403
+      }
+    },
+    {
+      "id": "10616",
+      "name": "Jane St at Sheppard Ave West South Side",
+      "location": {
+        "latitude": 43.738911,
+        "longitude": -79.513248
+      }
+    },
+    {
+      "id": "3897",
+      "name": "Jane St at Giltspur Dr",
+      "location": {
+        "latitude": 43.734721,
+        "longitude": -79.512059
+      }
+    },
+    {
+      "id": "14257",
+      "name": "Jane St at Troutbrooke Dr",
+      "location": {
+        "latitude": 43.732087,
+        "longitude": -79.511437
+      }
+    },
+    {
+      "id": "3870",
+      "name": "Jane St at Chalkfarm Dr (North) South Side",
+      "location": {
+        "latitude": 43.728927,
+        "longitude": -79.510792
+      }
+    },
+    {
+      "id": "3859",
+      "name": "Opposite 2265 Jane St",
+      "location": {
+        "latitude": 43.727438,
+        "longitude": -79.510353
+      }
+    },
+    {
+      "id": "3871",
+      "name": "Jane St at Chalkfarm Dr (South) South Side",
+      "location": {
+        "latitude": 43.72463,
+        "longitude": -79.509687
+      }
+    },
+    {
+      "id": "3939",
+      "name": "Jane St at William Cragg Dr",
+      "location": {
+        "latitude": 43.72265,
+        "longitude": -79.509187
+      }
+    },
+    {
+      "id": "3941",
+      "name": "Jane St at Wilson Ave South Side",
+      "location": {
+        "latitude": 43.720429,
+        "longitude": -79.508641
+      }
+    },
+    {
+      "id": "3866",
+      "name": "Jane St at Beverly Hills Dr",
+      "location": {
+        "latitude": 43.719192,
+        "longitude": -79.508348
+      }
+    },
+    {
+      "id": "16877",
+      "name": "Jane St at Gordon Mackay Rd",
+      "location": {
+        "latitude": 43.71583,
+        "longitude": -79.50741
+      }
+    },
+    {
+      "id": "3872",
+      "name": "Jane St at Church St",
+      "location": {
+        "latitude": 43.709495,
+        "longitude": -79.505694
+      }
+    },
+    {
+      "id": "15153",
+      "name": "Jane St at John St",
+      "location": {
+        "latitude": 43.706726,
+        "longitude": -79.504932
+      }
+    },
+    {
+      "id": "3907",
+      "name": "Jane St at Lawrence Ave West",
+      "location": {
+        "latitude": 43.703114,
+        "longitude": -79.503968
+      }
+    },
+    {
+      "id": "2740",
+      "name": "Jane St at Wright Ave",
+      "location": {
+        "latitude": 43.701092,
+        "longitude": -79.503411
+      }
+    },
+    {
+      "id": "2737",
+      "name": "Jane St at Harding Ave",
+      "location": {
+        "latitude": 43.699747,
+        "longitude": -79.503069
+      }
+    },
+    {
+      "id": "16878",
+      "name": "Jane St at Denison Rd East South Side",
+      "location": {
+        "latitude": 43.697076,
+        "longitude": -79.502366
+      }
+    },
+    {
+      "id": "3935",
+      "name": "Jane St at Weston Rd",
+      "location": {
+        "latitude": 43.69169,
+        "longitude": -79.501113
+      }
+    },
+    {
+      "id": "16880",
+      "name": "Jane St at Emmett Ave",
+      "location": {
+        "latitude": 43.690302,
+        "longitude": -79.500747
+      }
+    },
+    {
+      "id": "2366",
+      "name": "Eglinton Ave West at Jane St East Side",
+      "location": {
+        "latitude": 43.68452,
+        "longitude": -79.498076
+      }
+    },
+    {
+      "id": "16194",
+      "name": "Opposite 3574 Eglinton Ave West",
+      "location": {
+        "latitude": 43.686259,
+        "longitude": -79.49217
+      }
+    },
+    {
+      "id": "9383",
+      "name": "Eglinton Ave West at Weston Rd",
+      "location": {
+        "latitude": 43.68671,
+        "longitude": -79.489925
+      }
+    },
+    {
+      "id": "16746",
+      "name": "Keelesdale Rd at Eglinton Ave West",
+      "location": {
+        "latitude": 43.687574,
+        "longitude": -79.484512
+      }
+    },
+    {
+      "id": "16598",
+      "name": "Mount Dennis Station",
+      "location": {
+        "latitude": 43.688793,
+        "longitude": -79.486942
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1593",
+      "next_station": "1173",
+      "value": 0.126,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3736",
+      "next_station": "3739",
+      "value": 0.763,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "3733",
+      "next_station": "16759",
+      "value": 0.359,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "3892",
+      "next_station": "3893",
+      "value": 0.738,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "3921",
+      "next_station": "10616",
+      "value": 0.391,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "3859",
+      "next_station": "3871",
+      "value": 0.137,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "16877",
+      "next_station": "3872",
+      "value": 0.158,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "3907",
+      "next_station": "2740",
+      "value": 0.237,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "3935",
+      "next_station": "16880",
+      "value": 0.926,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "16194",
+      "next_station": "9383",
+      "value": 0.96,
+      "direction": "to Mount Dennis Station via Hullmar"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "9383",
+      "next_station": "16194",
+      "value": 0.04,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "16880",
+      "next_station": "3935",
+      "value": 0.074,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "2740",
+      "next_station": "3907",
+      "value": 0.763,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "3872",
+      "next_station": "16877",
+      "value": 0.842,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "3871",
+      "next_station": "3859",
+      "value": 0.863,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "10616",
+      "next_station": "3921",
+      "value": 0.609,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "3893",
+      "next_station": "3892",
+      "value": 0.262,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "16759",
+      "next_station": "3733",
+      "value": 0.641,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "3739",
+      "next_station": "3736",
+      "value": 0.237,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "1173",
+      "next_station": "1593",
+      "value": 0.874,
+      "direction": "to Pioneer Village Station"
+    }
+  ]
+}

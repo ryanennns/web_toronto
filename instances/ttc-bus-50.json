@@ -1,0 +1,202 @@
+{
+  "id": "ttc-bus-50",
+  "name": "Burnhamthorpe",
+  "short_name": "50",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16046",
+      "name": "Islington Station",
+      "location": {
+        "latitude": 43.64486,
+        "longitude": -79.52454
+      }
+    },
+    {
+      "id": "9901",
+      "name": "Islington Ave at Bloor St West North Side",
+      "location": {
+        "latitude": 43.64541,
+        "longitude": -79.523592
+      }
+    },
+    {
+      "id": "1163",
+      "name": "50 Cordova Ave",
+      "location": {
+        "latitude": 43.647746,
+        "longitude": -79.52432
+      }
+    },
+    {
+      "id": "762",
+      "name": "Cordova Ave at Central Park Roadway",
+      "location": {
+        "latitude": 43.647886,
+        "longitude": -79.52675
+      }
+    },
+    {
+      "id": "672",
+      "name": "Burnhamthorpe Rd at Dundas St West North Side",
+      "location": {
+        "latitude": 43.648998,
+        "longitude": -79.529096
+      }
+    },
+    {
+      "id": "671",
+      "name": "Burnhamthorpe Rd at Burnhamthorpe Cres",
+      "location": {
+        "latitude": 43.649493,
+        "longitude": -79.530732
+      }
+    },
+    {
+      "id": "677",
+      "name": "Burnhamthorpe Rd at Burnhamthorpe Park Blvd West Side",
+      "location": {
+        "latitude": 43.650449,
+        "longitude": -79.533969
+      }
+    },
+    {
+      "id": "678",
+      "name": "Burnhamthorpe Rd at Kipling Ave West Side",
+      "location": {
+        "latitude": 43.651053,
+        "longitude": -79.539705
+      }
+    },
+    {
+      "id": "675",
+      "name": "Burnhamthorpe Rd at Echo Valley Rd West Side",
+      "location": {
+        "latitude": 43.650363,
+        "longitude": -79.54266
+      }
+    },
+    {
+      "id": "665",
+      "name": "Burnhamthorpe Rd at Appleby Rd",
+      "location": {
+        "latitude": 43.649317,
+        "longitude": -79.547202
+      }
+    },
+    {
+      "id": "16617",
+      "name": "Burnhamthorpe Rd at Martin Grove Rd",
+      "location": {
+        "latitude": 43.648962,
+        "longitude": -79.548712
+      }
+    },
+    {
+      "id": "695",
+      "name": "Burnhamthorpe Rd at Shaver Ave North West Side",
+      "location": {
+        "latitude": 43.648209,
+        "longitude": -79.551986
+      }
+    },
+    {
+      "id": "15438",
+      "name": "400 Burnhamthorpe Rd",
+      "location": {
+        "latitude": 43.647206,
+        "longitude": -79.556174
+      }
+    },
+    {
+      "id": "674",
+      "name": "Burnhamthorpe Rd at The East Mall",
+      "location": {
+        "latitude": 43.646462,
+        "longitude": -79.559669
+      }
+    },
+    {
+      "id": "698",
+      "name": "Burnhamthorpe Rd at The West Mall",
+      "location": {
+        "latitude": 43.644752,
+        "longitude": -79.567037
+      }
+    },
+    {
+      "id": "684",
+      "name": "Burnhamthorpe Rd at Mulgrove Dr",
+      "location": {
+        "latitude": 43.644287,
+        "longitude": -79.568748
+      }
+    },
+    {
+      "id": "690",
+      "name": "Burnhamthorpe Rd at Renforth Dr West Side",
+      "location": {
+        "latitude": 43.643391,
+        "longitude": -79.572865
+      }
+    },
+    {
+      "id": "685",
+      "name": "Burnhamthorpe Rd at Old Burnhamthorpe Rd (East)",
+      "location": {
+        "latitude": 43.642747,
+        "longitude": -79.575602
+      }
+    },
+    {
+      "id": "689",
+      "name": "Burnhamthorpe Rd at Silver Shadow Path",
+      "location": {
+        "latitude": 43.641831,
+        "longitude": -79.578843
+      }
+    },
+    {
+      "id": "13484",
+      "name": "Burnhamthorpe Rd at Old Burnhamthorpe Rd (West)",
+      "location": {
+        "latitude": 43.640875,
+        "longitude": -79.581609
+      }
+    },
+    {
+      "id": "1249",
+      "name": "Mill Rd at Burnhamthorpe Loop",
+      "location": {
+        "latitude": 43.640606,
+        "longitude": -79.582909
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "678",
+      "next_station": "675",
+      "value": 0.421,
+      "direction": "to Mill Road"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1249",
+      "next_station": "13484",
+      "value": 0.0,
+      "direction": "to Islington Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "675",
+      "next_station": "678",
+      "value": 0.579,
+      "direction": "to Islington Station"
+    }
+  ]
+}

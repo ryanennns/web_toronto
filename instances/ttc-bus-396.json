@@ -1,0 +1,571 @@
+{
+  "id": "ttc-bus-396",
+  "name": "Wilson",
+  "short_name": "396",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "14807",
+      "name": "York Mills Station",
+      "location": {
+        "latitude": 43.745136,
+        "longitude": -79.406134
+      }
+    },
+    {
+      "id": "9906",
+      "name": "York Mills Rd at Yonge St",
+      "location": {
+        "latitude": 43.744417,
+        "longitude": -79.405968
+      }
+    },
+    {
+      "id": "8891",
+      "name": "Wilson Ave at Yonge St West Side",
+      "location": {
+        "latitude": 43.743958,
+        "longitude": -79.407534
+      }
+    },
+    {
+      "id": "8890",
+      "name": "Wilson Ave at Yonge Blvd",
+      "location": {
+        "latitude": 43.741435,
+        "longitude": -79.415154
+      }
+    },
+    {
+      "id": "8841",
+      "name": "Wilson Ave at Belgrave Ave West Side",
+      "location": {
+        "latitude": 43.740676,
+        "longitude": -79.418495
+      }
+    },
+    {
+      "id": "8838",
+      "name": "Wilson Ave at Avenue Rd",
+      "location": {
+        "latitude": 43.740088,
+        "longitude": -79.421033
+      }
+    },
+    {
+      "id": "8883",
+      "name": "Wilson Ave at Ridley Blvd",
+      "location": {
+        "latitude": 43.739512,
+        "longitude": -79.423604
+      }
+    },
+    {
+      "id": "8846",
+      "name": "Wilson Ave at Clyde Ave West Side",
+      "location": {
+        "latitude": 43.738736,
+        "longitude": -79.427049
+      }
+    },
+    {
+      "id": "8840",
+      "name": "Wilson Ave at Bathurst St",
+      "location": {
+        "latitude": 43.737481,
+        "longitude": -79.433762
+      }
+    },
+    {
+      "id": "1654",
+      "name": "Wilson Ave at Bathurst St West Side",
+      "location": {
+        "latitude": 43.737389,
+        "longitude": -79.434643
+      }
+    },
+    {
+      "id": "15235",
+      "name": "340 Wilson Ave",
+      "location": {
+        "latitude": 43.736699,
+        "longitude": -79.437684
+      }
+    },
+    {
+      "id": "1661",
+      "name": "Wilson Ave at King High Ave",
+      "location": {
+        "latitude": 43.735702,
+        "longitude": -79.442466
+      }
+    },
+    {
+      "id": "1659",
+      "name": "Wilson Ave at Faywood Blvd",
+      "location": {
+        "latitude": 43.734883,
+        "longitude": -79.446263
+      }
+    },
+    {
+      "id": "1666",
+      "name": "Wilson Ave at Transit Rd West Side",
+      "location": {
+        "latitude": 43.733336,
+        "longitude": -79.453577
+      }
+    },
+    {
+      "id": "13470",
+      "name": "Opposite 675 Wilson Ave",
+      "location": {
+        "latitude": 43.733006,
+        "longitude": -79.455114
+      }
+    },
+    {
+      "id": "1656",
+      "name": "Wilson Ave at Dufferin St West Side",
+      "location": {
+        "latitude": 43.732143,
+        "longitude": -79.459421
+      }
+    },
+    {
+      "id": "8870",
+      "name": "Wilson Ave at Lady York Ave",
+      "location": {
+        "latitude": 43.731296,
+        "longitude": -79.464343
+      }
+    },
+    {
+      "id": "8857",
+      "name": "Wilson Ave at Garratt Blvd",
+      "location": {
+        "latitude": 43.730462,
+        "longitude": -79.468017
+      }
+    },
+    {
+      "id": "8876",
+      "name": "Wilson Ave at Murray Rd",
+      "location": {
+        "latitude": 43.729711,
+        "longitude": -79.471403
+      }
+    },
+    {
+      "id": "8843",
+      "name": "Wilson Ave at Apex Lane",
+      "location": {
+        "latitude": 43.728721,
+        "longitude": -79.475772
+      }
+    },
+    {
+      "id": "8851",
+      "name": "Wilson Ave at Dubray Ave",
+      "location": {
+        "latitude": 43.728331,
+        "longitude": -79.4775
+      }
+    },
+    {
+      "id": "8869",
+      "name": "Wilson Ave at Keele St",
+      "location": {
+        "latitude": 43.726925,
+        "longitude": -79.481737
+      }
+    },
+    {
+      "id": "8833",
+      "name": "Wilson Ave at Agate Rd West Side",
+      "location": {
+        "latitude": 43.725812,
+        "longitude": -79.486393
+      }
+    },
+    {
+      "id": "8866",
+      "name": "Wilson Ave at Julian Rd West Side - Humber River Hospital",
+      "location": {
+        "latitude": 43.724669,
+        "longitude": -79.491492
+      }
+    },
+    {
+      "id": "8881",
+      "name": "Wilson Ave at Ridge Rd West Side",
+      "location": {
+        "latitude": 43.723931,
+        "longitude": -79.494594
+      }
+    },
+    {
+      "id": "8872",
+      "name": "Wilson Ave at Lexfield Ave West Side",
+      "location": {
+        "latitude": 43.723418,
+        "longitude": -79.497052
+      }
+    },
+    {
+      "id": "8888",
+      "name": "Wilson Ave at William Cragg Dr",
+      "location": {
+        "latitude": 43.722678,
+        "longitude": -79.500338
+      }
+    },
+    {
+      "id": "8856",
+      "name": "Wilson Ave at Epic Lane Rd",
+      "location": {
+        "latitude": 43.72139,
+        "longitude": -79.506142
+      }
+    },
+    {
+      "id": "8862",
+      "name": "Wilson Ave at Jane St",
+      "location": {
+        "latitude": 43.721071,
+        "longitude": -79.508391
+      }
+    },
+    {
+      "id": "16830",
+      "name": "1700 Wilson Ave",
+      "location": {
+        "latitude": 43.720315,
+        "longitude": -79.512079
+      }
+    },
+    {
+      "id": "15755",
+      "name": "Wilson Ave at Beverly Hills Dr",
+      "location": {
+        "latitude": 43.71926,
+        "longitude": -79.516618
+      }
+    },
+    {
+      "id": "8844",
+      "name": "Wilson Ave at Clayson Rd West Side",
+      "location": {
+        "latitude": 43.717719,
+        "longitude": -79.523505
+      }
+    },
+    {
+      "id": "8854",
+      "name": "Wilson Ave at Wendell Ave",
+      "location": {
+        "latitude": 43.716951,
+        "longitude": -79.526937
+      }
+    },
+    {
+      "id": "8885",
+      "name": "Wilson Ave at Walsh Ave",
+      "location": {
+        "latitude": 43.716009,
+        "longitude": -79.531191
+      }
+    },
+    {
+      "id": "8524",
+      "name": "Walsh Ave at Weston Rd",
+      "location": {
+        "latitude": 43.717159,
+        "longitude": -79.537219
+      }
+    },
+    {
+      "id": "6233",
+      "name": "Albion Rd at Weston Rd West Side",
+      "location": {
+        "latitude": 43.717594,
+        "longitude": -79.538481
+      }
+    },
+    {
+      "id": "6217",
+      "name": "Albion Rd at Armel Crt",
+      "location": {
+        "latitude": 43.721252,
+        "longitude": -79.545458
+      }
+    },
+    {
+      "id": "14315",
+      "name": "Albion Rd at Shendale Dr",
+      "location": {
+        "latitude": 43.722506,
+        "longitude": -79.547278
+      }
+    },
+    {
+      "id": "6225",
+      "name": "Albion Rd at Golfdown Dr West Side",
+      "location": {
+        "latitude": 43.72375,
+        "longitude": -79.548765
+      }
+    },
+    {
+      "id": "7723",
+      "name": "Elmhurst Dr at Albion Rd West Side",
+      "location": {
+        "latitude": 43.725017,
+        "longitude": -79.551193
+      }
+    },
+    {
+      "id": "7735",
+      "name": "Elmhurst Dr at Muncey Ave",
+      "location": {
+        "latitude": 43.724516,
+        "longitude": -79.553251
+      }
+    },
+    {
+      "id": "7732",
+      "name": "Elmhurst Dr at Islington Ave",
+      "location": {
+        "latitude": 43.723235,
+        "longitude": -79.558658
+      }
+    },
+    {
+      "id": "3548",
+      "name": "Elmhurst Dr at Redwater Dr West Side",
+      "location": {
+        "latitude": 43.722909,
+        "longitude": -79.560199
+      }
+    },
+    {
+      "id": "3546",
+      "name": "Elmhurst Dr at Cromarty Dr",
+      "location": {
+        "latitude": 43.723439,
+        "longitude": -79.562484
+      }
+    },
+    {
+      "id": "7727",
+      "name": "Elmhurst Dr at Genthorn Ave",
+      "location": {
+        "latitude": 43.725054,
+        "longitude": -79.564692
+      }
+    },
+    {
+      "id": "7730",
+      "name": "Elmhurst Dr at Hinton Rd",
+      "location": {
+        "latitude": 43.727442,
+        "longitude": -79.566076
+      }
+    },
+    {
+      "id": "7823",
+      "name": "Hinton Rd at Harefield Dr",
+      "location": {
+        "latitude": 43.726737,
+        "longitude": -79.569095
+      }
+    },
+    {
+      "id": "7820",
+      "name": "Harefield Dr at Elmhurst Dr",
+      "location": {
+        "latitude": 43.727709,
+        "longitude": -79.569248
+      }
+    },
+    {
+      "id": "7729",
+      "name": "Elmhurst Dr at Henley Cres West Side",
+      "location": {
+        "latitude": 43.728728,
+        "longitude": -79.571792
+      }
+    },
+    {
+      "id": "7569",
+      "name": "Brookmere Rd at Kipling Ave",
+      "location": {
+        "latitude": 43.728245,
+        "longitude": -79.57441
+      }
+    },
+    {
+      "id": "8654",
+      "name": "Westhumber Blvd at Esther Lorrie Dr West Side",
+      "location": {
+        "latitude": 43.727324,
+        "longitude": -79.577602
+      }
+    },
+    {
+      "id": "8658",
+      "name": "Westhumber Blvd at Moon Valley Dr",
+      "location": {
+        "latitude": 43.727098,
+        "longitude": -79.58238
+      }
+    },
+    {
+      "id": "7957",
+      "name": "Westhumber Blvd at Martin Grove Rd North Side",
+      "location": {
+        "latitude": 43.726355,
+        "longitude": -79.586705
+      }
+    },
+    {
+      "id": "5628",
+      "name": "Martin Grove Rd at Milkwood Ave North Side",
+      "location": {
+        "latitude": 43.730679,
+        "longitude": -79.5886
+      }
+    },
+    {
+      "id": "5620",
+      "name": "Martin Grove Rd at John Garland Blvd",
+      "location": {
+        "latitude": 43.731919,
+        "longitude": -79.589166
+      }
+    },
+    {
+      "id": "5635",
+      "name": "Martin Grove Rd at Rampart Rd",
+      "location": {
+        "latitude": 43.733945,
+        "longitude": -79.590127
+      }
+    },
+    {
+      "id": "5616",
+      "name": "Martin Grove Rd at Finch Ave West",
+      "location": {
+        "latitude": 43.736669,
+        "longitude": -79.5914
+      }
+    },
+    {
+      "id": "15883",
+      "name": "Martin Grove Rd at Betteridge Lane North Side",
+      "location": {
+        "latitude": 43.73921,
+        "longitude": -79.592753
+      }
+    },
+    {
+      "id": "5590",
+      "name": "Martin Grove Rd at Albion Rd",
+      "location": {
+        "latitude": 43.741497,
+        "longitude": -79.593786
+      }
+    },
+    {
+      "id": "5617",
+      "name": "Martin Grove Rd at Garfella Dr",
+      "location": {
+        "latitude": 43.744233,
+        "longitude": -79.595156
+      }
+    },
+    {
+      "id": "5602",
+      "name": "1915 Martin Grove Rd",
+      "location": {
+        "latitude": 43.746303,
+        "longitude": -79.596177
+      }
+    },
+    {
+      "id": "5648",
+      "name": "Martin Grove Rd at Smithfield Park",
+      "location": {
+        "latitude": 43.748484,
+        "longitude": -79.597251
+      }
+    },
+    {
+      "id": "5646",
+      "name": "Martin Grove Rd at Silverstone Dr",
+      "location": {
+        "latitude": 43.75081,
+        "longitude": -79.598364
+      }
+    },
+    {
+      "id": "9258",
+      "name": "Martin Grove Rd at Royalcrest Rd",
+      "location": {
+        "latitude": 43.752246,
+        "longitude": -79.599103
+      }
+    },
+    {
+      "id": "9259",
+      "name": "Martin Grove Rd at Gihon Spring Dr",
+      "location": {
+        "latitude": 43.753916,
+        "longitude": -79.599856
+      }
+    },
+    {
+      "id": "9726",
+      "name": "Martin Grove Rd at Brunello Gate",
+      "location": {
+        "latitude": 43.755992,
+        "longitude": -79.601499
+      }
+    },
+    {
+      "id": "9835",
+      "name": "Steeles Ave West at Martin Grove Rd West Side",
+      "location": {
+        "latitude": 43.757726,
+        "longitude": -79.604437
+      }
+    },
+    {
+      "id": "9824",
+      "name": "Steeles Ave West Loop at Martin Grove Rd",
+      "location": {
+        "latitude": 43.756665,
+        "longitude": -79.607838
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8870",
+      "next_station": "8857",
+      "value": 0.92,
+      "direction": "to Martin Grove and Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "8658",
+      "next_station": "8654",
+      "value": 0.58,
+      "direction": "to York Mills Station"
+    }
+  ]
+}

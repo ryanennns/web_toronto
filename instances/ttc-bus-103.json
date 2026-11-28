@@ -1,0 +1,187 @@
+{
+  "id": "ttc-bus-103",
+  "name": "Mount Pleasant North",
+  "short_name": "103",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 2.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14674",
+      "name": "Eglinton Station",
+      "location": {
+        "latitude": 43.705572,
+        "longitude": -79.399461
+      }
+    },
+    {
+      "id": "13898",
+      "name": "Duplex Ave at Eglinton Ave West",
+      "location": {
+        "latitude": 43.70623,
+        "longitude": -79.400108
+      }
+    },
+    {
+      "id": "16331",
+      "name": "Eglinton Ave West at Yonge St",
+      "location": {
+        "latitude": 43.706643,
+        "longitude": -79.398574
+      }
+    },
+    {
+      "id": "15702",
+      "name": "Eglinton Ave East at Dunfield Ave",
+      "location": {
+        "latitude": 43.707208,
+        "longitude": -79.395605
+      }
+    },
+    {
+      "id": "2304",
+      "name": "Eglinton Ave East at Redpath Ave",
+      "location": {
+        "latitude": 43.707755,
+        "longitude": -79.392936
+      }
+    },
+    {
+      "id": "5813",
+      "name": "Mt Pleasant Rd at Eglinton Ave East North Side",
+      "location": {
+        "latitude": 43.708909,
+        "longitude": -79.3902
+      }
+    },
+    {
+      "id": "5806",
+      "name": "Mt Pleasant Rd at Broadway Ave",
+      "location": {
+        "latitude": 43.711019,
+        "longitude": -79.391043
+      }
+    },
+    {
+      "id": "5816",
+      "name": "Mt Pleasant Rd at Erskine Ave",
+      "location": {
+        "latitude": 43.712508,
+        "longitude": -79.391602
+      }
+    },
+    {
+      "id": "11995",
+      "name": "Mt Pleasant Rd at Sherwood Ave",
+      "location": {
+        "latitude": 43.714879,
+        "longitude": -79.392503
+      }
+    },
+    {
+      "id": "5804",
+      "name": "Mt Pleasant Rd at Blythwood Rd",
+      "location": {
+        "latitude": 43.717773,
+        "longitude": -79.393994
+      }
+    },
+    {
+      "id": "5819",
+      "name": "Mt Pleasant Rd at Glengowan Rd",
+      "location": {
+        "latitude": 43.720261,
+        "longitude": -79.394781
+      }
+    },
+    {
+      "id": "5812",
+      "name": "Mt Pleasant Rd at Dinnick Cres",
+      "location": {
+        "latitude": 43.722895,
+        "longitude": -79.395847
+      }
+    },
+    {
+      "id": "5830",
+      "name": "Mt Pleasant Rd at Lawrence Cres",
+      "location": {
+        "latitude": 43.724756,
+        "longitude": -79.396589
+      }
+    },
+    {
+      "id": "5825",
+      "name": "Mt Pleasant Rd at Lawrence Ave East",
+      "location": {
+        "latitude": 43.725787,
+        "longitude": -79.396998
+      }
+    },
+    {
+      "id": "5826",
+      "name": "Mt Pleasant Rd at Lawrence Ave East North Side",
+      "location": {
+        "latitude": 43.726749,
+        "longitude": -79.39643
+      }
+    },
+    {
+      "id": "5837",
+      "name": "Mt Pleasant Rd at Ranleigh Ave North Side",
+      "location": {
+        "latitude": 43.728996,
+        "longitude": -79.39772
+      }
+    },
+    {
+      "id": "5838",
+      "name": "Mt Pleasant Rd at Roslin Ave",
+      "location": {
+        "latitude": 43.730321,
+        "longitude": -79.398227
+      }
+    },
+    {
+      "id": "5841",
+      "name": "Mt Pleasant Rd at Snowdon Ave",
+      "location": {
+        "latitude": 43.731983,
+        "longitude": -79.398877
+      }
+    },
+    {
+      "id": "5847",
+      "name": "Mt Pleasant Rd at Teddington Park Ave",
+      "location": {
+        "latitude": 43.733864,
+        "longitude": -79.399593
+      }
+    },
+    {
+      "id": "5518",
+      "name": "Doncliffe Loop at Glen Echo Rd",
+      "location": {
+        "latitude": 43.734669,
+        "longitude": -79.400282
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "11995",
+      "next_station": "5804",
+      "value": 0.999,
+      "direction": "to Doncliffe"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "5804",
+      "next_station": "11995",
+      "value": 0.001,
+      "direction": "to Eglinton Station"
+    }
+  ]
+}

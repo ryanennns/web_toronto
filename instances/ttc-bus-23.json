@@ -1,0 +1,200 @@
+{
+  "id": "ttc-bus-23",
+  "name": "Dawes",
+  "short_name": "23",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 5.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "3092",
+      "name": "195 Rexleigh Dr",
+      "location": {
+        "latitude": 43.704609,
+        "longitude": -79.305535
+      }
+    },
+    {
+      "id": "3094",
+      "name": "Rexleigh Dr at St Clair Ave East",
+      "location": {
+        "latitude": 43.706475,
+        "longitude": -79.30699
+      }
+    },
+    {
+      "id": "3118",
+      "name": "St Clair Ave East at Glen Eden Cres",
+      "location": {
+        "latitude": 43.706846,
+        "longitude": -79.305951
+      }
+    },
+    {
+      "id": "3120",
+      "name": "St Clair Ave East at Plaxton Dr",
+      "location": {
+        "latitude": 43.707535,
+        "longitude": -79.302772
+      }
+    },
+    {
+      "id": "3121",
+      "name": "St Clair Ave East at Squires Ave",
+      "location": {
+        "latitude": 43.707958,
+        "longitude": -79.300873
+      }
+    },
+    {
+      "id": "3119",
+      "name": "St Clair Ave East at Glenburn Ave",
+      "location": {
+        "latitude": 43.708511,
+        "longitude": -79.29844
+      }
+    },
+    {
+      "id": "3122",
+      "name": "St Clair Ave East at Victoria Park Ave",
+      "location": {
+        "latitude": 43.708726,
+        "longitude": -79.296441
+      }
+    },
+    {
+      "id": "1892",
+      "name": "Dawes Rd at Ferris Rd South Side",
+      "location": {
+        "latitude": 43.705884,
+        "longitude": -79.295669
+      }
+    },
+    {
+      "id": "1885",
+      "name": "Dawes Rd at Beth St",
+      "location": {
+        "latitude": 43.704516,
+        "longitude": -79.296462
+      }
+    },
+    {
+      "id": "1897",
+      "name": "Dawes Rd at Gower St",
+      "location": {
+        "latitude": 43.702372,
+        "longitude": -79.297052
+      }
+    },
+    {
+      "id": "1891",
+      "name": "Dawes Rd at Donora Dr South Side",
+      "location": {
+        "latitude": 43.700206,
+        "longitude": -79.297083
+      }
+    },
+    {
+      "id": "13346",
+      "name": "Dawes Rd at Park Vista South Side",
+      "location": {
+        "latitude": 43.697984,
+        "longitude": -79.297192
+      }
+    },
+    {
+      "id": "11256",
+      "name": "Dawes Rd at Crescent Town Rd",
+      "location": {
+        "latitude": 43.696704,
+        "longitude": -79.297354
+      }
+    },
+    {
+      "id": "1895",
+      "name": "Dawes Rd at Goodwood Park Crt",
+      "location": {
+        "latitude": 43.695251,
+        "longitude": -79.297513
+      }
+    },
+    {
+      "id": "1901",
+      "name": "Dawes Rd at Secord Ave",
+      "location": {
+        "latitude": 43.693621,
+        "longitude": -79.297316
+      }
+    },
+    {
+      "id": "1889",
+      "name": "Dawes Rd at Dentonia Park Ave",
+      "location": {
+        "latitude": 43.692236,
+        "longitude": -79.29716
+      }
+    },
+    {
+      "id": "15926",
+      "name": "Danforth Ave at Dawes Rd",
+      "location": {
+        "latitude": 43.689305,
+        "longitude": -79.297164
+      }
+    },
+    {
+      "id": "13464",
+      "name": "2666 Danforth Ave",
+      "location": {
+        "latitude": 43.6888,
+        "longitude": -79.299321
+      }
+    },
+    {
+      "id": "14736",
+      "name": "Main Street Station",
+      "location": {
+        "latitude": 43.689037,
+        "longitude": -79.301926
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3120",
+      "next_station": "3121",
+      "value": 0.894,
+      "direction": "to Main Street Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1891",
+      "next_station": "13346",
+      "value": 0.511,
+      "direction": "to Main Street Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "14736",
+      "next_station": "13464",
+      "value": 0.0,
+      "direction": "to 195 Rexleigh Dr"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "13346",
+      "next_station": "1891",
+      "value": 0.489,
+      "direction": "to 195 Rexleigh Dr"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "3121",
+      "next_station": "3120",
+      "value": 0.106,
+      "direction": "to 195 Rexleigh Dr"
+    }
+  ]
+}

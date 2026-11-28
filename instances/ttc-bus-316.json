@@ -1,0 +1,563 @@
+{
+  "id": "ttc-bus-316",
+  "name": "Kingston Rd-McCowan",
+  "short_name": "316",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "13519",
+      "name": "Bingham Loop",
+      "location": {
+        "latitude": 43.681533,
+        "longitude": -79.284747
+      }
+    },
+    {
+      "id": "3344",
+      "name": "Kingston Rd at Victoria Park Ave East Side",
+      "location": {
+        "latitude": 43.680773,
+        "longitude": -79.28358
+      }
+    },
+    {
+      "id": "11840",
+      "name": "Kingston Rd at Blantyre Ave",
+      "location": {
+        "latitude": 43.681329,
+        "longitude": -79.281449
+      }
+    },
+    {
+      "id": "4221",
+      "name": "Kingston Rd at Fallingbrook Rd",
+      "location": {
+        "latitude": 43.682141,
+        "longitude": -79.27935
+      }
+    },
+    {
+      "id": "4270",
+      "name": "Kingston Rd at Wood Glen Rd",
+      "location": {
+        "latitude": 43.684071,
+        "longitude": -79.27612
+      }
+    },
+    {
+      "id": "15211",
+      "name": "Kingston Rd at Queensbury Ave",
+      "location": {
+        "latitude": 43.685301,
+        "longitude": -79.274394
+      }
+    },
+    {
+      "id": "4267",
+      "name": "Kingston Rd at Warden Ave",
+      "location": {
+        "latitude": 43.687592,
+        "longitude": -79.271014
+      }
+    },
+    {
+      "id": "4235",
+      "name": "Kingston Rd at Manderley Dr",
+      "location": {
+        "latitude": 43.688668,
+        "longitude": -79.269367
+      }
+    },
+    {
+      "id": "4232",
+      "name": "Kingston Rd at Kildonan Dr",
+      "location": {
+        "latitude": 43.689961,
+        "longitude": -79.267336
+      }
+    },
+    {
+      "id": "4205",
+      "name": "Kingston Rd at Birchcliff Ave",
+      "location": {
+        "latitude": 43.691339,
+        "longitude": -79.264814
+      }
+    },
+    {
+      "id": "4207",
+      "name": "Kingston Rd at Birchmount Rd East Side",
+      "location": {
+        "latitude": 43.693239,
+        "longitude": -79.261882
+      }
+    },
+    {
+      "id": "4243",
+      "name": "1859 Kingston Rd",
+      "location": {
+        "latitude": 43.695079,
+        "longitude": -79.259393
+      }
+    },
+    {
+      "id": "4233",
+      "name": "Kingston Rd at Lakehurst Dr",
+      "location": {
+        "latitude": 43.696163,
+        "longitude": -79.258001
+      }
+    },
+    {
+      "id": "4227",
+      "name": "Kingston Rd at Glen Everest Rd East Side",
+      "location": {
+        "latitude": 43.69801,
+        "longitude": -79.256199
+      }
+    },
+    {
+      "id": "4230",
+      "name": "2121 Kingston Rd",
+      "location": {
+        "latitude": 43.700849,
+        "longitude": -79.254485
+      }
+    },
+    {
+      "id": "16851",
+      "name": "Kingston Rd at Cliffside Dr East Side",
+      "location": {
+        "latitude": 43.704175,
+        "longitude": -79.252507
+      }
+    },
+    {
+      "id": "4259",
+      "name": "Kingston Rd at Ridgemoor Ave",
+      "location": {
+        "latitude": 43.706146,
+        "longitude": -79.251174
+      }
+    },
+    {
+      "id": "4260",
+      "name": "Kingston Rd at Sandown Ave",
+      "location": {
+        "latitude": 43.70858,
+        "longitude": -79.249674
+      }
+    },
+    {
+      "id": "4246",
+      "name": "Kingston Rd at Midland Ave",
+      "location": {
+        "latitude": 43.710777,
+        "longitude": -79.248216
+      }
+    },
+    {
+      "id": "4214",
+      "name": "Kingston Rd at Chine Dr",
+      "location": {
+        "latitude": 43.713921,
+        "longitude": -79.245046
+      }
+    },
+    {
+      "id": "16719",
+      "name": "2661 Kingston Rd",
+      "location": {
+        "latitude": 43.715423,
+        "longitude": -79.243365
+      }
+    },
+    {
+      "id": "3361",
+      "name": "Brimley Rd at Kingston Rd North Side",
+      "location": {
+        "latitude": 43.719185,
+        "longitude": -79.240657
+      }
+    },
+    {
+      "id": "3366",
+      "name": "Brimley Rd at St Clair Ave East",
+      "location": {
+        "latitude": 43.720738,
+        "longitude": -79.241307
+      }
+    },
+    {
+      "id": "9635",
+      "name": "Brimley Rd at Mandarin Rd",
+      "location": {
+        "latitude": 43.722455,
+        "longitude": -79.241999
+      }
+    },
+    {
+      "id": "9636",
+      "name": "Brimley Rd at Anson Ave",
+      "location": {
+        "latitude": 43.724347,
+        "longitude": -79.242793
+      }
+    },
+    {
+      "id": "9637",
+      "name": "Brimley Rd at Oakridge Dr",
+      "location": {
+        "latitude": 43.725802,
+        "longitude": -79.243379
+      }
+    },
+    {
+      "id": "9638",
+      "name": "Brimley Rd at Skagway Ave",
+      "location": {
+        "latitude": 43.728252,
+        "longitude": -79.244397
+      }
+    },
+    {
+      "id": "9639",
+      "name": "Brimley Rd at Lombardy Cres North Side",
+      "location": {
+        "latitude": 43.73219,
+        "longitude": -79.246028
+      }
+    },
+    {
+      "id": "9640",
+      "name": "Brimley Rd at Danforth Rd",
+      "location": {
+        "latitude": 43.735116,
+        "longitude": -79.247234
+      }
+    },
+    {
+      "id": "15424",
+      "name": "Brimley Rd at Eglinton Ave East",
+      "location": {
+        "latitude": 43.735946,
+        "longitude": -79.247582
+      }
+    },
+    {
+      "id": "4967",
+      "name": "Danforth Rd at Trudelle St",
+      "location": {
+        "latitude": 43.739516,
+        "longitude": -79.245412
+      }
+    },
+    {
+      "id": "4960",
+      "name": "Danforth Rd at Savarin St",
+      "location": {
+        "latitude": 43.742971,
+        "longitude": -79.245029
+      }
+    },
+    {
+      "id": "4940",
+      "name": "Danforth Rd at Carslake Cres South",
+      "location": {
+        "latitude": 43.746255,
+        "longitude": -79.244464
+      }
+    },
+    {
+      "id": "4962",
+      "name": "Danforth Rd at Seminole Ave North Side",
+      "location": {
+        "latitude": 43.748003,
+        "longitude": -79.244427
+      }
+    },
+    {
+      "id": "4952",
+      "name": "Danforth Rd at Hollyhedge Dr South",
+      "location": {
+        "latitude": 43.75106,
+        "longitude": -79.244317
+      }
+    },
+    {
+      "id": "5668",
+      "name": "McCowan Rd at Hollyhedge Dr (North)",
+      "location": {
+        "latitude": 43.753466,
+        "longitude": -79.244573
+      }
+    },
+    {
+      "id": "5672",
+      "name": "McCowan Rd at Lawrence Ave East Scarborough General Hospital",
+      "location": {
+        "latitude": 43.755237,
+        "longitude": -79.245257
+      }
+    },
+    {
+      "id": "5661",
+      "name": "McCowan Rd at Benleigh Dr",
+      "location": {
+        "latitude": 43.758218,
+        "longitude": -79.245956
+      }
+    },
+    {
+      "id": "5677",
+      "name": "McCowan Rd at St Andrews Rd",
+      "location": {
+        "latitude": 43.760033,
+        "longitude": -79.246706
+      }
+    },
+    {
+      "id": "5660",
+      "name": "McCowan Rd at Bellechasse St North Side",
+      "location": {
+        "latitude": 43.761349,
+        "longitude": -79.247246
+      }
+    },
+    {
+      "id": "5663",
+      "name": "McCowan Rd at Brimorton Dr",
+      "location": {
+        "latitude": 43.765254,
+        "longitude": -79.248748
+      }
+    },
+    {
+      "id": "5671",
+      "name": "McCowan Rd at Huronia Gate",
+      "location": {
+        "latitude": 43.768414,
+        "longitude": -79.249994
+      }
+    },
+    {
+      "id": "5665",
+      "name": "McCowan Rd at Ellesmere Rd",
+      "location": {
+        "latitude": 43.771989,
+        "longitude": -79.251202
+      }
+    },
+    {
+      "id": "16646",
+      "name": "McCowan Rd at Bushby Dr",
+      "location": {
+        "latitude": 43.774435,
+        "longitude": -79.252079
+      }
+    },
+    {
+      "id": "16529",
+      "name": "McCowan Rd at 300 Consilium Pl",
+      "location": {
+        "latitude": 43.778273,
+        "longitude": -79.253618
+      }
+    },
+    {
+      "id": "12078",
+      "name": "McCowan Rd at Highway 401",
+      "location": {
+        "latitude": 43.782557,
+        "longitude": -79.255208
+      }
+    },
+    {
+      "id": "1308",
+      "name": "McCowan Rd at Milner Ave North Side",
+      "location": {
+        "latitude": 43.785961,
+        "longitude": -79.256495
+      }
+    },
+    {
+      "id": "1300",
+      "name": "McCowan Rd at Invergordon Ave",
+      "location": {
+        "latitude": 43.787318,
+        "longitude": -79.257047
+      }
+    },
+    {
+      "id": "1317",
+      "name": "McCowan Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.789465,
+        "longitude": -79.258561
+      }
+    },
+    {
+      "id": "1310",
+      "name": "McCowan Rd at Nugget Ave",
+      "location": {
+        "latitude": 43.791895,
+        "longitude": -79.259599
+      }
+    },
+    {
+      "id": "1289",
+      "name": "McCowan Rd at Commander Blvd North Side",
+      "location": {
+        "latitude": 43.796506,
+        "longitude": -79.261528
+      }
+    },
+    {
+      "id": "1307",
+      "name": "McCowan Rd at Middlefield Rd",
+      "location": {
+        "latitude": 43.798532,
+        "longitude": -79.262287
+      }
+    },
+    {
+      "id": "1301",
+      "name": "McCowan Rd at Kenhatch Blvd",
+      "location": {
+        "latitude": 43.801324,
+        "longitude": -79.263574
+      }
+    },
+    {
+      "id": "1315",
+      "name": "McCowan Rd at Sandhurst Cir (South)",
+      "location": {
+        "latitude": 43.804979,
+        "longitude": -79.265073
+      }
+    },
+    {
+      "id": "1296",
+      "name": "McCowan Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.807878,
+        "longitude": -79.266239
+      }
+    },
+    {
+      "id": "2872",
+      "name": "McCowan Rd at Finch Ave East North Side",
+      "location": {
+        "latitude": 43.808611,
+        "longitude": -79.266562
+      }
+    },
+    {
+      "id": "2873",
+      "name": "McCowan Rd at Sandhurst Cir (North)",
+      "location": {
+        "latitude": 43.811497,
+        "longitude": -79.268991
+      }
+    },
+    {
+      "id": "13097",
+      "name": "McCowan Rd at Big Red Ave",
+      "location": {
+        "latitude": 43.813955,
+        "longitude": -79.270101
+      }
+    },
+    {
+      "id": "9359",
+      "name": "McCowan Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.817821,
+        "longitude": -79.271764
+      }
+    },
+    {
+      "id": "9799",
+      "name": "McCowan Rd at Walkway to Historic Ter",
+      "location": {
+        "latitude": 43.820193,
+        "longitude": -79.272839
+      }
+    },
+    {
+      "id": "9805",
+      "name": "McCowan Rd at Alton Towers Cir (South)",
+      "location": {
+        "latitude": 43.822377,
+        "longitude": -79.273762
+      }
+    },
+    {
+      "id": "10653",
+      "name": "McCowan Rd at Opposite Milliken Wells Shopping Centre",
+      "location": {
+        "latitude": 43.825007,
+        "longitude": -79.274966
+      }
+    },
+    {
+      "id": "9806",
+      "name": "McCowan Rd at Alton Towers Cir (North)",
+      "location": {
+        "latitude": 43.826687,
+        "longitude": -79.275711
+      }
+    },
+    {
+      "id": "9818",
+      "name": "4325 McCowan Rd - Milliken Park Rec Centre",
+      "location": {
+        "latitude": 43.828928,
+        "longitude": -79.275068
+      }
+    },
+    {
+      "id": "10576",
+      "name": "McCowan Rd at Steeles Ave East",
+      "location": {
+        "latitude": 43.830834,
+        "longitude": -79.274962
+      }
+    },
+    {
+      "id": "9807",
+      "name": "McCowan Rd at Steeles Ave East North Side",
+      "location": {
+        "latitude": 43.83177,
+        "longitude": -79.2752
+      }
+    },
+    {
+      "id": "9808",
+      "name": "McCowan Rd Loop at Steeles Ave East",
+      "location": {
+        "latitude": 43.832437,
+        "longitude": -79.275113
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "4259",
+      "next_station": "4260",
+      "value": 0.67,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1289",
+      "next_station": "1310",
+      "value": 0.33,
+      "direction": "to Bingham Loop"
+    }
+  ]
+}

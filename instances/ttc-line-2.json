@@ -1,0 +1,576 @@
+{
+  "id": "ttc-line-2",
+  "name": "Line 2 (Bloor - Danforth)",
+  "short_name": "2",
+  "mode": "subway",
+  "color": "#008000",
+  "max_active_vehicles": 45.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "13865",
+      "name": "Kennedy Station - Westbound Platform",
+      "location": {
+        "latitude": 43.732149,
+        "longitude": -79.264785
+      }
+    },
+    {
+      "id": "13731",
+      "name": "Warden Station - Westbound Platform",
+      "location": {
+        "latitude": 43.710949,
+        "longitude": -79.279085
+      }
+    },
+    {
+      "id": "13733",
+      "name": "Victoria Park Station - Westbound Platform",
+      "location": {
+        "latitude": 43.694649,
+        "longitude": -79.289485
+      }
+    },
+    {
+      "id": "13736",
+      "name": "Main Street Station - Westbound Platform",
+      "location": {
+        "latitude": 43.688949,
+        "longitude": -79.302386
+      }
+    },
+    {
+      "id": "13737",
+      "name": "Woodbine Station - Westbound Platform",
+      "location": {
+        "latitude": 43.686349,
+        "longitude": -79.313986
+      }
+    },
+    {
+      "id": "13740",
+      "name": "Coxwell Station - Westbound Platform",
+      "location": {
+        "latitude": 43.684249,
+        "longitude": -79.323686
+      }
+    },
+    {
+      "id": "13741",
+      "name": "Greenwood Station - Westbound Platform",
+      "location": {
+        "latitude": 43.682849,
+        "longitude": -79.329987
+      }
+    },
+    {
+      "id": "13744",
+      "name": "Donlands Station - Westbound Platform",
+      "location": {
+        "latitude": 43.680949,
+        "longitude": -79.339187
+      }
+    },
+    {
+      "id": "13745",
+      "name": "Pape Station - Westbound Platform",
+      "location": {
+        "latitude": 43.679649,
+        "longitude": -79.345787
+      }
+    },
+    {
+      "id": "13747",
+      "name": "Chester Station - Westbound Platform",
+      "location": {
+        "latitude": 43.678351,
+        "longitude": -79.352537
+      }
+    },
+    {
+      "id": "13750",
+      "name": "Broadview Station - Westbound Platform",
+      "location": {
+        "latitude": 43.676349,
+        "longitude": -79.359588
+      }
+    },
+    {
+      "id": "13751",
+      "name": "Castle Frank Station - Westbound Platform",
+      "location": {
+        "latitude": 43.673549,
+        "longitude": -79.369788
+      }
+    },
+    {
+      "id": "13754",
+      "name": "Sherbourne Station - Westbound Platform",
+      "location": {
+        "latitude": 43.672174,
+        "longitude": -79.376173
+      }
+    },
+    {
+      "id": "13755",
+      "name": "Yonge Station - Westbound Platform",
+      "location": {
+        "latitude": 43.671049,
+        "longitude": -79.386789
+      }
+    },
+    {
+      "id": "13758",
+      "name": "Bay Station - Westbound Platform",
+      "location": {
+        "latitude": 43.669849,
+        "longitude": -79.391789
+      }
+    },
+    {
+      "id": "13855",
+      "name": "St George Station - Westbound Platform",
+      "location": {
+        "latitude": 43.668249,
+        "longitude": -79.399689
+      }
+    },
+    {
+      "id": "13851",
+      "name": "Spadina Station - Westbound Platform",
+      "location": {
+        "latitude": 43.666949,
+        "longitude": -79.405689
+      }
+    },
+    {
+      "id": "13759",
+      "name": "Bathurst Station - Westbound Platform",
+      "location": {
+        "latitude": 43.665649,
+        "longitude": -79.41229
+      }
+    },
+    {
+      "id": "13762",
+      "name": "Christie Station - Westbound Platform",
+      "location": {
+        "latitude": 43.664149,
+        "longitude": -79.41899
+      }
+    },
+    {
+      "id": "13763",
+      "name": "Ossington Station - Westbound Platform",
+      "location": {
+        "latitude": 43.662049,
+        "longitude": -79.42789
+      }
+    },
+    {
+      "id": "13766",
+      "name": "Dufferin Station - Westbound Platform",
+      "location": {
+        "latitude": 43.660549,
+        "longitude": -79.43569
+      }
+    },
+    {
+      "id": "13767",
+      "name": "Lansdowne Station - Westbound Platform",
+      "location": {
+        "latitude": 43.659314,
+        "longitude": -79.442471
+      }
+    },
+    {
+      "id": "13770",
+      "name": "Dundas West Station - Westbound Platform",
+      "location": {
+        "latitude": 43.657149,
+        "longitude": -79.452791
+      }
+    },
+    {
+      "id": "13771",
+      "name": "Keele Station - Westbound Platform",
+      "location": {
+        "latitude": 43.655349,
+        "longitude": -79.460391
+      }
+    },
+    {
+      "id": "13774",
+      "name": "High Park Station - Westbound Platform",
+      "location": {
+        "latitude": 43.653549,
+        "longitude": -79.468691
+      }
+    },
+    {
+      "id": "13775",
+      "name": "Runnymede Station - Westbound Platform",
+      "location": {
+        "latitude": 43.651749,
+        "longitude": -79.476692
+      }
+    },
+    {
+      "id": "13778",
+      "name": "Jane Station - Westbound Platform",
+      "location": {
+        "latitude": 43.649749,
+        "longitude": -79.484592
+      }
+    },
+    {
+      "id": "13779",
+      "name": "Old Mill Station - Westbound Platform",
+      "location": {
+        "latitude": 43.650048,
+        "longitude": -79.494892
+      }
+    },
+    {
+      "id": "13782",
+      "name": "Royal York Station - Westbound Platform",
+      "location": {
+        "latitude": 43.648348,
+        "longitude": -79.510493
+      }
+    },
+    {
+      "id": "13783",
+      "name": "Islington Station - Westbound Platform",
+      "location": {
+        "latitude": 43.645248,
+        "longitude": -79.524994
+      }
+    },
+    {
+      "id": "14948",
+      "name": "Kipling Station - Subway Platform",
+      "location": {
+        "latitude": 43.637392,
+        "longitude": -79.535892
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "13865",
+      "next_station": "13731",
+      "value": 0.218,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "13865",
+      "next_station": "13731",
+      "value": 0.653,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "13731",
+      "next_station": "13733",
+      "value": 0.116,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "13731",
+      "next_station": "13733",
+      "value": 0.688,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "13733",
+      "next_station": "13736",
+      "value": 0.428,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "13736",
+      "next_station": "13737",
+      "value": 0.457,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "13737",
+      "next_station": "13740",
+      "value": 0.752,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "13741",
+      "next_station": "13744",
+      "value": 0.532,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "13745",
+      "next_station": "13747",
+      "value": 0.413,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "13750",
+      "next_station": "13751",
+      "value": 0.232,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "13751",
+      "next_station": "13754",
+      "value": 0.873,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "13755",
+      "next_station": "13758",
+      "value": 0.498,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "13855",
+      "next_station": "13851",
+      "value": 0.534,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "13759",
+      "next_station": "13762",
+      "value": 0.633,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "13763",
+      "next_station": "13766",
+      "value": 0.28,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "13767",
+      "next_station": "13770",
+      "value": 0.13,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "13770",
+      "next_station": "13771",
+      "value": 0.606,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "13774",
+      "next_station": "13775",
+      "value": 0.283,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "13775",
+      "next_station": "13778",
+      "value": 0.978,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "13779",
+      "next_station": "13782",
+      "value": 0.235,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-21",
+      "current_station": "13782",
+      "next_station": "13783",
+      "value": 0.14,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-22",
+      "current_station": "13783",
+      "next_station": "14948",
+      "value": 0.077,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-23",
+      "current_station": "14948",
+      "next_station": "13783",
+      "value": 0.0,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-24",
+      "current_station": "14948",
+      "next_station": "13783",
+      "value": 0.923,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-25",
+      "current_station": "13783",
+      "next_station": "13782",
+      "value": 0.86,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-26",
+      "current_station": "13782",
+      "next_station": "13779",
+      "value": 0.765,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-27",
+      "current_station": "13778",
+      "next_station": "13775",
+      "value": 0.022,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-28",
+      "current_station": "13775",
+      "next_station": "13774",
+      "value": 0.717,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-29",
+      "current_station": "13771",
+      "next_station": "13770",
+      "value": 0.394,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-30",
+      "current_station": "13770",
+      "next_station": "13767",
+      "value": 0.87,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-31",
+      "current_station": "13766",
+      "next_station": "13763",
+      "value": 0.72,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-32",
+      "current_station": "13762",
+      "next_station": "13759",
+      "value": 0.367,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-33",
+      "current_station": "13851",
+      "next_station": "13855",
+      "value": 0.466,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-34",
+      "current_station": "13758",
+      "next_station": "13755",
+      "value": 0.502,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-35",
+      "current_station": "13754",
+      "next_station": "13751",
+      "value": 0.127,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-36",
+      "current_station": "13751",
+      "next_station": "13750",
+      "value": 0.768,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-37",
+      "current_station": "13747",
+      "next_station": "13745",
+      "value": 0.587,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-38",
+      "current_station": "13744",
+      "next_station": "13741",
+      "value": 0.468,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-39",
+      "current_station": "13740",
+      "next_station": "13737",
+      "value": 0.248,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-40",
+      "current_station": "13737",
+      "next_station": "13736",
+      "value": 0.543,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-41",
+      "current_station": "13736",
+      "next_station": "13733",
+      "value": 0.572,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-42",
+      "current_station": "13733",
+      "next_station": "13731",
+      "value": 0.312,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-43",
+      "current_station": "13733",
+      "next_station": "13731",
+      "value": 0.884,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-44",
+      "current_station": "13731",
+      "next_station": "13865",
+      "value": 0.347,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "vehicle-45",
+      "current_station": "13731",
+      "next_station": "13865",
+      "value": 0.782,
+      "direction": "to Kennedy Station - Westbound Platform"
+    }
+  ]
+}

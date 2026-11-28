@@ -1,0 +1,209 @@
+{
+  "id": "ttc-streetcar-312",
+  "name": "St Clair",
+  "short_name": "312",
+  "mode": "streetcar",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "15304",
+      "name": "St Clair Station",
+      "location": {
+        "latitude": 43.687832,
+        "longitude": -79.392913
+      }
+    },
+    {
+      "id": "14345",
+      "name": "St Clair Ave West at Yonge St West Side",
+      "location": {
+        "latitude": 43.688014,
+        "longitude": -79.394607
+      }
+    },
+    {
+      "id": "8159",
+      "name": "St Clair Ave West at Deer Park Cres West Side",
+      "location": {
+        "latitude": 43.687185,
+        "longitude": -79.398655
+      }
+    },
+    {
+      "id": "8150",
+      "name": "St Clair Ave West at Avenue Rd West Side",
+      "location": {
+        "latitude": 43.686535,
+        "longitude": -79.402103
+      }
+    },
+    {
+      "id": "8182",
+      "name": "St Clair Ave West at Russell Hill Rd West Side",
+      "location": {
+        "latitude": 43.685262,
+        "longitude": -79.408389
+      }
+    },
+    {
+      "id": "14355",
+      "name": "St Clair Ave West at Spadina Rd West Side",
+      "location": {
+        "latitude": 43.684535,
+        "longitude": -79.4117
+      }
+    },
+    {
+      "id": "14337",
+      "name": "St Clair Ave West at Bathurst St West Side",
+      "location": {
+        "latitude": 43.683061,
+        "longitude": -79.418852
+      }
+    },
+    {
+      "id": "14334",
+      "name": "St Clair Ave West at Vaughan Rd West Side",
+      "location": {
+        "latitude": 43.682656,
+        "longitude": -79.420844
+      }
+    },
+    {
+      "id": "14873",
+      "name": "St Clair Ave West at Christie St West Side",
+      "location": {
+        "latitude": 43.681621,
+        "longitude": -79.426289
+      }
+    },
+    {
+      "id": "14875",
+      "name": "St Clair Ave West at Arlington Ave West Side",
+      "location": {
+        "latitude": 43.680962,
+        "longitude": -79.429411
+      }
+    },
+    {
+      "id": "14878",
+      "name": "St Clair Ave West at Winona Dr West Side",
+      "location": {
+        "latitude": 43.680191,
+        "longitude": -79.433048
+      }
+    },
+    {
+      "id": "14880",
+      "name": "St Clair Ave West at Oakwood Ave",
+      "location": {
+        "latitude": 43.679668,
+        "longitude": -79.43546
+      }
+    },
+    {
+      "id": "14882",
+      "name": "St Clair Ave West at Glenholme Ave West Side",
+      "location": {
+        "latitude": 43.678811,
+        "longitude": -79.439285
+      }
+    },
+    {
+      "id": "14886",
+      "name": "St Clair Ave West at Dufferin St West Side",
+      "location": {
+        "latitude": 43.677855,
+        "longitude": -79.443635
+      }
+    },
+    {
+      "id": "14888",
+      "name": "St Clair Ave West at Earlscourt Ave",
+      "location": {
+        "latitude": 43.677042,
+        "longitude": -79.447244
+      }
+    },
+    {
+      "id": "13173",
+      "name": "St Clair Ave West at Lansdowne Ave West Side",
+      "location": {
+        "latitude": 43.676186,
+        "longitude": -79.451121
+      }
+    },
+    {
+      "id": "14932",
+      "name": "St Clair Ave West at Caledonia Rd West Side",
+      "location": {
+        "latitude": 43.675275,
+        "longitude": -79.455281
+      }
+    },
+    {
+      "id": "14934",
+      "name": "St Clair Ave West at Laughton Ave West Side",
+      "location": {
+        "latitude": 43.674639,
+        "longitude": -79.458176
+      }
+    },
+    {
+      "id": "14938",
+      "name": "St Clair Ave West at Old Weston Rd West Side",
+      "location": {
+        "latitude": 43.673427,
+        "longitude": -79.463578
+      }
+    },
+    {
+      "id": "14940",
+      "name": "St Clair Ave West at Weston Rd/ Keele St West Side",
+      "location": {
+        "latitude": 43.672435,
+        "longitude": -79.468189
+      }
+    },
+    {
+      "id": "14958",
+      "name": "Gunns Loop at St Clair Ave West",
+      "location": {
+        "latitude": 43.671912,
+        "longitude": -79.471837
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8159",
+      "next_station": "8150",
+      "value": 0.67,
+      "direction": "to Keele"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14873",
+      "next_station": "14334",
+      "value": 0.33,
+      "direction": "to St Clair Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "14882",
+      "next_station": "14886",
+      "value": 0.67,
+      "direction": "to Keele"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "14938",
+      "next_station": "14934",
+      "value": 0.33,
+      "direction": "to St Clair Station"
+    }
+  ]
+}

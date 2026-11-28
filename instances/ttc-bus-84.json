@@ -1,0 +1,608 @@
+{
+  "id": "ttc-bus-84",
+  "name": "Sheppard West",
+  "short_name": "84",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 21.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14774",
+      "name": "Sheppard-Yonge Station",
+      "location": {
+        "latitude": 43.761564,
+        "longitude": -79.412107
+      }
+    },
+    {
+      "id": "16233",
+      "name": "Sheppard Ave West at Quilter Rd",
+      "location": {
+        "latitude": 43.759994,
+        "longitude": -79.418241
+      }
+    },
+    {
+      "id": "7295",
+      "name": "Sheppard Ave West at Senlac Rd West Side",
+      "location": {
+        "latitude": 43.758866,
+        "longitude": -79.423184
+      }
+    },
+    {
+      "id": "7269",
+      "name": "Sheppard Ave West at Brentwood Ave",
+      "location": {
+        "latitude": 43.758338,
+        "longitude": -79.425494
+      }
+    },
+    {
+      "id": "7273",
+      "name": "Sheppard Ave West at Don River Blvd West Side",
+      "location": {
+        "latitude": 43.756599,
+        "longitude": -79.433307
+      }
+    },
+    {
+      "id": "7292",
+      "name": "Opposite 555 Sheppard Ave West",
+      "location": {
+        "latitude": 43.756119,
+        "longitude": -79.43537
+      }
+    },
+    {
+      "id": "7265",
+      "name": "Sheppard Ave West at Bathurst St",
+      "location": {
+        "latitude": 43.7556,
+        "longitude": -79.437993
+      }
+    },
+    {
+      "id": "7266",
+      "name": "Sheppard Ave West at Bathurst St West Side",
+      "location": {
+        "latitude": 43.755487,
+        "longitude": -79.439308
+      }
+    },
+    {
+      "id": "7285",
+      "name": "Sheppard Ave West at Hove St",
+      "location": {
+        "latitude": 43.755075,
+        "longitude": -79.44128
+      }
+    },
+    {
+      "id": "7270",
+      "name": "Sheppard Ave West at Bryant St West Side",
+      "location": {
+        "latitude": 43.754543,
+        "longitude": -79.443751
+      }
+    },
+    {
+      "id": "7290",
+      "name": "Sheppard Ave West at Maxwell St",
+      "location": {
+        "latitude": 43.754151,
+        "longitude": -79.445628
+      }
+    },
+    {
+      "id": "7282",
+      "name": "Sheppard Ave West at Goddard St",
+      "location": {
+        "latitude": 43.753643,
+        "longitude": -79.44794
+      }
+    },
+    {
+      "id": "7298",
+      "name": "Sheppard Ave West at Wilmington Ave",
+      "location": {
+        "latitude": 43.752815,
+        "longitude": -79.451879
+      }
+    },
+    {
+      "id": "7300",
+      "name": "Sheppard Ave West at Wilson Heights Blvd",
+      "location": {
+        "latitude": 43.751824,
+        "longitude": -79.45659
+      }
+    },
+    {
+      "id": "7262",
+      "name": "Sheppard Ave West at Banting Ave",
+      "location": {
+        "latitude": 43.751162,
+        "longitude": -79.459386
+      }
+    },
+    {
+      "id": "14659",
+      "name": "Sheppard West Station",
+      "location": {
+        "latitude": 43.749049,
+        "longitude": -79.462373
+      }
+    },
+    {
+      "id": "7275",
+      "name": "Sheppard Ave West at Dufferin St - Sheppard West Station",
+      "location": {
+        "latitude": 43.750543,
+        "longitude": -79.462607
+      }
+    },
+    {
+      "id": "4596",
+      "name": "Sheppard Ave West at Kodiak Cres (South)",
+      "location": {
+        "latitude": 43.751865,
+        "longitude": -79.466919
+      }
+    },
+    {
+      "id": "6076",
+      "name": "Sheppard Ave West at Kodiak Cres (North)",
+      "location": {
+        "latitude": 43.753967,
+        "longitude": -79.469364
+      }
+    },
+    {
+      "id": "3108",
+      "name": "Sheppard Ave West at Chesswood Dr",
+      "location": {
+        "latitude": 43.755612,
+        "longitude": -79.473803
+      }
+    },
+    {
+      "id": "3106",
+      "name": "Sheppard Ave West at Bakersfield St West Side - Downsview Park Station",
+      "location": {
+        "latitude": 43.754319,
+        "longitude": -79.480593
+      }
+    },
+    {
+      "id": "3113",
+      "name": "Sheppard Ave West at Tuscan Gate",
+      "location": {
+        "latitude": 43.752994,
+        "longitude": -79.482768
+      }
+    },
+    {
+      "id": "6071",
+      "name": "Sheppard Ave West at John Drury Dr",
+      "location": {
+        "latitude": 43.748435,
+        "longitude": -79.482947
+      }
+    },
+    {
+      "id": "6072",
+      "name": "Sheppard Ave West at Keele St",
+      "location": {
+        "latitude": 43.744972,
+        "longitude": -79.486103
+      }
+    },
+    {
+      "id": "13438",
+      "name": "1450 Sheppard Ave West",
+      "location": {
+        "latitude": 43.744388,
+        "longitude": -79.488837
+      }
+    },
+    {
+      "id": "6087",
+      "name": "Sheppard Ave West at Sentinel Rd",
+      "location": {
+        "latitude": 43.743786,
+        "longitude": -79.491659
+      }
+    },
+    {
+      "id": "6064",
+      "name": "Sheppard Ave West at Northwood Park",
+      "location": {
+        "latitude": 43.742758,
+        "longitude": -79.496344
+      }
+    },
+    {
+      "id": "6058",
+      "name": "Sheppard Ave West at Arleta Ave",
+      "location": {
+        "latitude": 43.741662,
+        "longitude": -79.501303
+      }
+    },
+    {
+      "id": "6063",
+      "name": "Sheppard Ave West at Buckland Rd",
+      "location": {
+        "latitude": 43.741224,
+        "longitude": -79.50321
+      }
+    },
+    {
+      "id": "6092",
+      "name": "Sheppard Ave West at Yatescastle Dr",
+      "location": {
+        "latitude": 43.740433,
+        "longitude": -79.506722
+      }
+    },
+    {
+      "id": "6080",
+      "name": "Sheppard Ave West at Magellan Dr",
+      "location": {
+        "latitude": 43.739805,
+        "longitude": -79.509568
+      }
+    },
+    {
+      "id": "6068",
+      "name": "Sheppard Ave West at Jane St",
+      "location": {
+        "latitude": 43.739571,
+        "longitude": -79.512964
+      }
+    },
+    {
+      "id": "6057",
+      "name": "2002-2012 Sheppard Ave West",
+      "location": {
+        "latitude": 43.738711,
+        "longitude": -79.516709
+      }
+    },
+    {
+      "id": "6079",
+      "name": "Sheppard Ave West at Laura Rd",
+      "location": {
+        "latitude": 43.73797,
+        "longitude": -79.519976
+      }
+    },
+    {
+      "id": "6085",
+      "name": "Sheppard Ave West at Oakdale Rd",
+      "location": {
+        "latitude": 43.737157,
+        "longitude": -79.523585
+      }
+    },
+    {
+      "id": "5891",
+      "name": "Oakdale Rd at Sheppard Ave West North Side",
+      "location": {
+        "latitude": 43.737561,
+        "longitude": -79.524547
+      }
+    },
+    {
+      "id": "5890",
+      "name": "Opposite 92 Oakdale Rd",
+      "location": {
+        "latitude": 43.739882,
+        "longitude": -79.525671
+      }
+    },
+    {
+      "id": "5881",
+      "name": "131 Oakdale Rd",
+      "location": {
+        "latitude": 43.742731,
+        "longitude": -79.525905
+      }
+    },
+    {
+      "id": "5879",
+      "name": "Oakdale Rd at Eddystone Ave",
+      "location": {
+        "latitude": 43.746592,
+        "longitude": -79.526286
+      }
+    },
+    {
+      "id": "5876",
+      "name": "549 Oakdale Rd",
+      "location": {
+        "latitude": 43.750547,
+        "longitude": -79.526479
+      }
+    },
+    {
+      "id": "5894",
+      "name": "755 Oakdale Rd",
+      "location": {
+        "latitude": 43.753125,
+        "longitude": -79.526044
+      }
+    },
+    {
+      "id": "9183",
+      "name": "Oakdale Rd at Finch Ave West - Humber Reactivation Care",
+      "location": {
+        "latitude": 43.755656,
+        "longitude": -79.523986
+      }
+    },
+    {
+      "id": "9181",
+      "name": "Norfinch Dr at Finch Ave West North Side",
+      "location": {
+        "latitude": 43.756568,
+        "longitude": -79.524486
+      }
+    },
+    {
+      "id": "5864",
+      "name": "45 Norfinch Dr",
+      "location": {
+        "latitude": 43.757191,
+        "longitude": -79.526818
+      }
+    },
+    {
+      "id": "5858",
+      "name": "75 Norfinch Dr",
+      "location": {
+        "latitude": 43.759874,
+        "longitude": -79.528818
+      }
+    },
+    {
+      "id": "5861",
+      "name": "115 Norfinch Dr",
+      "location": {
+        "latitude": 43.761455,
+        "longitude": -79.529072
+      }
+    },
+    {
+      "id": "5852",
+      "name": "125 Norfinch Dr",
+      "location": {
+        "latitude": 43.763273,
+        "longitude": -79.529539
+      }
+    },
+    {
+      "id": "5853",
+      "name": "151 Norfinch Dr",
+      "location": {
+        "latitude": 43.764794,
+        "longitude": -79.529897
+      }
+    },
+    {
+      "id": "5868",
+      "name": "Norfinch Dr at Walkway to Shoreham Dr",
+      "location": {
+        "latitude": 43.766445,
+        "longitude": -79.530388
+      }
+    },
+    {
+      "id": "5854",
+      "name": "299 Norfinch Dr",
+      "location": {
+        "latitude": 43.768397,
+        "longitude": -79.531258
+      }
+    },
+    {
+      "id": "5857",
+      "name": "375 Norfinch Dr",
+      "location": {
+        "latitude": 43.770165,
+        "longitude": -79.531686
+      }
+    },
+    {
+      "id": "5867",
+      "name": "Norfinch Dr at Steeles Ave West",
+      "location": {
+        "latitude": 43.772864,
+        "longitude": -79.531451
+      }
+    },
+    {
+      "id": "6144",
+      "name": "Steeles Ave West at Peter Kaiser Gate",
+      "location": {
+        "latitude": 43.774182,
+        "longitude": -79.527044
+      }
+    },
+    {
+      "id": "12088",
+      "name": "Steeles Ave West at Jane St",
+      "location": {
+        "latitude": 43.775231,
+        "longitude": -79.52209
+      }
+    },
+    {
+      "id": "1592",
+      "name": "Steeles Ave West at Murray Ross Pkwy East Side",
+      "location": {
+        "latitude": 43.776344,
+        "longitude": -79.516416
+      }
+    },
+    {
+      "id": "15572",
+      "name": "Pioneer Village Station",
+      "location": {
+        "latitude": 43.776747,
+        "longitude": -79.509208
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16233",
+      "next_station": "7295",
+      "value": 0.642,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7266",
+      "next_station": "7285",
+      "value": 0.492,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7300",
+      "next_station": "7262",
+      "value": 0.908,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "6076",
+      "next_station": "3108",
+      "value": 0.933,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "6071",
+      "next_station": "6072",
+      "value": 0.55,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "6058",
+      "next_station": "6063",
+      "value": 0.605,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "6079",
+      "next_station": "6085",
+      "value": 0.385,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "5879",
+      "next_station": "5876",
+      "value": 0.643,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "5858",
+      "next_station": "5861",
+      "value": 0.905,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "5867",
+      "next_station": "6144",
+      "value": 0.705,
+      "direction": "to Pioneer Village Station via Oakdale"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "15572",
+      "next_station": "1592",
+      "value": 0.0,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "6144",
+      "next_station": "5867",
+      "value": 0.295,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "5861",
+      "next_station": "5858",
+      "value": 0.095,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "5876",
+      "next_station": "5879",
+      "value": 0.357,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "6085",
+      "next_station": "6079",
+      "value": 0.615,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "6063",
+      "next_station": "6058",
+      "value": 0.395,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "6072",
+      "next_station": "6071",
+      "value": 0.45,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "3108",
+      "next_station": "6076",
+      "value": 0.067,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "7262",
+      "next_station": "7300",
+      "value": 0.092,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "7285",
+      "next_station": "7266",
+      "value": 0.508,
+      "direction": "to Sheppard-Yonge Station"
+    },
+    {
+      "id": "vehicle-21",
+      "current_station": "7295",
+      "next_station": "16233",
+      "value": 0.358,
+      "direction": "to Sheppard-Yonge Station"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "id": "ttc-bus-995",
+  "name": "York Mills Express",
+  "short_name": "995",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "15116",
+      "name": "University of Toronto Scarborough",
+      "location": {
+        "latitude": 43.784395,
+        "longitude": -79.185665
+      }
+    },
+    {
+      "id": "7977",
+      "name": "Military Trail at University of Toronto Scarborough",
+      "location": {
+        "latitude": 43.785926,
+        "longitude": -79.186773
+      }
+    },
+    {
+      "id": "7699",
+      "name": "Ellesmere Rd at Military Trail (East) West Side",
+      "location": {
+        "latitude": 43.786502,
+        "longitude": -79.189027
+      }
+    },
+    {
+      "id": "7703",
+      "name": "Ellesmere Rd at Morningside Ave",
+      "location": {
+        "latitude": 43.785523,
+        "longitude": -79.193129
+      }
+    },
+    {
+      "id": "7701",
+      "name": "Ellesmere Rd at Mornelle Crt",
+      "location": {
+        "latitude": 43.785001,
+        "longitude": -79.195193
+      }
+    },
+    {
+      "id": "7705",
+      "name": "Ellesmere Rd at Neilson Rd - Scarborough Health Network Centenary Hospital",
+      "location": {
+        "latitude": 43.782805,
+        "longitude": -79.204762
+      }
+    },
+    {
+      "id": "7700",
+      "name": "Ellesmere Rd at Military Trail (West)",
+      "location": {
+        "latitude": 43.779894,
+        "longitude": -79.217004
+      }
+    },
+    {
+      "id": "7691",
+      "name": "Ellesmere Rd at Helicon Gate West Side",
+      "location": {
+        "latitude": 43.778605,
+        "longitude": -79.222594
+      }
+    },
+    {
+      "id": "1045",
+      "name": "Ellesmere Rd at Dormington Dr West Side",
+      "location": {
+        "latitude": 43.777547,
+        "longitude": -79.227204
+      }
+    },
+    {
+      "id": "1049",
+      "name": "Ellesmere Rd at Markham Rd",
+      "location": {
+        "latitude": 43.776669,
+        "longitude": -79.231287
+      }
+    },
+    {
+      "id": "7677",
+      "name": "Ellesmere Rd at Bellamy Rd North",
+      "location": {
+        "latitude": 43.774537,
+        "longitude": -79.241437
+      }
+    },
+    {
+      "id": "7695",
+      "name": "Ellesmere Rd at McCowan Rd",
+      "location": {
+        "latitude": 43.77237,
+        "longitude": -79.251163
+      }
+    },
+    {
+      "id": "7685",
+      "name": "Ellesmere Rd at Brimley Rd",
+      "location": {
+        "latitude": 43.770303,
+        "longitude": -79.261001
+      }
+    },
+    {
+      "id": "7697",
+      "name": "Ellesmere Rd at Midland Ave",
+      "location": {
+        "latitude": 43.768149,
+        "longitude": -79.270795
+      }
+    },
+    {
+      "id": "7692",
+      "name": "Ellesmere Rd at Kennedy Rd",
+      "location": {
+        "latitude": 43.766017,
+        "longitude": -79.28076
+      }
+    },
+    {
+      "id": "7679",
+      "name": "Ellesmere Rd at Birchmount Rd West Side",
+      "location": {
+        "latitude": 43.763409,
+        "longitude": -79.291907
+      }
+    },
+    {
+      "id": "7720",
+      "name": "Ellesmere Rd at Warden Ave",
+      "location": {
+        "latitude": 43.761429,
+        "longitude": -79.300415
+      }
+    },
+    {
+      "id": "7714",
+      "name": "Ellesmere Rd at Pharmacy Ave",
+      "location": {
+        "latitude": 43.75918,
+        "longitude": -79.310072
+      }
+    },
+    {
+      "id": "6372",
+      "name": "Ellesmere Rd at Victoria Park Ave",
+      "location": {
+        "latitude": 43.758123,
+        "longitude": -79.31474
+      }
+    },
+    {
+      "id": "16689",
+      "name": "Parkwoods Village Dr at York Mills Rd",
+      "location": {
+        "latitude": 43.761128,
+        "longitude": -79.323838
+      }
+    },
+    {
+      "id": "9083",
+      "name": "York Mills Rd at Sandover Dr (1222 York Mills)",
+      "location": {
+        "latitude": 43.759813,
+        "longitude": -79.331751
+      }
+    },
+    {
+      "id": "9071",
+      "name": "York Mills Rd at Don Mills Rd",
+      "location": {
+        "latitude": 43.756053,
+        "longitude": -79.3466
+      }
+    },
+    {
+      "id": "9077",
+      "name": "York Mills Rd at Leslie St West Side",
+      "location": {
+        "latitude": 43.753001,
+        "longitude": -79.360766
+      }
+    },
+    {
+      "id": "7464",
+      "name": "York Mills Rd at Banbury Rd (West)",
+      "location": {
+        "latitude": 43.751639,
+        "longitude": -79.370302
+      }
+    },
+    {
+      "id": "9069",
+      "name": "York Mills Rd at Bayview Ave West Side",
+      "location": {
+        "latitude": 43.748013,
+        "longitude": -79.38482
+      }
+    },
+    {
+      "id": "14813",
+      "name": "York Mills Station",
+      "location": {
+        "latitude": 43.745312,
+        "longitude": -79.406022
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7701",
+      "next_station": "7705",
+      "value": 0.652,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1049",
+      "next_station": "7677",
+      "value": 0.408,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7685",
+      "next_station": "7697",
+      "value": 0.877,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "7720",
+      "next_station": "7714",
+      "value": 0.33,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "9083",
+      "next_station": "9071",
+      "value": 0.371,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "7464",
+      "next_station": "9069",
+      "value": 0.081,
+      "direction": "to York Mills Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "14813",
+      "next_station": "9069",
+      "value": 0.0,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "9069",
+      "next_station": "7464",
+      "value": 0.919,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "9071",
+      "next_station": "9083",
+      "value": 0.629,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "7714",
+      "next_station": "7720",
+      "value": 0.67,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "7697",
+      "next_station": "7685",
+      "value": 0.123,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "7677",
+      "next_station": "1049",
+      "value": 0.592,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "7705",
+      "next_station": "7701",
+      "value": 0.348,
+      "direction": "to University of Toronto Scarborough"
+    }
+  ]
+}

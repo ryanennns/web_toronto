@@ -1,0 +1,147 @@
+{
+  "id": "ttc-bus-124",
+  "name": "Sunnybrook",
+  "short_name": "124",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "7083911291",
+      "name": "Lawrence Station",
+      "location": {
+        "latitude": 43.7250655,
+        "longitude": -79.4023132
+      }
+    },
+    {
+      "id": "956224003",
+      "name": "West side stop Yonge Street",
+      "location": {
+        "latitude": 43.7249265,
+        "longitude": -79.4024832
+      }
+    },
+    {
+      "id": "956224000",
+      "name": "East side stop Yonge Street",
+      "location": {
+        "latitude": 43.725066,
+        "longitude": -79.4017858
+      }
+    },
+    {
+      "id": "7045255353",
+      "name": "Weybourne Crescent",
+      "location": {
+        "latitude": 43.7257054,
+        "longitude": -79.3990104
+      }
+    },
+    {
+      "id": "7045255352",
+      "name": "Mount Pleasant Road",
+      "location": {
+        "latitude": 43.7260251,
+        "longitude": -79.3974953
+      }
+    },
+    {
+      "id": "7045255351",
+      "name": "Dinnick Crescent",
+      "location": {
+        "latitude": 43.7264304,
+        "longitude": -79.3955289
+      }
+    },
+    {
+      "id": "4334849701",
+      "name": "Ronan Avenue",
+      "location": {
+        "latitude": 43.7267346,
+        "longitude": -79.394016
+      }
+    },
+    {
+      "id": "1712745872",
+      "name": "Wanless Crescent (West)",
+      "location": {
+        "latitude": 43.7270903,
+        "longitude": -79.3922317
+      }
+    },
+    {
+      "id": "561066209",
+      "name": "Wanless Crescent (East)",
+      "location": {
+        "latitude": 43.7276543,
+        "longitude": -79.3896988
+      }
+    },
+    {
+      "id": "4334854612",
+      "name": "Mildenhall Road",
+      "location": {
+        "latitude": 43.728299,
+        "longitude": -79.3866449
+      }
+    },
+    {
+      "id": "4334854841",
+      "name": "Bayview Avenue",
+      "location": {
+        "latitude": 43.7276536,
+        "longitude": -79.3832578
+      }
+    },
+    {
+      "id": "392155849",
+      "name": "Wood Avenue",
+      "location": {
+        "latitude": 43.7270715,
+        "longitude": -79.3820566
+      }
+    },
+    {
+      "id": "392156338",
+      "name": "Dawlish Avenue",
+      "location": {
+        "latitude": 43.7243173,
+        "longitude": -79.3797518
+      }
+    },
+    {
+      "id": "10262517778",
+      "name": "Wellness Way at Hospital Rd",
+      "location": {
+        "latitude": 43.7213775,
+        "longitude": -79.377767
+      }
+    },
+    {
+      "id": "10262517777",
+      "name": "Hospital Rd at Wellness Way",
+      "location": {
+        "latitude": 43.7217885,
+        "longitude": -79.3767974
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7045255353",
+      "next_station": "7045255352",
+      "value": 0.67,
+      "direction": "to Sunnybrook Health Sciences Centre"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "392155849",
+      "next_station": "4334854841",
+      "value": 0.33,
+      "direction": "to Lawrence Station"
+    }
+  ]
+}

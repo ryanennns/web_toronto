@@ -1,0 +1,179 @@
+{
+  "id": "ttc-bus-830",
+  "name": "Henry Kelsey - Middlefield",
+  "short_name": "830",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "15816",
+      "name": "1189 Huntingwood Dr",
+      "location": {
+        "latitude": 43.79804,
+        "longitude": -79.278057
+      }
+    },
+    {
+      "id": "6432",
+      "name": "Huntingwood Dr at Brimley Rd",
+      "location": {
+        "latitude": 43.798277,
+        "longitude": -79.273592
+      }
+    },
+    {
+      "id": "6435",
+      "name": "Huntingwood Dr at Commander Blvd",
+      "location": {
+        "latitude": 43.798076,
+        "longitude": -79.269885
+      }
+    },
+    {
+      "id": "6599",
+      "name": "Middlefield Rd at Opposite Walkway to Bushcroft Grove",
+      "location": {
+        "latitude": 43.799133,
+        "longitude": -79.260164
+      }
+    },
+    {
+      "id": "6583",
+      "name": "Middlefield Rd at Compass Crt",
+      "location": {
+        "latitude": 43.801894,
+        "longitude": -79.256693
+      }
+    },
+    {
+      "id": "6601",
+      "name": "Middlefield Rd at Opposite Walkway to Buckhurst Cres",
+      "location": {
+        "latitude": 43.805305,
+        "longitude": -79.254551
+      }
+    },
+    {
+      "id": "13896",
+      "name": "Middlefield Rd at Orator Gate North Side",
+      "location": {
+        "latitude": 43.808245,
+        "longitude": -79.256455
+      }
+    },
+    {
+      "id": "6585",
+      "name": "Middlefield Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.809741,
+        "longitude": -79.257418
+      }
+    },
+    {
+      "id": "15539",
+      "name": "Middlefield Rd at Arbor Low Gate",
+      "location": {
+        "latitude": 43.81158,
+        "longitude": -79.258298
+      }
+    },
+    {
+      "id": "6597",
+      "name": "Middlefield Rd at Richmond Park Blvd",
+      "location": {
+        "latitude": 43.814165,
+        "longitude": -79.259442
+      }
+    },
+    {
+      "id": "6589",
+      "name": "Middlefield Rd at Nashdene Rd North Side",
+      "location": {
+        "latitude": 43.817581,
+        "longitude": -79.260909
+      }
+    },
+    {
+      "id": "6587",
+      "name": "Middlefield Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.81994,
+        "longitude": -79.261898
+      }
+    },
+    {
+      "id": "6595",
+      "name": "Middlefield Rd at Pebblewood Ave",
+      "location": {
+        "latitude": 43.823063,
+        "longitude": -79.262989
+      }
+    },
+    {
+      "id": "10238",
+      "name": "Middlefield Rd at Newmill Gate",
+      "location": {
+        "latitude": 43.824777,
+        "longitude": -79.263728
+      }
+    },
+    {
+      "id": "10239",
+      "name": "Middlefield Rd at Passmore Ave",
+      "location": {
+        "latitude": 43.827006,
+        "longitude": -79.264802
+      }
+    },
+    {
+      "id": "16422",
+      "name": "Middlefield Rd at Select Ave North Side",
+      "location": {
+        "latitude": 43.829747,
+        "longitude": -79.266431
+      }
+    },
+    {
+      "id": "11605",
+      "name": "Middlefield Rd at Steeles Ave East",
+      "location": {
+        "latitude": 43.832509,
+        "longitude": -79.267626
+      }
+    },
+    {
+      "id": "10921",
+      "name": "Middlefield Rd at Steeles Ave East North Side",
+      "location": {
+        "latitude": 43.833459,
+        "longitude": -79.267992
+      }
+    },
+    {
+      "id": "10920",
+      "name": "Middlefield Rd Loop at Steeles Ave East",
+      "location": {
+        "latitude": 43.835135,
+        "longitude": -79.268277
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6583",
+      "next_station": "6601",
+      "value": 0.67,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "10239",
+      "next_station": "10238",
+      "value": 0.33,
+      "direction": "to 1189 Huntingwood Dr"
+    }
+  ]
+}

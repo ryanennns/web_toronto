@@ -1,0 +1,409 @@
+{
+  "id": "ttc-line-5",
+  "name": "Line 5 Eglinton",
+  "short_name": "5",
+  "mode": "light_rail",
+  "color": "#FF8000",
+  "max_active_vehicles": 28.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16082",
+      "name": "Kennedy Station LRT Platform",
+      "location": {
+        "latitude": 43.732791,
+        "longitude": -79.26448
+      }
+    },
+    {
+      "id": "16231",
+      "name": "Ionview Station Westbound Platform",
+      "location": {
+        "latitude": 43.731257,
+        "longitude": -79.272512
+      }
+    },
+    {
+      "id": "16229",
+      "name": "Birchmount Station Westbound Platform",
+      "location": {
+        "latitude": 43.730139,
+        "longitude": -79.277472
+      }
+    },
+    {
+      "id": "16086",
+      "name": "Golden Mile Station Westbound Platform",
+      "location": {
+        "latitude": 43.727631,
+        "longitude": -79.288901
+      }
+    },
+    {
+      "id": "16227",
+      "name": "Hakimi Lebovic Station Westbound Platform",
+      "location": {
+        "latitude": 43.726768,
+        "longitude": -79.292811
+      }
+    },
+    {
+      "id": "16225",
+      "name": "Pharmacy Station Westbound Platform",
+      "location": {
+        "latitude": 43.7258,
+        "longitude": -79.297159
+      }
+    },
+    {
+      "id": "16223",
+      "name": "O'Connor Station Westbound Platform",
+      "location": {
+        "latitude": 43.724831,
+        "longitude": -79.302203
+      }
+    },
+    {
+      "id": "16080",
+      "name": "Sloane Station Westbound Platform",
+      "location": {
+        "latitude": 43.726003,
+        "longitude": -79.313108
+      }
+    },
+    {
+      "id": "16221",
+      "name": "Wynford Station Westbound Platform",
+      "location": {
+        "latitude": 43.724027,
+        "longitude": -79.327084
+      }
+    },
+    {
+      "id": "16219",
+      "name": "Aga Khan Park & Museum Station Westbound Platform",
+      "location": {
+        "latitude": 43.722342,
+        "longitude": -79.3331
+      }
+    },
+    {
+      "id": "16078",
+      "name": "Don Valley Station Westbound Platform",
+      "location": {
+        "latitude": 43.720068,
+        "longitude": -79.33941
+      }
+    },
+    {
+      "id": "16217",
+      "name": "Sunnybrook Park Station Westbound Platform",
+      "location": {
+        "latitude": 43.717225,
+        "longitude": -79.349549
+      }
+    },
+    {
+      "id": "16076",
+      "name": "Laird Station Westbound Platform",
+      "location": {
+        "latitude": 43.713339,
+        "longitude": -79.365328
+      }
+    },
+    {
+      "id": "16215",
+      "name": "Leaside Station Westbound Platform",
+      "location": {
+        "latitude": 43.710986,
+        "longitude": -79.376902
+      }
+    },
+    {
+      "id": "16213",
+      "name": "Mount Pleasant Station Westbound Platform",
+      "location": {
+        "latitude": 43.708666,
+        "longitude": -79.390542
+      }
+    },
+    {
+      "id": "16074",
+      "name": "Eglinton Station Westbound Platform",
+      "location": {
+        "latitude": 43.70649,
+        "longitude": -79.399186
+      }
+    },
+    {
+      "id": "16072",
+      "name": "Avenue Station Westbound Platform",
+      "location": {
+        "latitude": 43.704902,
+        "longitude": -79.409062
+      }
+    },
+    {
+      "id": "16211",
+      "name": "Chaplin Station Westbound Platform",
+      "location": {
+        "latitude": 43.703009,
+        "longitude": -79.417709
+      }
+    },
+    {
+      "id": "16209",
+      "name": "Forest Hill Station Westbound Platform",
+      "location": {
+        "latitude": 43.701262,
+        "longitude": -79.425518
+      }
+    },
+    {
+      "id": "16070",
+      "name": "Cedarvale Station Westbound Platform",
+      "location": {
+        "latitude": 43.698988,
+        "longitude": -79.436377
+      }
+    },
+    {
+      "id": "16207",
+      "name": "Oakwood Station Westbound Platform",
+      "location": {
+        "latitude": 43.697542,
+        "longitude": -79.44319
+      }
+    },
+    {
+      "id": "16205",
+      "name": "Fairbank Station Westbound Platform",
+      "location": {
+        "latitude": 43.69579,
+        "longitude": -79.449625
+      }
+    },
+    {
+      "id": "16084",
+      "name": "Caledonia Station Westbound Platform",
+      "location": {
+        "latitude": 43.692372,
+        "longitude": -79.465699
+      }
+    },
+    {
+      "id": "16203",
+      "name": "Keelesdale Station Westbound Platform",
+      "location": {
+        "latitude": 43.690613,
+        "longitude": -79.474819
+      }
+    },
+    {
+      "id": "16068",
+      "name": "Mount Dennis Station LRT Platform",
+      "location": {
+        "latitude": 43.688025,
+        "longitude": -79.485789
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16082",
+      "next_station": "16231",
+      "value": 0.994,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16229",
+      "next_station": "16086",
+      "value": 0.944,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "16223",
+      "next_station": "16080",
+      "value": 0.18,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "16080",
+      "next_station": "16221",
+      "value": 0.525,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "16219",
+      "next_station": "16078",
+      "value": 0.467,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "16217",
+      "next_station": "16076",
+      "value": 0.113,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "16076",
+      "next_station": "16215",
+      "value": 0.143,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "16215",
+      "next_station": "16213",
+      "value": 0.443,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "16213",
+      "next_station": "16074",
+      "value": 0.951,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "16072",
+      "next_station": "16211",
+      "value": 0.658,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "16209",
+      "next_station": "16070",
+      "value": 0.464,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "16207",
+      "next_station": "16205",
+      "value": 0.487,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "16205",
+      "next_station": "16084",
+      "value": 0.774,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "16203",
+      "next_station": "16068",
+      "value": 0.285,
+      "direction": "to Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "16068",
+      "next_station": "16203",
+      "value": 0.715,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "16084",
+      "next_station": "16205",
+      "value": 0.226,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "16205",
+      "next_station": "16207",
+      "value": 0.513,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "16070",
+      "next_station": "16209",
+      "value": 0.536,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "16211",
+      "next_station": "16072",
+      "value": 0.342,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "16074",
+      "next_station": "16213",
+      "value": 0.049,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-21",
+      "current_station": "16213",
+      "next_station": "16215",
+      "value": 0.557,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-22",
+      "current_station": "16215",
+      "next_station": "16076",
+      "value": 0.857,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-23",
+      "current_station": "16076",
+      "next_station": "16217",
+      "value": 0.887,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-24",
+      "current_station": "16078",
+      "next_station": "16219",
+      "value": 0.533,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-25",
+      "current_station": "16221",
+      "next_station": "16080",
+      "value": 0.475,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-26",
+      "current_station": "16080",
+      "next_station": "16223",
+      "value": 0.82,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-27",
+      "current_station": "16086",
+      "next_station": "16229",
+      "value": 0.056,
+      "direction": "to Kennedy Station LRT Platform"
+    },
+    {
+      "id": "vehicle-28",
+      "current_station": "16231",
+      "next_station": "16082",
+      "value": 0.006,
+      "direction": "to Kennedy Station LRT Platform"
+    }
+  ]
+}

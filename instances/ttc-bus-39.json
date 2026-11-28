@@ -1,0 +1,617 @@
+{
+  "id": "ttc-bus-39",
+  "name": "Finch East",
+  "short_name": "39",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 20.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "10950",
+      "name": "Littles Rd at Sewells Rd North Side",
+      "location": {
+        "latitude": 43.819188,
+        "longitude": -79.205285
+      }
+    },
+    {
+      "id": "10951",
+      "name": "Littles Rd at Old Finch Ave",
+      "location": {
+        "latitude": 43.820932,
+        "longitude": -79.206036
+      }
+    },
+    {
+      "id": "14486",
+      "name": "Old Finch Ave at Harvest Moon Dr",
+      "location": {
+        "latitude": 43.82041,
+        "longitude": -79.209342
+      }
+    },
+    {
+      "id": "14487",
+      "name": "Old Finch Ave at Baffin Crt West Side",
+      "location": {
+        "latitude": 43.819746,
+        "longitude": -79.212238
+      }
+    },
+    {
+      "id": "14488",
+      "name": "Old Finch Ave at Morningside Ave",
+      "location": {
+        "latitude": 43.819204,
+        "longitude": -79.214629
+      }
+    },
+    {
+      "id": "14445",
+      "name": "Finch Ave East at Morningside Ave West Side",
+      "location": {
+        "latitude": 43.81918,
+        "longitude": -79.221189
+      }
+    },
+    {
+      "id": "14443",
+      "name": "5910 Finch Ave East",
+      "location": {
+        "latitude": 43.81708,
+        "longitude": -79.224083
+      }
+    },
+    {
+      "id": "14550",
+      "name": "Finch Ave East at Neilson Rd",
+      "location": {
+        "latitude": 43.816521,
+        "longitude": -79.227338
+      }
+    },
+    {
+      "id": "16700",
+      "name": "Finch Ave East at Finchdene Sq",
+      "location": {
+        "latitude": 43.815531,
+        "longitude": -79.231326
+      }
+    },
+    {
+      "id": "16368",
+      "name": "Finch Ave East at Tapscott Rd West Side",
+      "location": {
+        "latitude": 43.81414,
+        "longitude": -79.23788
+      }
+    },
+    {
+      "id": "2562",
+      "name": "5600 Finch Ave East",
+      "location": {
+        "latitude": 43.813699,
+        "longitude": -79.240113
+      }
+    },
+    {
+      "id": "2526",
+      "name": "Finch Ave East at Markham Rd",
+      "location": {
+        "latitude": 43.813199,
+        "longitude": -79.242764
+      }
+    },
+    {
+      "id": "11345",
+      "name": "5310 Finch Ave East",
+      "location": {
+        "latitude": 43.811532,
+        "longitude": -79.250495
+      }
+    },
+    {
+      "id": "2560",
+      "name": "Finch Ave East at Tiffield Rd",
+      "location": {
+        "latitude": 43.811034,
+        "longitude": -79.252626
+      }
+    },
+    {
+      "id": "2533",
+      "name": "Finch Ave East at Middlefield Rd",
+      "location": {
+        "latitude": 43.810081,
+        "longitude": -79.257463
+      }
+    },
+    {
+      "id": "2545",
+      "name": "Finch Ave East at Sandhurst Cir (East)",
+      "location": {
+        "latitude": 43.809001,
+        "longitude": -79.262558
+      }
+    },
+    {
+      "id": "2529",
+      "name": "Finch Ave East at McCowan Rd",
+      "location": {
+        "latitude": 43.808227,
+        "longitude": -79.26627
+      }
+    },
+    {
+      "id": "2548",
+      "name": "Finch Ave East at Sandhurst Cir (West)",
+      "location": {
+        "latitude": 43.807357,
+        "longitude": -79.270215
+      }
+    },
+    {
+      "id": "11332",
+      "name": "4640 Finch Ave East",
+      "location": {
+        "latitude": 43.806496,
+        "longitude": -79.273956
+      }
+    },
+    {
+      "id": "2498",
+      "name": "Finch Ave East at Brimley Rd",
+      "location": {
+        "latitude": 43.80588,
+        "longitude": -79.277127
+      }
+    },
+    {
+      "id": "2483",
+      "name": "Finch Ave East at Alexmuir Blvd",
+      "location": {
+        "latitude": 43.804819,
+        "longitude": -79.282003
+      }
+    },
+    {
+      "id": "2535",
+      "name": "Finch Ave East at Midland Ave",
+      "location": {
+        "latitude": 43.803931,
+        "longitude": -79.286077
+      }
+    },
+    {
+      "id": "2486",
+      "name": "Finch Ave East at Baylawn Dr",
+      "location": {
+        "latitude": 43.803284,
+        "longitude": -79.28868
+      }
+    },
+    {
+      "id": "10659",
+      "name": "Finch Ave East at Milliken Blvd",
+      "location": {
+        "latitude": 43.801965,
+        "longitude": -79.294139
+      }
+    },
+    {
+      "id": "2515",
+      "name": "Finch Ave East at Kennedy Rd",
+      "location": {
+        "latitude": 43.801487,
+        "longitude": -79.29616
+      }
+    },
+    {
+      "id": "2571",
+      "name": "Finch Ave East at Wayside Ave",
+      "location": {
+        "latitude": 43.80065,
+        "longitude": -79.299471
+      }
+    },
+    {
+      "id": "2568",
+      "name": "Finch Ave East at Opposite Walkway East of Birchmount Rd",
+      "location": {
+        "latitude": 43.799792,
+        "longitude": -79.303031
+      }
+    },
+    {
+      "id": "2491",
+      "name": "Finch Ave East at Birchmount Rd",
+      "location": {
+        "latitude": 43.799172,
+        "longitude": -79.305756
+      }
+    },
+    {
+      "id": "2553",
+      "name": "Opposite 3501 Finch Ave East - St Aidan",
+      "location": {
+        "latitude": 43.798192,
+        "longitude": -79.309772
+      }
+    },
+    {
+      "id": "2495",
+      "name": "Finch Ave East at Bridletowne Circle (East)",
+      "location": {
+        "latitude": 43.797673,
+        "longitude": -79.312116
+      }
+    },
+    {
+      "id": "2570",
+      "name": "Finch Ave East at Warden Ave",
+      "location": {
+        "latitude": 43.79697,
+        "longitude": -79.315476
+      }
+    },
+    {
+      "id": "2496",
+      "name": "Finch Ave East at Bridletowne Circle (West)",
+      "location": {
+        "latitude": 43.796055,
+        "longitude": -79.319098
+      }
+    },
+    {
+      "id": "2531",
+      "name": "Finch Ave East at Walkway to Huntingdale Blvd",
+      "location": {
+        "latitude": 43.795052,
+        "longitude": -79.323292
+      }
+    },
+    {
+      "id": "2539",
+      "name": "Finch Ave East at Pharmacy Ave",
+      "location": {
+        "latitude": 43.794498,
+        "longitude": -79.325792
+      }
+    },
+    {
+      "id": "2566",
+      "name": "Finch Ave East at Victoria Park Ave",
+      "location": {
+        "latitude": 43.793308,
+        "longitude": -79.331145
+      }
+    },
+    {
+      "id": "2503",
+      "name": "Finch Ave East at Cherokee Blvd",
+      "location": {
+        "latitude": 43.793549,
+        "longitude": -79.336707
+      }
+    },
+    {
+      "id": "2549",
+      "name": "Finch Ave East at Au Large Blvd - Seneca Polytechnic",
+      "location": {
+        "latitude": 43.793985,
+        "longitude": -79.349573
+      }
+    },
+    {
+      "id": "2552",
+      "name": "Finch Ave East at Skymark Dr",
+      "location": {
+        "latitude": 43.793347,
+        "longitude": -79.352074
+      }
+    },
+    {
+      "id": "9617",
+      "name": "Finch Ave East at Don Mills Rd West Side",
+      "location": {
+        "latitude": 43.792602,
+        "longitude": -79.355799
+      }
+    },
+    {
+      "id": "2492",
+      "name": "Finch Ave East at Brahms Ave",
+      "location": {
+        "latitude": 43.792108,
+        "longitude": -79.357897
+      }
+    },
+    {
+      "id": "2521",
+      "name": "Finch Ave East at Liszt Gate",
+      "location": {
+        "latitude": 43.790982,
+        "longitude": -79.362961
+      }
+    },
+    {
+      "id": "2544",
+      "name": "Finch Ave East at Ravel Rd",
+      "location": {
+        "latitude": 43.790454,
+        "longitude": -79.365186
+      }
+    },
+    {
+      "id": "2519",
+      "name": "Finch Ave East at Leslie St - Old Cummer GO Station",
+      "location": {
+        "latitude": 43.790162,
+        "longitude": -79.369075
+      }
+    },
+    {
+      "id": "2540",
+      "name": "Finch Ave East at Pineway Blvd",
+      "location": {
+        "latitude": 43.789319,
+        "longitude": -79.373112
+      }
+    },
+    {
+      "id": "2542",
+      "name": "636 Finch Ave East (Plaza)",
+      "location": {
+        "latitude": 43.787631,
+        "longitude": -79.380817
+      }
+    },
+    {
+      "id": "2536",
+      "name": "Finch Ave East at Page Ave West Side",
+      "location": {
+        "latitude": 43.786782,
+        "longitude": -79.384733
+      }
+    },
+    {
+      "id": "2563",
+      "name": "Finch Ave East at Tollerton Ave",
+      "location": {
+        "latitude": 43.786413,
+        "longitude": -79.386577
+      }
+    },
+    {
+      "id": "2511",
+      "name": "Finch Ave East at Gaspe Rd",
+      "location": {
+        "latitude": 43.785871,
+        "longitude": -79.388957
+      }
+    },
+    {
+      "id": "9127",
+      "name": "Finch Ave East at Bayview Ave",
+      "location": {
+        "latitude": 43.785219,
+        "longitude": -79.391751
+      }
+    },
+    {
+      "id": "2576",
+      "name": "Finch Ave East at Winlock Park",
+      "location": {
+        "latitude": 43.784179,
+        "longitude": -79.395886
+      }
+    },
+    {
+      "id": "2528",
+      "name": "Finch Ave East at Maxome Ave",
+      "location": {
+        "latitude": 43.783459,
+        "longitude": -79.399176
+      }
+    },
+    {
+      "id": "2573",
+      "name": "Finch Ave East at Wilfred Ave",
+      "location": {
+        "latitude": 43.782881,
+        "longitude": -79.401773
+      }
+    },
+    {
+      "id": "2523",
+      "name": "Finch Ave East at Longmore St",
+      "location": {
+        "latitude": 43.782313,
+        "longitude": -79.404351
+      }
+    },
+    {
+      "id": "2575",
+      "name": "Finch Ave East at Willowdale Ave",
+      "location": {
+        "latitude": 43.781737,
+        "longitude": -79.406965
+      }
+    },
+    {
+      "id": "2508",
+      "name": "Finch Ave East at Dudley Ave",
+      "location": {
+        "latitude": 43.781174,
+        "longitude": -79.409624
+      }
+    },
+    {
+      "id": "2517",
+      "name": "Finch Ave East at Kenneth Ave",
+      "location": {
+        "latitude": 43.780577,
+        "longitude": -79.412214
+      }
+    },
+    {
+      "id": "9131",
+      "name": "Finch Ave East at Yonge St - Finch Station",
+      "location": {
+        "latitude": 43.780191,
+        "longitude": -79.414106
+      }
+    },
+    {
+      "id": "14690",
+      "name": "Finch Station",
+      "location": {
+        "latitude": 43.781111,
+        "longitude": -79.415064
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "14487",
+      "next_station": "14488",
+      "value": 0.85,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16700",
+      "next_station": "16368",
+      "value": 0.521,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "2560",
+      "next_station": "2533",
+      "value": 0.704,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "2498",
+      "next_station": "2483",
+      "value": 0.034,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "2515",
+      "next_station": "2571",
+      "value": 0.669,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "2496",
+      "next_station": "2531",
+      "value": 0.082,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "2503",
+      "next_station": "2549",
+      "value": 0.335,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "2492",
+      "next_station": "2521",
+      "value": 0.918,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "2542",
+      "next_station": "2536",
+      "value": 0.787,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "2523",
+      "next_station": "2575",
+      "value": 0.259,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "2575",
+      "next_station": "2523",
+      "value": 0.741,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "2536",
+      "next_station": "2542",
+      "value": 0.213,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "2521",
+      "next_station": "2492",
+      "value": 0.082,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "2549",
+      "next_station": "2503",
+      "value": 0.665,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "2531",
+      "next_station": "2496",
+      "value": 0.918,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "2571",
+      "next_station": "2515",
+      "value": 0.331,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "2483",
+      "next_station": "2498",
+      "value": 0.966,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "2533",
+      "next_station": "2560",
+      "value": 0.296,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "16368",
+      "next_station": "16700",
+      "value": 0.479,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "14488",
+      "next_station": "14487",
+      "value": 0.15,
+      "direction": "to Littles Rd at Sewells Rd North Side"
+    }
+  ]
+}

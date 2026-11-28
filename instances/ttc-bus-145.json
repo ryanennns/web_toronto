@@ -1,0 +1,416 @@
+{
+  "id": "ttc-bus-145",
+  "name": "Belfield",
+  "short_name": "145",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 5.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14717",
+      "name": "Kipling Station",
+      "location": {
+        "latitude": 43.637354,
+        "longitude": -79.535939
+      }
+    },
+    {
+      "id": "4291",
+      "name": "Kipling Ave at Bloor St West North Side",
+      "location": {
+        "latitude": 43.642305,
+        "longitude": -79.535426
+      }
+    },
+    {
+      "id": "4382",
+      "name": "Kipling Ave at Tyre Ave",
+      "location": {
+        "latitude": 43.64501,
+        "longitude": -79.536573
+      }
+    },
+    {
+      "id": "4338",
+      "name": "Kipling Ave at Mattice Rd",
+      "location": {
+        "latitude": 43.646894,
+        "longitude": -79.537407
+      }
+    },
+    {
+      "id": "4314",
+      "name": "Kipling Ave at Goswell Rd",
+      "location": {
+        "latitude": 43.649052,
+        "longitude": -79.538342
+      }
+    },
+    {
+      "id": "4294",
+      "name": "Kipling Ave at Burnhamthorpe Rd",
+      "location": {
+        "latitude": 43.650777,
+        "longitude": -79.539101
+      }
+    },
+    {
+      "id": "4391",
+      "name": "Kipling Ave at Wingrove Hill",
+      "location": {
+        "latitude": 43.654293,
+        "longitude": -79.540646
+      }
+    },
+    {
+      "id": "4298",
+      "name": "Kipling Ave at Bywood Dr",
+      "location": {
+        "latitude": 43.656484,
+        "longitude": -79.541568
+      }
+    },
+    {
+      "id": "4364",
+      "name": "Kipling Ave at Rathburn Rd",
+      "location": {
+        "latitude": 43.659757,
+        "longitude": -79.542992
+      }
+    },
+    {
+      "id": "4283",
+      "name": "Kipling Ave at Beaverbrook Ave",
+      "location": {
+        "latitude": 43.662184,
+        "longitude": -79.544053
+      }
+    },
+    {
+      "id": "4345",
+      "name": "Kipling Ave at North Heights Rd North Side",
+      "location": {
+        "latitude": 43.66527,
+        "longitude": -79.545439
+      }
+    },
+    {
+      "id": "4357",
+      "name": "Kipling Ave at Prince George Dr",
+      "location": {
+        "latitude": 43.667539,
+        "longitude": -79.546431
+      }
+    },
+    {
+      "id": "4358",
+      "name": "Kipling Ave at Princess Margaret Blvd",
+      "location": {
+        "latitude": 43.669943,
+        "longitude": -79.547522
+      }
+    },
+    {
+      "id": "4335",
+      "name": "Kipling Ave at The Kingsway",
+      "location": {
+        "latitude": 43.673497,
+        "longitude": -79.549095
+      }
+    },
+    {
+      "id": "4304",
+      "name": "Kipling Ave at Eglinton Ave West",
+      "location": {
+        "latitude": 43.677048,
+        "longitude": -79.550647
+      }
+    },
+    {
+      "id": "4389",
+      "name": "Kipling Ave at Widdicombe Hill Blvd",
+      "location": {
+        "latitude": 43.678865,
+        "longitude": -79.551493
+      }
+    },
+    {
+      "id": "4328",
+      "name": "Kipling Ave at Hunting Ridge",
+      "location": {
+        "latitude": 43.681304,
+        "longitude": -79.552563
+      }
+    },
+    {
+      "id": "4316",
+      "name": "Kipling Ave at Gracey Blvd",
+      "location": {
+        "latitude": 43.683576,
+        "longitude": -79.553582
+      }
+    },
+    {
+      "id": "4387",
+      "name": "Kipling Ave at The Westway",
+      "location": {
+        "latitude": 43.685484,
+        "longitude": -79.554422
+      }
+    },
+    {
+      "id": "4324",
+      "name": "Kipling Ave at Holywell Dr",
+      "location": {
+        "latitude": 43.688235,
+        "longitude": -79.555712
+      }
+    },
+    {
+      "id": "4349",
+      "name": "Kipling Ave at Nugent Rd",
+      "location": {
+        "latitude": 43.690331,
+        "longitude": -79.556664
+      }
+    },
+    {
+      "id": "15236",
+      "name": "Kipling Ave at Northcrest Rd",
+      "location": {
+        "latitude": 43.691981,
+        "longitude": -79.557451
+      }
+    },
+    {
+      "id": "4303",
+      "name": "Kipling Ave at Dixon Rd North Side",
+      "location": {
+        "latitude": 43.694765,
+        "longitude": -79.558658
+      }
+    },
+    {
+      "id": "4333",
+      "name": "Kipling Ave at Kingsview Blvd",
+      "location": {
+        "latitude": 43.696843,
+        "longitude": -79.559597
+      }
+    },
+    {
+      "id": "4376",
+      "name": "Kipling Ave at St Andrews Blvd",
+      "location": {
+        "latitude": 43.698444,
+        "longitude": -79.560339
+      }
+    },
+    {
+      "id": "4318",
+      "name": "Kipling Ave at Greensboro Dr",
+      "location": {
+        "latitude": 43.702381,
+        "longitude": -79.562056
+      }
+    },
+    {
+      "id": "3335",
+      "name": "Belfield Rd at Kipling Ave West Side - Etobicoke North GO Station",
+      "location": {
+        "latitude": 43.704813,
+        "longitude": -79.564062
+      }
+    },
+    {
+      "id": "3342",
+      "name": "Belfield Rd at Shaft Rd West Side",
+      "location": {
+        "latitude": 43.704066,
+        "longitude": -79.566635
+      }
+    },
+    {
+      "id": "3322",
+      "name": "60 Belfield Rd",
+      "location": {
+        "latitude": 43.703524,
+        "longitude": -79.569311
+      }
+    },
+    {
+      "id": "3340",
+      "name": "Belfield Rd at McCulloch Ave West Side",
+      "location": {
+        "latitude": 43.702639,
+        "longitude": -79.573099
+      }
+    },
+    {
+      "id": "3338",
+      "name": "Belfield Rd at Martin Grove Rd",
+      "location": {
+        "latitude": 43.702132,
+        "longitude": -79.575453
+      }
+    },
+    {
+      "id": "3328",
+      "name": "Belfield Rd at C.N. East Spur",
+      "location": {
+        "latitude": 43.701466,
+        "longitude": -79.577974
+      }
+    },
+    {
+      "id": "3334",
+      "name": "Belfield Rd at Iron St",
+      "location": {
+        "latitude": 43.700797,
+        "longitude": -79.580983
+      }
+    },
+    {
+      "id": "3329",
+      "name": "Belfield Rd at C.N. West Spur",
+      "location": {
+        "latitude": 43.700268,
+        "longitude": -79.583103
+      }
+    },
+    {
+      "id": "3331",
+      "name": "Belfield Rd at City View Dr",
+      "location": {
+        "latitude": 43.699693,
+        "longitude": -79.58563
+      }
+    },
+    {
+      "id": "3325",
+      "name": "Belfield Rd at Brockport Dr West Side",
+      "location": {
+        "latitude": 43.698945,
+        "longitude": -79.588836
+      }
+    },
+    {
+      "id": "7527",
+      "name": "Belfield Rd at Attwell Dr",
+      "location": {
+        "latitude": 43.698236,
+        "longitude": -79.591811
+      }
+    },
+    {
+      "id": "3300",
+      "name": "Attwell Dr at Belfield Rd North Side",
+      "location": {
+        "latitude": 43.698444,
+        "longitude": -79.593272
+      }
+    },
+    {
+      "id": "3297",
+      "name": "Attwell Dr at Disco Rd",
+      "location": {
+        "latitude": 43.701039,
+        "longitude": -79.594894
+      }
+    },
+    {
+      "id": "3482",
+      "name": "Opposite 111 Disco Rd",
+      "location": {
+        "latitude": 43.700349,
+        "longitude": -79.599302
+      }
+    },
+    {
+      "id": "3480",
+      "name": "Disco Rd at Carlingview Dr",
+      "location": {
+        "latitude": 43.699929,
+        "longitude": -79.601176
+      }
+    },
+    {
+      "id": "3477",
+      "name": "150 Disco Rd",
+      "location": {
+        "latitude": 43.701024,
+        "longitude": -79.608085
+      }
+    },
+    {
+      "id": "16902",
+      "name": "Northwest Dr at American Dr",
+      "location": {
+        "latitude": 43.698729,
+        "longitude": -79.611923
+      }
+    },
+    {
+      "id": "16903",
+      "name": "American Dr at Northam Dr",
+      "location": {
+        "latitude": 43.695156,
+        "longitude": -79.615274
+      }
+    },
+    {
+      "id": "16904",
+      "name": "Viscount Rd at American Dr",
+      "location": {
+        "latitude": 43.691304,
+        "longitude": -79.618823
+      }
+    },
+    {
+      "id": "16892",
+      "name": "Toronto Pearson Airport - Viscount Station",
+      "location": {
+        "latitude": 43.689338,
+        "longitude": -79.615752
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "4364",
+      "next_station": "4283",
+      "value": 0.39,
+      "direction": "to Pearson Airport (Viscount Station)"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3335",
+      "next_station": "3342",
+      "value": 0.925,
+      "direction": "to Pearson Airport (Viscount Station)"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "16892",
+      "next_station": "16904",
+      "value": 0.0,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "3342",
+      "next_station": "3335",
+      "value": 0.075,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "4283",
+      "next_station": "4364",
+      "value": 0.61,
+      "direction": "to Kipling Station"
+    }
+  ]
+}

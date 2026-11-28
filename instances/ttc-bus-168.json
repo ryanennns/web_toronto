@@ -1,0 +1,246 @@
+{
+  "id": "ttc-bus-168",
+  "name": "Symington",
+  "short_name": "168",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 7.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "2331",
+      "name": "Eglinton Ave West at Black Creek Dr",
+      "location": {
+        "latitude": 43.688149,
+        "longitude": -79.483113
+      }
+    },
+    {
+      "id": "16120",
+      "name": "Black Creek Dr at Weston Rd",
+      "location": {
+        "latitude": 43.683527,
+        "longitude": -79.48047
+      }
+    },
+    {
+      "id": "13423",
+      "name": "Avon Loop at Weston Rd",
+      "location": {
+        "latitude": 43.681365,
+        "longitude": -79.476844
+      }
+    },
+    {
+      "id": "11589",
+      "name": "Rogers Rd at Bicknell Ave",
+      "location": {
+        "latitude": 43.681783,
+        "longitude": -79.47437
+      }
+    },
+    {
+      "id": "6030",
+      "name": "Rogers Rd at Keele St",
+      "location": {
+        "latitude": 43.682039,
+        "longitude": -79.471705
+      }
+    },
+    {
+      "id": "4566",
+      "name": "Rogers Rd at Scott Rd",
+      "location": {
+        "latitude": 43.682239,
+        "longitude": -79.469228
+      }
+    },
+    {
+      "id": "4504",
+      "name": "Old Weston Rd at Rogers Rd South Side",
+      "location": {
+        "latitude": 43.681515,
+        "longitude": -79.467486
+      }
+    },
+    {
+      "id": "4507",
+      "name": "Old Weston Rd at Lavender Rd",
+      "location": {
+        "latitude": 43.680671,
+        "longitude": -79.466636
+      }
+    },
+    {
+      "id": "4511",
+      "name": "Old Weston Rd at Turnberry Ave",
+      "location": {
+        "latitude": 43.678463,
+        "longitude": -79.464937
+      }
+    },
+    {
+      "id": "4503",
+      "name": "Old Weston Rd at Rockwell Ave",
+      "location": {
+        "latitude": 43.67668,
+        "longitude": -79.464001
+      }
+    },
+    {
+      "id": "4508",
+      "name": "Old Weston Rd at St Clair Ave West",
+      "location": {
+        "latitude": 43.673628,
+        "longitude": -79.463123
+      }
+    },
+    {
+      "id": "3468",
+      "name": "Davenport Rd at Old Weston Rd East Side",
+      "location": {
+        "latitude": 43.670892,
+        "longitude": -79.461898
+      }
+    },
+    {
+      "id": "3470",
+      "name": "Davenport Rd at Osler St",
+      "location": {
+        "latitude": 43.670457,
+        "longitude": -79.460029
+      }
+    },
+    {
+      "id": "3466",
+      "name": "Davenport Rd at Laughton Ave",
+      "location": {
+        "latitude": 43.670202,
+        "longitude": -79.45596
+      }
+    },
+    {
+      "id": "3473",
+      "name": "Davenport Rd at Symington Ave",
+      "location": {
+        "latitude": 43.670556,
+        "longitude": -79.453794
+      }
+    },
+    {
+      "id": "4653",
+      "name": "Symington Ave at Adrian Ave",
+      "location": {
+        "latitude": 43.667821,
+        "longitude": -79.452188
+      }
+    },
+    {
+      "id": "4651",
+      "name": "Symington Ave at Dupont St",
+      "location": {
+        "latitude": 43.665798,
+        "longitude": -79.451346
+      }
+    },
+    {
+      "id": "4647",
+      "name": "Symington Ave at Antler St",
+      "location": {
+        "latitude": 43.664003,
+        "longitude": -79.45057
+      }
+    },
+    {
+      "id": "4656",
+      "name": "Symington Ave at Wallace Ave",
+      "location": {
+        "latitude": 43.661361,
+        "longitude": -79.449464
+      }
+    },
+    {
+      "id": "4652",
+      "name": "Symington Ave at Ernest Ave",
+      "location": {
+        "latitude": 43.659864,
+        "longitude": -79.448853
+      }
+    },
+    {
+      "id": "4649",
+      "name": "Symington Ave at Bloor St West",
+      "location": {
+        "latitude": 43.657415,
+        "longitude": -79.447871
+      }
+    },
+    {
+      "id": "507",
+      "name": "Bloor St West at Dundas St West - Bloor GO Station",
+      "location": {
+        "latitude": 43.656441,
+        "longitude": -79.452231
+      }
+    },
+    {
+      "id": "9855",
+      "name": "Edna Ave at Dundas St West",
+      "location": {
+        "latitude": 43.657134,
+        "longitude": -79.453027
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16120",
+      "next_station": "13423",
+      "value": 0.669,
+      "direction": "to Dundas West Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4503",
+      "next_station": "4508",
+      "value": 0.292,
+      "direction": "to Dundas West Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4653",
+      "next_station": "4651",
+      "value": 0.244,
+      "direction": "to Dundas West Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "9855",
+      "next_station": "507",
+      "value": 0.0,
+      "direction": "to Eglinton Ave West at Black Creek Dr"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "4651",
+      "next_station": "4653",
+      "value": 0.756,
+      "direction": "to Eglinton Ave West at Black Creek Dr"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "4508",
+      "next_station": "4503",
+      "value": 0.708,
+      "direction": "to Eglinton Ave West at Black Creek Dr"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "13423",
+      "next_station": "16120",
+      "value": 0.331,
+      "direction": "to Eglinton Ave West at Black Creek Dr"
+    }
+  ]
+}

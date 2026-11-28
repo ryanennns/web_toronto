@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ttc:transit-line",
+  "title": "TransitLine",
+  "description": "The complete state of one transit line: its ordered stops and the vehicles currently on it. A vehicle (a whole train, LRV, streetcar or bus) reports its position as a fraction of the segment from current_station to next_station. The same shape covers subway, light rail, streetcar and bus routes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "short_name", "mode", "color", "max_active_vehicles", "max_active_period", "stops", "vehicles"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable line identifier, e.g. ttc-line-1 or ttc-bus-97."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Display name, e.g. Line 1 Yonge–University or Queen."
+    },
+    "short_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Route number shown on the vehicle/map, e.g. 1, 501 or 97."
+    },
+    "mode": {
+      "type": "string",
+      "enum": ["subway", "streetcar", "light_rail", "bus"],
+      "description": "Service mode for this line."
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$",
+      "description": "Route colour as a six-digit hex string."
+    },
+    "max_active_vehicles": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Official maximum weekday peak-period service vehicles. Subway/LRT: trains. Streetcar/bus: vehicles. Null when the TTC Service Summary has no weekday peak service."
+    },
+    "max_active_period": {
+      "type": ["string", "null"],
+      "enum": ["am", "pm", null],
+      "description": "Peak period (am or pm) in which max_active_vehicles occurs; null when there is no peak count."
+    },
+    "stops": {
+      "type": "array",
+      "minItems": 2,
+      "description": "All stops in route order. Forward-moving vehicles travel toward higher indices.",
+      "items": { "$ref": "#/$defs/stop" }
+    },
+    "vehicles": {
+      "type": "array",
+      "description": "The vehicles currently on the line. One entry per moving unit: a whole train for subway/LRT (not individual subway cars), or one streetcar or bus. When the line has an official peak count this holds ceil(max_active_vehicles) entries (the full peak fleet, spread evenly around the round trip); otherwise it keeps the line's sample vehicles. Live snapshots from the viewer reflect its vehicle slider and may hold fewer.",
+      "items": { "$ref": "#/$defs/vehicle" }
+    }
+  },
+  "$defs": {
+    "stop": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "location"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "Stable, URL-safe station/stop id referenced by vehicles."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable station or stop name."
+        },
+        "location": { "$ref": "#/$defs/location" }
+      }
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["latitude", "longitude"],
+      "properties": {
+        "latitude": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        }
+      }
+    },
+    "vehicle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "current_station", "next_station", "value", "direction"],
+      "$comment": "current_station and next_station must both be ids from stops[] and must be adjacent in route order. value is the fraction travelled from current_station to next_station; 0.0 means stopped at current_station. The value never reaches 1.0.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^vehicle-[0-9]{2}$",
+          "description": "Stable vehicle id, e.g. vehicle-07."
+        },
+        "current_station": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The station the vehicle is stopped at, or the station it most recently left. This is the origin of the current segment."
+        },
+        "next_station": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The next station in the direction of travel."
+        },
+        "value": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 0.999,
+          "description": "Progress from current_station (0.0) to next_station (approaches 1.0). Inclusive range 0.0–0.999."
+        },
+        "direction": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-readable label for the vehicle's travel direction, e.g. northbound, eastbound or to Finch Station."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "ttc-bus-938",
+  "name": "Highland Creek Express",
+  "short_name": "938",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 6.5,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "15114",
+      "name": "University of Toronto Scarborough",
+      "location": {
+        "latitude": 43.78451,
+        "longitude": -79.184841
+      }
+    },
+    {
+      "id": "7699",
+      "name": "Ellesmere Rd at Military Trail (East) West Side",
+      "location": {
+        "latitude": 43.786502,
+        "longitude": -79.189027
+      }
+    },
+    {
+      "id": "7703",
+      "name": "Ellesmere Rd at Morningside Ave",
+      "location": {
+        "latitude": 43.785523,
+        "longitude": -79.193129
+      }
+    },
+    {
+      "id": "7705",
+      "name": "Ellesmere Rd at Neilson Rd - Scarborough Health Network Centenary Hospital",
+      "location": {
+        "latitude": 43.782805,
+        "longitude": -79.204762
+      }
+    },
+    {
+      "id": "1049",
+      "name": "Ellesmere Rd at Markham Rd",
+      "location": {
+        "latitude": 43.776669,
+        "longitude": -79.231287
+      }
+    },
+    {
+      "id": "14766",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774499,
+        "longitude": -79.257246
+      }
+    },
+    {
+      "id": "1612",
+      "name": "Triton Rd at Borough Dr",
+      "location": {
+        "latitude": 43.773658,
+        "longitude": -79.261533
+      }
+    },
+    {
+      "id": "7697",
+      "name": "Ellesmere Rd at Midland Ave",
+      "location": {
+        "latitude": 43.768149,
+        "longitude": -79.270795
+      }
+    },
+    {
+      "id": "16917",
+      "name": "Ellesmere",
+      "location": {
+        "latitude": 43.76647,
+        "longitude": -79.276535
+      }
+    },
+    {
+      "id": "16915",
+      "name": "Lawrence East",
+      "location": {
+        "latitude": 43.749381,
+        "longitude": -79.270003
+      }
+    },
+    {
+      "id": "16913",
+      "name": "Tara Mooregate",
+      "location": {
+        "latitude": 43.742028,
+        "longitude": -79.266923
+      }
+    },
+    {
+      "id": "16453",
+      "name": "Kennedy Station Drop-off Platform",
+      "location": {
+        "latitude": 43.732229,
+        "longitude": -79.263511
+      }
+    },
+    {
+      "id": "16390",
+      "name": "Kennedy Station - Platform B",
+      "location": {
+        "latitude": 43.731978,
+        "longitude": -79.263574
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7703",
+      "next_station": "7705",
+      "value": 0.963,
+      "direction": "to Kennedy Stn via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1049",
+      "next_station": "14766",
+      "value": 0.532,
+      "direction": "to Kennedy Stn via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "16917",
+      "next_station": "16915",
+      "value": 0.299,
+      "direction": "to Kennedy Stn via Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "16390",
+      "next_station": "16453",
+      "value": 0.0,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "16915",
+      "next_station": "16917",
+      "value": 0.701,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "14766",
+      "next_station": "1049",
+      "value": 0.468,
+      "direction": "to University of Toronto Scarborough"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "7705",
+      "next_station": "7703",
+      "value": 0.037,
+      "direction": "to University of Toronto Scarborough"
+    }
+  ]
+}

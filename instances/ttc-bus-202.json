@@ -1,0 +1,43 @@
+{
+  "id": "ttc-bus-202",
+  "name": "Cherry Beach",
+  "short_name": "202",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "union-station",
+      "name": "Union Station",
+      "location": {
+        "latitude": 43.645652,
+        "longitude": -79.37921
+      }
+    },
+    {
+      "id": "cherry-beach",
+      "name": "Cherry Beach",
+      "location": {
+        "latitude": 43.6370143,
+        "longitude": -79.3438162
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "union-station",
+      "next_station": "cherry-beach",
+      "value": 0.42,
+      "direction": "to Cherry Beach"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "cherry-beach",
+      "next_station": "union-station",
+      "value": 0.08,
+      "direction": "to Union Station"
+    }
+  ]
+}

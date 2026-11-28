@@ -1,0 +1,242 @@
+{
+  "id": "ttc-bus-127",
+  "name": "Davenport",
+  "short_name": "127",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "11582",
+      "name": "Townsley Loop at Townsley St",
+      "location": {
+        "latitude": 43.674041,
+        "longitude": -79.463577
+      }
+    },
+    {
+      "id": "4508",
+      "name": "Old Weston Rd at St Clair Ave West",
+      "location": {
+        "latitude": 43.673628,
+        "longitude": -79.463123
+      }
+    },
+    {
+      "id": "3468",
+      "name": "Davenport Rd at Old Weston Rd East Side",
+      "location": {
+        "latitude": 43.670892,
+        "longitude": -79.461898
+      }
+    },
+    {
+      "id": "3470",
+      "name": "Davenport Rd at Osler St",
+      "location": {
+        "latitude": 43.670457,
+        "longitude": -79.460029
+      }
+    },
+    {
+      "id": "3466",
+      "name": "Davenport Rd at Laughton Ave",
+      "location": {
+        "latitude": 43.670202,
+        "longitude": -79.45596
+      }
+    },
+    {
+      "id": "3473",
+      "name": "Davenport Rd at Symington Ave",
+      "location": {
+        "latitude": 43.670556,
+        "longitude": -79.453794
+      }
+    },
+    {
+      "id": "932",
+      "name": "Davenport Rd at Caledonia Park Rd East Side",
+      "location": {
+        "latitude": 43.671107,
+        "longitude": -79.450521
+      }
+    },
+    {
+      "id": "942",
+      "name": "Davenport Rd at Lansdowne Ave",
+      "location": {
+        "latitude": 43.671402,
+        "longitude": -79.448812
+      }
+    },
+    {
+      "id": "952",
+      "name": "Davenport Rd at Primrose Ave",
+      "location": {
+        "latitude": 43.671832,
+        "longitude": -79.446126
+      }
+    },
+    {
+      "id": "944",
+      "name": "Davenport Rd at Lightbourn Ave",
+      "location": {
+        "latitude": 43.672278,
+        "longitude": -79.443935
+      }
+    },
+    {
+      "id": "937",
+      "name": "Davenport Rd at Dufferin St",
+      "location": {
+        "latitude": 43.672861,
+        "longitude": -79.441114
+      }
+    },
+    {
+      "id": "16489",
+      "name": "Davenport Rd at Bartlett Ave North",
+      "location": {
+        "latitude": 43.673605,
+        "longitude": -79.438438
+      }
+    },
+    {
+      "id": "16752",
+      "name": "Davenport Rd at Dovercourt Rd",
+      "location": {
+        "latitude": 43.674162,
+        "longitude": -79.435039
+      }
+    },
+    {
+      "id": "950",
+      "name": "Davenport Rd at Ossington Ave East Side",
+      "location": {
+        "latitude": 43.674664,
+        "longitude": -79.43042
+      }
+    },
+    {
+      "id": "955",
+      "name": "Davenport Rd at Shaw St",
+      "location": {
+        "latitude": 43.674677,
+        "longitude": -79.428504
+      }
+    },
+    {
+      "id": "935",
+      "name": "Davenport Rd at Christie St",
+      "location": {
+        "latitude": 43.675485,
+        "longitude": -79.423207
+      }
+    },
+    {
+      "id": "9419",
+      "name": "836 Davenport Rd East Side",
+      "location": {
+        "latitude": 43.676337,
+        "longitude": -79.419967
+      }
+    },
+    {
+      "id": "9382",
+      "name": "Davenport Rd at Bathurst St",
+      "location": {
+        "latitude": 43.676626,
+        "longitude": -79.415963
+      }
+    },
+    {
+      "id": "11884",
+      "name": "Davenport Rd at Dartnell Ave East Side",
+      "location": {
+        "latitude": 43.676735,
+        "longitude": -79.411842
+      }
+    },
+    {
+      "id": "6479",
+      "name": "Kendal Ave at Davenport Rd South Side",
+      "location": {
+        "latitude": 43.676271,
+        "longitude": -79.410226
+      }
+    },
+    {
+      "id": "7956",
+      "name": "MacPherson Ave at Spadina Rd",
+      "location": {
+        "latitude": 43.675731,
+        "longitude": -79.407767
+      }
+    },
+    {
+      "id": "8122",
+      "name": "Spadina Rd at Dupont St - Dupont Station",
+      "location": {
+        "latitude": 43.675002,
+        "longitude": -79.407221
+      }
+    },
+    {
+      "id": "8117",
+      "name": "Spadina Rd at Bernard Ave South Side",
+      "location": {
+        "latitude": 43.671797,
+        "longitude": -79.405979
+      }
+    },
+    {
+      "id": "8125",
+      "name": "Spadina Rd at Kendal Ave",
+      "location": {
+        "latitude": 43.670392,
+        "longitude": -79.405426
+      }
+    },
+    {
+      "id": "8127",
+      "name": "Spadina Rd at Lowther Ave",
+      "location": {
+        "latitude": 43.66905,
+        "longitude": -79.404899
+      }
+    },
+    {
+      "id": "14777",
+      "name": "Spadina Station",
+      "location": {
+        "latitude": 43.667271,
+        "longitude": -79.403784
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "944",
+      "next_station": "937",
+      "value": 0.38,
+      "direction": "to Spadina Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14777",
+      "next_station": "8127",
+      "value": 0.0,
+      "direction": "to Townsley Loop at Townsley St"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "937",
+      "next_station": "944",
+      "value": 0.62,
+      "direction": "to Townsley Loop at Townsley St"
+    }
+  ]
+}

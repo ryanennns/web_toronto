@@ -1,0 +1,603 @@
+{
+  "id": "ttc-bus-352",
+  "name": "Lawrence West",
+  "short_name": "352",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "14278",
+      "name": "Pearson Airport Terminal 3 - Arrivals Level Columns C8-C12",
+      "location": {
+        "latitude": 43.686811,
+        "longitude": -79.620932
+      }
+    },
+    {
+      "id": "4751",
+      "name": "Airport Rd at Jetliner Rd East Side",
+      "location": {
+        "latitude": 43.685805,
+        "longitude": -79.606252
+      }
+    },
+    {
+      "id": "4760",
+      "name": "Airport Rd at Highway 427 (On Ramp)",
+      "location": {
+        "latitude": 43.686016,
+        "longitude": -79.603557
+      }
+    },
+    {
+      "id": "4974",
+      "name": "Opposite 950 Dixon Rd",
+      "location": {
+        "latitude": 43.686507,
+        "longitude": -79.598336
+      }
+    },
+    {
+      "id": "4975",
+      "name": "Dixon Rd at Carlingview Dr",
+      "location": {
+        "latitude": 43.686589,
+        "longitude": -79.595728
+      }
+    },
+    {
+      "id": "5003",
+      "name": "Dixon Rd at Skyway Ave",
+      "location": {
+        "latitude": 43.687734,
+        "longitude": -79.587111
+      }
+    },
+    {
+      "id": "4989",
+      "name": "Dixon Rd at Kelfield St",
+      "location": {
+        "latitude": 43.690031,
+        "longitude": -79.577194
+      }
+    },
+    {
+      "id": "4998",
+      "name": "585 Dixon Rd",
+      "location": {
+        "latitude": 43.690747,
+        "longitude": -79.574265
+      }
+    },
+    {
+      "id": "4992",
+      "name": "Dixon Rd at Martin Grove Rd",
+      "location": {
+        "latitude": 43.691368,
+        "longitude": -79.571115
+      }
+    },
+    {
+      "id": "4977",
+      "name": "Dixon Rd at Celestine Dr",
+      "location": {
+        "latitude": 43.693233,
+        "longitude": -79.562611
+      }
+    },
+    {
+      "id": "4990",
+      "name": "Dixon Rd at Kipling Ave",
+      "location": {
+        "latitude": 43.694072,
+        "longitude": -79.558873
+      }
+    },
+    {
+      "id": "13698",
+      "name": "327 Dixon Rd",
+      "location": {
+        "latitude": 43.694908,
+        "longitude": -79.555404
+      }
+    },
+    {
+      "id": "5005",
+      "name": "Dixon Rd at Wincott Dr",
+      "location": {
+        "latitude": 43.695627,
+        "longitude": -79.552328
+      }
+    },
+    {
+      "id": "4987",
+      "name": "Dixon Rd at Islington Ave East Side",
+      "location": {
+        "latitude": 43.697104,
+        "longitude": -79.545978
+      }
+    },
+    {
+      "id": "4980",
+      "name": "Dixon Rd at Dixington Cres East Side",
+      "location": {
+        "latitude": 43.697806,
+        "longitude": -79.542843
+      }
+    },
+    {
+      "id": "4981",
+      "name": "Dixon Rd at Tamarack Cir",
+      "location": {
+        "latitude": 43.698427,
+        "longitude": -79.539973
+      }
+    },
+    {
+      "id": "4995",
+      "name": "Dixon Rd at McManus Rd",
+      "location": {
+        "latitude": 43.699004,
+        "longitude": -79.537343
+      }
+    },
+    {
+      "id": "7025",
+      "name": "Royal York Rd at Royaleigh Ave South Side",
+      "location": {
+        "latitude": 43.698221,
+        "longitude": -79.533679
+      }
+    },
+    {
+      "id": "5402",
+      "name": "Lawrence Ave West at Royal York Rd East Side",
+      "location": {
+        "latitude": 43.69618,
+        "longitude": -79.532182
+      }
+    },
+    {
+      "id": "5399",
+      "name": "Lawrence Ave West at Roxaline St",
+      "location": {
+        "latitude": 43.696704,
+        "longitude": -79.529765
+      }
+    },
+    {
+      "id": "5418",
+      "name": "Lawrence Ave West at Westona St East Side",
+      "location": {
+        "latitude": 43.69728,
+        "longitude": -79.526961
+      }
+    },
+    {
+      "id": "5405",
+      "name": "Lawrence Ave West at Scarlett Rd",
+      "location": {
+        "latitude": 43.698042,
+        "longitude": -79.523367
+      }
+    },
+    {
+      "id": "6046",
+      "name": "Lawrence Ave West at Scarlett Rd East Side",
+      "location": {
+        "latitude": 43.698378,
+        "longitude": -79.522285
+      }
+    },
+    {
+      "id": "5377",
+      "name": "Lawrence Ave West at Hickory Tree Rd",
+      "location": {
+        "latitude": 43.699064,
+        "longitude": -79.520142
+      }
+    },
+    {
+      "id": "5414",
+      "name": "Lawrence Ave West at Weston Rd",
+      "location": {
+        "latitude": 43.699921,
+        "longitude": -79.516784
+      }
+    },
+    {
+      "id": "5397",
+      "name": "Lawrence Ave West at Ralph St - Weston GO Station",
+      "location": {
+        "latitude": 43.701092,
+        "longitude": -79.511712
+      }
+    },
+    {
+      "id": "5395",
+      "name": "Lawrence Ave West at Pine St",
+      "location": {
+        "latitude": 43.701855,
+        "longitude": -79.508389
+      }
+    },
+    {
+      "id": "2824",
+      "name": "Lawrence Ave West at Jane St",
+      "location": {
+        "latitude": 43.702738,
+        "longitude": -79.504198
+      }
+    },
+    {
+      "id": "5359",
+      "name": "Lawrence Ave West at Duckworth St",
+      "location": {
+        "latitude": 43.70346,
+        "longitude": -79.500152
+      }
+    },
+    {
+      "id": "5346",
+      "name": "Lawrence Ave West at Brookhaven Dr",
+      "location": {
+        "latitude": 43.704218,
+        "longitude": -79.496793
+      }
+    },
+    {
+      "id": "5391",
+      "name": "Lawrence Ave West at Olympia Dr East Side",
+      "location": {
+        "latitude": 43.705431,
+        "longitude": -79.491251
+      }
+    },
+    {
+      "id": "5356",
+      "name": "Lawrence Ave West at Culford Rd East Side",
+      "location": {
+        "latitude": 43.706314,
+        "longitude": -79.487335
+      }
+    },
+    {
+      "id": "5394",
+      "name": "Lawrence Ave West at Pimlico Rd",
+      "location": {
+        "latitude": 43.707392,
+        "longitude": -79.482544
+      }
+    },
+    {
+      "id": "5381",
+      "name": "Lawrence Ave West at Keele St East Side",
+      "location": {
+        "latitude": 43.708821,
+        "longitude": -79.477376
+      }
+    },
+    {
+      "id": "5366",
+      "name": "Lawrence Ave West at Duval Dr",
+      "location": {
+        "latitude": 43.709569,
+        "longitude": -79.474703
+      }
+    },
+    {
+      "id": "5340",
+      "name": "Lawrence Ave West at Benton Rd",
+      "location": {
+        "latitude": 43.710145,
+        "longitude": -79.47202
+      }
+    },
+    {
+      "id": "5350",
+      "name": "Lawrence Ave West at Caledonia Rd East Side",
+      "location": {
+        "latitude": 43.711461,
+        "longitude": -79.466099
+      }
+    },
+    {
+      "id": "5403",
+      "name": "Lawrence Ave West at Sage Ave",
+      "location": {
+        "latitude": 43.712092,
+        "longitude": -79.463282
+      }
+    },
+    {
+      "id": "5363",
+      "name": "Lawrence Ave West at Dufflaw Rd",
+      "location": {
+        "latitude": 43.712617,
+        "longitude": -79.460944
+      }
+    },
+    {
+      "id": "5373",
+      "name": "Lawrence Ave West at Good Shepherd Crt",
+      "location": {
+        "latitude": 43.71314,
+        "longitude": -79.458605
+      }
+    },
+    {
+      "id": "5360",
+      "name": "Lawrence Ave West at Dufferin St",
+      "location": {
+        "latitude": 43.713907,
+        "longitude": -79.454938
+      }
+    },
+    {
+      "id": "15198",
+      "name": "Lawrence Ave West at Corona St",
+      "location": {
+        "latitude": 43.714227,
+        "longitude": -79.452548
+      }
+    },
+    {
+      "id": "5343",
+      "name": "Lawrence Ave West at Bolingbroke Rd",
+      "location": {
+        "latitude": 43.714836,
+        "longitude": -79.449526
+      }
+    },
+    {
+      "id": "5389",
+      "name": "Lawrence Ave West at Marlee Ave",
+      "location": {
+        "latitude": 43.715432,
+        "longitude": -79.446757
+      }
+    },
+    {
+      "id": "12202",
+      "name": "Lawrence West Station",
+      "location": {
+        "latitude": 43.715964,
+        "longitude": -79.444097
+      }
+    },
+    {
+      "id": "5407",
+      "name": "Lawrence Ave West at Shermount Ave East Side",
+      "location": {
+        "latitude": 43.71665,
+        "longitude": -79.441023
+      }
+    },
+    {
+      "id": "5369",
+      "name": "Lawrence Ave West at Englemount Ave East Side",
+      "location": {
+        "latitude": 43.717282,
+        "longitude": -79.438059
+      }
+    },
+    {
+      "id": "5347",
+      "name": "Lawrence Ave West at Brookview Dr",
+      "location": {
+        "latitude": 43.717875,
+        "longitude": -79.43526
+      }
+    },
+    {
+      "id": "5371",
+      "name": "Lawrence Ave West at Glenmount Ave",
+      "location": {
+        "latitude": 43.718362,
+        "longitude": -79.433132
+      }
+    },
+    {
+      "id": "5337",
+      "name": "Lawrence Ave West at Bathurst St",
+      "location": {
+        "latitude": 43.719036,
+        "longitude": -79.430158
+      }
+    },
+    {
+      "id": "5370",
+      "name": "Lawrence Ave West at Glen Rush Blvd",
+      "location": {
+        "latitude": 43.719781,
+        "longitude": -79.426884
+      }
+    },
+    {
+      "id": "5385",
+      "name": "Lawrence Ave West at Ledbury St",
+      "location": {
+        "latitude": 43.720695,
+        "longitude": -79.422596
+      }
+    },
+    {
+      "id": "5384",
+      "name": "Lawrence Ave West at Kimbark Blvd",
+      "location": {
+        "latitude": 43.721572,
+        "longitude": -79.41848
+      }
+    },
+    {
+      "id": "5335",
+      "name": "Lawrence Ave West at Avenue Rd",
+      "location": {
+        "latitude": 43.722072,
+        "longitude": -79.415812
+      }
+    },
+    {
+      "id": "5392",
+      "name": "Lawrence Ave West at Rosewell Ave East Side",
+      "location": {
+        "latitude": 43.722684,
+        "longitude": -79.413216
+      }
+    },
+    {
+      "id": "5352",
+      "name": "Lawrence Ave West at Chatsworth Dr",
+      "location": {
+        "latitude": 43.723084,
+        "longitude": -79.41138
+      }
+    },
+    {
+      "id": "5374",
+      "name": "Lawrence Ave West at Greer Rd",
+      "location": {
+        "latitude": 43.7236,
+        "longitude": -79.408916
+      }
+    },
+    {
+      "id": "5365",
+      "name": "Lawrence Ave West at Duplex Ave",
+      "location": {
+        "latitude": 43.724245,
+        "longitude": -79.405751
+      }
+    },
+    {
+      "id": "5355",
+      "name": "Lawrence Ave West at Lorindale Ave East Side",
+      "location": {
+        "latitude": 43.724699,
+        "longitude": -79.403671
+      }
+    },
+    {
+      "id": "1235",
+      "name": "Lawrence Ave East at Yonge St East Side",
+      "location": {
+        "latitude": 43.725036,
+        "longitude": -79.401814
+      }
+    },
+    {
+      "id": "1233",
+      "name": "Lawrence Ave East at Weybourne Cres East Side",
+      "location": {
+        "latitude": 43.725694,
+        "longitude": -79.399003
+      }
+    },
+    {
+      "id": "2819",
+      "name": "Lawrence Ave East at Mt Pleasant Rd",
+      "location": {
+        "latitude": 43.726022,
+        "longitude": -79.397414
+      }
+    },
+    {
+      "id": "1222",
+      "name": "Lawrence Ave East at Dinnick Cres East Side",
+      "location": {
+        "latitude": 43.726421,
+        "longitude": -79.39552
+      }
+    },
+    {
+      "id": "1227",
+      "name": "Lawrence Ave East at Ronan Ave",
+      "location": {
+        "latitude": 43.72674,
+        "longitude": -79.394017
+      }
+    },
+    {
+      "id": "1231",
+      "name": "Lawrence Ave East at Wanless Cres (West)",
+      "location": {
+        "latitude": 43.727149,
+        "longitude": -79.392116
+      }
+    },
+    {
+      "id": "1230",
+      "name": "Lawrence Ave East at Wanless Cres (East)",
+      "location": {
+        "latitude": 43.727662,
+        "longitude": -79.389692
+      }
+    },
+    {
+      "id": "9157",
+      "name": "Lawrence Ave East at Mildenhall Rd",
+      "location": {
+        "latitude": 43.72831,
+        "longitude": -79.38669
+      }
+    },
+    {
+      "id": "1220",
+      "name": "Lawrence Ave East at Bayview Ave",
+      "location": {
+        "latitude": 43.727666,
+        "longitude": -79.383231
+      }
+    },
+    {
+      "id": "1725",
+      "name": "Bayview Ave at Wood Ave",
+      "location": {
+        "latitude": 43.727063,
+        "longitude": -79.382049
+      }
+    },
+    {
+      "id": "1718",
+      "name": "Bayview Ave at Dawlish Ave South Side",
+      "location": {
+        "latitude": 43.7243,
+        "longitude": -79.379746
+      }
+    },
+    {
+      "id": "11996",
+      "name": "Wellness Way at Hospital Rd - Odette Cancer Centre",
+      "location": {
+        "latitude": 43.721379,
+        "longitude": -79.377773
+      }
+    },
+    {
+      "id": "1729",
+      "name": "Hospital Rd at Wellness Way East Side - Sunnybrook Main Entrance",
+      "location": {
+        "latitude": 43.72178,
+        "longitude": -79.376853
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7025",
+      "next_station": "5402",
+      "value": 0.92,
+      "direction": "to Sunnybrook Hospital"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "5392",
+      "next_station": "5335",
+      "value": 0.58,
+      "direction": "to Pearson Airport Terminal 3 - Arrivals Level Columns C8-C12"
+    }
+  ]
+}

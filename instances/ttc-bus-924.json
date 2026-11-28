@@ -1,0 +1,203 @@
+{
+  "id": "ttc-bus-924",
+  "name": "Victoria Park Express",
+  "short_name": "924",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 10.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14976",
+      "name": "Victoria Park Station",
+      "location": {
+        "latitude": 43.694411,
+        "longitude": -79.289249
+      }
+    },
+    {
+      "id": "8505",
+      "name": "Victoria Park Ave at St Clair Ave East",
+      "location": {
+        "latitude": 43.708618,
+        "longitude": -79.295766
+      }
+    },
+    {
+      "id": "8455",
+      "name": "Victoria Park Ave at Eglinton Sq",
+      "location": {
+        "latitude": 43.722771,
+        "longitude": -79.30171
+      }
+    },
+    {
+      "id": "6152",
+      "name": "Victoria Park Ave at Eglinton Ave East North Side",
+      "location": {
+        "latitude": 43.725366,
+        "longitude": -79.302758
+      }
+    },
+    {
+      "id": "8475",
+      "name": "Victoria Park Ave at Lawrence Ave East",
+      "location": {
+        "latitude": 43.741755,
+        "longitude": -79.309523
+      }
+    },
+    {
+      "id": "14271",
+      "name": "Victoria Park Ave at Rowena Dr",
+      "location": {
+        "latitude": 43.751403,
+        "longitude": -79.312873
+      }
+    },
+    {
+      "id": "8456",
+      "name": "Victoria Park Ave at Ellesmere Rd North Side",
+      "location": {
+        "latitude": 43.758242,
+        "longitude": -79.315211
+      }
+    },
+    {
+      "id": "7416",
+      "name": "Victoria Park Ave at Pachino Blvd North Side",
+      "location": {
+        "latitude": 43.76253,
+        "longitude": -79.317161
+      }
+    },
+    {
+      "id": "8481",
+      "name": "Victoria Park Ave at Meadowacres Dr",
+      "location": {
+        "latitude": 43.771798,
+        "longitude": -79.321251
+      }
+    },
+    {
+      "id": "8497",
+      "name": "Victoria Park Ave at Sheppard Ave East",
+      "location": {
+        "latitude": 43.775084,
+        "longitude": -79.322721
+      }
+    },
+    {
+      "id": "8460",
+      "name": "Victoria Park Ave at Finch Ave East",
+      "location": {
+        "latitude": 43.792931,
+        "longitude": -79.33113
+      }
+    },
+    {
+      "id": "8480",
+      "name": "Victoria Park Ave at McNicoll Ave",
+      "location": {
+        "latitude": 43.803897,
+        "longitude": -79.336067
+      }
+    },
+    {
+      "id": "8464",
+      "name": "Victoria Park Ave at Gordon Baker Rd",
+      "location": {
+        "latitude": 43.810295,
+        "longitude": -79.338919
+      }
+    },
+    {
+      "id": "8511",
+      "name": "Victoria Park Ave at Steeles Ave East",
+      "location": {
+        "latitude": 43.815312,
+        "longitude": -79.341009
+      }
+    },
+    {
+      "id": "7946",
+      "name": "Victoria Park Ave Loop at Steeles Ave East",
+      "location": {
+        "latitude": 43.81662,
+        "longitude": -79.341413
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "14976",
+      "next_station": "8505",
+      "value": 0.855,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "6152",
+      "next_station": "8475",
+      "value": 0.346,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "14271",
+      "next_station": "8456",
+      "value": 0.632,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8497",
+      "next_station": "8460",
+      "value": 0.281,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "8480",
+      "next_station": "8464",
+      "value": 0.075,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "8464",
+      "next_station": "8480",
+      "value": 0.925,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "8460",
+      "next_station": "8497",
+      "value": 0.719,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "8456",
+      "next_station": "14271",
+      "value": 0.368,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "8475",
+      "next_station": "6152",
+      "value": 0.654,
+      "direction": "to Victoria Park Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "8505",
+      "next_station": "14976",
+      "value": 0.145,
+      "direction": "to Victoria Park Station"
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "id": "ttc-bus-14",
+  "name": "Glencairn",
+  "short_name": "14",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.2,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14646",
+      "name": "Davisville Station",
+      "location": {
+        "latitude": 43.697799,
+        "longitude": -79.397014
+      }
+    },
+    {
+      "id": "9879",
+      "name": "Chaplin Cres at Duplex Ave",
+      "location": {
+        "latitude": 43.698076,
+        "longitude": -79.397883
+      }
+    },
+    {
+      "id": "767",
+      "name": "Chaplin Cres at Lascelles Blvd",
+      "location": {
+        "latitude": 43.698153,
+        "longitude": -79.4006
+      }
+    },
+    {
+      "id": "3418",
+      "name": "Chaplin Cres at Oriole Pkwy",
+      "location": {
+        "latitude": 43.697933,
+        "longitude": -79.403071
+      }
+    },
+    {
+      "id": "3407",
+      "name": "Chaplin Cres at Avenue Rd",
+      "location": {
+        "latitude": 43.698727,
+        "longitude": -79.405846
+      }
+    },
+    {
+      "id": "3409",
+      "name": "Chaplin Cres at Duncannon Dr",
+      "location": {
+        "latitude": 43.700339,
+        "longitude": -79.410496
+      }
+    },
+    {
+      "id": "16610",
+      "name": "Chaplin Cres at Warren Rd",
+      "location": {
+        "latitude": 43.701298,
+        "longitude": -79.413273
+      }
+    },
+    {
+      "id": "3414",
+      "name": "Chaplin Cres at Eglinton Ave West",
+      "location": {
+        "latitude": 43.70236,
+        "longitude": -79.416376
+      }
+    },
+    {
+      "id": "3413",
+      "name": "Chaplin Cres at Eglinton Ave West North Side",
+      "location": {
+        "latitude": 43.703026,
+        "longitude": -79.417896
+      }
+    },
+    {
+      "id": "3415",
+      "name": "340 Chaplin Cres",
+      "location": {
+        "latitude": 43.704194,
+        "longitude": -79.42124
+      }
+    },
+    {
+      "id": "3419",
+      "name": "Chaplin Cres at Roselawn Ave",
+      "location": {
+        "latitude": 43.705299,
+        "longitude": -79.423672
+      }
+    },
+    {
+      "id": "4585",
+      "name": "Roselawn Ave at Bathurst St",
+      "location": {
+        "latitude": 43.705302,
+        "longitude": -79.426087
+      }
+    },
+    {
+      "id": "98",
+      "name": "Bathurst St at Briar Hill Ave",
+      "location": {
+        "latitude": 43.707753,
+        "longitude": -79.426888
+      }
+    },
+    {
+      "id": "171",
+      "name": "Bathurst St at Lytton Blvd",
+      "location": {
+        "latitude": 43.71038,
+        "longitude": -79.427533
+      }
+    },
+    {
+      "id": "3640",
+      "name": "Glencairn Ave at Bathurst St West Side",
+      "location": {
+        "latitude": 43.712279,
+        "longitude": -79.428713
+      }
+    },
+    {
+      "id": "3657",
+      "name": "Glencairn Ave at Glenmount Ave",
+      "location": {
+        "latitude": 43.711963,
+        "longitude": -79.430158
+      }
+    },
+    {
+      "id": "3647",
+      "name": "Glencairn Ave at Dalemount Ave",
+      "location": {
+        "latitude": 43.71146,
+        "longitude": -79.432593
+      }
+    },
+    {
+      "id": "3653",
+      "name": "Glencairn Ave at Englemount Ave",
+      "location": {
+        "latitude": 43.710811,
+        "longitude": -79.435552
+      }
+    },
+    {
+      "id": "3664",
+      "name": "Glencairn Ave at Shermount Ave",
+      "location": {
+        "latitude": 43.710183,
+        "longitude": -79.438496
+      }
+    },
+    {
+      "id": "3666",
+      "name": "Glencairn Station",
+      "location": {
+        "latitude": 43.709595,
+        "longitude": -79.441316
+      }
+    },
+    {
+      "id": "3662",
+      "name": "Glencairn Ave at Marlee Ave",
+      "location": {
+        "latitude": 43.709079,
+        "longitude": -79.443655
+      }
+    },
+    {
+      "id": "3649",
+      "name": "Glencairn Ave at Danesbury Ave",
+      "location": {
+        "latitude": 43.708453,
+        "longitude": -79.446634
+      }
+    },
+    {
+      "id": "3645",
+      "name": "Glencairn Ave at Capitol Ave",
+      "location": {
+        "latitude": 43.707818,
+        "longitude": -79.449628
+      }
+    },
+    {
+      "id": "3651",
+      "name": "Glencairn Ave at Dufferin St",
+      "location": {
+        "latitude": 43.707171,
+        "longitude": -79.452667
+      }
+    },
+    {
+      "id": "3655",
+      "name": "Glencairn Ave at Ennerdale St",
+      "location": {
+        "latitude": 43.706808,
+        "longitude": -79.455427
+      }
+    },
+    {
+      "id": "3659",
+      "name": "Glencairn Ave at Haven Rd",
+      "location": {
+        "latitude": 43.706214,
+        "longitude": -79.458107
+      }
+    },
+    {
+      "id": "4403",
+      "name": "Lansdowne Ave at Glencairn Ave South Side",
+      "location": {
+        "latitude": 43.705206,
+        "longitude": -79.460763
+      }
+    },
+    {
+      "id": "4409",
+      "name": "Lansdowne Ave at Tycos Dr",
+      "location": {
+        "latitude": 43.704192,
+        "longitude": -79.460331
+      }
+    },
+    {
+      "id": "9521",
+      "name": "160 Tycos Dr",
+      "location": {
+        "latitude": 43.703668,
+        "longitude": -79.462574
+      }
+    },
+    {
+      "id": "4680",
+      "name": "Tycos Dr at Caledonia Rd",
+      "location": {
+        "latitude": 43.703314,
+        "longitude": -79.464281
+      }
+    },
+    {
+      "id": "3642",
+      "name": "Glencairn Ave at Caledonia Rd East Side",
+      "location": {
+        "latitude": 43.704671,
+        "longitude": -79.464333
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "16610",
+      "next_station": "3414",
+      "value": 0.96,
+      "direction": "to Caledonia"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3649",
+      "next_station": "3645",
+      "value": 0.544,
+      "direction": "to Caledonia"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "3645",
+      "next_station": "3649",
+      "value": 0.456,
+      "direction": "to Davisville Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "3414",
+      "next_station": "16610",
+      "value": 0.04,
+      "direction": "to Davisville Station"
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "id": "ttc-bus-996",
+  "name": "Wilson Express",
+  "short_name": "996",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 22.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14759",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774207,
+        "longitude": -79.258411
+      }
+    },
+    {
+      "id": "1612",
+      "name": "Triton Rd at Borough Dr",
+      "location": {
+        "latitude": 43.773658,
+        "longitude": -79.261533
+      }
+    },
+    {
+      "id": "7697",
+      "name": "Ellesmere Rd at Midland Ave",
+      "location": {
+        "latitude": 43.768149,
+        "longitude": -79.270795
+      }
+    },
+    {
+      "id": "7692",
+      "name": "Ellesmere Rd at Kennedy Rd",
+      "location": {
+        "latitude": 43.766017,
+        "longitude": -79.28076
+      }
+    },
+    {
+      "id": "7679",
+      "name": "Ellesmere Rd at Birchmount Rd West Side",
+      "location": {
+        "latitude": 43.763409,
+        "longitude": -79.291907
+      }
+    },
+    {
+      "id": "7720",
+      "name": "Ellesmere Rd at Warden Ave",
+      "location": {
+        "latitude": 43.761429,
+        "longitude": -79.300415
+      }
+    },
+    {
+      "id": "7714",
+      "name": "Ellesmere Rd at Pharmacy Ave",
+      "location": {
+        "latitude": 43.75918,
+        "longitude": -79.310072
+      }
+    },
+    {
+      "id": "6372",
+      "name": "Ellesmere Rd at Victoria Park Ave",
+      "location": {
+        "latitude": 43.758123,
+        "longitude": -79.31474
+      }
+    },
+    {
+      "id": "16689",
+      "name": "Parkwoods Village Dr at York Mills Rd",
+      "location": {
+        "latitude": 43.761128,
+        "longitude": -79.323838
+      }
+    },
+    {
+      "id": "9083",
+      "name": "York Mills Rd at Sandover Dr (1222 York Mills)",
+      "location": {
+        "latitude": 43.759813,
+        "longitude": -79.331751
+      }
+    },
+    {
+      "id": "9071",
+      "name": "York Mills Rd at Don Mills Rd",
+      "location": {
+        "latitude": 43.756053,
+        "longitude": -79.3466
+      }
+    },
+    {
+      "id": "9077",
+      "name": "York Mills Rd at Leslie St West Side",
+      "location": {
+        "latitude": 43.753001,
+        "longitude": -79.360766
+      }
+    },
+    {
+      "id": "7464",
+      "name": "York Mills Rd at Banbury Rd (West)",
+      "location": {
+        "latitude": 43.751639,
+        "longitude": -79.370302
+      }
+    },
+    {
+      "id": "9069",
+      "name": "York Mills Rd at Bayview Ave West Side",
+      "location": {
+        "latitude": 43.748013,
+        "longitude": -79.38482
+      }
+    },
+    {
+      "id": "14806",
+      "name": "York Mills Station",
+      "location": {
+        "latitude": 43.745172,
+        "longitude": -79.40593
+      }
+    },
+    {
+      "id": "8838",
+      "name": "Wilson Ave at Avenue Rd",
+      "location": {
+        "latitude": 43.740088,
+        "longitude": -79.421033
+      }
+    },
+    {
+      "id": "1654",
+      "name": "Wilson Ave at Bathurst St West Side",
+      "location": {
+        "latitude": 43.737389,
+        "longitude": -79.434643
+      }
+    },
+    {
+      "id": "15317",
+      "name": "Wilson Station",
+      "location": {
+        "latitude": 43.734804,
+        "longitude": -79.451075
+      }
+    },
+    {
+      "id": "1656",
+      "name": "Wilson Ave at Dufferin St West Side",
+      "location": {
+        "latitude": 43.732143,
+        "longitude": -79.459421
+      }
+    },
+    {
+      "id": "8851",
+      "name": "Wilson Ave at Dubray Ave",
+      "location": {
+        "latitude": 43.728331,
+        "longitude": -79.4775
+      }
+    },
+    {
+      "id": "8869",
+      "name": "Wilson Ave at Keele St",
+      "location": {
+        "latitude": 43.726925,
+        "longitude": -79.481737
+      }
+    },
+    {
+      "id": "8866",
+      "name": "Wilson Ave at Julian Rd West Side - Humber River Hospital",
+      "location": {
+        "latitude": 43.724669,
+        "longitude": -79.491492
+      }
+    },
+    {
+      "id": "8862",
+      "name": "Wilson Ave at Jane St",
+      "location": {
+        "latitude": 43.721071,
+        "longitude": -79.508391
+      }
+    },
+    {
+      "id": "8844",
+      "name": "Wilson Ave at Clayson Rd West Side",
+      "location": {
+        "latitude": 43.717719,
+        "longitude": -79.523505
+      }
+    },
+    {
+      "id": "8524",
+      "name": "Walsh Ave at Weston Rd",
+      "location": {
+        "latitude": 43.717159,
+        "longitude": -79.537219
+      }
+    },
+    {
+      "id": "6233",
+      "name": "Albion Rd at Weston Rd West Side",
+      "location": {
+        "latitude": 43.717594,
+        "longitude": -79.538481
+      }
+    },
+    {
+      "id": "6217",
+      "name": "Albion Rd at Armel Crt",
+      "location": {
+        "latitude": 43.721252,
+        "longitude": -79.545458
+      }
+    },
+    {
+      "id": "7723",
+      "name": "Elmhurst Dr at Albion Rd West Side",
+      "location": {
+        "latitude": 43.725017,
+        "longitude": -79.551193
+      }
+    },
+    {
+      "id": "7732",
+      "name": "Elmhurst Dr at Islington Ave",
+      "location": {
+        "latitude": 43.723235,
+        "longitude": -79.558658
+      }
+    },
+    {
+      "id": "7569",
+      "name": "Brookmere Rd at Kipling Ave",
+      "location": {
+        "latitude": 43.728245,
+        "longitude": -79.57441
+      }
+    },
+    {
+      "id": "7957",
+      "name": "Westhumber Blvd at Martin Grove Rd North Side",
+      "location": {
+        "latitude": 43.726355,
+        "longitude": -79.586705
+      }
+    },
+    {
+      "id": "7875",
+      "name": "John Garland Blvd at Martin Grove Rd West Side",
+      "location": {
+        "latitude": 43.732009,
+        "longitude": -79.589827
+      }
+    },
+    {
+      "id": "7867",
+      "name": "Humber College Blvd at Westmore Dr - William Osler Health",
+      "location": {
+        "latitude": 43.731137,
+        "longitude": -79.598867
+      }
+    },
+    {
+      "id": "11272",
+      "name": "Humber College Blvd at Highway 27",
+      "location": {
+        "latitude": 43.730352,
+        "longitude": -79.602333
+      }
+    },
+    {
+      "id": "15405",
+      "name": "Humber College Bus Terminal",
+      "location": {
+        "latitude": 43.728683,
+        "longitude": -79.605058
+      }
+    },
+    {
+      "id": "12064",
+      "name": "Humberline Dr at Humber College Blvd West Side",
+      "location": {
+        "latitude": 43.731956,
+        "longitude": -79.609689
+      }
+    },
+    {
+      "id": "11030",
+      "name": "Humberline Dr at Holyoake Cres (East) West Side",
+      "location": {
+        "latitude": 43.731879,
+        "longitude": -79.612198
+      }
+    },
+    {
+      "id": "11032",
+      "name": "Humberline Dr at Woodlot Cres (West)",
+      "location": {
+        "latitude": 43.732149,
+        "longitude": -79.614745
+      }
+    },
+    {
+      "id": "13473",
+      "name": "Humberline Dr at Viewcrest Cir",
+      "location": {
+        "latitude": 43.732276,
+        "longitude": -79.617211
+      }
+    },
+    {
+      "id": "11417",
+      "name": "Humberwood Blvd at Honeyview Pl",
+      "location": {
+        "latitude": 43.733402,
+        "longitude": -79.619198
+      }
+    },
+    {
+      "id": "12199",
+      "name": "Humberwood Blvd at Topbank Dr",
+      "location": {
+        "latitude": 43.730432,
+        "longitude": -79.619758
+      }
+    },
+    {
+      "id": "11848",
+      "name": "Humberwood Blvd at Pinecone Dr",
+      "location": {
+        "latitude": 43.729112,
+        "longitude": -79.620083
+      }
+    },
+    {
+      "id": "14514",
+      "name": "Humberwood Blvd at Morning Star Dr",
+      "location": {
+        "latitude": 43.726267,
+        "longitude": -79.622332
+      }
+    },
+    {
+      "id": "11289",
+      "name": "Humberwood Blvd Loop at View Green Cres",
+      "location": {
+        "latitude": 43.724472,
+        "longitude": -79.621226
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7697",
+      "next_station": "7692",
+      "value": 0.304,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7720",
+      "next_station": "7714",
+      "value": 0.874,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "9083",
+      "next_station": "9071",
+      "value": 0.791,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "7464",
+      "next_station": "9069",
+      "value": 0.583,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "14806",
+      "next_station": "8838",
+      "value": 0.532,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "1654",
+      "next_station": "15317",
+      "value": 0.881,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "8869",
+      "next_station": "8866",
+      "value": 0.206,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "8862",
+      "next_station": "8844",
+      "value": 0.694,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "7723",
+      "next_station": "7732",
+      "value": 0.049,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "7569",
+      "next_station": "7957",
+      "value": 0.958,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "11030",
+      "next_station": "11032",
+      "value": 0.957,
+      "direction": "to Humberwood"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "11032",
+      "next_station": "11030",
+      "value": 0.043,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "7957",
+      "next_station": "7569",
+      "value": 0.042,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "7732",
+      "next_station": "7723",
+      "value": 0.951,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "8844",
+      "next_station": "8862",
+      "value": 0.306,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "8866",
+      "next_station": "8869",
+      "value": 0.794,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "15317",
+      "next_station": "1654",
+      "value": 0.119,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "8838",
+      "next_station": "14806",
+      "value": 0.468,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "9069",
+      "next_station": "7464",
+      "value": 0.417,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "9071",
+      "next_station": "9083",
+      "value": 0.209,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-21",
+      "current_station": "7714",
+      "next_station": "7720",
+      "value": 0.126,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-22",
+      "current_station": "7692",
+      "next_station": "7697",
+      "value": 0.696,
+      "direction": "to Scarborough Centre Station"
+    }
+  ]
+}

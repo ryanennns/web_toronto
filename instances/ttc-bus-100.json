@@ -1,0 +1,390 @@
+{
+  "id": "ttc-bus-100",
+  "name": "Flemingdon Park",
+  "short_name": "100",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 15.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16925",
+      "name": "Pape Station",
+      "location": {
+        "latitude": 43.679808,
+        "longitude": -79.344875
+      }
+    },
+    {
+      "id": "3004",
+      "name": "Pape Ave at Selkirk St",
+      "location": {
+        "latitude": 43.68208,
+        "longitude": -79.345945
+      }
+    },
+    {
+      "id": "2999",
+      "name": "Pape Ave at Mortimer Ave",
+      "location": {
+        "latitude": 43.685674,
+        "longitude": -79.347319
+      }
+    },
+    {
+      "id": "2993",
+      "name": "Pape Ave at Floyd Ave",
+      "location": {
+        "latitude": 43.687418,
+        "longitude": -79.347965
+      }
+    },
+    {
+      "id": "2991",
+      "name": "Pape Ave at Cosburn Ave",
+      "location": {
+        "latitude": 43.689301,
+        "longitude": -79.348704
+      }
+    },
+    {
+      "id": "3008",
+      "name": "Pape Ave at Torrens Ave North Side",
+      "location": {
+        "latitude": 43.691684,
+        "longitude": -79.349574
+      }
+    },
+    {
+      "id": "5989",
+      "name": "Pape Ave at O'Connor Dr",
+      "location": {
+        "latitude": 43.693109,
+        "longitude": -79.350105
+      }
+    },
+    {
+      "id": "16697",
+      "name": "Pape Ave at Donlands Ave",
+      "location": {
+        "latitude": 43.696855,
+        "longitude": -79.349152
+      }
+    },
+    {
+      "id": "2979",
+      "name": "Overlea Blvd at Millwood Rd East Side",
+      "location": {
+        "latitude": 43.702452,
+        "longitude": -79.35223
+      }
+    },
+    {
+      "id": "2980",
+      "name": "Overlea Blvd at Leaside Park Dr East Side",
+      "location": {
+        "latitude": 43.703699,
+        "longitude": -79.350961
+      }
+    },
+    {
+      "id": "4520",
+      "name": "Overlea Blvd at Thorncliffe Park Dr (West)",
+      "location": {
+        "latitude": 43.704776,
+        "longitude": -79.349853
+      }
+    },
+    {
+      "id": "2988",
+      "name": "Overlea Blvd at East York Town Centre (East Side)",
+      "location": {
+        "latitude": 43.706974,
+        "longitude": -79.345216
+      }
+    },
+    {
+      "id": "8011",
+      "name": "Overlea Blvd at Thorncliffe Park Dr (East)",
+      "location": {
+        "latitude": 43.70725,
+        "longitude": -79.344028
+      }
+    },
+    {
+      "id": "2987",
+      "name": "Overlea Blvd at William Morgan Dr",
+      "location": {
+        "latitude": 43.707837,
+        "longitude": -79.341551
+      }
+    },
+    {
+      "id": "3635",
+      "name": "Gateway Blvd South Side at Don Mills Rd East Side",
+      "location": {
+        "latitude": 43.710049,
+        "longitude": -79.333744
+      }
+    },
+    {
+      "id": "9507",
+      "name": "Gateway Blvd at Sunny Glenway (West)",
+      "location": {
+        "latitude": 43.710587,
+        "longitude": -79.331417
+      }
+    },
+    {
+      "id": "3636",
+      "name": "Gateway Blvd South Side at Grenoble Dr South Side",
+      "location": {
+        "latitude": 43.711661,
+        "longitude": -79.330127
+      }
+    },
+    {
+      "id": "3692",
+      "name": "Grenoble Dr at Spanbridge Rd North Side",
+      "location": {
+        "latitude": 43.713269,
+        "longitude": -79.32674
+      }
+    },
+    {
+      "id": "3694",
+      "name": "Grenoble Dr at Vendome Pl West Side",
+      "location": {
+        "latitude": 43.715557,
+        "longitude": -79.328566
+      }
+    },
+    {
+      "id": "3690",
+      "name": "Grenoble Dr at Grenoble Dr",
+      "location": {
+        "latitude": 43.716171,
+        "longitude": -79.330001
+      }
+    },
+    {
+      "id": "3476",
+      "name": "Deauville Lane at St Dennis Dr",
+      "location": {
+        "latitude": 43.71805,
+        "longitude": -79.331096
+      }
+    },
+    {
+      "id": "4727",
+      "name": "St Dennis Dr at Linkwood Lane",
+      "location": {
+        "latitude": 43.719209,
+        "longitude": -79.32776
+      }
+    },
+    {
+      "id": "11347",
+      "name": "St Dennis Dr at Opposite 195-205-215 Wynford Dr",
+      "location": {
+        "latitude": 43.723589,
+        "longitude": -79.324472
+      }
+    },
+    {
+      "id": "4721",
+      "name": "Wynford Dr at Eglinton Ave East",
+      "location": {
+        "latitude": 43.72506,
+        "longitude": -79.325723
+      }
+    },
+    {
+      "id": "4730",
+      "name": "Wynford Dr at Wynford Heights Cres",
+      "location": {
+        "latitude": 43.726526,
+        "longitude": -79.327377
+      }
+    },
+    {
+      "id": "11259",
+      "name": "1 and 3 Concorde Pl North Side",
+      "location": {
+        "latitude": 43.728143,
+        "longitude": -79.328163
+      }
+    },
+    {
+      "id": "11229",
+      "name": "Concorde Pl at Concorde Pl Cul De Sac",
+      "location": {
+        "latitude": 43.730036,
+        "longitude": -79.328253
+      }
+    },
+    {
+      "id": "11230",
+      "name": "Concorde Pl at Concorde Gate South Side",
+      "location": {
+        "latitude": 43.729085,
+        "longitude": -79.328506
+      }
+    },
+    {
+      "id": "11260",
+      "name": "Concorde Pl at McDonald's Pl",
+      "location": {
+        "latitude": 43.727944,
+        "longitude": -79.328295
+      }
+    },
+    {
+      "id": "4719",
+      "name": "Wynford Dr at Concorde Pl West Side",
+      "location": {
+        "latitude": 43.727267,
+        "longitude": -79.328478
+      }
+    },
+    {
+      "id": "4718",
+      "name": "100 Wynford Dr - Bell Canada",
+      "location": {
+        "latitude": 43.726559,
+        "longitude": -79.33177
+      }
+    },
+    {
+      "id": "4723",
+      "name": "Wynford Dr at Sakura Way",
+      "location": {
+        "latitude": 43.725144,
+        "longitude": -79.333957
+      }
+    },
+    {
+      "id": "3639",
+      "name": "Gervais Dr at Wynford Dr South Side",
+      "location": {
+        "latitude": 43.723081,
+        "longitude": -79.336445
+      }
+    },
+    {
+      "id": "16602",
+      "name": "Don Valley Station",
+      "location": {
+        "latitude": 43.72166,
+        "longitude": -79.33738
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3004",
+      "next_station": "2999",
+      "value": 0.751,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "5989",
+      "next_station": "16697",
+      "value": 0.465,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "2980",
+      "next_station": "4520",
+      "value": 0.592,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "2987",
+      "next_station": "3635",
+      "value": 0.505,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "3692",
+      "next_station": "3694",
+      "value": 0.486,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "4727",
+      "next_station": "11347",
+      "value": 0.627,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "11230",
+      "next_station": "11260",
+      "value": 0.305,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "16602",
+      "next_station": "3639",
+      "value": 0.0,
+      "direction": "to Pape Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "11260",
+      "next_station": "11230",
+      "value": 0.695,
+      "direction": "to Pape Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "11347",
+      "next_station": "4727",
+      "value": 0.373,
+      "direction": "to Pape Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "3694",
+      "next_station": "3692",
+      "value": 0.514,
+      "direction": "to Pape Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "3635",
+      "next_station": "2987",
+      "value": 0.495,
+      "direction": "to Pape Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "4520",
+      "next_station": "2980",
+      "value": 0.408,
+      "direction": "to Pape Station"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "16697",
+      "next_station": "5989",
+      "value": 0.535,
+      "direction": "to Pape Station"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "2999",
+      "next_station": "3004",
+      "value": 0.249,
+      "direction": "to Pape Station"
+    }
+  ]
+}

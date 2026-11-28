@@ -1,0 +1,256 @@
+{
+  "id": "ttc-streetcar-511",
+  "name": "Bathurst",
+  "short_name": "511",
+  "mode": "streetcar",
+  "color": "#ED1C24",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14619",
+      "name": "Bathurst Station",
+      "location": {
+        "latitude": 43.666532,
+        "longitude": -79.411286
+      }
+    },
+    {
+      "id": "15518",
+      "name": "Bathurst St at Bloor St West",
+      "location": {
+        "latitude": 43.665235,
+        "longitude": -79.411347
+      }
+    },
+    {
+      "id": "15334",
+      "name": "Bathurst St at Lennox St",
+      "location": {
+        "latitude": 43.663902,
+        "longitude": -79.410809
+      }
+    },
+    {
+      "id": "149",
+      "name": "Bathurst St at Harbord St",
+      "location": {
+        "latitude": 43.661614,
+        "longitude": -79.409887
+      }
+    },
+    {
+      "id": "213",
+      "name": "Bathurst St at Ulster St",
+      "location": {
+        "latitude": 43.659869,
+        "longitude": -79.409188
+      }
+    },
+    {
+      "id": "111",
+      "name": "Bathurst St at College St",
+      "location": {
+        "latitude": 43.656632,
+        "longitude": -79.407861
+      }
+    },
+    {
+      "id": "178",
+      "name": "Bathurst St at Nassau St - Toronto Western Hospital",
+      "location": {
+        "latitude": 43.654353,
+        "longitude": -79.406946
+      }
+    },
+    {
+      "id": "127",
+      "name": "Bathurst St at Dundas St West - Toronto Western Hospital",
+      "location": {
+        "latitude": 43.652475,
+        "longitude": -79.406185
+      }
+    },
+    {
+      "id": "193",
+      "name": "Bathurst St at Robinson St",
+      "location": {
+        "latitude": 43.649099,
+        "longitude": -79.40483
+      }
+    },
+    {
+      "id": "187",
+      "name": "Bathurst St at Queen St West",
+      "location": {
+        "latitude": 43.647375,
+        "longitude": -79.404131
+      }
+    },
+    {
+      "id": "162",
+      "name": "Bathurst St at King St West",
+      "location": {
+        "latitude": 43.644139,
+        "longitude": -79.402833
+      }
+    },
+    {
+      "id": "15225",
+      "name": "Bathurst St at Niagara St",
+      "location": {
+        "latitude": 43.642032,
+        "longitude": -79.401977
+      }
+    },
+    {
+      "id": "100",
+      "name": "Bathurst St at Fort York Blvd",
+      "location": {
+        "latitude": 43.638947,
+        "longitude": -79.400771
+      }
+    },
+    {
+      "id": "13362",
+      "name": "Fleet St at Bathurst St West Side",
+      "location": {
+        "latitude": 43.63642,
+        "longitude": -79.400545
+      }
+    },
+    {
+      "id": "14511",
+      "name": "Fleet St at Bastion St West Side",
+      "location": {
+        "latitude": 43.635968,
+        "longitude": -79.404148
+      }
+    },
+    {
+      "id": "14509",
+      "name": "Fleet St at Fort York Blvd West Side",
+      "location": {
+        "latitude": 43.636422,
+        "longitude": -79.407397
+      }
+    },
+    {
+      "id": "1063",
+      "name": "Manitoba Dr at Strachan Ave West Side",
+      "location": {
+        "latitude": 43.6363,
+        "longitude": -79.410411
+      }
+    },
+    {
+      "id": "15190",
+      "name": "Exhibition Loop",
+      "location": {
+        "latitude": 43.635874,
+        "longitude": -79.417054
+      }
+    },
+    {
+      "id": "12584",
+      "name": "Exhibition Loop",
+      "location": {
+        "latitude": 43.636331,
+        "longitude": -79.415373
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "15334",
+      "next_station": "149",
+      "value": 0.311,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "111",
+      "next_station": "178",
+      "value": 0.009,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "127",
+      "next_station": "193",
+      "value": 0.724,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "162",
+      "next_station": "15225",
+      "value": 0.328,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "100",
+      "next_station": "13362",
+      "value": 0.858,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "14509",
+      "next_station": "1063",
+      "value": 0.666,
+      "direction": "to Exhibition"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "12584",
+      "next_station": "15190",
+      "value": 0.0,
+      "direction": "to Bathurst Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "1063",
+      "next_station": "14509",
+      "value": 0.334,
+      "direction": "to Bathurst Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "13362",
+      "next_station": "100",
+      "value": 0.142,
+      "direction": "to Bathurst Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "15225",
+      "next_station": "162",
+      "value": 0.672,
+      "direction": "to Bathurst Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "193",
+      "next_station": "127",
+      "value": 0.276,
+      "direction": "to Bathurst Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "178",
+      "next_station": "111",
+      "value": 0.991,
+      "direction": "to Bathurst Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "149",
+      "next_station": "15334",
+      "value": 0.689,
+      "direction": "to Bathurst Station"
+    }
+  ]
+}

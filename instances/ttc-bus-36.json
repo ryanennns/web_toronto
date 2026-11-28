@@ -1,0 +1,288 @@
+{
+  "id": "ttc-bus-36",
+  "name": "Finch West",
+  "short_name": "36",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "2612",
+      "name": "Finch Ave West at Keele St",
+      "location": {
+        "latitude": 43.763298,
+        "longitude": -79.49133
+      }
+    },
+    {
+      "id": "15632",
+      "name": "Finch Ave West at Tangiers Rd East Side",
+      "location": {
+        "latitude": 43.764122,
+        "longitude": -79.487775
+      }
+    },
+    {
+      "id": "2580",
+      "name": "Finch Ave West at Alexdon Rd East Side",
+      "location": {
+        "latitude": 43.764657,
+        "longitude": -79.485147
+      }
+    },
+    {
+      "id": "9129",
+      "name": "1183 Finch Ave West",
+      "location": {
+        "latitude": 43.765108,
+        "longitude": -79.483034
+      }
+    },
+    {
+      "id": "2590",
+      "name": "Finch Ave West at Chesswood Dr",
+      "location": {
+        "latitude": 43.766456,
+        "longitude": -79.477022
+      }
+    },
+    {
+      "id": "3579",
+      "name": "1111 Finch Ave West",
+      "location": {
+        "latitude": 43.767047,
+        "longitude": -79.474414
+      }
+    },
+    {
+      "id": "2589",
+      "name": "Finch Ave West at Champagne Dr",
+      "location": {
+        "latitude": 43.767646,
+        "longitude": -79.471686
+      }
+    },
+    {
+      "id": "3587",
+      "name": "Finch Ave West at Dufferin St",
+      "location": {
+        "latitude": 43.768624,
+        "longitude": -79.467298
+      }
+    },
+    {
+      "id": "9506",
+      "name": "715 Finch Ave West",
+      "location": {
+        "latitude": 43.769727,
+        "longitude": -79.462373
+      }
+    },
+    {
+      "id": "3622",
+      "name": "Finch Ave West at Wilmington Ave",
+      "location": {
+        "latitude": 43.770054,
+        "longitude": -79.460827
+      }
+    },
+    {
+      "id": "3614",
+      "name": "685 Finch Ave West",
+      "location": {
+        "latitude": 43.770935,
+        "longitude": -79.456814
+      }
+    },
+    {
+      "id": "3608",
+      "name": "625 Finch Ave West",
+      "location": {
+        "latitude": 43.771463,
+        "longitude": -79.454512
+      }
+    },
+    {
+      "id": "3593",
+      "name": "Finch Ave West at Goldfinch Crt East Side",
+      "location": {
+        "latitude": 43.772257,
+        "longitude": -79.450489
+      }
+    },
+    {
+      "id": "3620",
+      "name": "Finch Ave West at Virgilwood Dr - North York General Finch Branson Site",
+      "location": {
+        "latitude": 43.772698,
+        "longitude": -79.448324
+      }
+    },
+    {
+      "id": "16061",
+      "name": "Finch Ave West at Bathurst St",
+      "location": {
+        "latitude": 43.773842,
+        "longitude": -79.442282
+      }
+    },
+    {
+      "id": "15784",
+      "name": "Finch Ave West at Ancona St East Side",
+      "location": {
+        "latitude": 43.77466,
+        "longitude": -79.438062
+      }
+    },
+    {
+      "id": "3585",
+      "name": "Finch Ave West at Clarkhill St",
+      "location": {
+        "latitude": 43.775305,
+        "longitude": -79.435171
+      }
+    },
+    {
+      "id": "3613",
+      "name": "Finch Ave West at Senlac Rd",
+      "location": {
+        "latitude": 43.776326,
+        "longitude": -79.430344
+      }
+    },
+    {
+      "id": "3589",
+      "name": "Finch Ave West at Edithvale Dr",
+      "location": {
+        "latitude": 43.777055,
+        "longitude": -79.427166
+      }
+    },
+    {
+      "id": "15312",
+      "name": "Finch Ave West at Talbot Rd",
+      "location": {
+        "latitude": 43.777993,
+        "longitude": -79.42309
+      }
+    },
+    {
+      "id": "14389",
+      "name": "Finch Ave West at Beecroft Rd",
+      "location": {
+        "latitude": 43.77894,
+        "longitude": -79.41862
+      }
+    },
+    {
+      "id": "9132",
+      "name": "Finch Ave West at Yonge St - Finch Station",
+      "location": {
+        "latitude": 43.779444,
+        "longitude": -79.416584
+      }
+    },
+    {
+      "id": "14686",
+      "name": "Finch Station",
+      "location": {
+        "latitude": 43.78029,
+        "longitude": -79.414537
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "15632",
+      "next_station": "2580",
+      "value": 0.897,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3579",
+      "next_station": "2589",
+      "value": 0.299,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "9506",
+      "next_station": "3622",
+      "value": 0.385,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "3593",
+      "next_station": "3620",
+      "value": 0.265,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "15784",
+      "next_station": "3585",
+      "value": 0.033,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "3589",
+      "next_station": "15312",
+      "value": 0.252,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "14686",
+      "next_station": "9132",
+      "value": 0.0,
+      "direction": "to Finch Ave West at Keele St"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "15312",
+      "next_station": "3589",
+      "value": 0.748,
+      "direction": "to Finch Ave West at Keele St"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "3585",
+      "next_station": "15784",
+      "value": 0.967,
+      "direction": "to Finch Ave West at Keele St"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "3620",
+      "next_station": "3593",
+      "value": 0.735,
+      "direction": "to Finch Ave West at Keele St"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "3622",
+      "next_station": "9506",
+      "value": 0.615,
+      "direction": "to Finch Ave West at Keele St"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "2589",
+      "next_station": "3579",
+      "value": 0.701,
+      "direction": "to Finch Ave West at Keele St"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "2580",
+      "next_station": "15632",
+      "value": 0.103,
+      "direction": "to Finch Ave West at Keele St"
+    }
+  ]
+}

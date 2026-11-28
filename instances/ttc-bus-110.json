@@ -1,0 +1,340 @@
+{
+  "id": "ttc-bus-110",
+  "name": "Islington South",
+  "short_name": "110",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 9.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "4435",
+      "name": "Long Branch Loop - Long Branch GO Station",
+      "location": {
+        "latitude": 43.592111,
+        "longitude": -79.5437
+      }
+    },
+    {
+      "id": "15428",
+      "name": "Lake Shore Blvd West at Fortieth St",
+      "location": {
+        "latitude": 43.592468,
+        "longitude": -79.541863
+      }
+    },
+    {
+      "id": "3386",
+      "name": "Brown's Line at Lake Shore Blvd West North Side",
+      "location": {
+        "latitude": 43.593263,
+        "longitude": -79.539318
+      }
+    },
+    {
+      "id": "3384",
+      "name": "Brown's Line at Jellicoe Ave",
+      "location": {
+        "latitude": 43.5964,
+        "longitude": -79.542659
+      }
+    },
+    {
+      "id": "15805",
+      "name": "Brown's Line at Woodbury Rd",
+      "location": {
+        "latitude": 43.599214,
+        "longitude": -79.543953
+      }
+    },
+    {
+      "id": "3383",
+      "name": "Brown's Line at Horner Ave",
+      "location": {
+        "latitude": 43.601526,
+        "longitude": -79.545017
+      }
+    },
+    {
+      "id": "3726",
+      "name": "Horner Ave at Sheldon Ave",
+      "location": {
+        "latitude": 43.602052,
+        "longitude": -79.543193
+      }
+    },
+    {
+      "id": "3707",
+      "name": "Horner Ave at Alderbrae Ave",
+      "location": {
+        "latitude": 43.602597,
+        "longitude": -79.540853
+      }
+    },
+    {
+      "id": "3711",
+      "name": "Horner Ave at Beta St",
+      "location": {
+        "latitude": 43.603044,
+        "longitude": -79.538963
+      }
+    },
+    {
+      "id": "3714",
+      "name": "Horner Ave at Delta St East Side",
+      "location": {
+        "latitude": 43.603745,
+        "longitude": -79.53581
+      }
+    },
+    {
+      "id": "3705",
+      "name": "Horner Ave at Thirtieth St",
+      "location": {
+        "latitude": 43.604156,
+        "longitude": -79.533871
+      }
+    },
+    {
+      "id": "3716",
+      "name": "Horner Ave at Edilou Dr",
+      "location": {
+        "latitude": 43.604679,
+        "longitude": -79.531509
+      }
+    },
+    {
+      "id": "3710",
+      "name": "Horner Ave at Belvia Rd",
+      "location": {
+        "latitude": 43.605324,
+        "longitude": -79.528711
+      }
+    },
+    {
+      "id": "3721",
+      "name": "Horner Ave at Fima Cres",
+      "location": {
+        "latitude": 43.60575,
+        "longitude": -79.526827
+      }
+    },
+    {
+      "id": "3725",
+      "name": "289 Horner Ave",
+      "location": {
+        "latitude": 43.606541,
+        "longitude": -79.523286
+      }
+    },
+    {
+      "id": "3723",
+      "name": "Horner Ave at Kipling Ave",
+      "location": {
+        "latitude": 43.607076,
+        "longitude": -79.520873
+      }
+    },
+    {
+      "id": "3719",
+      "name": "215 Horner Ave",
+      "location": {
+        "latitude": 43.60771,
+        "longitude": -79.517705
+      }
+    },
+    {
+      "id": "3709",
+      "name": "Toronto South Detention Centre",
+      "location": {
+        "latitude": 43.609555,
+        "longitude": -79.514632
+      }
+    },
+    {
+      "id": "3722",
+      "name": "Horner Ave at Judson St",
+      "location": {
+        "latitude": 43.611721,
+        "longitude": -79.51549
+      }
+    },
+    {
+      "id": "3950",
+      "name": "Judson St at Magnificent Rd",
+      "location": {
+        "latitude": 43.612785,
+        "longitude": -79.512331
+      }
+    },
+    {
+      "id": "3804",
+      "name": "Islington Ave at Judson St North Side",
+      "location": {
+        "latitude": 43.614039,
+        "longitude": -79.508392
+      }
+    },
+    {
+      "id": "13922",
+      "name": "791 Islington Ave",
+      "location": {
+        "latitude": 43.616802,
+        "longitude": -79.510286
+      }
+    },
+    {
+      "id": "3787",
+      "name": "Islington Ave at Evans Ave",
+      "location": {
+        "latitude": 43.618201,
+        "longitude": -79.510979
+      }
+    },
+    {
+      "id": "2728",
+      "name": "Islington Ave at The Queensway North Side",
+      "location": {
+        "latitude": 43.624047,
+        "longitude": -79.514742
+      }
+    },
+    {
+      "id": "2714",
+      "name": "Islington Ave at Athol Ave",
+      "location": {
+        "latitude": 43.626717,
+        "longitude": -79.51594
+      }
+    },
+    {
+      "id": "2713",
+      "name": "Islington Ave at Ambleside Ave",
+      "location": {
+        "latitude": 43.629214,
+        "longitude": -79.51696
+      }
+    },
+    {
+      "id": "3849",
+      "name": "Islington Ave at Titan Rd",
+      "location": {
+        "latitude": 43.630726,
+        "longitude": -79.51757
+      }
+    },
+    {
+      "id": "2726",
+      "name": "Islington Ave at Norseman St",
+      "location": {
+        "latitude": 43.634118,
+        "longitude": -79.51889
+      }
+    },
+    {
+      "id": "2730",
+      "name": "Islington Ave at Saybrook Ave",
+      "location": {
+        "latitude": 43.636325,
+        "longitude": -79.519856
+      }
+    },
+    {
+      "id": "2718",
+      "name": "Islington Ave at Bering Ave North Side",
+      "location": {
+        "latitude": 43.639611,
+        "longitude": -79.521176
+      }
+    },
+    {
+      "id": "2733",
+      "name": "Islington Ave at Van Dusen Blvd",
+      "location": {
+        "latitude": 43.641412,
+        "longitude": -79.521938
+      }
+    },
+    {
+      "id": "9901",
+      "name": "Islington Ave at Bloor St West North Side",
+      "location": {
+        "latitude": 43.64541,
+        "longitude": -79.523592
+      }
+    },
+    {
+      "id": "16045",
+      "name": "Islington Station",
+      "location": {
+        "latitude": 43.644815,
+        "longitude": -79.524752
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3384",
+      "next_station": "15805",
+      "value": 0.468,
+      "direction": "to Islington Station via Browns Line and Horner"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3710",
+      "next_station": "3721",
+      "value": 0.732,
+      "direction": "to Islington Station via Browns Line and Horner"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "3950",
+      "next_station": "3804",
+      "value": 0.812,
+      "direction": "to Islington Station via Browns Line and Horner"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "2713",
+      "next_station": "3849",
+      "value": 0.287,
+      "direction": "to Islington Station via Browns Line and Horner"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "16045",
+      "next_station": "9901",
+      "value": 0.0,
+      "direction": "to Long Branch Loop - Long Branch GO Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "3849",
+      "next_station": "2713",
+      "value": 0.713,
+      "direction": "to Long Branch Loop - Long Branch GO Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "3804",
+      "next_station": "3950",
+      "value": 0.188,
+      "direction": "to Long Branch Loop - Long Branch GO Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "3721",
+      "next_station": "3710",
+      "value": 0.268,
+      "direction": "to Long Branch Loop - Long Branch GO Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "15805",
+      "next_station": "3384",
+      "value": 0.532,
+      "direction": "to Long Branch Loop - Long Branch GO Station"
+    }
+  ]
+}

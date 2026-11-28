@@ -1,0 +1,205 @@
+{
+  "id": "ttc-bus-941",
+  "name": "Keele Express",
+  "short_name": "941",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 8.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14705",
+      "name": "Keele Station",
+      "location": {
+        "latitude": 43.655427,
+        "longitude": -79.459586
+      }
+    },
+    {
+      "id": "7886",
+      "name": "Keele St at Dundas St West",
+      "location": {
+        "latitude": 43.665275,
+        "longitude": -79.464376
+      }
+    },
+    {
+      "id": "7899",
+      "name": "Keele St at St Clair Ave West",
+      "location": {
+        "latitude": 43.672009,
+        "longitude": -79.467228
+      }
+    },
+    {
+      "id": "4509",
+      "name": "Old Weston Rd at St Clair Ave West North Side",
+      "location": {
+        "latitude": 43.673945,
+        "longitude": -79.463061
+      }
+    },
+    {
+      "id": "4024",
+      "name": "Keele St at Rogers Rd North Side",
+      "location": {
+        "latitude": 43.682632,
+        "longitude": -79.471717
+      }
+    },
+    {
+      "id": "3978",
+      "name": "Keele St at Donald Ave",
+      "location": {
+        "latitude": 43.684824,
+        "longitude": -79.472665
+      }
+    },
+    {
+      "id": "15998",
+      "name": "Keele St at Eglinton Ave West",
+      "location": {
+        "latitude": 43.689975,
+        "longitude": -79.474862
+      }
+    },
+    {
+      "id": "16581",
+      "name": "Keelesdale Station",
+      "location": {
+        "latitude": 43.691096,
+        "longitude": -79.474734
+      }
+    },
+    {
+      "id": "4002",
+      "name": "Keele St at Ingram Dr",
+      "location": {
+        "latitude": 43.699279,
+        "longitude": -79.475771
+      }
+    },
+    {
+      "id": "4007",
+      "name": "Keele St at Lawrence Ave West North Side",
+      "location": {
+        "latitude": 43.709426,
+        "longitude": -79.478013
+      }
+    },
+    {
+      "id": "3986",
+      "name": "Keele St at Falstaff Ave North Side",
+      "location": {
+        "latitude": 43.720613,
+        "longitude": -79.480557
+      }
+    },
+    {
+      "id": "9154",
+      "name": "Keele St at Wilson Ave North Side",
+      "location": {
+        "latitude": 43.72718,
+        "longitude": -79.481969
+      }
+    },
+    {
+      "id": "4047",
+      "name": "Keele St at Downsview Park Blvd",
+      "location": {
+        "latitude": 43.736856,
+        "longitude": -79.48436
+      }
+    },
+    {
+      "id": "7897",
+      "name": "Keele St at Sheppard Ave West North Side",
+      "location": {
+        "latitude": 43.745187,
+        "longitude": -79.486295
+      }
+    },
+    {
+      "id": "13924",
+      "name": "Keele St at St Regis Cres North Side",
+      "location": {
+        "latitude": 43.754893,
+        "longitude": -79.488713
+      }
+    },
+    {
+      "id": "9149",
+      "name": "Keele St at Finch Ave West North Side",
+      "location": {
+        "latitude": 43.764093,
+        "longitude": -79.490996
+      }
+    },
+    {
+      "id": "15653",
+      "name": "Keele St at Four Winds Dr - Finch West Station",
+      "location": {
+        "latitude": 43.765411,
+        "longitude": -79.491477
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7886",
+      "next_station": "7899",
+      "value": 0.575,
+      "direction": "to Finch West Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16581",
+      "next_station": "4002",
+      "value": 0.351,
+      "direction": "to Finch West Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "3986",
+      "next_station": "9154",
+      "value": 0.305,
+      "direction": "to Finch West Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "7897",
+      "next_station": "13924",
+      "value": 0.617,
+      "direction": "to Finch West Station via Keelesdale Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "13924",
+      "next_station": "7897",
+      "value": 0.383,
+      "direction": "to Keele Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "9154",
+      "next_station": "3986",
+      "value": 0.695,
+      "direction": "to Keele Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "4002",
+      "next_station": "16581",
+      "value": 0.649,
+      "direction": "to Keele Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "7899",
+      "next_station": "7886",
+      "value": 0.425,
+      "direction": "to Keele Station"
+    }
+  ]
+}

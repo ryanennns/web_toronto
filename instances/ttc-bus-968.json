@@ -1,0 +1,151 @@
+{
+  "id": "ttc-bus-968",
+  "name": "Warden Express",
+  "short_name": "968",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 6.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16643",
+      "name": "Warden Station",
+      "location": {
+        "latitude": 43.711198,
+        "longitude": -79.280529
+      }
+    },
+    {
+      "id": "8563",
+      "name": "Warden Ave at Fairfax Cres",
+      "location": {
+        "latitude": 43.716096,
+        "longitude": -79.282539
+      }
+    },
+    {
+      "id": "8551",
+      "name": "Warden Ave at Comstock Rd",
+      "location": {
+        "latitude": 43.721444,
+        "longitude": -79.284808
+      }
+    },
+    {
+      "id": "8557",
+      "name": "Warden Ave at Eglinton Ave East",
+      "location": {
+        "latitude": 43.727494,
+        "longitude": -79.287359
+      }
+    },
+    {
+      "id": "8530",
+      "name": "Warden Ave at Ashtonbee Rd",
+      "location": {
+        "latitude": 43.730551,
+        "longitude": -79.288567
+      }
+    },
+    {
+      "id": "8581",
+      "name": "Warden Ave at Lawrence Ave East",
+      "location": {
+        "latitude": 43.745093,
+        "longitude": -79.29451
+      }
+    },
+    {
+      "id": "8560",
+      "name": "Warden Ave at Ellesmere Rd",
+      "location": {
+        "latitude": 43.760997,
+        "longitude": -79.300528
+      }
+    },
+    {
+      "id": "8598",
+      "name": "Warden Ave at Sheppard Ave East",
+      "location": {
+        "latitude": 43.778574,
+        "longitude": -79.307628
+      }
+    },
+    {
+      "id": "8565",
+      "name": "Warden Ave at Finch Ave East",
+      "location": {
+        "latitude": 43.796614,
+        "longitude": -79.315507
+      }
+    },
+    {
+      "id": "8589",
+      "name": "Warden Ave at McNicoll Ave North Side",
+      "location": {
+        "latitude": 43.806712,
+        "longitude": -79.321025
+      }
+    },
+    {
+      "id": "10535",
+      "name": "Warden Ave at Steeles Ave East",
+      "location": {
+        "latitude": 43.819365,
+        "longitude": -79.324229
+      }
+    },
+    {
+      "id": "13462",
+      "name": "Warden Loop at Steeles Ave East",
+      "location": {
+        "latitude": 43.82097,
+        "longitude": -79.325087
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8557",
+      "next_station": "8530",
+      "value": 0.648,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "8560",
+      "next_station": "8598",
+      "value": 0.295,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "8565",
+      "next_station": "8589",
+      "value": 0.585,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8589",
+      "next_station": "8565",
+      "value": 0.415,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "8598",
+      "next_station": "8560",
+      "value": 0.705,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "8530",
+      "next_station": "8557",
+      "value": 0.352,
+      "direction": "to Warden Station"
+    }
+  ]
+}

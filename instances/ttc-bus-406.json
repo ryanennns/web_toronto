@@ -1,0 +1,195 @@
+{
+  "id": "ttc-bus-406",
+  "name": "Scarborough-Guildwood",
+  "short_name": "406",
+  "mode": "bus",
+  "color": "#6D6E71",
+  "max_active_vehicles": 2.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "16714",
+      "name": "130 Westlake Rd - Guildwood Station",
+      "location": {
+        "latitude": 43.75477,
+        "longitude": -79.19763
+      }
+    },
+    {
+      "id": "16713",
+      "name": "123 Guildwood Pkwy - Guildwood Village Shopping Centre",
+      "location": {
+        "latitude": 43.746736,
+        "longitude": -79.200899
+      }
+    },
+    {
+      "id": "11372",
+      "name": "Guildwood Pkwy at Kingston Rd",
+      "location": {
+        "latitude": 43.74921,
+        "longitude": -79.204867
+      }
+    },
+    {
+      "id": "16715",
+      "name": "452 Scarborough Golf Club Rd - Masaryktown Homes",
+      "location": {
+        "latitude": 43.755096,
+        "longitude": -79.214548
+      }
+    },
+    {
+      "id": "16712",
+      "name": "450B Scarborough Golf Club Rd - Masaryktown Residences",
+      "location": {
+        "latitude": 43.754762,
+        "longitude": -79.217431
+      }
+    },
+    {
+      "id": "16711",
+      "name": "225 Confederation Dr - Cedar Ridge Creative Centre",
+      "location": {
+        "latitude": 43.757605,
+        "longitude": -79.206911
+      }
+    },
+    {
+      "id": "11093",
+      "name": "Scarborough Golf Club Rd at Lawrence Ave East North Side",
+      "location": {
+        "latitude": 43.762492,
+        "longitude": -79.215713
+      }
+    },
+    {
+      "id": "16710",
+      "name": "3750 Lawrence Ave East - Giant Tiger",
+      "location": {
+        "latitude": 43.762542,
+        "longitude": -79.215121
+      }
+    },
+    {
+      "id": "11094",
+      "name": "Scarborough Golf Club Rd at Chandler Dr",
+      "location": {
+        "latitude": 43.764833,
+        "longitude": -79.21653
+      }
+    },
+    {
+      "id": "11095",
+      "name": "Scarborough Golf Club Rd at Mossbank Dr",
+      "location": {
+        "latitude": 43.76743,
+        "longitude": -79.217576
+      }
+    },
+    {
+      "id": "16799",
+      "name": "Brimorton Dr at Jeffton Cres",
+      "location": {
+        "latitude": 43.770341,
+        "longitude": -79.219999
+      }
+    },
+    {
+      "id": "16801",
+      "name": "Brimorton Dr at Gaitwin Pl West Side",
+      "location": {
+        "latitude": 43.773715,
+        "longitude": -79.22382
+      }
+    },
+    {
+      "id": "16165",
+      "name": "Brimorton Dr at Markham Rd",
+      "location": {
+        "latitude": 43.773615,
+        "longitude": -79.230455
+      }
+    },
+    {
+      "id": "16803",
+      "name": "Brimorton Dr at Amberjack Blvd",
+      "location": {
+        "latitude": 43.770789,
+        "longitude": -79.235711
+      }
+    },
+    {
+      "id": "16169",
+      "name": "Brimorton Dr at Bellamy Rd N",
+      "location": {
+        "latitude": 43.767583,
+        "longitude": -79.238973
+      }
+    },
+    {
+      "id": "16175",
+      "name": "Brimorton Dr at McCowan Rd",
+      "location": {
+        "latitude": 43.765558,
+        "longitude": -79.248504
+      }
+    },
+    {
+      "id": "5671",
+      "name": "McCowan Rd at Huronia Gate",
+      "location": {
+        "latitude": 43.768414,
+        "longitude": -79.249994
+      }
+    },
+    {
+      "id": "16709",
+      "name": "1255 McCowan Rd - Freshco",
+      "location": {
+        "latitude": 43.773847,
+        "longitude": -79.251303
+      }
+    },
+    {
+      "id": "15723",
+      "name": "156 Borough Dr - Scarborough Civic Centre and Library",
+      "location": {
+        "latitude": 43.772889,
+        "longitude": -79.256472
+      }
+    },
+    {
+      "id": "16708",
+      "name": "Walmart Scarborough Town Centre",
+      "location": {
+        "latitude": 43.77757,
+        "longitude": -79.258592
+      }
+    },
+    {
+      "id": "14769",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774322,
+        "longitude": -79.257944
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "11095",
+      "next_station": "16799",
+      "value": 0.571,
+      "direction": "to Scarborough Centre Stn"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16799",
+      "next_station": "11095",
+      "value": 0.429,
+      "direction": "to 130 Westlake Rd - Guildwood Station"
+    }
+  ]
+}

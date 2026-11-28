@@ -1,0 +1,371 @@
+{
+  "id": "ttc-bus-343",
+  "name": "Kennedy",
+  "short_name": "343",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "16393",
+      "name": "Kennedy Station - Platform B",
+      "location": {
+        "latitude": 43.731995,
+        "longitude": -79.262851
+      }
+    },
+    {
+      "id": "2280",
+      "name": "Eglinton Ave East at Kennedy Rd",
+      "location": {
+        "latitude": 43.732385,
+        "longitude": -79.267636
+      }
+    },
+    {
+      "id": "4129",
+      "name": "Kennedy Rd at Treverton Dr North Side",
+      "location": {
+        "latitude": 43.73445,
+        "longitude": -79.268738
+      }
+    },
+    {
+      "id": "4126",
+      "name": "Kennedy Rd at Stratton Ave",
+      "location": {
+        "latitude": 43.737942,
+        "longitude": -79.270186
+      }
+    },
+    {
+      "id": "4068",
+      "name": "879 Kennedy Rd",
+      "location": {
+        "latitude": 43.739873,
+        "longitude": -79.270997
+      }
+    },
+    {
+      "id": "4117",
+      "name": "Kennedy Rd at Ranstone Gardens",
+      "location": {
+        "latitude": 43.742091,
+        "longitude": -79.271893
+      }
+    },
+    {
+      "id": "4115",
+      "name": "Kennedy Rd at Radnor Ave",
+      "location": {
+        "latitude": 43.745861,
+        "longitude": -79.273417
+      }
+    },
+    {
+      "id": "4083",
+      "name": "Kennedy Rd at Flora Dr",
+      "location": {
+        "latitude": 43.748144,
+        "longitude": -79.274372
+      }
+    },
+    {
+      "id": "4095",
+      "name": "Kennedy Rd at Lawrence Ave East",
+      "location": {
+        "latitude": 43.749286,
+        "longitude": -79.274696
+      }
+    },
+    {
+      "id": "16724",
+      "name": "Kennedy Rd at Wickware Gt",
+      "location": {
+        "latitude": 43.753141,
+        "longitude": -79.276131
+      }
+    },
+    {
+      "id": "4085",
+      "name": "Kennedy Rd at Forbes Rd",
+      "location": {
+        "latitude": 43.75534,
+        "longitude": -79.276894
+      }
+    },
+    {
+      "id": "4123",
+      "name": "Kennedy Rd at Shropshire Dr North Side",
+      "location": {
+        "latitude": 43.757678,
+        "longitude": -79.277851
+      }
+    },
+    {
+      "id": "4102",
+      "name": "Kennedy Rd at Munham Gate",
+      "location": {
+        "latitude": 43.759165,
+        "longitude": -79.278473
+      }
+    },
+    {
+      "id": "4073",
+      "name": "Kennedy Rd at Brigstock Rd",
+      "location": {
+        "latitude": 43.761387,
+        "longitude": -79.279261
+      }
+    },
+    {
+      "id": "16377",
+      "name": "Kennedy Rd at Ellesmere Rd North Side",
+      "location": {
+        "latitude": 43.7665,
+        "longitude": -79.281074
+      }
+    },
+    {
+      "id": "4113",
+      "name": "Kennedy Rd at Progress Ave",
+      "location": {
+        "latitude": 43.769265,
+        "longitude": -79.282028
+      }
+    },
+    {
+      "id": "4094",
+      "name": "Kennedy Rd at Antrim Cres",
+      "location": {
+        "latitude": 43.771564,
+        "longitude": -79.282938
+      }
+    },
+    {
+      "id": "4127",
+      "name": "Kennedy Rd at Village Green Sq North Side",
+      "location": {
+        "latitude": 43.777591,
+        "longitude": -79.285448
+      }
+    },
+    {
+      "id": "4109",
+      "name": "Kennedy Rd at Cowdray Crt",
+      "location": {
+        "latitude": 43.780431,
+        "longitude": -79.286698
+      }
+    },
+    {
+      "id": "4074",
+      "name": "Kennedy Rd at Collingwood St",
+      "location": {
+        "latitude": 43.781615,
+        "longitude": -79.287209
+      }
+    },
+    {
+      "id": "4121",
+      "name": "Kennedy Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.783126,
+        "longitude": -79.287936
+      }
+    },
+    {
+      "id": "4111",
+      "name": "Kennedy Rd at Cardwell Ave",
+      "location": {
+        "latitude": 43.785629,
+        "longitude": -79.289243
+      }
+    },
+    {
+      "id": "16412",
+      "name": "2425 Kennedy Rd",
+      "location": {
+        "latitude": 43.788091,
+        "longitude": -79.290362
+      }
+    },
+    {
+      "id": "4089",
+      "name": "Kennedy Rd at Havendale Rd",
+      "location": {
+        "latitude": 43.791022,
+        "longitude": -79.291521
+      }
+    },
+    {
+      "id": "4098",
+      "name": "Kennedy Rd at Linwood Ave",
+      "location": {
+        "latitude": 43.79345,
+        "longitude": -79.29257
+      }
+    },
+    {
+      "id": "4090",
+      "name": "Kennedy Rd at Huntingwood Dr",
+      "location": {
+        "latitude": 43.79502,
+        "longitude": -79.293198
+      }
+    },
+    {
+      "id": "4104",
+      "name": "Kennedy Rd at Norcap Ave",
+      "location": {
+        "latitude": 43.797157,
+        "longitude": -79.294171
+      }
+    },
+    {
+      "id": "4070",
+      "name": "Kennedy Rd at Bellbrook Rd",
+      "location": {
+        "latitude": 43.798949,
+        "longitude": -79.294947
+      }
+    },
+    {
+      "id": "4081",
+      "name": "Kennedy Rd at Finch Ave East",
+      "location": {
+        "latitude": 43.801081,
+        "longitude": -79.296199
+      }
+    },
+    {
+      "id": "4130",
+      "name": "Kennedy Rd at Trojan Gate",
+      "location": {
+        "latitude": 43.803763,
+        "longitude": -79.298004
+      }
+    },
+    {
+      "id": "4077",
+      "name": "Kennedy Rd at Dancy Ave North Side",
+      "location": {
+        "latitude": 43.8059,
+        "longitude": -79.298967
+      }
+    },
+    {
+      "id": "4066",
+      "name": "3015 Kennedy Rd",
+      "location": {
+        "latitude": 43.807613,
+        "longitude": -79.29975
+      }
+    },
+    {
+      "id": "10600",
+      "name": "Kennedy Rd at Perthshire St",
+      "location": {
+        "latitude": 43.808773,
+        "longitude": -79.300277
+      }
+    },
+    {
+      "id": "11562",
+      "name": "Kennedy Rd at McNicoll Ave",
+      "location": {
+        "latitude": 43.811954,
+        "longitude": -79.301706
+      }
+    },
+    {
+      "id": "14421",
+      "name": "3223 Kennedy Rd",
+      "location": {
+        "latitude": 43.815041,
+        "longitude": -79.30302
+      }
+    },
+    {
+      "id": "4067",
+      "name": "3241 Kennedy Rd",
+      "location": {
+        "latitude": 43.816765,
+        "longitude": -79.303797
+      }
+    },
+    {
+      "id": "10036",
+      "name": "Kennedy Rd at Passmore Ave North Side",
+      "location": {
+        "latitude": 43.818875,
+        "longitude": -79.304769
+      }
+    },
+    {
+      "id": "10037",
+      "name": "3447 Kennedy Rd",
+      "location": {
+        "latitude": 43.821059,
+        "longitude": -79.305678
+      }
+    },
+    {
+      "id": "10511",
+      "name": "Kennedy Rd at Steeles Ave East",
+      "location": {
+        "latitude": 43.823521,
+        "longitude": -79.3068
+      }
+    },
+    {
+      "id": "14256",
+      "name": "Steeles Ave East at Redlea Ave",
+      "location": {
+        "latitude": 43.823929,
+        "longitude": -79.30533
+      }
+    },
+    {
+      "id": "10478",
+      "name": "Steeles Ave East at Milliken GO Station",
+      "location": {
+        "latitude": 43.824582,
+        "longitude": -79.302567
+      }
+    },
+    {
+      "id": "9781",
+      "name": "Steeles Ave East at Silver Star Blvd",
+      "location": {
+        "latitude": 43.825065,
+        "longitude": -79.300444
+      }
+    },
+    {
+      "id": "11251",
+      "name": "Midland Ave at Steeles Ave East South Side",
+      "location": {
+        "latitude": 43.825426,
+        "longitude": -79.297157
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "4085",
+      "next_station": "4123",
+      "value": 0.67,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "10600",
+      "next_station": "4066",
+      "value": 0.33,
+      "direction": "to Kennedy Station - Platform B"
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "id": "ttc-bus-108",
+  "name": "Driftwood",
+  "short_name": "108",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 9.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14660",
+      "name": "Sheppard West Station",
+      "location": {
+        "latitude": 43.749209,
+        "longitude": -79.462434
+      }
+    },
+    {
+      "id": "7275",
+      "name": "Sheppard Ave West at Dufferin St - Sheppard West Station",
+      "location": {
+        "latitude": 43.750543,
+        "longitude": -79.462607
+      }
+    },
+    {
+      "id": "4596",
+      "name": "Sheppard Ave West at Kodiak Cres (South)",
+      "location": {
+        "latitude": 43.751865,
+        "longitude": -79.466919
+      }
+    },
+    {
+      "id": "6076",
+      "name": "Sheppard Ave West at Kodiak Cres (North)",
+      "location": {
+        "latitude": 43.753967,
+        "longitude": -79.469364
+      }
+    },
+    {
+      "id": "3108",
+      "name": "Sheppard Ave West at Chesswood Dr",
+      "location": {
+        "latitude": 43.755612,
+        "longitude": -79.473803
+      }
+    },
+    {
+      "id": "3106",
+      "name": "Sheppard Ave West at Bakersfield St West Side - Downsview Park Station",
+      "location": {
+        "latitude": 43.754319,
+        "longitude": -79.480593
+      }
+    },
+    {
+      "id": "3113",
+      "name": "Sheppard Ave West at Tuscan Gate",
+      "location": {
+        "latitude": 43.752994,
+        "longitude": -79.482768
+      }
+    },
+    {
+      "id": "4678",
+      "name": "Tuscan Gate at St Regis Cres (South)",
+      "location": {
+        "latitude": 43.75434,
+        "longitude": -79.483884
+      }
+    },
+    {
+      "id": "3124",
+      "name": "St Regis Cres at St Regis Cres North West Side",
+      "location": {
+        "latitude": 43.755144,
+        "longitude": -79.486134
+      }
+    },
+    {
+      "id": "3123",
+      "name": "St Regis Cres at Keele St",
+      "location": {
+        "latitude": 43.754743,
+        "longitude": -79.487887
+      }
+    },
+    {
+      "id": "2668",
+      "name": "Grandravine Dr at Keele St West Side",
+      "location": {
+        "latitude": 43.751972,
+        "longitude": -79.488763
+      }
+    },
+    {
+      "id": "7797",
+      "name": "Grandravine Dr at Derrydown Rd",
+      "location": {
+        "latitude": 43.753035,
+        "longitude": -79.491497
+      }
+    },
+    {
+      "id": "2672",
+      "name": "Grandravine Dr at Sentinel Rd",
+      "location": {
+        "latitude": 43.751779,
+        "longitude": -79.495535
+      }
+    },
+    {
+      "id": "16729",
+      "name": "Sentinel Rd at Stilecroft Dr North",
+      "location": {
+        "latitude": 43.750224,
+        "longitude": -79.494148
+      }
+    },
+    {
+      "id": "16728",
+      "name": "Sentinel Rd at Dovehouse Ave",
+      "location": {
+        "latitude": 43.748298,
+        "longitude": -79.493172
+      }
+    },
+    {
+      "id": "9228",
+      "name": "Sentinel Rd at Fredrick Mowat Lane South Side",
+      "location": {
+        "latitude": 43.745652,
+        "longitude": -79.492501
+      }
+    },
+    {
+      "id": "6064",
+      "name": "Sheppard Ave West at Northwood Park",
+      "location": {
+        "latitude": 43.742758,
+        "longitude": -79.496344
+      }
+    },
+    {
+      "id": "9210",
+      "name": "Arleta Ave at Sheppard Ave West North Side",
+      "location": {
+        "latitude": 43.74196,
+        "longitude": -79.501534
+      }
+    },
+    {
+      "id": "9211",
+      "name": "Arleta Ave at Tina Crt",
+      "location": {
+        "latitude": 43.743611,
+        "longitude": -79.501445
+      }
+    },
+    {
+      "id": "9212",
+      "name": "Arleta Ave at John Lindsay Crt",
+      "location": {
+        "latitude": 43.745646,
+        "longitude": -79.501779
+      }
+    },
+    {
+      "id": "9214",
+      "name": "Arleta Ave at Medal Lane",
+      "location": {
+        "latitude": 43.747718,
+        "longitude": -79.506309
+      }
+    },
+    {
+      "id": "9215",
+      "name": "Arleta Ave at Grandravine Dr",
+      "location": {
+        "latitude": 43.747969,
+        "longitude": -79.507845
+      }
+    },
+    {
+      "id": "2663",
+      "name": "Grandravine Dr at Driftwood Ave",
+      "location": {
+        "latitude": 43.749177,
+        "longitude": -79.510228
+      }
+    },
+    {
+      "id": "2012",
+      "name": "Driftwood Ave at Yorkwoods Gate",
+      "location": {
+        "latitude": 43.751397,
+        "longitude": -79.512586
+      }
+    },
+    {
+      "id": "2009",
+      "name": "Driftwood Ave at Yewtree Blvd",
+      "location": {
+        "latitude": 43.755335,
+        "longitude": -79.514038
+      }
+    },
+    {
+      "id": "1999",
+      "name": "Driftwood Ave at Finch Ave West",
+      "location": {
+        "latitude": 43.757895,
+        "longitude": -79.513233
+      }
+    },
+    {
+      "id": "2007",
+      "name": "Driftwood Ave at Wilmont Dr",
+      "location": {
+        "latitude": 43.759758,
+        "longitude": -79.515958
+      }
+    },
+    {
+      "id": "15617",
+      "name": "Driftwood Ave at Stong Crt",
+      "location": {
+        "latitude": 43.761808,
+        "longitude": -79.516865
+      }
+    },
+    {
+      "id": "15616",
+      "name": "Driftwood Ave at Laskay Cres East",
+      "location": {
+        "latitude": 43.76313,
+        "longitude": -79.515517
+      }
+    },
+    {
+      "id": "15615",
+      "name": "Driftwood Ave at Niska Rd North Side",
+      "location": {
+        "latitude": 43.766021,
+        "longitude": -79.511534
+      }
+    },
+    {
+      "id": "15614",
+      "name": "Driftwood Ave at Driftwood Crt",
+      "location": {
+        "latitude": 43.767316,
+        "longitude": -79.514506
+      }
+    },
+    {
+      "id": "15613",
+      "name": "Driftwood Ave at Jane St",
+      "location": {
+        "latitude": 43.765998,
+        "longitude": -79.519426
+      }
+    },
+    {
+      "id": "13618",
+      "name": "Shoreham Dr at Shoreham Crt",
+      "location": {
+        "latitude": 43.769044,
+        "longitude": -79.518791
+      }
+    },
+    {
+      "id": "12658",
+      "name": "Murray Ross Pkwy at Shoreham Dr North Side - Aviva Centre",
+      "location": {
+        "latitude": 43.772235,
+        "longitude": -79.513864
+      }
+    },
+    {
+      "id": "1592",
+      "name": "Steeles Ave West at Murray Ross Pkwy East Side",
+      "location": {
+        "latitude": 43.776344,
+        "longitude": -79.516416
+      }
+    },
+    {
+      "id": "1601",
+      "name": "Steeles Ave West at Northwest Gate East Side",
+      "location": {
+        "latitude": 43.777721,
+        "longitude": -79.510466
+      }
+    },
+    {
+      "id": "15575",
+      "name": "Pioneer Village Station",
+      "location": {
+        "latitude": 43.776939,
+        "longitude": -79.509883
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3108",
+      "next_station": "3106",
+      "value": 0.02,
+      "direction": "to Pioneer Village Station via Grandravine"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16729",
+      "next_station": "16728",
+      "value": 0.243,
+      "direction": "to Pioneer Village Station via Grandravine"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "9215",
+      "next_station": "2663",
+      "value": 0.736,
+      "direction": "to Pioneer Village Station via Grandravine"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "15615",
+      "next_station": "15614",
+      "value": 0.683,
+      "direction": "to Pioneer Village Station via Grandravine"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "15575",
+      "next_station": "1601",
+      "value": 0.0,
+      "direction": "to Sheppard West Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "15614",
+      "next_station": "15615",
+      "value": 0.317,
+      "direction": "to Sheppard West Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "2663",
+      "next_station": "9215",
+      "value": 0.264,
+      "direction": "to Sheppard West Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "16728",
+      "next_station": "16729",
+      "value": 0.757,
+      "direction": "to Sheppard West Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "3106",
+      "next_station": "3108",
+      "value": 0.98,
+      "direction": "to Sheppard West Station"
+    }
+  ]
+}

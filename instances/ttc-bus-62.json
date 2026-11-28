@@ -1,0 +1,250 @@
+{
+  "id": "ttc-bus-62",
+  "name": "Mortimer",
+  "short_name": "62",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14739",
+      "name": "Main Street Station",
+      "location": {
+        "latitude": 43.689215,
+        "longitude": -79.301272
+      }
+    },
+    {
+      "id": "5006",
+      "name": "Doncaster Ave at Main St West Side",
+      "location": {
+        "latitude": 43.691659,
+        "longitude": -79.303796
+      }
+    },
+    {
+      "id": "16684",
+      "name": "Chisholm Ave at Orley Ave",
+      "location": {
+        "latitude": 43.69268,
+        "longitude": -79.304958
+      }
+    },
+    {
+      "id": "4869",
+      "name": "Chisholm Ave at Lumsden Ave",
+      "location": {
+        "latitude": 43.694463,
+        "longitude": -79.305743
+      }
+    },
+    {
+      "id": "2852",
+      "name": "Lumsden Ave at Westlake Ave",
+      "location": {
+        "latitude": 43.694557,
+        "longitude": -79.307848
+      }
+    },
+    {
+      "id": "5524",
+      "name": "Lumsden Ave at Gledhill Ave",
+      "location": {
+        "latitude": 43.693844,
+        "longitude": -79.310953
+      }
+    },
+    {
+      "id": "5794",
+      "name": "Mortimer Ave at Woodbine Ave West Side",
+      "location": {
+        "latitude": 43.692559,
+        "longitude": -79.316192
+      }
+    },
+    {
+      "id": "5797",
+      "name": "Mortimer Ave at Woodmount Ave",
+      "location": {
+        "latitude": 43.692042,
+        "longitude": -79.318088
+      }
+    },
+    {
+      "id": "5780",
+      "name": "Mortimer Ave at Glebemount Ave",
+      "location": {
+        "latitude": 43.691522,
+        "longitude": -79.320499
+      }
+    },
+    {
+      "id": "5778",
+      "name": "Mortimer Ave at Dunkirk Rd",
+      "location": {
+        "latitude": 43.691303,
+        "longitude": -79.323192
+      }
+    },
+    {
+      "id": "5773",
+      "name": "Mortimer Ave at Coxwell Ave West Side - Michael Garron Hospital",
+      "location": {
+        "latitude": 43.69056,
+        "longitude": -79.327056
+      }
+    },
+    {
+      "id": "5792",
+      "name": "Mortimer Ave at Roosevelt Rd",
+      "location": {
+        "latitude": 43.690015,
+        "longitude": -79.329302
+      }
+    },
+    {
+      "id": "5786",
+      "name": "Mortimer Ave at Linsmore Cres",
+      "location": {
+        "latitude": 43.689443,
+        "longitude": -79.332075
+      }
+    },
+    {
+      "id": "5782",
+      "name": "Mortimer Ave at Greenwood Ave",
+      "location": {
+        "latitude": 43.688722,
+        "longitude": -79.335354
+      }
+    },
+    {
+      "id": "5783",
+      "name": "Mortimer Ave at Inwood Ave West Side",
+      "location": {
+        "latitude": 43.688157,
+        "longitude": -79.338093
+      }
+    },
+    {
+      "id": "5777",
+      "name": "Mortimer Ave at Donlands Ave",
+      "location": {
+        "latitude": 43.687734,
+        "longitude": -79.339921
+      }
+    },
+    {
+      "id": "5775",
+      "name": "Mortimer Ave at Dewhurst Blvd",
+      "location": {
+        "latitude": 43.68702,
+        "longitude": -79.342498
+      }
+    },
+    {
+      "id": "5799",
+      "name": "Mortimer Ave at Woodycrest Ave",
+      "location": {
+        "latitude": 43.686686,
+        "longitude": -79.344244
+      }
+    },
+    {
+      "id": "5791",
+      "name": "Mortimer Ave at Pape Ave",
+      "location": {
+        "latitude": 43.68585,
+        "longitude": -79.347273
+      }
+    },
+    {
+      "id": "5770",
+      "name": "Mortimer Ave at Carlaw Ave",
+      "location": {
+        "latitude": 43.685367,
+        "longitude": -79.349689
+      }
+    },
+    {
+      "id": "5789",
+      "name": "Mortimer Ave at Logan Ave",
+      "location": {
+        "latitude": 43.684951,
+        "longitude": -79.351821
+      }
+    },
+    {
+      "id": "5768",
+      "name": "Mortimer Ave at Burley Ave",
+      "location": {
+        "latitude": 43.684444,
+        "longitude": -79.3544
+      }
+    },
+    {
+      "id": "659",
+      "name": "Broadview Ave at Pottery Rd South Side",
+      "location": {
+        "latitude": 43.683554,
+        "longitude": -79.357145
+      }
+    },
+    {
+      "id": "651",
+      "name": "Broadview Ave at Chester Hill Rd",
+      "location": {
+        "latitude": 43.681397,
+        "longitude": -79.357724
+      }
+    },
+    {
+      "id": "649",
+      "name": "876 Broadview Ave",
+      "location": {
+        "latitude": 43.679749,
+        "longitude": -79.358155
+      }
+    },
+    {
+      "id": "660",
+      "name": "Broadview Ave at Pretoria Ave",
+      "location": {
+        "latitude": 43.678521,
+        "longitude": -79.358476
+      }
+    },
+    {
+      "id": "14635",
+      "name": "Broadview Station",
+      "location": {
+        "latitude": 43.677011,
+        "longitude": -79.358044
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "5797",
+      "next_station": "5780",
+      "value": 0.924,
+      "direction": "to Broadview Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14635",
+      "next_station": "660",
+      "value": 0.0,
+      "direction": "to Main Street Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "5780",
+      "next_station": "5797",
+      "value": 0.076,
+      "direction": "to Main Street Station"
+    }
+  ]
+}

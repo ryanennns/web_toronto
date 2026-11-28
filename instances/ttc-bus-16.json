@@ -1,0 +1,436 @@
+{
+  "id": "ttc-bus-16",
+  "name": "McCowan",
+  "short_name": "16",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 9.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14758",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774257,
+        "longitude": -79.258185
+      }
+    },
+    {
+      "id": "16645",
+      "name": "McCowan Rd at Town Centre Crt South Side",
+      "location": {
+        "latitude": 43.774229,
+        "longitude": -79.252204
+      }
+    },
+    {
+      "id": "5666",
+      "name": "McCowan Rd at Ellesmere Rd South Side",
+      "location": {
+        "latitude": 43.77154,
+        "longitude": -79.251482
+      }
+    },
+    {
+      "id": "5670",
+      "name": "McCowan Rd at Hurley Cres South Side",
+      "location": {
+        "latitude": 43.768651,
+        "longitude": -79.250339
+      }
+    },
+    {
+      "id": "5664",
+      "name": "McCowan Rd at Brimorton Dr",
+      "location": {
+        "latitude": 43.765576,
+        "longitude": -79.249121
+      }
+    },
+    {
+      "id": "5675",
+      "name": "McCowan Rd at Meldazy Dr (North)",
+      "location": {
+        "latitude": 43.763591,
+        "longitude": -79.248343
+      }
+    },
+    {
+      "id": "5676",
+      "name": "McCowan Rd at Meldazy Dr (South)",
+      "location": {
+        "latitude": 43.762072,
+        "longitude": -79.247759
+      }
+    },
+    {
+      "id": "5678",
+      "name": "McCowan Rd at St Andrews Rd",
+      "location": {
+        "latitude": 43.760142,
+        "longitude": -79.247004
+      }
+    },
+    {
+      "id": "5662",
+      "name": "McCowan Rd at Benleigh Dr",
+      "location": {
+        "latitude": 43.75845,
+        "longitude": -79.246336
+      }
+    },
+    {
+      "id": "16864",
+      "name": "McCowan Rd at Lawrence Ave East - Scarborough General Hospital",
+      "location": {
+        "latitude": 43.755167,
+        "longitude": -79.245556
+      }
+    },
+    {
+      "id": "5669",
+      "name": "McCowan Rd at Hollyhedge Dr (North) South Side",
+      "location": {
+        "latitude": 43.753308,
+        "longitude": -79.244715
+      }
+    },
+    {
+      "id": "4937",
+      "name": "Danforth Rd at Barrymore Rd",
+      "location": {
+        "latitude": 43.750508,
+        "longitude": -79.244527
+      }
+    },
+    {
+      "id": "4963",
+      "name": "Danforth Rd at Seminole Ave",
+      "location": {
+        "latitude": 43.747921,
+        "longitude": -79.244648
+      }
+    },
+    {
+      "id": "4966",
+      "name": "Danforth Rd at Tansley Ave South Side",
+      "location": {
+        "latitude": 43.746116,
+        "longitude": -79.244702
+      }
+    },
+    {
+      "id": "4961",
+      "name": "Danforth Rd at Savarin St",
+      "location": {
+        "latitude": 43.743307,
+        "longitude": -79.245123
+      }
+    },
+    {
+      "id": "4936",
+      "name": "1290 Danforth Rd",
+      "location": {
+        "latitude": 43.740746,
+        "longitude": -79.245627
+      }
+    },
+    {
+      "id": "4969",
+      "name": "Danforth Rd at Wetherby Dr",
+      "location": {
+        "latitude": 43.739556,
+        "longitude": -79.245634
+      }
+    },
+    {
+      "id": "4942",
+      "name": "Danforth Rd at Eglinton Ave East",
+      "location": {
+        "latitude": 43.737276,
+        "longitude": -79.24626
+      }
+    },
+    {
+      "id": "4949",
+      "name": "Danforth Rd at Horton Blvd",
+      "location": {
+        "latitude": 43.73601,
+        "longitude": -79.247026
+      }
+    },
+    {
+      "id": "4938",
+      "name": "Danforth Rd at Brimley Rd West Side",
+      "location": {
+        "latitude": 43.734996,
+        "longitude": -79.247684
+      }
+    },
+    {
+      "id": "4959",
+      "name": "Danforth Rd at Neston Ave West Side",
+      "location": {
+        "latitude": 43.733175,
+        "longitude": -79.248928
+      }
+    },
+    {
+      "id": "16477",
+      "name": "Danforth Rd at Falmouth Ave",
+      "location": {
+        "latitude": 43.730828,
+        "longitude": -79.250888
+      }
+    },
+    {
+      "id": "15031",
+      "name": "Danforth Rd at Winter Ave",
+      "location": {
+        "latitude": 43.729586,
+        "longitude": -79.251749
+      }
+    },
+    {
+      "id": "4951",
+      "name": "Danforth Rd at Wolfe Ave",
+      "location": {
+        "latitude": 43.727577,
+        "longitude": -79.25269
+      }
+    },
+    {
+      "id": "4957",
+      "name": "Danforth Rd at Midland Ave",
+      "location": {
+        "latitude": 43.725436,
+        "longitude": -79.253783
+      }
+    },
+    {
+      "id": "4956",
+      "name": "Danforth Rd at Magnolia Ave",
+      "location": {
+        "latitude": 43.722968,
+        "longitude": -79.255585
+      }
+    },
+    {
+      "id": "4954",
+      "name": "Danforth Rd at Linden Ave",
+      "location": {
+        "latitude": 43.721087,
+        "longitude": -79.257054
+      }
+    },
+    {
+      "id": "4948",
+      "name": "Danforth Rd at Hart Ave",
+      "location": {
+        "latitude": 43.718938,
+        "longitude": -79.25874
+      }
+    },
+    {
+      "id": "4965",
+      "name": "Danforth Rd at St Clair Ave East",
+      "location": {
+        "latitude": 43.717008,
+        "longitude": -79.25993
+      }
+    },
+    {
+      "id": "1563",
+      "name": "St Clair Ave East at Kennedy Rd",
+      "location": {
+        "latitude": 43.716705,
+        "longitude": -79.261083
+      }
+    },
+    {
+      "id": "1568",
+      "name": "St Clair Ave East at Marsh Rd",
+      "location": {
+        "latitude": 43.715953,
+        "longitude": -79.264399
+      }
+    },
+    {
+      "id": "1571",
+      "name": "St Clair Ave East at North Woodrow Blvd",
+      "location": {
+        "latitude": 43.715452,
+        "longitude": -79.266449
+      }
+    },
+    {
+      "id": "7560",
+      "name": "Birchmount Rd at St Clair Ave East South Side",
+      "location": {
+        "latitude": 43.713521,
+        "longitude": -79.270951
+      }
+    },
+    {
+      "id": "7562",
+      "name": "Birchmount Rd at Zenith Dr",
+      "location": {
+        "latitude": 43.711213,
+        "longitude": -79.269937
+      }
+    },
+    {
+      "id": "14142",
+      "name": "Birchmount Rd at Newlands Ave",
+      "location": {
+        "latitude": 43.710031,
+        "longitude": -79.269463
+      }
+    },
+    {
+      "id": "7548",
+      "name": "Birchmount Rd at Danforth Rd",
+      "location": {
+        "latitude": 43.707213,
+        "longitude": -79.26833
+      }
+    },
+    {
+      "id": "16794",
+      "name": "Danforth Rd at Pilkington Dr",
+      "location": {
+        "latitude": 43.704584,
+        "longitude": -79.269724
+      }
+    },
+    {
+      "id": "16795",
+      "name": "Danforth Rd at Seminoff St",
+      "location": {
+        "latitude": 43.702918,
+        "longitude": -79.270835
+      }
+    },
+    {
+      "id": "1853",
+      "name": "Danforth Rd at Mack Ave",
+      "location": {
+        "latitude": 43.700261,
+        "longitude": -79.272824
+      }
+    },
+    {
+      "id": "1625",
+      "name": "Warden Ave at Mack Ave",
+      "location": {
+        "latitude": 43.700133,
+        "longitude": -79.275932
+      }
+    },
+    {
+      "id": "1622",
+      "name": "Warden Ave at Cataraqui Cres",
+      "location": {
+        "latitude": 43.702311,
+        "longitude": -79.276824
+      }
+    },
+    {
+      "id": "15013",
+      "name": "Warden Ave at Firvalley Crt",
+      "location": {
+        "latitude": 43.703967,
+        "longitude": -79.277518
+      }
+    },
+    {
+      "id": "1626",
+      "name": "673 Warden Ave",
+      "location": {
+        "latitude": 43.705637,
+        "longitude": -79.278232
+      }
+    },
+    {
+      "id": "1621",
+      "name": "689 Warden Ave",
+      "location": {
+        "latitude": 43.707412,
+        "longitude": -79.278973
+      }
+    },
+    {
+      "id": "16641",
+      "name": "Warden Station",
+      "location": {
+        "latitude": 43.710346,
+        "longitude": -79.280206
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "5670",
+      "next_station": "5664",
+      "value": 0.349,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4966",
+      "next_station": "4961",
+      "value": 0.138,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4957",
+      "next_station": "4956",
+      "value": 0.271,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "14142",
+      "next_station": "7548",
+      "value": 0.403,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "16641",
+      "next_station": "1621",
+      "value": 0.0,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "7548",
+      "next_station": "14142",
+      "value": 0.597,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "4956",
+      "next_station": "4957",
+      "value": 0.729,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "4961",
+      "next_station": "4966",
+      "value": 0.862,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "5664",
+      "next_station": "5670",
+      "value": 0.651,
+      "direction": "to Scarborough Centre Station"
+    }
+  ]
+}

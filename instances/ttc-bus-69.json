@@ -1,0 +1,282 @@
+{
+  "id": "ttc-bus-69",
+  "name": "Warden South",
+  "short_name": "69",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16641",
+      "name": "Warden Station",
+      "location": {
+        "latitude": 43.710346,
+        "longitude": -79.280206
+      }
+    },
+    {
+      "id": "10604",
+      "name": "Opposite 689 Warden Ave",
+      "location": {
+        "latitude": 43.707399,
+        "longitude": -79.2792
+      }
+    },
+    {
+      "id": "3162",
+      "name": "682 Warden Ave",
+      "location": {
+        "latitude": 43.705852,
+        "longitude": -79.278599
+      }
+    },
+    {
+      "id": "3160",
+      "name": "Warden Ave at Firvalley Crt",
+      "location": {
+        "latitude": 43.703737,
+        "longitude": -79.277715
+      }
+    },
+    {
+      "id": "3164",
+      "name": "Warden Ave at Cataraqui Cres",
+      "location": {
+        "latitude": 43.70247,
+        "longitude": -79.277192
+      }
+    },
+    {
+      "id": "3163",
+      "name": "Warden Ave at Burn Hill Rd",
+      "location": {
+        "latitude": 43.700304,
+        "longitude": -79.276248
+      }
+    },
+    {
+      "id": "9905",
+      "name": "Warden Ave at Danforth Rd South Side",
+      "location": {
+        "latitude": 43.696469,
+        "longitude": -79.274634
+      }
+    },
+    {
+      "id": "8554",
+      "name": "Warden Ave at Danforth Ave",
+      "location": {
+        "latitude": 43.694553,
+        "longitude": -79.273869
+      }
+    },
+    {
+      "id": "8549",
+      "name": "Warden Ave at Clonmore Dr",
+      "location": {
+        "latitude": 43.692947,
+        "longitude": -79.273191
+      }
+    },
+    {
+      "id": "8578",
+      "name": "Warden Ave at Ionson Blvd",
+      "location": {
+        "latitude": 43.690728,
+        "longitude": -79.272214
+      }
+    },
+    {
+      "id": "8580",
+      "name": "Warden Ave at Kingston Rd",
+      "location": {
+        "latitude": 43.688074,
+        "longitude": -79.27117
+      }
+    },
+    {
+      "id": "4235",
+      "name": "Kingston Rd at Manderley Dr",
+      "location": {
+        "latitude": 43.688668,
+        "longitude": -79.269367
+      }
+    },
+    {
+      "id": "4232",
+      "name": "Kingston Rd at Kildonan Dr",
+      "location": {
+        "latitude": 43.689961,
+        "longitude": -79.267336
+      }
+    },
+    {
+      "id": "4205",
+      "name": "Kingston Rd at Birchcliff Ave",
+      "location": {
+        "latitude": 43.691339,
+        "longitude": -79.264814
+      }
+    },
+    {
+      "id": "7563",
+      "name": "Birchmount Rd at Kingston Rd North Side",
+      "location": {
+        "latitude": 43.693823,
+        "longitude": -79.262534
+      }
+    },
+    {
+      "id": "7551",
+      "name": "Birchmount Rd at Hollis Ave",
+      "location": {
+        "latitude": 43.694991,
+        "longitude": -79.263049
+      }
+    },
+    {
+      "id": "7547",
+      "name": "Birchmount Rd at Danforth Ave",
+      "location": {
+        "latitude": 43.696844,
+        "longitude": -79.263822
+      }
+    },
+    {
+      "id": "15011",
+      "name": "3701 Danforth Ave - Variety Village",
+      "location": {
+        "latitude": 43.698844,
+        "longitude": -79.25868
+      }
+    },
+    {
+      "id": "16851",
+      "name": "Kingston Rd at Cliffside Dr East Side",
+      "location": {
+        "latitude": 43.704175,
+        "longitude": -79.252507
+      }
+    },
+    {
+      "id": "4259",
+      "name": "Kingston Rd at Ridgemoor Ave",
+      "location": {
+        "latitude": 43.706146,
+        "longitude": -79.251174
+      }
+    },
+    {
+      "id": "4260",
+      "name": "Kingston Rd at Sandown Ave",
+      "location": {
+        "latitude": 43.70858,
+        "longitude": -79.249674
+      }
+    },
+    {
+      "id": "4246",
+      "name": "Kingston Rd at Midland Ave",
+      "location": {
+        "latitude": 43.710777,
+        "longitude": -79.248216
+      }
+    },
+    {
+      "id": "4214",
+      "name": "Kingston Rd at Chine Dr",
+      "location": {
+        "latitude": 43.713921,
+        "longitude": -79.245046
+      }
+    },
+    {
+      "id": "16719",
+      "name": "2661 Kingston Rd",
+      "location": {
+        "latitude": 43.715423,
+        "longitude": -79.243365
+      }
+    },
+    {
+      "id": "3361",
+      "name": "Brimley Rd at Kingston Rd North Side",
+      "location": {
+        "latitude": 43.719185,
+        "longitude": -79.240657
+      }
+    },
+    {
+      "id": "3366",
+      "name": "Brimley Rd at St Clair Ave East",
+      "location": {
+        "latitude": 43.720738,
+        "longitude": -79.241307
+      }
+    },
+    {
+      "id": "4624",
+      "name": "St Clair Ave East at Fermoy Rd",
+      "location": {
+        "latitude": 43.72124,
+        "longitude": -79.239268
+      }
+    },
+    {
+      "id": "4626",
+      "name": "St Clair Ave East at Kingston Rd",
+      "location": {
+        "latitude": 43.721743,
+        "longitude": -79.23683
+      }
+    },
+    {
+      "id": "3378",
+      "name": "Brooklawn Ave at Kingston Rd South Side",
+      "location": {
+        "latitude": 43.72161,
+        "longitude": -79.235893
+      }
+    },
+    {
+      "id": "3381",
+      "name": "Brooklawn Ave at Sloley Rd",
+      "location": {
+        "latitude": 43.719584,
+        "longitude": -79.23492
+      }
+    },
+    {
+      "id": "3377",
+      "name": "Brooklawn Ave at Barkdene Hills",
+      "location": {
+        "latitude": 43.71686,
+        "longitude": -79.233802
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "4235",
+      "next_station": "4232",
+      "value": 0.053,
+      "direction": "to St Clair (Barkdene Hills)"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3377",
+      "next_station": "3381",
+      "value": 0.0,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4232",
+      "next_station": "4235",
+      "value": 0.947,
+      "direction": "to Warden Station"
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "id": "ttc-bus-345",
+  "name": "Kipling",
+  "short_name": "345",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "4435",
+      "name": "Long Branch Loop - Long Branch GO Station",
+      "location": {
+        "latitude": 43.592111,
+        "longitude": -79.5437
+      }
+    },
+    {
+      "id": "15428",
+      "name": "Lake Shore Blvd West at Fortieth St",
+      "location": {
+        "latitude": 43.592468,
+        "longitude": -79.541863
+      }
+    },
+    {
+      "id": "5164",
+      "name": "Lake Shore Blvd West at Thirty Seventh St",
+      "location": {
+        "latitude": 43.593334,
+        "longitude": -79.538348
+      }
+    },
+    {
+      "id": "5187",
+      "name": "Lake Shore Blvd West at Long Branch Ave",
+      "location": {
+        "latitude": 43.594303,
+        "longitude": -79.53413
+      }
+    },
+    {
+      "id": "5163",
+      "name": "Lake Shore Blvd West at Thirty First St",
+      "location": {
+        "latitude": 43.595155,
+        "longitude": -79.530407
+      }
+    },
+    {
+      "id": "5160",
+      "name": "Lake Shore Blvd West at Twenty Eighth St",
+      "location": {
+        "latitude": 43.595685,
+        "longitude": -79.527699
+      }
+    },
+    {
+      "id": "5159",
+      "name": "Lake Shore Blvd West at Twenty Seventh St",
+      "location": {
+        "latitude": 43.596328,
+        "longitude": -79.525043
+      }
+    },
+    {
+      "id": "5157",
+      "name": "Lake Shore Blvd West at Twenty Second St",
+      "location": {
+        "latitude": 43.597116,
+        "longitude": -79.521413
+      }
+    },
+    {
+      "id": "5182",
+      "name": "Lake Shore Blvd West at Colonel Samuel Smith Park Dr",
+      "location": {
+        "latitude": 43.598047,
+        "longitude": -79.517179
+      }
+    },
+    {
+      "id": "12126",
+      "name": "Colonel Samuel Park at Opposite Humber College Cottages C-M",
+      "location": {
+        "latitude": 43.595725,
+        "longitude": -79.515972
+      }
+    },
+    {
+      "id": "12120",
+      "name": "Colonel Samuel Smith Park Dr",
+      "location": {
+        "latitude": 43.594276,
+        "longitude": -79.51684
+      }
+    },
+    {
+      "id": "12121",
+      "name": "Colonel Samuel Park at Humber College Cottages C-M",
+      "location": {
+        "latitude": 43.595885,
+        "longitude": -79.515835
+      }
+    },
+    {
+      "id": "12122",
+      "name": "Kipling Ave at Lake Shore Blvd West",
+      "location": {
+        "latitude": 43.598061,
+        "longitude": -79.516776
+      }
+    },
+    {
+      "id": "16627",
+      "name": "327 Kipling Avenue",
+      "location": {
+        "latitude": 43.59965,
+        "longitude": -79.517464
+      }
+    },
+    {
+      "id": "4289",
+      "name": "Kipling Ave at Birmingham St",
+      "location": {
+        "latitude": 43.600574,
+        "longitude": -79.517845
+      }
+    },
+    {
+      "id": "4342",
+      "name": "Kipling Ave at New Toronto St",
+      "location": {
+        "latitude": 43.603822,
+        "longitude": -79.519182
+      }
+    },
+    {
+      "id": "4326",
+      "name": "Kipling Ave at Horner Ave",
+      "location": {
+        "latitude": 43.607025,
+        "longitude": -79.520518
+      }
+    },
+    {
+      "id": "4380",
+      "name": "Kipling Ave at Torlake Cres (South)",
+      "location": {
+        "latitude": 43.611492,
+        "longitude": -79.522363
+      }
+    },
+    {
+      "id": "4378",
+      "name": "Kipling Ave at Torlake Cres (North)",
+      "location": {
+        "latitude": 43.614007,
+        "longitude": -79.523427
+      }
+    },
+    {
+      "id": "4307",
+      "name": "Kipling Ave at Evans Ave North Side",
+      "location": {
+        "latitude": 43.616344,
+        "longitude": -79.524766
+      }
+    },
+    {
+      "id": "4361",
+      "name": "Kipling Ave at The Queensway North Side",
+      "location": {
+        "latitude": 43.621363,
+        "longitude": -79.526788
+      }
+    },
+    {
+      "id": "4384",
+      "name": "Kipling Ave at Warnica Ave",
+      "location": {
+        "latitude": 43.62267,
+        "longitude": -79.527387
+      }
+    },
+    {
+      "id": "4347",
+      "name": "Kipling Ave at North Queen St",
+      "location": {
+        "latitude": 43.624878,
+        "longitude": -79.528241
+      }
+    },
+    {
+      "id": "4280",
+      "name": "Kipling Ave at Jutland Rd North Side",
+      "location": {
+        "latitude": 43.627168,
+        "longitude": -79.529046
+      }
+    },
+    {
+      "id": "4301",
+      "name": "777 Kipling Ave",
+      "location": {
+        "latitude": 43.629266,
+        "longitude": -79.529938
+      }
+    },
+    {
+      "id": "4343",
+      "name": "Kipling Ave at Norseman St",
+      "location": {
+        "latitude": 43.631305,
+        "longitude": -79.530804
+      }
+    },
+    {
+      "id": "4273",
+      "name": "Kipling Ave at Six Point Rd",
+      "location": {
+        "latitude": 43.634001,
+        "longitude": -79.531933
+      }
+    },
+    {
+      "id": "4350",
+      "name": "Kipling Ave at Olivewood Rd",
+      "location": {
+        "latitude": 43.635401,
+        "longitude": -79.532553
+      }
+    },
+    {
+      "id": "4699",
+      "name": "St Albans Rd at West Service Rd",
+      "location": {
+        "latitude": 43.639057,
+        "longitude": -79.534403
+      }
+    },
+    {
+      "id": "16918",
+      "name": "Aukland Rd at Kipling GO Station",
+      "location": {
+        "latitude": 43.637837,
+        "longitude": -79.537009
+      }
+    },
+    {
+      "id": "5126",
+      "name": "Aukland Rd at Bloor St West",
+      "location": {
+        "latitude": 43.64045,
+        "longitude": -79.540401
+      }
+    },
+    {
+      "id": "4291",
+      "name": "Kipling Ave at Bloor St West North Side",
+      "location": {
+        "latitude": 43.642305,
+        "longitude": -79.535426
+      }
+    },
+    {
+      "id": "4382",
+      "name": "Kipling Ave at Tyre Ave",
+      "location": {
+        "latitude": 43.64501,
+        "longitude": -79.536573
+      }
+    },
+    {
+      "id": "4338",
+      "name": "Kipling Ave at Mattice Rd",
+      "location": {
+        "latitude": 43.646894,
+        "longitude": -79.537407
+      }
+    },
+    {
+      "id": "4314",
+      "name": "Kipling Ave at Goswell Rd",
+      "location": {
+        "latitude": 43.649052,
+        "longitude": -79.538342
+      }
+    },
+    {
+      "id": "4294",
+      "name": "Kipling Ave at Burnhamthorpe Rd",
+      "location": {
+        "latitude": 43.650777,
+        "longitude": -79.539101
+      }
+    },
+    {
+      "id": "4391",
+      "name": "Kipling Ave at Wingrove Hill",
+      "location": {
+        "latitude": 43.654293,
+        "longitude": -79.540646
+      }
+    },
+    {
+      "id": "4298",
+      "name": "Kipling Ave at Bywood Dr",
+      "location": {
+        "latitude": 43.656484,
+        "longitude": -79.541568
+      }
+    },
+    {
+      "id": "4364",
+      "name": "Kipling Ave at Rathburn Rd",
+      "location": {
+        "latitude": 43.659757,
+        "longitude": -79.542992
+      }
+    },
+    {
+      "id": "4283",
+      "name": "Kipling Ave at Beaverbrook Ave",
+      "location": {
+        "latitude": 43.662184,
+        "longitude": -79.544053
+      }
+    },
+    {
+      "id": "4345",
+      "name": "Kipling Ave at North Heights Rd North Side",
+      "location": {
+        "latitude": 43.66527,
+        "longitude": -79.545439
+      }
+    },
+    {
+      "id": "4357",
+      "name": "Kipling Ave at Prince George Dr",
+      "location": {
+        "latitude": 43.667539,
+        "longitude": -79.546431
+      }
+    },
+    {
+      "id": "4358",
+      "name": "Kipling Ave at Princess Margaret Blvd",
+      "location": {
+        "latitude": 43.669943,
+        "longitude": -79.547522
+      }
+    },
+    {
+      "id": "4335",
+      "name": "Kipling Ave at The Kingsway",
+      "location": {
+        "latitude": 43.673497,
+        "longitude": -79.549095
+      }
+    },
+    {
+      "id": "4304",
+      "name": "Kipling Ave at Eglinton Ave West",
+      "location": {
+        "latitude": 43.677048,
+        "longitude": -79.550647
+      }
+    },
+    {
+      "id": "4389",
+      "name": "Kipling Ave at Widdicombe Hill Blvd",
+      "location": {
+        "latitude": 43.678865,
+        "longitude": -79.551493
+      }
+    },
+    {
+      "id": "4328",
+      "name": "Kipling Ave at Hunting Ridge",
+      "location": {
+        "latitude": 43.681304,
+        "longitude": -79.552563
+      }
+    },
+    {
+      "id": "4316",
+      "name": "Kipling Ave at Gracey Blvd",
+      "location": {
+        "latitude": 43.683576,
+        "longitude": -79.553582
+      }
+    },
+    {
+      "id": "4387",
+      "name": "Kipling Ave at The Westway",
+      "location": {
+        "latitude": 43.685484,
+        "longitude": -79.554422
+      }
+    },
+    {
+      "id": "4324",
+      "name": "Kipling Ave at Holywell Dr",
+      "location": {
+        "latitude": 43.688235,
+        "longitude": -79.555712
+      }
+    },
+    {
+      "id": "4349",
+      "name": "Kipling Ave at Nugent Rd",
+      "location": {
+        "latitude": 43.690331,
+        "longitude": -79.556664
+      }
+    },
+    {
+      "id": "15236",
+      "name": "Kipling Ave at Northcrest Rd",
+      "location": {
+        "latitude": 43.691981,
+        "longitude": -79.557451
+      }
+    },
+    {
+      "id": "4303",
+      "name": "Kipling Ave at Dixon Rd North Side",
+      "location": {
+        "latitude": 43.694765,
+        "longitude": -79.558658
+      }
+    },
+    {
+      "id": "4333",
+      "name": "Kipling Ave at Kingsview Blvd",
+      "location": {
+        "latitude": 43.696843,
+        "longitude": -79.559597
+      }
+    },
+    {
+      "id": "4376",
+      "name": "Kipling Ave at St Andrews Blvd",
+      "location": {
+        "latitude": 43.698444,
+        "longitude": -79.560339
+      }
+    },
+    {
+      "id": "4318",
+      "name": "Kipling Ave at Greensboro Dr",
+      "location": {
+        "latitude": 43.702381,
+        "longitude": -79.562056
+      }
+    },
+    {
+      "id": "4285",
+      "name": "Kipling Ave at Belfield Rd - Etobicoke North GO Station",
+      "location": {
+        "latitude": 43.704725,
+        "longitude": -79.56316
+      }
+    },
+    {
+      "id": "4287",
+      "name": "Kipling Ave at Bethridge Rd",
+      "location": {
+        "latitude": 43.708973,
+        "longitude": -79.565222
+      }
+    },
+    {
+      "id": "4370",
+      "name": "Kipling Ave at Rexdale Blvd",
+      "location": {
+        "latitude": 43.711534,
+        "longitude": -79.566413
+      }
+    },
+    {
+      "id": "4368",
+      "name": "Kipling Ave at Redwater Dr",
+      "location": {
+        "latitude": 43.715401,
+        "longitude": -79.568295
+      }
+    },
+    {
+      "id": "15747",
+      "name": "Kipling Ave at Taber Rd",
+      "location": {
+        "latitude": 43.719316,
+        "longitude": -79.570212
+      }
+    },
+    {
+      "id": "4373",
+      "name": "Kipling Ave at Snaresbrook Dr",
+      "location": {
+        "latitude": 43.721647,
+        "longitude": -79.571298
+      }
+    },
+    {
+      "id": "4312",
+      "name": "Kipling Ave at Genthorn Ave North Side",
+      "location": {
+        "latitude": 43.723684,
+        "longitude": -79.57228
+      }
+    },
+    {
+      "id": "4322",
+      "name": "Kipling Ave at Hinton Rd",
+      "location": {
+        "latitude": 43.725707,
+        "longitude": -79.573246
+      }
+    },
+    {
+      "id": "4293",
+      "name": "Kipling Ave at Brookmere Rd",
+      "location": {
+        "latitude": 43.72804,
+        "longitude": -79.574378
+      }
+    },
+    {
+      "id": "15749",
+      "name": "Kipling Ave at Henley Cres",
+      "location": {
+        "latitude": 43.730431,
+        "longitude": -79.57561
+      }
+    },
+    {
+      "id": "4329",
+      "name": "Kipling Ave at John Garland Blvd North Side",
+      "location": {
+        "latitude": 43.735777,
+        "longitude": -79.578231
+      }
+    },
+    {
+      "id": "4276",
+      "name": "Kipling Ave at Albion Rd",
+      "location": {
+        "latitude": 43.739168,
+        "longitude": -79.579932
+      }
+    },
+    {
+      "id": "4355",
+      "name": "Kipling Ave at Penlea Ave",
+      "location": {
+        "latitude": 43.740301,
+        "longitude": -79.58042
+      }
+    },
+    {
+      "id": "11043",
+      "name": "Kipling Ave at Finch Ave West",
+      "location": {
+        "latitude": 43.743074,
+        "longitude": -79.581786
+      }
+    },
+    {
+      "id": "4309",
+      "name": "Kipling Ave at Farr Ave North Side",
+      "location": {
+        "latitude": 43.744337,
+        "longitude": -79.582407
+      }
+    },
+    {
+      "id": "4354",
+      "name": "Kipling Ave at Panorama Crt",
+      "location": {
+        "latitude": 43.746663,
+        "longitude": -79.583501
+      }
+    },
+    {
+      "id": "16248",
+      "name": "Kipling Ave at Rowntree Rd North Side",
+      "location": {
+        "latitude": 43.751231,
+        "longitude": -79.585822
+      }
+    },
+    {
+      "id": "4281",
+      "name": "Kipling Ave at Beaconhill Rd",
+      "location": {
+        "latitude": 43.753495,
+        "longitude": -79.586852
+      }
+    },
+    {
+      "id": "4331",
+      "name": "Kipling Ave at Kidron Valley Dr",
+      "location": {
+        "latitude": 43.756076,
+        "longitude": -79.588057
+      }
+    },
+    {
+      "id": "9878",
+      "name": "Kipling Ave at Steeles Ave West",
+      "location": {
+        "latitude": 43.759381,
+        "longitude": -79.58961
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "4378",
+      "next_station": "4307",
+      "value": 0.92,
+      "direction": "to Steeles"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "4287",
+      "next_station": "4285",
+      "value": 0.58,
+      "direction": "to Long Branch Loop - Long Branch GO Station"
+    }
+  ]
+}

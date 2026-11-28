@@ -1,0 +1,248 @@
+{
+  "id": "ttc-bus-106",
+  "name": "Sentinel",
+  "short_name": "106",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 5.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14655",
+      "name": "Sheppard West Station",
+      "location": {
+        "latitude": 43.749195,
+        "longitude": -79.462047
+      }
+    },
+    {
+      "id": "7275",
+      "name": "Sheppard Ave West at Dufferin St - Sheppard West Station",
+      "location": {
+        "latitude": 43.750543,
+        "longitude": -79.462607
+      }
+    },
+    {
+      "id": "4596",
+      "name": "Sheppard Ave West at Kodiak Cres (South)",
+      "location": {
+        "latitude": 43.751865,
+        "longitude": -79.466919
+      }
+    },
+    {
+      "id": "6076",
+      "name": "Sheppard Ave West at Kodiak Cres (North)",
+      "location": {
+        "latitude": 43.753967,
+        "longitude": -79.469364
+      }
+    },
+    {
+      "id": "3108",
+      "name": "Sheppard Ave West at Chesswood Dr",
+      "location": {
+        "latitude": 43.755612,
+        "longitude": -79.473803
+      }
+    },
+    {
+      "id": "3106",
+      "name": "Sheppard Ave West at Bakersfield St West Side - Downsview Park Station",
+      "location": {
+        "latitude": 43.754319,
+        "longitude": -79.480593
+      }
+    },
+    {
+      "id": "3113",
+      "name": "Sheppard Ave West at Tuscan Gate",
+      "location": {
+        "latitude": 43.752994,
+        "longitude": -79.482768
+      }
+    },
+    {
+      "id": "6071",
+      "name": "Sheppard Ave West at John Drury Dr",
+      "location": {
+        "latitude": 43.748435,
+        "longitude": -79.482947
+      }
+    },
+    {
+      "id": "6072",
+      "name": "Sheppard Ave West at Keele St",
+      "location": {
+        "latitude": 43.744972,
+        "longitude": -79.486103
+      }
+    },
+    {
+      "id": "13438",
+      "name": "1450 Sheppard Ave West",
+      "location": {
+        "latitude": 43.744388,
+        "longitude": -79.488837
+      }
+    },
+    {
+      "id": "9221",
+      "name": "Sentinel Rd at Sheppard Ave West North Side",
+      "location": {
+        "latitude": 43.744191,
+        "longitude": -79.491913
+      }
+    },
+    {
+      "id": "9222",
+      "name": "Sentinel Rd at Fredrick Mowat Lane",
+      "location": {
+        "latitude": 43.74593,
+        "longitude": -79.492381
+      }
+    },
+    {
+      "id": "16727",
+      "name": "Sentinel Rd at Dovehouse Ave",
+      "location": {
+        "latitude": 43.748889,
+        "longitude": -79.493235
+      }
+    },
+    {
+      "id": "9224",
+      "name": "Sentinel Rd at Stilecroft Dr (North)",
+      "location": {
+        "latitude": 43.750357,
+        "longitude": -79.494043
+      }
+    },
+    {
+      "id": "9225",
+      "name": "Sentinel Rd at Grandravine Dr",
+      "location": {
+        "latitude": 43.751588,
+        "longitude": -79.495322
+      }
+    },
+    {
+      "id": "8088",
+      "name": "Sentinel Rd at Lamberton Blvd",
+      "location": {
+        "latitude": 43.753784,
+        "longitude": -79.499361
+      }
+    },
+    {
+      "id": "8086",
+      "name": "Sentinel Rd at Hucknall Rd (North)",
+      "location": {
+        "latitude": 43.75699,
+        "longitude": -79.499016
+      }
+    },
+    {
+      "id": "8081",
+      "name": "Sentinel Rd at Finch Ave West",
+      "location": {
+        "latitude": 43.760788,
+        "longitude": -79.499749
+      }
+    },
+    {
+      "id": "8084",
+      "name": "Sentinel Rd at Fountainhead Rd North Side",
+      "location": {
+        "latitude": 43.762623,
+        "longitude": -79.500454
+      }
+    },
+    {
+      "id": "8090",
+      "name": "Sentinel Rd at Murray Ross Pkwy",
+      "location": {
+        "latitude": 43.764562,
+        "longitude": -79.50104
+      }
+    },
+    {
+      "id": "14284",
+      "name": "Sentinel Rd at Cook Rd",
+      "location": {
+        "latitude": 43.766939,
+        "longitude": -79.500977
+      }
+    },
+    {
+      "id": "7763",
+      "name": "The Pond Rd at Sentinel Rd West Side",
+      "location": {
+        "latitude": 43.769982,
+        "longitude": -79.503019
+      }
+    },
+    {
+      "id": "14422",
+      "name": "The Pond Rd at Arboretum Lane - Sobeys Stadium",
+      "location": {
+        "latitude": 43.77224,
+        "longitude": -79.511219
+      }
+    },
+    {
+      "id": "1601",
+      "name": "Steeles Ave West at Northwest Gate East Side",
+      "location": {
+        "latitude": 43.777721,
+        "longitude": -79.510466
+      }
+    },
+    {
+      "id": "15571",
+      "name": "Pioneer Village Station",
+      "location": {
+        "latitude": 43.776668,
+        "longitude": -79.508937
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3108",
+      "next_station": "3106",
+      "value": 0.678,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "8088",
+      "next_station": "8086",
+      "value": 0.283,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "15571",
+      "next_station": "1601",
+      "value": 0.0,
+      "direction": "to Sheppard West Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8086",
+      "next_station": "8088",
+      "value": 0.717,
+      "direction": "to Sheppard West Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "3106",
+      "next_station": "3108",
+      "value": 0.322,
+      "direction": "to Sheppard West Station"
+    }
+  ]
+}

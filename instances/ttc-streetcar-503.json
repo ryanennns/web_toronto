@@ -1,0 +1,627 @@
+{
+  "id": "ttc-streetcar-503",
+  "name": "Kingston Rd",
+  "short_name": "503",
+  "mode": "streetcar",
+  "color": "#ED1C24",
+  "max_active_vehicles": 26.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "2839",
+      "name": "Bingham Loop",
+      "location": {
+        "latitude": 43.68146,
+        "longitude": -79.285
+      }
+    },
+    {
+      "id": "1738",
+      "name": "Bingham Ave at Kingston Rd",
+      "location": {
+        "latitude": 43.680832,
+        "longitude": -79.285215
+      }
+    },
+    {
+      "id": "2795",
+      "name": "Kingston Rd at Scarborough Rd",
+      "location": {
+        "latitude": 43.680614,
+        "longitude": -79.287061
+      }
+    },
+    {
+      "id": "2767",
+      "name": "Kingston Rd at Beech Ave",
+      "location": {
+        "latitude": 43.680314,
+        "longitude": -79.29052
+      }
+    },
+    {
+      "id": "15349",
+      "name": "Kingston Rd at Glen Manor Dr",
+      "location": {
+        "latitude": 43.679904,
+        "longitude": -79.293952
+      }
+    },
+    {
+      "id": "2785",
+      "name": "Kingston Rd at Main St",
+      "location": {
+        "latitude": 43.679023,
+        "longitude": -79.297762
+      }
+    },
+    {
+      "id": "2783",
+      "name": "Kingston Rd at Lee Ave",
+      "location": {
+        "latitude": 43.678324,
+        "longitude": -79.300903
+      }
+    },
+    {
+      "id": "2770",
+      "name": "Kingston Rd at Brookside Dr",
+      "location": {
+        "latitude": 43.677113,
+        "longitude": -79.303837
+      }
+    },
+    {
+      "id": "2777",
+      "name": "Kingston Rd at Elmer Ave",
+      "location": {
+        "latitude": 43.67582,
+        "longitude": -79.305884
+      }
+    },
+    {
+      "id": "15350",
+      "name": "Kingston Rd at Woodbine Ave",
+      "location": {
+        "latitude": 43.674156,
+        "longitude": -79.307787
+      }
+    },
+    {
+      "id": "2772",
+      "name": "Kingston Rd at Columbine Ave",
+      "location": {
+        "latitude": 43.671675,
+        "longitude": -79.310365
+      }
+    },
+    {
+      "id": "2775",
+      "name": "Kingston Rd at Dundas St East",
+      "location": {
+        "latitude": 43.670087,
+        "longitude": -79.311229
+      }
+    },
+    {
+      "id": "14058",
+      "name": "Kingston Rd at Queen St East",
+      "location": {
+        "latitude": 43.667985,
+        "longitude": -79.312277
+      }
+    },
+    {
+      "id": "3045",
+      "name": "Queen St East at Coxwell Ave",
+      "location": {
+        "latitude": 43.666427,
+        "longitude": -79.316446
+      }
+    },
+    {
+      "id": "15065",
+      "name": "Coxwell Ave at Queen St East South Side",
+      "location": {
+        "latitude": 43.665988,
+        "longitude": -79.316529
+      }
+    },
+    {
+      "id": "16158",
+      "name": "Eastern Ave at Connaught Ave",
+      "location": {
+        "latitude": 43.6634,
+        "longitude": -79.321586
+      }
+    },
+    {
+      "id": "15064",
+      "name": "Eastern Ave at Knox Ave",
+      "location": {
+        "latitude": 43.662595,
+        "longitude": -79.325198
+      }
+    },
+    {
+      "id": "15240",
+      "name": "Eastern Ave at Leslie St",
+      "location": {
+        "latitude": 43.661646,
+        "longitude": -79.329382
+      }
+    },
+    {
+      "id": "15063",
+      "name": "Leslie St at Queen St East",
+      "location": {
+        "latitude": 43.662722,
+        "longitude": -79.329892
+      }
+    },
+    {
+      "id": "3052",
+      "name": "Queen St East at Jones Ave",
+      "location": {
+        "latitude": 43.662783,
+        "longitude": -79.332569
+      }
+    },
+    {
+      "id": "3034",
+      "name": "Queen St East at Brooklyn Ave",
+      "location": {
+        "latitude": 43.662069,
+        "longitude": -79.335808
+      }
+    },
+    {
+      "id": "3063",
+      "name": "Queen St East at Pape Ave",
+      "location": {
+        "latitude": 43.66166,
+        "longitude": -79.337625
+      }
+    },
+    {
+      "id": "3036",
+      "name": "Queen St East at Carlaw Ave",
+      "location": {
+        "latitude": 43.661142,
+        "longitude": -79.339954
+      }
+    },
+    {
+      "id": "3059",
+      "name": "Queen St East at Logan Ave",
+      "location": {
+        "latitude": 43.660599,
+        "longitude": -79.342373
+      }
+    },
+    {
+      "id": "3047",
+      "name": "Queen St East at Empire Ave",
+      "location": {
+        "latitude": 43.660216,
+        "longitude": -79.344102
+      }
+    },
+    {
+      "id": "3031",
+      "name": "Queen St East at Boulton Ave",
+      "location": {
+        "latitude": 43.65966,
+        "longitude": -79.346553
+      }
+    },
+    {
+      "id": "3033",
+      "name": "Queen St East at Broadview Ave",
+      "location": {
+        "latitude": 43.658999,
+        "longitude": -79.349497
+      }
+    },
+    {
+      "id": "3039",
+      "name": "Queen St East at Carroll St",
+      "location": {
+        "latitude": 43.658422,
+        "longitude": -79.352103
+      }
+    },
+    {
+      "id": "4142",
+      "name": "King St East at River St",
+      "location": {
+        "latitude": 43.657079,
+        "longitude": -79.35597
+      }
+    },
+    {
+      "id": "4149",
+      "name": "King St East at Sumach St",
+      "location": {
+        "latitude": 43.655658,
+        "longitude": -79.358336
+      }
+    },
+    {
+      "id": "4144",
+      "name": "King St East at Sackville St",
+      "location": {
+        "latitude": 43.654602,
+        "longitude": -79.360165
+      }
+    },
+    {
+      "id": "4141",
+      "name": "King St East at Parliament St",
+      "location": {
+        "latitude": 43.65291,
+        "longitude": -79.363021
+      }
+    },
+    {
+      "id": "4139",
+      "name": "King St East at Ontario St",
+      "location": {
+        "latitude": 43.651864,
+        "longitude": -79.365876
+      }
+    },
+    {
+      "id": "4146",
+      "name": "King St East at Sherbourne St",
+      "location": {
+        "latitude": 43.651347,
+        "longitude": -79.368135
+      }
+    },
+    {
+      "id": "15635",
+      "name": "King St West at Jarvis St West Side",
+      "location": {
+        "latitude": 43.650391,
+        "longitude": -79.372454
+      }
+    },
+    {
+      "id": "12538",
+      "name": "King St East at Church St West Side",
+      "location": {
+        "latitude": 43.64984,
+        "longitude": -79.374971
+      }
+    },
+    {
+      "id": "15637",
+      "name": "King St West at Yonge St West Side - King Station",
+      "location": {
+        "latitude": 43.649058,
+        "longitude": -79.378565
+      }
+    },
+    {
+      "id": "15639",
+      "name": "King St West at Bay St West Side",
+      "location": {
+        "latitude": 43.648622,
+        "longitude": -79.380619
+      }
+    },
+    {
+      "id": "15641",
+      "name": "King St West at Simcoe St - St. Andrew Station",
+      "location": {
+        "latitude": 43.647487,
+        "longitude": -79.385957
+      }
+    },
+    {
+      "id": "15643",
+      "name": "King St West at John St West Side",
+      "location": {
+        "latitude": 43.646538,
+        "longitude": -79.390161
+      }
+    },
+    {
+      "id": "4181",
+      "name": "King St West at Peter St",
+      "location": {
+        "latitude": 43.646161,
+        "longitude": -79.39201
+      }
+    },
+    {
+      "id": "15647",
+      "name": "King St West at Spadina Ave West Side",
+      "location": {
+        "latitude": 43.64537,
+        "longitude": -79.395811
+      }
+    },
+    {
+      "id": "10176",
+      "name": "King St West at Portland St",
+      "location": {
+        "latitude": 43.644527,
+        "longitude": -79.39994
+      }
+    },
+    {
+      "id": "4156",
+      "name": "King St West at Bathurst St",
+      "location": {
+        "latitude": 43.644142,
+        "longitude": -79.40189
+      }
+    },
+    {
+      "id": "4190",
+      "name": "King St West at Tecumseth St",
+      "location": {
+        "latitude": 43.643488,
+        "longitude": -79.405049
+      }
+    },
+    {
+      "id": "4179",
+      "name": "King St West at Niagara St",
+      "location": {
+        "latitude": 43.642987,
+        "longitude": -79.407539
+      }
+    },
+    {
+      "id": "4188",
+      "name": "King St West at Strachan Ave",
+      "location": {
+        "latitude": 43.642127,
+        "longitude": -79.411783
+      }
+    },
+    {
+      "id": "4163",
+      "name": "King St West at Shaw St",
+      "location": {
+        "latitude": 43.641529,
+        "longitude": -79.414775
+      }
+    },
+    {
+      "id": "11021",
+      "name": "King St West at Sudbury St",
+      "location": {
+        "latitude": 43.641064,
+        "longitude": -79.417183
+      }
+    },
+    {
+      "id": "4175",
+      "name": "King St West at Jefferson Ave",
+      "location": {
+        "latitude": 43.640065,
+        "longitude": -79.422082
+      }
+    },
+    {
+      "id": "14400",
+      "name": "King St West at Joe Shuster Way",
+      "location": {
+        "latitude": 43.639804,
+        "longitude": -79.423411
+      }
+    },
+    {
+      "id": "2072",
+      "name": "Dufferin St at Liberty St",
+      "location": {
+        "latitude": 43.637414,
+        "longitude": -79.426893
+      }
+    },
+    {
+      "id": "2092",
+      "name": "Dufferin St at Springhurst Ave",
+      "location": {
+        "latitude": 43.635014,
+        "longitude": -79.425934
+      }
+    },
+    {
+      "id": "2032",
+      "name": "Dufferin Gate Loop",
+      "location": {
+        "latitude": 43.634401,
+        "longitude": -79.425872
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "2767",
+      "next_station": "15349",
+      "value": 0.037,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "2783",
+      "next_station": "2770",
+      "value": 0.629,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "2772",
+      "next_station": "2775",
+      "value": 0.639,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "15065",
+      "next_station": "16158",
+      "value": 0.567,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "15063",
+      "next_station": "3052",
+      "value": 0.124,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "3059",
+      "next_station": "3047",
+      "value": 0.083,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "3039",
+      "next_station": "4142",
+      "value": 0.634,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "4141",
+      "next_station": "4139",
+      "value": 0.649,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "12538",
+      "next_station": "15637",
+      "value": 0.563,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "15641",
+      "next_station": "15643",
+      "value": 0.774,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "10176",
+      "next_station": "4156",
+      "value": 0.785,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "4188",
+      "next_station": "4163",
+      "value": 0.657,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "14400",
+      "next_station": "2072",
+      "value": 0.568,
+      "direction": "to Dufferin Gate"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "2072",
+      "next_station": "14400",
+      "value": 0.432,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-15",
+      "current_station": "4163",
+      "next_station": "4188",
+      "value": 0.343,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-16",
+      "current_station": "4156",
+      "next_station": "10176",
+      "value": 0.215,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-17",
+      "current_station": "15643",
+      "next_station": "15641",
+      "value": 0.226,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-18",
+      "current_station": "15637",
+      "next_station": "12538",
+      "value": 0.437,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-19",
+      "current_station": "4139",
+      "next_station": "4141",
+      "value": 0.351,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-20",
+      "current_station": "4142",
+      "next_station": "3039",
+      "value": 0.366,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-21",
+      "current_station": "3047",
+      "next_station": "3059",
+      "value": 0.917,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-22",
+      "current_station": "3052",
+      "next_station": "15063",
+      "value": 0.876,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-23",
+      "current_station": "16158",
+      "next_station": "15065",
+      "value": 0.433,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-24",
+      "current_station": "2775",
+      "next_station": "2772",
+      "value": 0.361,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-25",
+      "current_station": "2770",
+      "next_station": "2783",
+      "value": 0.371,
+      "direction": "to Bingham Loop"
+    },
+    {
+      "id": "vehicle-26",
+      "current_station": "15349",
+      "next_station": "2767",
+      "value": 0.963,
+      "direction": "to Bingham Loop"
+    }
+  ]
+}

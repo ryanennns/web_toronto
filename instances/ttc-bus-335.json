@@ -1,0 +1,483 @@
+{
+  "id": "ttc-bus-335",
+  "name": "Jane",
+  "short_name": "335",
+  "mode": "bus",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "14703",
+      "name": "Jane Station",
+      "location": {
+        "latitude": 43.650093,
+        "longitude": -79.483319
+      }
+    },
+    {
+      "id": "1169",
+      "name": "Jane St at Bloor St West North Side",
+      "location": {
+        "latitude": 43.649761,
+        "longitude": -79.484487
+      }
+    },
+    {
+      "id": "1170",
+      "name": "Jane St at Colbeck St North Side",
+      "location": {
+        "latitude": 43.653357,
+        "longitude": -79.486024
+      }
+    },
+    {
+      "id": "1168",
+      "name": "Jane St at Ardagh St",
+      "location": {
+        "latitude": 43.655651,
+        "longitude": -79.486965
+      }
+    },
+    {
+      "id": "3863",
+      "name": "Jane St at Annette St",
+      "location": {
+        "latitude": 43.658168,
+        "longitude": -79.487997
+      }
+    },
+    {
+      "id": "3928",
+      "name": "Jane St at St John's Rd",
+      "location": {
+        "latitude": 43.661881,
+        "longitude": -79.489509
+      }
+    },
+    {
+      "id": "3913",
+      "name": "Jane St at Page Ave",
+      "location": {
+        "latitude": 43.663971,
+        "longitude": -79.490342
+      }
+    },
+    {
+      "id": "3882",
+      "name": "Jane St at Dundas St West",
+      "location": {
+        "latitude": 43.665416,
+        "longitude": -79.490919
+      }
+    },
+    {
+      "id": "3926",
+      "name": "Jane St at St Clair Ave West North Side",
+      "location": {
+        "latitude": 43.667605,
+        "longitude": -79.491813
+      }
+    },
+    {
+      "id": "3915",
+      "name": "Jane St at Pritchard Ave",
+      "location": {
+        "latitude": 43.669436,
+        "longitude": -79.492679
+      }
+    },
+    {
+      "id": "3942",
+      "name": "Jane St at Woolner Ave",
+      "location": {
+        "latitude": 43.671522,
+        "longitude": -79.493576
+      }
+    },
+    {
+      "id": "3901",
+      "name": "Jane St at Haney Ave",
+      "location": {
+        "latitude": 43.673829,
+        "longitude": -79.494545
+      }
+    },
+    {
+      "id": "15803",
+      "name": "Jane St at Alliance Ave",
+      "location": {
+        "latitude": 43.676582,
+        "longitude": -79.495712
+      }
+    },
+    {
+      "id": "9145",
+      "name": "Jane St at Outlook Ave",
+      "location": {
+        "latitude": 43.678878,
+        "longitude": -79.496666
+      }
+    },
+    {
+      "id": "3905",
+      "name": "Jane St at Lambton Ave North Side",
+      "location": {
+        "latitude": 43.681333,
+        "longitude": -79.497643
+      }
+    },
+    {
+      "id": "3886",
+      "name": "Jane St at Eglinton Ave West North Side",
+      "location": {
+        "latitude": 43.684858,
+        "longitude": -79.498753
+      }
+    },
+    {
+      "id": "16879",
+      "name": "Jane St at Bala Ave",
+      "location": {
+        "latitude": 43.689971,
+        "longitude": -79.500435
+      }
+    },
+    {
+      "id": "3936",
+      "name": "Jane St at Weston Rd",
+      "location": {
+        "latitude": 43.690987,
+        "longitude": -79.500683
+      }
+    },
+    {
+      "id": "3932",
+      "name": "Jane St at Trethewey Dr",
+      "location": {
+        "latitude": 43.697301,
+        "longitude": -79.502161
+      }
+    },
+    {
+      "id": "2736",
+      "name": "Jane St at Harding Ave",
+      "location": {
+        "latitude": 43.699462,
+        "longitude": -79.50268
+      }
+    },
+    {
+      "id": "15045",
+      "name": "Jane St at Wright Ave",
+      "location": {
+        "latitude": 43.700676,
+        "longitude": -79.503047
+      }
+    },
+    {
+      "id": "3906",
+      "name": "Jane St at Lawrence Ave West",
+      "location": {
+        "latitude": 43.702597,
+        "longitude": -79.503544
+      }
+    },
+    {
+      "id": "3914",
+      "name": "Jane St at Patika Ave",
+      "location": {
+        "latitude": 43.705192,
+        "longitude": -79.504228
+      }
+    },
+    {
+      "id": "15152",
+      "name": "Jane St at John St",
+      "location": {
+        "latitude": 43.706567,
+        "longitude": -79.504667
+      }
+    },
+    {
+      "id": "3908",
+      "name": "Jane St at Maple Leaf Dr",
+      "location": {
+        "latitude": 43.709123,
+        "longitude": -79.505308
+      }
+    },
+    {
+      "id": "9481",
+      "name": "Jane St at Raven Rd North Side",
+      "location": {
+        "latitude": 43.713764,
+        "longitude": -79.506522
+      }
+    },
+    {
+      "id": "3889",
+      "name": "Jane St at Falstaff Ave",
+      "location": {
+        "latitude": 43.715125,
+        "longitude": -79.506944
+      }
+    },
+    {
+      "id": "3879",
+      "name": "Jane St at Downsview Ave North Side",
+      "location": {
+        "latitude": 43.718634,
+        "longitude": -79.507863
+      }
+    },
+    {
+      "id": "3940",
+      "name": "Jane St at Wilson Ave North Side",
+      "location": {
+        "latitude": 43.721327,
+        "longitude": -79.50851
+      }
+    },
+    {
+      "id": "3938",
+      "name": "Jane St at William Cragg Dr North Side",
+      "location": {
+        "latitude": 43.722732,
+        "longitude": -79.50889
+      }
+    },
+    {
+      "id": "3903",
+      "name": "Jane St at Heathrow Dr",
+      "location": {
+        "latitude": 43.724803,
+        "longitude": -79.509439
+      }
+    },
+    {
+      "id": "3910",
+      "name": "2265 Jane St",
+      "location": {
+        "latitude": 43.727526,
+        "longitude": -79.510107
+      }
+    },
+    {
+      "id": "3888",
+      "name": "Jane St at Exbury Rd North Side",
+      "location": {
+        "latitude": 43.729647,
+        "longitude": -79.510597
+      }
+    },
+    {
+      "id": "3934",
+      "name": "Jane St at Troutbrooke Dr North Side",
+      "location": {
+        "latitude": 43.732115,
+        "longitude": -79.51113
+      }
+    },
+    {
+      "id": "3896",
+      "name": "Jane St at Giltspur Dr North Side",
+      "location": {
+        "latitude": 43.734857,
+        "longitude": -79.511818
+      }
+    },
+    {
+      "id": "16886",
+      "name": "Jane St at Sheppard Ave West",
+      "location": {
+        "latitude": 43.739943,
+        "longitude": -79.51319
+      }
+    },
+    {
+      "id": "3924",
+      "name": "Jane St at Spenvalley Dr",
+      "location": {
+        "latitude": 43.741154,
+        "longitude": -79.513477
+      }
+    },
+    {
+      "id": "3919",
+      "name": "Jane St at Rita Dr North Side",
+      "location": {
+        "latitude": 43.743418,
+        "longitude": -79.51405
+      }
+    },
+    {
+      "id": "3875",
+      "name": "Jane St at Courage Ave",
+      "location": {
+        "latitude": 43.744784,
+        "longitude": -79.514402
+      }
+    },
+    {
+      "id": "3899",
+      "name": "Jane St at Grandravine Dr",
+      "location": {
+        "latitude": 43.747006,
+        "longitude": -79.514928
+      }
+    },
+    {
+      "id": "3884",
+      "name": "Jane St at Eddystone Ave",
+      "location": {
+        "latitude": 43.749031,
+        "longitude": -79.515444
+      }
+    },
+    {
+      "id": "3946",
+      "name": "Jane St at Yorkwoods Gate",
+      "location": {
+        "latitude": 43.750665,
+        "longitude": -79.515843
+      }
+    },
+    {
+      "id": "3944",
+      "name": "Jane St at Yewtree Blvd North Side",
+      "location": {
+        "latitude": 43.755135,
+        "longitude": -79.516962
+      }
+    },
+    {
+      "id": "3890",
+      "name": "Jane St at Finch Ave West North Side",
+      "location": {
+        "latitude": 43.757727,
+        "longitude": -79.517629
+      }
+    },
+    {
+      "id": "3864",
+      "name": "Jane St at San Romanoway North Side",
+      "location": {
+        "latitude": 43.759352,
+        "longitude": -79.518034
+      }
+    },
+    {
+      "id": "16882",
+      "name": "Jane St at Stong Crt North Side",
+      "location": {
+        "latitude": 43.762318,
+        "longitude": -79.518783
+      }
+    },
+    {
+      "id": "2739",
+      "name": "4359 Jane St",
+      "location": {
+        "latitude": 43.764049,
+        "longitude": -79.519111
+      }
+    },
+    {
+      "id": "3880",
+      "name": "Jane St at Driftwood Ave North Side",
+      "location": {
+        "latitude": 43.766138,
+        "longitude": -79.519595
+      }
+    },
+    {
+      "id": "16883",
+      "name": "Jane St at Shoreham Dr",
+      "location": {
+        "latitude": 43.769317,
+        "longitude": -79.520356
+      }
+    },
+    {
+      "id": "3860",
+      "name": "4717 Jane St",
+      "location": {
+        "latitude": 43.771191,
+        "longitude": -79.520801
+      }
+    },
+    {
+      "id": "10411",
+      "name": "Jane St at Hullmar Dr",
+      "location": {
+        "latitude": 43.772801,
+        "longitude": -79.521145
+      }
+    },
+    {
+      "id": "10412",
+      "name": "Jane St at Steeles Ave West",
+      "location": {
+        "latitude": 43.775288,
+        "longitude": -79.521497
+      }
+    },
+    {
+      "id": "1592",
+      "name": "Steeles Ave West at Murray Ross Pkwy East Side",
+      "location": {
+        "latitude": 43.776344,
+        "longitude": -79.516416
+      }
+    },
+    {
+      "id": "1601",
+      "name": "Steeles Ave West at Northwest Gate East Side",
+      "location": {
+        "latitude": 43.777721,
+        "longitude": -79.510466
+      }
+    },
+    {
+      "id": "7766",
+      "name": "230 Ian MacDonald Blvd",
+      "location": {
+        "latitude": 43.775944,
+        "longitude": -79.507154
+      }
+    },
+    {
+      "id": "7764",
+      "name": "Ian MacDonald Blvd at Founders Rd East Side",
+      "location": {
+        "latitude": 43.777657,
+        "longitude": -79.50285
+      }
+    },
+    {
+      "id": "11940",
+      "name": "Ian MacDonald Blvd at The Chimneystack Rd",
+      "location": {
+        "latitude": 43.776417,
+        "longitude": -79.500781
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "3905",
+      "next_station": "3886",
+      "value": 0.17,
+      "direction": "to York University"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "3890",
+      "next_station": "3944",
+      "value": 0.83,
+      "direction": "to Jane Station"
+    }
+  ]
+}

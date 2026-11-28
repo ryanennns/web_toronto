@@ -1,0 +1,264 @@
+{
+  "id": "ttc-bus-986",
+  "name": "Scarborough Express",
+  "short_name": "986",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "9343",
+      "name": "Meadowvale Loop at Sheppard Ave East",
+      "location": {
+        "latitude": 43.809148,
+        "longitude": -79.170722
+      }
+    },
+    {
+      "id": "6575",
+      "name": "Meadowvale Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.808582,
+        "longitude": -79.171055
+      }
+    },
+    {
+      "id": "6578",
+      "name": "Meadowvale Rd at Dean Park Rd",
+      "location": {
+        "latitude": 43.804327,
+        "longitude": -79.168982
+      }
+    },
+    {
+      "id": "6568",
+      "name": "Meadowvale Rd at Euclid Ave",
+      "location": {
+        "latitude": 43.796107,
+        "longitude": -79.165195
+      }
+    },
+    {
+      "id": "6566",
+      "name": "Meadowvale Rd at Ellesmere Rd",
+      "location": {
+        "latitude": 43.792656,
+        "longitude": -79.163771
+      }
+    },
+    {
+      "id": "6570",
+      "name": "Meadowvale Rd at Kingston Rd",
+      "location": {
+        "latitude": 43.788846,
+        "longitude": -79.162248
+      }
+    },
+    {
+      "id": "10914",
+      "name": "Kingston Rd at Choiceland Blvd",
+      "location": {
+        "latitude": 43.787226,
+        "longitude": -79.164653
+      }
+    },
+    {
+      "id": "16341",
+      "name": "Kingston Rd at Highland Creek Overpass",
+      "location": {
+        "latitude": 43.78471,
+        "longitude": -79.16865
+      }
+    },
+    {
+      "id": "6620",
+      "name": "6070 Kingston Rd",
+      "location": {
+        "latitude": 43.783338,
+        "longitude": -79.169415
+      }
+    },
+    {
+      "id": "6493",
+      "name": "Kingston Rd at Military Trail",
+      "location": {
+        "latitude": 43.781393,
+        "longitude": -79.169994
+      }
+    },
+    {
+      "id": "6484",
+      "name": "Kingston Rd at Beechgrove Dr",
+      "location": {
+        "latitude": 43.776782,
+        "longitude": -79.173522
+      }
+    },
+    {
+      "id": "6491",
+      "name": "Kingston Rd at Manse Rd",
+      "location": {
+        "latitude": 43.775016,
+        "longitude": -79.177804
+      }
+    },
+    {
+      "id": "13694",
+      "name": "Kingston Rd at Old Kingston Rd",
+      "location": {
+        "latitude": 43.774223,
+        "longitude": -79.182991
+      }
+    },
+    {
+      "id": "6495",
+      "name": "Kingston Rd at Morningside Ave",
+      "location": {
+        "latitude": 43.770998,
+        "longitude": -79.186736
+      }
+    },
+    {
+      "id": "15911",
+      "name": "Kingston Rd at Lawrence Ave East South Side",
+      "location": {
+        "latitude": 43.766896,
+        "longitude": -79.190515
+      }
+    },
+    {
+      "id": "15910",
+      "name": "Kingston Rd at Poplar Rd West Side",
+      "location": {
+        "latitude": 43.765768,
+        "longitude": -79.191466
+      }
+    },
+    {
+      "id": "15909",
+      "name": "Kingston Rd at Galloway Rd West Side",
+      "location": {
+        "latitude": 43.761802,
+        "longitude": -79.195118
+      }
+    },
+    {
+      "id": "15907",
+      "name": "Kingston Rd at Celeste Dr West Side - Guildwood GO Station",
+      "location": {
+        "latitude": 43.756753,
+        "longitude": -79.199757
+      }
+    },
+    {
+      "id": "2288",
+      "name": "Eglinton Ave East at Markham Rd West Side",
+      "location": {
+        "latitude": 43.743168,
+        "longitude": -79.219635
+      }
+    },
+    {
+      "id": "14711",
+      "name": "Kennedy Station - Platform A",
+      "location": {
+        "latitude": 43.732269,
+        "longitude": -79.264011
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6578",
+      "next_station": "6568",
+      "value": 0.461,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "10914",
+      "next_station": "16341",
+      "value": 0.95,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "13694",
+      "next_station": "6495",
+      "value": 0.459,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "15909",
+      "next_station": "15907",
+      "value": 0.818,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "15907",
+      "next_station": "2288",
+      "value": 0.867,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "2288",
+      "next_station": "14711",
+      "value": 0.461,
+      "direction": "to Kennedy Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "14711",
+      "next_station": "2288",
+      "value": 0.0,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "14711",
+      "next_station": "2288",
+      "value": 0.539,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "2288",
+      "next_station": "15907",
+      "value": 0.133,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "15907",
+      "next_station": "15909",
+      "value": 0.182,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "6495",
+      "next_station": "13694",
+      "value": 0.541,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "16341",
+      "next_station": "10914",
+      "value": 0.05,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "6568",
+      "next_station": "6578",
+      "value": 0.539,
+      "direction": "to Meadowvale Loop at Sheppard Ave East"
+    }
+  ]
+}

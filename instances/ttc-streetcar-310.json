@@ -1,0 +1,185 @@
+{
+  "id": "ttc-streetcar-310",
+  "name": "Spadina",
+  "short_name": "310",
+  "mode": "streetcar",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "10935",
+      "name": "Union Station",
+      "location": {
+        "latitude": 43.645652,
+        "longitude": -79.37921
+      }
+    },
+    {
+      "id": "10946",
+      "name": "Queens Quay/Ferry Docks Station",
+      "location": {
+        "latitude": 43.641422,
+        "longitude": -79.377093
+      }
+    },
+    {
+      "id": "15333",
+      "name": "Queens Quay West at Harbourfront Centre",
+      "location": {
+        "latitude": 43.639782,
+        "longitude": -79.381319
+      }
+    },
+    {
+      "id": "6864",
+      "name": "Queens Quay West at Rees St West Side",
+      "location": {
+        "latitude": 43.63876,
+        "longitude": -79.387157
+      }
+    },
+    {
+      "id": "12085",
+      "name": "Spadina Ave at Queens Quay West North Side",
+      "location": {
+        "latitude": 43.638141,
+        "longitude": -79.39201
+      }
+    },
+    {
+      "id": "10777",
+      "name": "Spadina Ave at Bremner Blvd North Side",
+      "location": {
+        "latitude": 43.641232,
+        "longitude": -79.393194
+      }
+    },
+    {
+      "id": "7346",
+      "name": "Spadina Ave at Front St West North Side",
+      "location": {
+        "latitude": 43.643182,
+        "longitude": -79.394027
+      }
+    },
+    {
+      "id": "7353",
+      "name": "Spadina Ave at King St West North Side",
+      "location": {
+        "latitude": 43.645998,
+        "longitude": -79.395149
+      }
+    },
+    {
+      "id": "11985",
+      "name": "Spadina Ave at Richmond St West",
+      "location": {
+        "latitude": 43.6476,
+        "longitude": -79.395827
+      }
+    },
+    {
+      "id": "7355",
+      "name": "Spadina Ave at Queen St West North Side",
+      "location": {
+        "latitude": 43.649178,
+        "longitude": -79.396495
+      }
+    },
+    {
+      "id": "7356",
+      "name": "Spadina Ave at Sullivan St North Side",
+      "location": {
+        "latitude": 43.651288,
+        "longitude": -79.397326
+      }
+    },
+    {
+      "id": "7349",
+      "name": "Spadina Ave at Dundas St West North Side",
+      "location": {
+        "latitude": 43.653388,
+        "longitude": -79.398172
+      }
+    },
+    {
+      "id": "11986",
+      "name": "Spadina Ave at Nassau St",
+      "location": {
+        "latitude": 43.655658,
+        "longitude": -79.399071
+      }
+    },
+    {
+      "id": "7347",
+      "name": "Spadina Ave at College St North Side",
+      "location": {
+        "latitude": 43.658504,
+        "longitude": -79.400214
+      }
+    },
+    {
+      "id": "7358",
+      "name": "Spadina Ave at Willcocks St",
+      "location": {
+        "latitude": 43.661123,
+        "longitude": -79.401263
+      }
+    },
+    {
+      "id": "7351",
+      "name": "Spadina Ave at Harbord St North Side",
+      "location": {
+        "latitude": 43.663544,
+        "longitude": -79.402228
+      }
+    },
+    {
+      "id": "7357",
+      "name": "Spadina Ave at Sussex Ave",
+      "location": {
+        "latitude": 43.664513,
+        "longitude": -79.40261
+      }
+    },
+    {
+      "id": "14816",
+      "name": "Spadina Station",
+      "location": {
+        "latitude": 43.667221,
+        "longitude": -79.403665
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "15333",
+      "next_station": "6864",
+      "value": 0.295,
+      "direction": "to Spadina Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7353",
+      "next_station": "7346",
+      "value": 0.455,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7356",
+      "next_station": "7349",
+      "value": 0.795,
+      "direction": "to Spadina Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "7357",
+      "next_station": "7351",
+      "value": 0.955,
+      "direction": "to Union Station"
+    }
+  ]
+}

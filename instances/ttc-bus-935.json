@@ -1,0 +1,256 @@
+{
+  "id": "ttc-bus-935",
+  "name": "Jane Express",
+  "short_name": "935",
+  "mode": "bus",
+  "color": "#00A651",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "14702",
+      "name": "Jane Station",
+      "location": {
+        "latitude": 43.650037,
+        "longitude": -79.483598
+      }
+    },
+    {
+      "id": "1169",
+      "name": "Jane St at Bloor St West North Side",
+      "location": {
+        "latitude": 43.649761,
+        "longitude": -79.484487
+      }
+    },
+    {
+      "id": "3882",
+      "name": "Jane St at Dundas St West",
+      "location": {
+        "latitude": 43.665416,
+        "longitude": -79.490919
+      }
+    },
+    {
+      "id": "3942",
+      "name": "Jane St at Woolner Ave",
+      "location": {
+        "latitude": 43.671522,
+        "longitude": -79.493576
+      }
+    },
+    {
+      "id": "15803",
+      "name": "Jane St at Alliance Ave",
+      "location": {
+        "latitude": 43.676582,
+        "longitude": -79.495712
+      }
+    },
+    {
+      "id": "3886",
+      "name": "Jane St at Eglinton Ave West North Side",
+      "location": {
+        "latitude": 43.684858,
+        "longitude": -79.498753
+      }
+    },
+    {
+      "id": "3936",
+      "name": "Jane St at Weston Rd",
+      "location": {
+        "latitude": 43.690987,
+        "longitude": -79.500683
+      }
+    },
+    {
+      "id": "3932",
+      "name": "Jane St at Trethewey Dr",
+      "location": {
+        "latitude": 43.697301,
+        "longitude": -79.502161
+      }
+    },
+    {
+      "id": "3906",
+      "name": "Jane St at Lawrence Ave West",
+      "location": {
+        "latitude": 43.702597,
+        "longitude": -79.503544
+      }
+    },
+    {
+      "id": "3908",
+      "name": "Jane St at Maple Leaf Dr",
+      "location": {
+        "latitude": 43.709123,
+        "longitude": -79.505308
+      }
+    },
+    {
+      "id": "3889",
+      "name": "Jane St at Falstaff Ave",
+      "location": {
+        "latitude": 43.715125,
+        "longitude": -79.506944
+      }
+    },
+    {
+      "id": "3940",
+      "name": "Jane St at Wilson Ave North Side",
+      "location": {
+        "latitude": 43.721327,
+        "longitude": -79.50851
+      }
+    },
+    {
+      "id": "3888",
+      "name": "Jane St at Exbury Rd North Side",
+      "location": {
+        "latitude": 43.729647,
+        "longitude": -79.510597
+      }
+    },
+    {
+      "id": "16886",
+      "name": "Jane St at Sheppard Ave West",
+      "location": {
+        "latitude": 43.739943,
+        "longitude": -79.51319
+      }
+    },
+    {
+      "id": "3899",
+      "name": "Jane St at Grandravine Dr",
+      "location": {
+        "latitude": 43.747006,
+        "longitude": -79.514928
+      }
+    },
+    {
+      "id": "3890",
+      "name": "Jane St at Finch Ave West North Side",
+      "location": {
+        "latitude": 43.757727,
+        "longitude": -79.517629
+      }
+    },
+    {
+      "id": "16883",
+      "name": "Jane St at Shoreham Dr",
+      "location": {
+        "latitude": 43.769317,
+        "longitude": -79.520356
+      }
+    },
+    {
+      "id": "10412",
+      "name": "Jane St at Steeles Ave West",
+      "location": {
+        "latitude": 43.775288,
+        "longitude": -79.521497
+      }
+    },
+    {
+      "id": "15578",
+      "name": "Pioneer Village Station",
+      "location": {
+        "latitude": 43.776996,
+        "longitude": -79.509404
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1169",
+      "next_station": "3882",
+      "value": 0.608,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "15803",
+      "next_station": "3886",
+      "value": 0.368,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "3932",
+      "next_station": "3906",
+      "value": 0.583,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "3889",
+      "next_station": "3940",
+      "value": 0.989,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "16886",
+      "next_station": "3899",
+      "value": 0.315,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "3890",
+      "next_station": "16883",
+      "value": 0.462,
+      "direction": "to Pioneer Village Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "15578",
+      "next_station": "10412",
+      "value": 0.0,
+      "direction": "to Jane Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "16883",
+      "next_station": "3890",
+      "value": 0.538,
+      "direction": "to Jane Station"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "3899",
+      "next_station": "16886",
+      "value": 0.685,
+      "direction": "to Jane Station"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "3940",
+      "next_station": "3889",
+      "value": 0.011,
+      "direction": "to Jane Station"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "3906",
+      "next_station": "3932",
+      "value": 0.417,
+      "direction": "to Jane Station"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "3886",
+      "next_station": "15803",
+      "value": 0.632,
+      "direction": "to Jane Station"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "3882",
+      "next_station": "1169",
+      "value": 0.392,
+      "direction": "to Jane Station"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": "ttc-bus-119",
+  "name": "Torbarrie",
+  "short_name": "119",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 5.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14801",
+      "name": "Wilson Station",
+      "location": {
+        "latitude": 43.73487,
+        "longitude": -79.450888
+      }
+    },
+    {
+      "id": "13470",
+      "name": "Opposite 675 Wilson Ave",
+      "location": {
+        "latitude": 43.733006,
+        "longitude": -79.455114
+      }
+    },
+    {
+      "id": "1656",
+      "name": "Wilson Ave at Dufferin St West Side",
+      "location": {
+        "latitude": 43.732143,
+        "longitude": -79.459421
+      }
+    },
+    {
+      "id": "8870",
+      "name": "Wilson Ave at Lady York Ave",
+      "location": {
+        "latitude": 43.731296,
+        "longitude": -79.464343
+      }
+    },
+    {
+      "id": "8857",
+      "name": "Wilson Ave at Garratt Blvd",
+      "location": {
+        "latitude": 43.730462,
+        "longitude": -79.468017
+      }
+    },
+    {
+      "id": "8876",
+      "name": "Wilson Ave at Murray Rd",
+      "location": {
+        "latitude": 43.729711,
+        "longitude": -79.471403
+      }
+    },
+    {
+      "id": "8843",
+      "name": "Wilson Ave at Apex Lane",
+      "location": {
+        "latitude": 43.728721,
+        "longitude": -79.475772
+      }
+    },
+    {
+      "id": "8851",
+      "name": "Wilson Ave at Dubray Ave",
+      "location": {
+        "latitude": 43.728331,
+        "longitude": -79.4775
+      }
+    },
+    {
+      "id": "8869",
+      "name": "Wilson Ave at Keele St",
+      "location": {
+        "latitude": 43.726925,
+        "longitude": -79.481737
+      }
+    },
+    {
+      "id": "8833",
+      "name": "Wilson Ave at Agate Rd West Side",
+      "location": {
+        "latitude": 43.725812,
+        "longitude": -79.486393
+      }
+    },
+    {
+      "id": "8866",
+      "name": "Wilson Ave at Julian Rd West Side - Humber River Hospital",
+      "location": {
+        "latitude": 43.724669,
+        "longitude": -79.491492
+      }
+    },
+    {
+      "id": "8881",
+      "name": "Wilson Ave at Ridge Rd West Side",
+      "location": {
+        "latitude": 43.723931,
+        "longitude": -79.494594
+      }
+    },
+    {
+      "id": "8872",
+      "name": "Wilson Ave at Lexfield Ave West Side",
+      "location": {
+        "latitude": 43.723418,
+        "longitude": -79.497052
+      }
+    },
+    {
+      "id": "8888",
+      "name": "Wilson Ave at William Cragg Dr",
+      "location": {
+        "latitude": 43.722678,
+        "longitude": -79.500338
+      }
+    },
+    {
+      "id": "8856",
+      "name": "Wilson Ave at Epic Lane Rd",
+      "location": {
+        "latitude": 43.72139,
+        "longitude": -79.506142
+      }
+    },
+    {
+      "id": "8862",
+      "name": "Wilson Ave at Jane St",
+      "location": {
+        "latitude": 43.721071,
+        "longitude": -79.508391
+      }
+    },
+    {
+      "id": "16830",
+      "name": "1700 Wilson Ave",
+      "location": {
+        "latitude": 43.720315,
+        "longitude": -79.512079
+      }
+    },
+    {
+      "id": "15755",
+      "name": "Wilson Ave at Beverly Hills Dr",
+      "location": {
+        "latitude": 43.71926,
+        "longitude": -79.516618
+      }
+    },
+    {
+      "id": "14526",
+      "name": "Jethro Rd at Wilson Ave North Side",
+      "location": {
+        "latitude": 43.719323,
+        "longitude": -79.518545
+      }
+    },
+    {
+      "id": "14527",
+      "name": "41 Torbarrie Rd",
+      "location": {
+        "latitude": 43.721745,
+        "longitude": -79.521918
+      }
+    },
+    {
+      "id": "14528",
+      "name": "Torbarrie Rd at Joseph Griffith Lane North Side",
+      "location": {
+        "latitude": 43.725571,
+        "longitude": -79.523137
+      }
+    },
+    {
+      "id": "14529",
+      "name": "Torbarrie Rd at Judy Sgro Ave",
+      "location": {
+        "latitude": 43.727398,
+        "longitude": -79.523497
+      }
+    },
+    {
+      "id": "14530",
+      "name": "Torbarrie Rd at Sergio Marchi St",
+      "location": {
+        "latitude": 43.729955,
+        "longitude": -79.524055
+      }
+    },
+    {
+      "id": "5892",
+      "name": "Oakdale Rd at Sheppard Ave West",
+      "location": {
+        "latitude": 43.737399,
+        "longitude": -79.524639
+      }
+    },
+    {
+      "id": "11858",
+      "name": "Arrow Rd at Sheppard Ave West North Side",
+      "location": {
+        "latitude": 43.736355,
+        "longitude": -79.529315
+      }
+    },
+    {
+      "id": "7513",
+      "name": "Arrow Rd at Bartor Rd North Side",
+      "location": {
+        "latitude": 43.737823,
+        "longitude": -79.529694
+      }
+    },
+    {
+      "id": "7500",
+      "name": "Arrow Rd at Lido Rd",
+      "location": {
+        "latitude": 43.741466,
+        "longitude": -79.530633
+      }
+    },
+    {
+      "id": "10470",
+      "name": "Opposite 700 Arrow Rd",
+      "location": {
+        "latitude": 43.745407,
+        "longitude": -79.529314
+      }
+    },
+    {
+      "id": "7495",
+      "name": "Arrow Rd at Deerhide Cres (South)",
+      "location": {
+        "latitude": 43.747641,
+        "longitude": -79.530249
+      }
+    },
+    {
+      "id": "7502",
+      "name": "Arrow Rd at Pemican Crt North Side",
+      "location": {
+        "latitude": 43.749441,
+        "longitude": -79.532558
+      }
+    },
+    {
+      "id": "13457",
+      "name": "1111 Arrow Rd",
+      "location": {
+        "latitude": 43.751265,
+        "longitude": -79.534408
+      }
+    },
+    {
+      "id": "2643",
+      "name": "Finch Ave West at Weston Rd",
+      "location": {
+        "latitude": 43.752276,
+        "longitude": -79.542034
+      }
+    },
+    {
+      "id": "9104",
+      "name": "Weston Rd at Toryork Dr",
+      "location": {
+        "latitude": 43.753169,
+        "longitude": -79.542526
+      }
+    },
+    {
+      "id": "15019",
+      "name": "Fenmar Dr at Weston Rd West Side",
+      "location": {
+        "latitude": 43.7579,
+        "longitude": -79.544695
+      }
+    },
+    {
+      "id": "15020",
+      "name": "86 Fenmar Dr",
+      "location": {
+        "latitude": 43.758857,
+        "longitude": -79.54699
+      }
+    },
+    {
+      "id": "12445",
+      "name": "Fenmar Dr at Kenhar Dr",
+      "location": {
+        "latitude": 43.759817,
+        "longitude": -79.549314
+      }
+    },
+    {
+      "id": "15022",
+      "name": "174 Fenmar Dr",
+      "location": {
+        "latitude": 43.761178,
+        "longitude": -79.552574
+      }
+    },
+    {
+      "id": "15023",
+      "name": "Ormont Dr at Fenmar Dr West Side",
+      "location": {
+        "latitude": 43.761956,
+        "longitude": -79.55666
+      }
+    },
+    {
+      "id": "4671",
+      "name": "192 Toryork Dr",
+      "location": {
+        "latitude": 43.760392,
+        "longitude": -79.558741
+      }
+    },
+    {
+      "id": "4672",
+      "name": "220 Toryork Dr",
+      "location": {
+        "latitude": 43.761355,
+        "longitude": -79.561117
+      }
+    },
+    {
+      "id": "16497",
+      "name": "258 Toryork Dr",
+      "location": {
+        "latitude": 43.762299,
+        "longitude": -79.563473
+      }
+    },
+    {
+      "id": "4488",
+      "name": "Milvan Dr at Millwick Dr (North)",
+      "location": {
+        "latitude": 43.760715,
+        "longitude": -79.566035
+      }
+    },
+    {
+      "id": "4486",
+      "name": "180 Milvan Dr",
+      "location": {
+        "latitude": 43.758449,
+        "longitude": -79.565663
+      }
+    },
+    {
+      "id": "4485",
+      "name": "130 Milvan Dr",
+      "location": {
+        "latitude": 43.757138,
+        "longitude": -79.562589
+      }
+    },
+    {
+      "id": "4489",
+      "name": "Milvan Dr at Millwick Dr (South)",
+      "location": {
+        "latitude": 43.756247,
+        "longitude": -79.560203
+      }
+    },
+    {
+      "id": "4490",
+      "name": "Milvan Dr at Penn Dr (North)",
+      "location": {
+        "latitude": 43.755316,
+        "longitude": -79.55831
+      }
+    },
+    {
+      "id": "4487",
+      "name": "40 Milvan Dr",
+      "location": {
+        "latitude": 43.753568,
+        "longitude": -79.554849
+      }
+    },
+    {
+      "id": "4491",
+      "name": "Milvan Dr at Penn Dr (South)",
+      "location": {
+        "latitude": 43.75159,
+        "longitude": -79.5531
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8869",
+      "next_station": "8833",
+      "value": 0.859,
+      "direction": "to Milvan via Torbarrie and Fenmar"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7500",
+      "next_station": "10470",
+      "value": 0.239,
+      "direction": "to Milvan via Torbarrie and Fenmar"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "4491",
+      "next_station": "4487",
+      "value": 0.0,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "10470",
+      "next_station": "7500",
+      "value": 0.761,
+      "direction": "to Wilson Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "8833",
+      "next_station": "8869",
+      "value": 0.141,
+      "direction": "to Wilson Station"
+    }
+  ]
+}

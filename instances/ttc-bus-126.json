@@ -1,0 +1,139 @@
+{
+  "id": "ttc-bus-126",
+  "name": "Christie",
+  "short_name": "126",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 2.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "776",
+      "name": "Christie Station",
+      "location": {
+        "latitude": 43.664124,
+        "longitude": -79.418567
+      }
+    },
+    {
+      "id": "13434",
+      "name": "Christie St at Barton Ave",
+      "location": {
+        "latitude": 43.666475,
+        "longitude": -79.419496
+      }
+    },
+    {
+      "id": "773",
+      "name": "Christie St at Follis Ave North Side",
+      "location": {
+        "latitude": 43.668608,
+        "longitude": -79.420307
+      }
+    },
+    {
+      "id": "778",
+      "name": "Christie St at Yarmouth Rd North Side",
+      "location": {
+        "latitude": 43.670279,
+        "longitude": -79.420936
+      }
+    },
+    {
+      "id": "770",
+      "name": "Christie St at Dupont St",
+      "location": {
+        "latitude": 43.671498,
+        "longitude": -79.421389
+      }
+    },
+    {
+      "id": "775",
+      "name": "Christie St at Melita Ave",
+      "location": {
+        "latitude": 43.673407,
+        "longitude": -79.422121
+      }
+    },
+    {
+      "id": "9369",
+      "name": "Christie St at Davenport Rd",
+      "location": {
+        "latitude": 43.675463,
+        "longitude": -79.422878
+      }
+    },
+    {
+      "id": "9370",
+      "name": "Christie St at Tyrrel Ave",
+      "location": {
+        "latitude": 43.678108,
+        "longitude": -79.424072
+      }
+    },
+    {
+      "id": "9371",
+      "name": "Christie St at Benson Ave",
+      "location": {
+        "latitude": 43.67969,
+        "longitude": -79.424806
+      }
+    },
+    {
+      "id": "9372",
+      "name": "Christie St at St Clair Ave West",
+      "location": {
+        "latitude": 43.681432,
+        "longitude": -79.425521
+      }
+    },
+    {
+      "id": "8190",
+      "name": "St Clair Ave West at Wychwood Ave",
+      "location": {
+        "latitude": 43.681989,
+        "longitude": -79.423592
+      }
+    },
+    {
+      "id": "14335",
+      "name": "St Clair Ave West at Vaughan Rd East Side",
+      "location": {
+        "latitude": 43.682875,
+        "longitude": -79.419348
+      }
+    },
+    {
+      "id": "14336",
+      "name": "St Clair Ave West at Bathurst St East Side",
+      "location": {
+        "latitude": 43.683213,
+        "longitude": -79.417671
+      }
+    },
+    {
+      "id": "14783",
+      "name": "St Clair West Station",
+      "location": {
+        "latitude": 43.68437,
+        "longitude": -79.415255
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "9369",
+      "next_station": "9370",
+      "value": 0.46,
+      "direction": "to St Clair West Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "9370",
+      "next_station": "9369",
+      "value": 0.54,
+      "direction": "to Christie Station"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "id": "ttc-bus-22",
+  "name": "Coxwell",
+  "short_name": "22",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14644",
+      "name": "Coxwell Station",
+      "location": {
+        "latitude": 43.684135,
+        "longitude": -79.323123
+      }
+    },
+    {
+      "id": "1786",
+      "name": "Coxwell Ave at Danforth Ave",
+      "location": {
+        "latitude": 43.683532,
+        "longitude": -79.32377
+      }
+    },
+    {
+      "id": "1789",
+      "name": "Coxwell Ave at Earl Haig Ave",
+      "location": {
+        "latitude": 43.681321,
+        "longitude": -79.32284
+      }
+    },
+    {
+      "id": "1792",
+      "name": "Coxwell Ave at Hanson St South Side",
+      "location": {
+        "latitude": 43.679563,
+        "longitude": -79.32213
+      }
+    },
+    {
+      "id": "14425",
+      "name": "Coxwell Ave at Casci Ave",
+      "location": {
+        "latitude": 43.677393,
+        "longitude": -79.321238
+      }
+    },
+    {
+      "id": "1791",
+      "name": "Coxwell Ave at Fairford Ave",
+      "location": {
+        "latitude": 43.675524,
+        "longitude": -79.320451
+      }
+    },
+    {
+      "id": "15132",
+      "name": "Coxwell Ave at Lower Gerrard St East South Side",
+      "location": {
+        "latitude": 43.672485,
+        "longitude": -79.319196
+      }
+    },
+    {
+      "id": "1797",
+      "name": "Coxwell Ave at Robbins Ave",
+      "location": {
+        "latitude": 43.669844,
+        "longitude": -79.318125
+      }
+    },
+    {
+      "id": "1788",
+      "name": "Coxwell Ave at Dundas St East",
+      "location": {
+        "latitude": 43.668972,
+        "longitude": -79.317745
+      }
+    },
+    {
+      "id": "1795",
+      "name": "Coxwell Ave at Queen St East",
+      "location": {
+        "latitude": 43.666692,
+        "longitude": -79.316748
+      }
+    },
+    {
+      "id": "11845",
+      "name": "Queen St East at Kingston Rd",
+      "location": {
+        "latitude": 43.667029,
+        "longitude": -79.312948
+      }
+    },
+    {
+      "id": "11181",
+      "name": "Eastern Ave at Queen St East South Side",
+      "location": {
+        "latitude": 43.666788,
+        "longitude": -79.312738
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1792",
+      "next_station": "14425",
+      "value": 0.985,
+      "direction": "to Queen"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "11181",
+      "next_station": "11845",
+      "value": 0.0,
+      "direction": "to Coxwell Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "14425",
+      "next_station": "1792",
+      "value": 0.015,
+      "direction": "to Coxwell Station"
+    }
+  ]
+}

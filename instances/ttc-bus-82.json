@@ -1,0 +1,124 @@
+{
+  "id": "ttc-bus-82",
+  "name": "Rosedale",
+  "short_name": "82",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 1.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14750",
+      "name": "Rosedale Station",
+      "location": {
+        "latitude": 43.67684,
+        "longitude": -79.388875
+      }
+    },
+    {
+      "id": "6329",
+      "name": "Crescent Rd at Cluny Dr",
+      "location": {
+        "latitude": 43.677499,
+        "longitude": -79.386639
+      }
+    },
+    {
+      "id": "6334",
+      "name": "Crescent Rd at Rosedale Rd East Side",
+      "location": {
+        "latitude": 43.677739,
+        "longitude": -79.384541
+      }
+    },
+    {
+      "id": "6338",
+      "name": "Crescent Rd at South Dr (West)",
+      "location": {
+        "latitude": 43.678317,
+        "longitude": -79.382775
+      }
+    },
+    {
+      "id": "6332",
+      "name": "Crescent Rd at Mt Pleasant Rd East Side",
+      "location": {
+        "latitude": 43.678128,
+        "longitude": -79.380209
+      }
+    },
+    {
+      "id": "6336",
+      "name": "Crescent Rd at South Dr (East)",
+      "location": {
+        "latitude": 43.677489,
+        "longitude": -79.377782
+      }
+    },
+    {
+      "id": "7336",
+      "name": "South Dr at Glen Rd",
+      "location": {
+        "latitude": 43.677609,
+        "longitude": -79.375709
+      }
+    },
+    {
+      "id": "6402",
+      "name": "Glen Rd at Highland Ave",
+      "location": {
+        "latitude": 43.680771,
+        "longitude": -79.373857
+      }
+    },
+    {
+      "id": "6403",
+      "name": "Glen Rd at Whitney Ave",
+      "location": {
+        "latitude": 43.683024,
+        "longitude": -79.373018
+      }
+    },
+    {
+      "id": "6399",
+      "name": "Glen Rd at Douglas Dr",
+      "location": {
+        "latitude": 43.685279,
+        "longitude": -79.372548
+      }
+    },
+    {
+      "id": "6351",
+      "name": "Douglas Dr at Douglas Dr - Chorley Park",
+      "location": {
+        "latitude": 43.686892,
+        "longitude": -79.370973
+      }
+    },
+    {
+      "id": "7377",
+      "name": "Summerhill Ave at Jean St",
+      "location": {
+        "latitude": 43.686558,
+        "longitude": -79.373787
+      }
+    },
+    {
+      "id": "7378",
+      "name": "Summerhill Ave at Maclennan Ave",
+      "location": {
+        "latitude": 43.685729,
+        "longitude": -79.377692
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7378",
+      "next_station": "7377",
+      "value": 0.0,
+      "direction": "to Rosedale Station"
+    }
+  ]
+}

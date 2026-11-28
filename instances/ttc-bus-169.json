@@ -1,0 +1,426 @@
+{
+  "id": "ttc-bus-169",
+  "name": "Huntingwood",
+  "short_name": "169",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 3.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14760",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.77417,
+        "longitude": -79.258565
+      }
+    },
+    {
+      "id": "16529",
+      "name": "McCowan Rd at 300 Consilium Pl",
+      "location": {
+        "latitude": 43.778273,
+        "longitude": -79.253618
+      }
+    },
+    {
+      "id": "12078",
+      "name": "McCowan Rd at Highway 401",
+      "location": {
+        "latitude": 43.782557,
+        "longitude": -79.255208
+      }
+    },
+    {
+      "id": "1308",
+      "name": "McCowan Rd at Milner Ave North Side",
+      "location": {
+        "latitude": 43.785961,
+        "longitude": -79.256495
+      }
+    },
+    {
+      "id": "1300",
+      "name": "McCowan Rd at Invergordon Ave",
+      "location": {
+        "latitude": 43.787318,
+        "longitude": -79.257047
+      }
+    },
+    {
+      "id": "1317",
+      "name": "McCowan Rd at Sheppard Ave East",
+      "location": {
+        "latitude": 43.789465,
+        "longitude": -79.258561
+      }
+    },
+    {
+      "id": "1310",
+      "name": "McCowan Rd at Nugget Ave",
+      "location": {
+        "latitude": 43.791895,
+        "longitude": -79.259599
+      }
+    },
+    {
+      "id": "6310",
+      "name": "Commander Blvd at McCowan Rd West Side",
+      "location": {
+        "latitude": 43.796002,
+        "longitude": -79.262448
+      }
+    },
+    {
+      "id": "6312",
+      "name": "Commander Blvd at North Wind Pl West Side",
+      "location": {
+        "latitude": 43.794994,
+        "longitude": -79.26481
+      }
+    },
+    {
+      "id": "6306",
+      "name": "90 Commander Blvd",
+      "location": {
+        "latitude": 43.793732,
+        "longitude": -79.2663
+      }
+    },
+    {
+      "id": "6307",
+      "name": "140 Commander Blvd",
+      "location": {
+        "latitude": 43.794904,
+        "longitude": -79.268618
+      }
+    },
+    {
+      "id": "6308",
+      "name": "Commander Blvd at Huntingwood Dr",
+      "location": {
+        "latitude": 43.797498,
+        "longitude": -79.269666
+      }
+    },
+    {
+      "id": "6440",
+      "name": "Huntingwood Dr at Dibgate Blvd",
+      "location": {
+        "latitude": 43.79835,
+        "longitude": -79.27023
+      }
+    },
+    {
+      "id": "6433",
+      "name": "Huntingwood Dr at Brimley Rd",
+      "location": {
+        "latitude": 43.798545,
+        "longitude": -79.273112
+      }
+    },
+    {
+      "id": "6448",
+      "name": "1200 Huntingwood Dr",
+      "location": {
+        "latitude": 43.798207,
+        "longitude": -79.277466
+      }
+    },
+    {
+      "id": "6436",
+      "name": "Huntingwood Dr at Crockamhill Dr West Side",
+      "location": {
+        "latitude": 43.797383,
+        "longitude": -79.282142
+      }
+    },
+    {
+      "id": "6457",
+      "name": "Huntingwood Dr at Midland Ave West Side",
+      "location": {
+        "latitude": 43.796985,
+        "longitude": -79.284069
+      }
+    },
+    {
+      "id": "6454",
+      "name": "Huntingwood Dr at Kittery Blvd",
+      "location": {
+        "latitude": 43.796674,
+        "longitude": -79.286192
+      }
+    },
+    {
+      "id": "6426",
+      "name": "Huntingwood Dr at Belgreen Ave West Side",
+      "location": {
+        "latitude": 43.7955,
+        "longitude": -79.290967
+      }
+    },
+    {
+      "id": "6451",
+      "name": "Huntingwood Dr at Kennedy Rd",
+      "location": {
+        "latitude": 43.795264,
+        "longitude": -79.293024
+      }
+    },
+    {
+      "id": "6434",
+      "name": "Huntingwood Dr at Colinayre Cres",
+      "location": {
+        "latitude": 43.794789,
+        "longitude": -79.295192
+      }
+    },
+    {
+      "id": "16635",
+      "name": "Huntingwood Dr at Harfleur Rd West Side",
+      "location": {
+        "latitude": 43.791082,
+        "longitude": -79.299726
+      }
+    },
+    {
+      "id": "6427",
+      "name": "Huntingwood Dr at Birchmount Rd",
+      "location": {
+        "latitude": 43.790567,
+        "longitude": -79.302039
+      }
+    },
+    {
+      "id": "6445",
+      "name": "Huntingwood Dr at Garrybrook Dr",
+      "location": {
+        "latitude": 43.789178,
+        "longitude": -79.30715
+      }
+    },
+    {
+      "id": "16634",
+      "name": "Huntingwood Dr at Kimberdale Cres West Side",
+      "location": {
+        "latitude": 43.787536,
+        "longitude": -79.307963
+      }
+    },
+    {
+      "id": "6466",
+      "name": "Huntingwood Dr at Warden Ave",
+      "location": {
+        "latitude": 43.785629,
+        "longitude": -79.310658
+      }
+    },
+    {
+      "id": "13917",
+      "name": "Huntingwood Rd at Ridgecrest Dr",
+      "location": {
+        "latitude": 43.784609,
+        "longitude": -79.315073
+      }
+    },
+    {
+      "id": "6469",
+      "name": "Huntingwood Dr at Kilkenny Dr",
+      "location": {
+        "latitude": 43.783675,
+        "longitude": -79.317206
+      }
+    },
+    {
+      "id": "6462",
+      "name": "Huntingwood Dr at Pharmacy Ave",
+      "location": {
+        "latitude": 43.781814,
+        "longitude": -79.319901
+      }
+    },
+    {
+      "id": "15147",
+      "name": "Huntingwood Dr at Fairglen Ave West Side",
+      "location": {
+        "latitude": 43.780963,
+        "longitude": -79.323183
+      }
+    },
+    {
+      "id": "6464",
+      "name": "Huntingwood Dr at Victoria Park Ave",
+      "location": {
+        "latitude": 43.780531,
+        "longitude": -79.324892
+      }
+    },
+    {
+      "id": "8426",
+      "name": "2793 Victoria Park Ave",
+      "location": {
+        "latitude": 43.78242,
+        "longitude": -79.326261
+      }
+    },
+    {
+      "id": "8428",
+      "name": "Victoria Park Ave at Altair Ave North Side",
+      "location": {
+        "latitude": 43.78448,
+        "longitude": -79.327193
+      }
+    },
+    {
+      "id": "14532",
+      "name": "Pleasant View Dr at Clipper Rd",
+      "location": {
+        "latitude": 43.785511,
+        "longitude": -79.329049
+      }
+    },
+    {
+      "id": "6764",
+      "name": "140 Pleasant View Dr",
+      "location": {
+        "latitude": 43.785195,
+        "longitude": -79.330497
+      }
+    },
+    {
+      "id": "6766",
+      "name": "Pleasant View Dr at Brian Dr",
+      "location": {
+        "latitude": 43.784614,
+        "longitude": -79.333107
+      }
+    },
+    {
+      "id": "6265",
+      "name": "Brian Ave at Margaret Ave",
+      "location": {
+        "latitude": 43.78653,
+        "longitude": -79.334248
+      }
+    },
+    {
+      "id": "6266",
+      "name": "Brian Ave at Van Horne Ave",
+      "location": {
+        "latitude": 43.787739,
+        "longitude": -79.334818
+      }
+    },
+    {
+      "id": "7394",
+      "name": "Van Horne Ave at Lucifer Dr",
+      "location": {
+        "latitude": 43.787545,
+        "longitude": -79.337482
+      }
+    },
+    {
+      "id": "7386",
+      "name": "Van Horne Ave at Edmonton Dr",
+      "location": {
+        "latitude": 43.787002,
+        "longitude": -79.339917
+      }
+    },
+    {
+      "id": "7392",
+      "name": "Van Horne Ave at Kingslake Rd",
+      "location": {
+        "latitude": 43.786603,
+        "longitude": -79.345148
+      }
+    },
+    {
+      "id": "7389",
+      "name": "Van Horne Ave at Houston Cres (West) West Side",
+      "location": {
+        "latitude": 43.787804,
+        "longitude": -79.347779
+      }
+    },
+    {
+      "id": "7388",
+      "name": "Van Horne Ave at Hobart Dr",
+      "location": {
+        "latitude": 43.788065,
+        "longitude": -79.349482
+      }
+    },
+    {
+      "id": "16485",
+      "name": "Don Mills Rd at Van Horne Ave South Side",
+      "location": {
+        "latitude": 43.786746,
+        "longitude": -79.353082
+      }
+    },
+    {
+      "id": "16758",
+      "name": "Don Mills Rd at Walkway to O'Shea Crescent",
+      "location": {
+        "latitude": 43.785204,
+        "longitude": -79.353606
+      }
+    },
+    {
+      "id": "1939",
+      "name": "Don Mills Rd at Goodview Rd",
+      "location": {
+        "latitude": 43.783994,
+        "longitude": -79.35303
+      }
+    },
+    {
+      "id": "13422",
+      "name": "2980 Don Mills Rd",
+      "location": {
+        "latitude": 43.78231,
+        "longitude": -79.352329
+      }
+    },
+    {
+      "id": "1928",
+      "name": "Don Mills Rd at Esterbrooke Ave",
+      "location": {
+        "latitude": 43.779239,
+        "longitude": -79.348996
+      }
+    },
+    {
+      "id": "14632",
+      "name": "Don Mills Station",
+      "location": {
+        "latitude": 43.775898,
+        "longitude": -79.346949
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6448",
+      "next_station": "6436",
+      "value": 0.071,
+      "direction": "to Don Mills Station via Van Horne"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "14632",
+      "next_station": "1928",
+      "value": 0.0,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "6436",
+      "next_station": "6448",
+      "value": 0.929,
+      "direction": "to Scarborough Centre Station"
+    }
+  ]
+}

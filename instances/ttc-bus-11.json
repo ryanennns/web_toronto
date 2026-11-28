@@ -1,0 +1,552 @@
+{
+  "id": "ttc-bus-11",
+  "name": "Bayview",
+  "short_name": "11",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "1254",
+      "name": "Steeles Ave East Loop at Bayview Ave",
+      "location": {
+        "latitude": 43.803431,
+        "longitude": -79.397336
+      }
+    },
+    {
+      "id": "322",
+      "name": "Bayview Ave at Steeles Ave East South Side",
+      "location": {
+        "latitude": 43.802654,
+        "longitude": -79.39615
+      }
+    },
+    {
+      "id": "310",
+      "name": "Bayview Ave at Opposite Garnier Park",
+      "location": {
+        "latitude": 43.800927,
+        "longitude": -79.395689
+      }
+    },
+    {
+      "id": "309",
+      "name": "Bayview Ave at Newton Dr",
+      "location": {
+        "latitude": 43.799231,
+        "longitude": -79.395302
+      }
+    },
+    {
+      "id": "12934",
+      "name": "Bayview Ave at Brenham Cres",
+      "location": {
+        "latitude": 43.796194,
+        "longitude": -79.394556
+      }
+    },
+    {
+      "id": "316",
+      "name": "Bayview Ave at Ruth Ave",
+      "location": {
+        "latitude": 43.794226,
+        "longitude": -79.394137
+      }
+    },
+    {
+      "id": "287",
+      "name": "Bayview Ave at Cummer Ave",
+      "location": {
+        "latitude": 43.792342,
+        "longitude": -79.393719
+      }
+    },
+    {
+      "id": "308",
+      "name": "3292 Bayview Ave",
+      "location": {
+        "latitude": 43.789946,
+        "longitude": -79.393248
+      }
+    },
+    {
+      "id": "314",
+      "name": "Bayview Ave at Ruddington Dr South Side",
+      "location": {
+        "latitude": 43.787767,
+        "longitude": -79.3928
+      }
+    },
+    {
+      "id": "293",
+      "name": "Bayview Ave at Finch Ave East",
+      "location": {
+        "latitude": 43.785158,
+        "longitude": -79.392374
+      }
+    },
+    {
+      "id": "305",
+      "name": "Bayview Ave at Holmes Ave",
+      "location": {
+        "latitude": 43.783024,
+        "longitude": -79.391817
+      }
+    },
+    {
+      "id": "283",
+      "name": "Bayview Ave at Byng Ave South Side",
+      "location": {
+        "latitude": 43.781659,
+        "longitude": -79.391546
+      }
+    },
+    {
+      "id": "281",
+      "name": "Bayview Ave at Burleigh Heights Dr South Side",
+      "location": {
+        "latitude": 43.779345,
+        "longitude": -79.390994
+      }
+    },
+    {
+      "id": "307",
+      "name": "Bayview Ave at McKee Ave",
+      "location": {
+        "latitude": 43.778139,
+        "longitude": -79.390729
+      }
+    },
+    {
+      "id": "9476",
+      "name": "Bayview Ave at Parkview Ave",
+      "location": {
+        "latitude": 43.776212,
+        "longitude": -79.390312
+      }
+    },
+    {
+      "id": "288",
+      "name": "Bayview Ave at Empress Ave South Side",
+      "location": {
+        "latitude": 43.77398,
+        "longitude": -79.389824
+      }
+    },
+    {
+      "id": "303",
+      "name": "Bayview Ave at Hillcrest Ave",
+      "location": {
+        "latitude": 43.772666,
+        "longitude": -79.389534
+      }
+    },
+    {
+      "id": "304",
+      "name": "Bayview Ave at Hollywood Ave",
+      "location": {
+        "latitude": 43.770859,
+        "longitude": -79.389136
+      }
+    },
+    {
+      "id": "15536",
+      "name": "Bayview Ave at Bayview Mews Lane",
+      "location": {
+        "latitude": 43.769522,
+        "longitude": -79.388828
+      }
+    },
+    {
+      "id": "318",
+      "name": "Bayview Ave at Sheppard Ave East - Bayview Station",
+      "location": {
+        "latitude": 43.766792,
+        "longitude": -79.388244
+      }
+    },
+    {
+      "id": "10996",
+      "name": "Bayview Ave at Fifeshire Rd (North)",
+      "location": {
+        "latitude": 43.760825,
+        "longitude": -79.386863
+      }
+    },
+    {
+      "id": "295",
+      "name": "Bayview Ave at Forest Heights Blvd",
+      "location": {
+        "latitude": 43.758165,
+        "longitude": -79.386317
+      }
+    },
+    {
+      "id": "291",
+      "name": "Bayview Ave at Fifeshire Rd (South) South Side",
+      "location": {
+        "latitude": 43.75459,
+        "longitude": -79.385637
+      }
+    },
+    {
+      "id": "9139",
+      "name": "Bayview Ave at Heathcote Ave",
+      "location": {
+        "latitude": 43.75232,
+        "longitude": -79.385153
+      }
+    },
+    {
+      "id": "329",
+      "name": "Bayview Ave at York Mills Rd",
+      "location": {
+        "latitude": 43.748322,
+        "longitude": -79.384408
+      }
+    },
+    {
+      "id": "330",
+      "name": "Bayview Ave at York Mills Rd South Side",
+      "location": {
+        "latitude": 43.747363,
+        "longitude": -79.384148
+      }
+    },
+    {
+      "id": "327",
+      "name": "Bayview Ave at York Rd South Side",
+      "location": {
+        "latitude": 43.745809,
+        "longitude": -79.383845
+      }
+    },
+    {
+      "id": "325",
+      "name": "Bayview Ave at Valley Rd",
+      "location": {
+        "latitude": 43.744116,
+        "longitude": -79.383516
+      }
+    },
+    {
+      "id": "1711",
+      "name": "Bayview Ave at Bayview Ridge Cres",
+      "location": {
+        "latitude": 43.742341,
+        "longitude": -79.383159
+      }
+    },
+    {
+      "id": "1710",
+      "name": "Bayview Ave at Arjay Cres",
+      "location": {
+        "latitude": 43.740168,
+        "longitude": -79.382719
+      }
+    },
+    {
+      "id": "279",
+      "name": "Bayview Ave at The Bridle Path",
+      "location": {
+        "latitude": 43.738568,
+        "longitude": -79.382416
+      }
+    },
+    {
+      "id": "312",
+      "name": "Bayview Ave at Post Rd",
+      "location": {
+        "latitude": 43.736547,
+        "longitude": -79.382082
+      }
+    },
+    {
+      "id": "299",
+      "name": "2350 Bayview Ave - The Granite Club",
+      "location": {
+        "latitude": 43.734133,
+        "longitude": -79.381593
+      }
+    },
+    {
+      "id": "11330",
+      "name": "Bayview Ave at Lawrence Ave East - York University Glendon Campus",
+      "location": {
+        "latitude": 43.727687,
+        "longitude": -79.382237
+      }
+    },
+    {
+      "id": "1725",
+      "name": "Bayview Ave at Wood Ave",
+      "location": {
+        "latitude": 43.727063,
+        "longitude": -79.382049
+      }
+    },
+    {
+      "id": "1718",
+      "name": "Bayview Ave at Dawlish Ave South Side",
+      "location": {
+        "latitude": 43.7243,
+        "longitude": -79.379746
+      }
+    },
+    {
+      "id": "11997",
+      "name": "Wellness Way at Hospital Rd - Odette Cancer Centre",
+      "location": {
+        "latitude": 43.721476,
+        "longitude": -79.377723
+      }
+    },
+    {
+      "id": "9394",
+      "name": "Hospital Rd at Wellness Way East Side - Sunnybrook Main Entrance",
+      "location": {
+        "latitude": 43.72182,
+        "longitude": -79.376728
+      }
+    },
+    {
+      "id": "11248",
+      "name": "Raab Blvd at Hospital Rd West Side - K & L Wings",
+      "location": {
+        "latitude": 43.72264,
+        "longitude": -79.375956
+      }
+    },
+    {
+      "id": "1712",
+      "name": "Bayview Ave at Blythwood Rd South Side",
+      "location": {
+        "latitude": 43.720431,
+        "longitude": -79.378945
+      }
+    },
+    {
+      "id": "1716",
+      "name": "Bayview Ave at Kilgour Rd - CNIB",
+      "location": {
+        "latitude": 43.717092,
+        "longitude": -79.378325
+      }
+    },
+    {
+      "id": "1715",
+      "name": "Bayview Ave at Broadway Ave",
+      "location": {
+        "latitude": 43.714039,
+        "longitude": -79.377754
+      }
+    },
+    {
+      "id": "16365",
+      "name": "Bayview Ave at Eglinton Ave East",
+      "location": {
+        "latitude": 43.711198,
+        "longitude": -79.377293
+      }
+    },
+    {
+      "id": "1731",
+      "name": "Bayview Ave at Soudan Ave",
+      "location": {
+        "latitude": 43.708916,
+        "longitude": -79.376494
+      }
+    },
+    {
+      "id": "1727",
+      "name": "Bayview Ave at Manor Rd East",
+      "location": {
+        "latitude": 43.707037,
+        "longitude": -79.375756
+      }
+    },
+    {
+      "id": "1708",
+      "name": "Bayview Ave at Millwood Rd",
+      "location": {
+        "latitude": 43.704335,
+        "longitude": -79.374731
+      }
+    },
+    {
+      "id": "1868",
+      "name": "Davisville Ave at Bayview Ave West Side",
+      "location": {
+        "latitude": 43.702938,
+        "longitude": -79.374563
+      }
+    },
+    {
+      "id": "1872",
+      "name": "Davisville Ave at Cleveland St",
+      "location": {
+        "latitude": 43.702242,
+        "longitude": -79.377901
+      }
+    },
+    {
+      "id": "1874",
+      "name": "Davisville Ave at Forman Ave",
+      "location": {
+        "latitude": 43.701721,
+        "longitude": -79.380502
+      }
+    },
+    {
+      "id": "1870",
+      "name": "Davisville Ave at Belle Ayre Blvd",
+      "location": {
+        "latitude": 43.701157,
+        "longitude": -79.383144
+      }
+    },
+    {
+      "id": "1876",
+      "name": "Davisville Ave at Mt Pleasant Rd",
+      "location": {
+        "latitude": 43.700417,
+        "longitude": -79.38676
+      }
+    },
+    {
+      "id": "11581",
+      "name": "Davisville Ave at Mt Pleasant Rd West Side",
+      "location": {
+        "latitude": 43.700276,
+        "longitude": -79.38748
+      }
+    },
+    {
+      "id": "1865",
+      "name": "Davisville Ave at Acacia Rd",
+      "location": {
+        "latitude": 43.699932,
+        "longitude": -79.389138
+      }
+    },
+    {
+      "id": "1879",
+      "name": "84 Davisville Ave - Salvation Army",
+      "location": {
+        "latitude": 43.699124,
+        "longitude": -79.393026
+      }
+    },
+    {
+      "id": "1883",
+      "name": "Davisville Ave at Yonge St",
+      "location": {
+        "latitude": 43.698505,
+        "longitude": -79.395939
+      }
+    },
+    {
+      "id": "14648",
+      "name": "Davisville Station",
+      "location": {
+        "latitude": 43.69763,
+        "longitude": -79.396868
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "12934",
+      "next_station": "316",
+      "value": 0.91,
+      "direction": "to Davisville Station via Sunnybrook Hospital"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "9476",
+      "next_station": "288",
+      "value": 0.288,
+      "direction": "to Davisville Station via Sunnybrook Hospital"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "295",
+      "next_station": "291",
+      "value": 0.397,
+      "direction": "to Davisville Station via Sunnybrook Hospital"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "279",
+      "next_station": "312",
+      "value": 0.338,
+      "direction": "to Davisville Station via Sunnybrook Hospital"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "9394",
+      "next_station": "11248",
+      "value": 0.976,
+      "direction": "to Davisville Station via Sunnybrook Hospital"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "1727",
+      "next_station": "1708",
+      "value": 0.83,
+      "direction": "to Davisville Station via Sunnybrook Hospital"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "14648",
+      "next_station": "1883",
+      "value": 0.0,
+      "direction": "to Steeles Ave East Loop at Bayview Ave"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "1708",
+      "next_station": "1727",
+      "value": 0.17,
+      "direction": "to Steeles Ave East Loop at Bayview Ave"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "11248",
+      "next_station": "9394",
+      "value": 0.024,
+      "direction": "to Steeles Ave East Loop at Bayview Ave"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "312",
+      "next_station": "279",
+      "value": 0.662,
+      "direction": "to Steeles Ave East Loop at Bayview Ave"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "291",
+      "next_station": "295",
+      "value": 0.603,
+      "direction": "to Steeles Ave East Loop at Bayview Ave"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "288",
+      "next_station": "9476",
+      "value": 0.712,
+      "direction": "to Steeles Ave East Loop at Bayview Ave"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "316",
+      "next_station": "12934",
+      "value": 0.09,
+      "direction": "to Steeles Ave East Loop at Bayview Ave"
+    }
+  ]
+}

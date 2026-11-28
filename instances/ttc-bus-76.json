@@ -1,0 +1,246 @@
+{
+  "id": "ttc-bus-76",
+  "name": "Royal York South",
+  "short_name": "76",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 7.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14753",
+      "name": "Royal York Station",
+      "location": {
+        "latitude": 43.6481,
+        "longitude": -79.51129
+      }
+    },
+    {
+      "id": "6975",
+      "name": "Royal York Rd at Bloor St West South Side",
+      "location": {
+        "latitude": 43.646969,
+        "longitude": -79.511292
+      }
+    },
+    {
+      "id": "7036",
+      "name": "Royal York Rd at Van Dusen Blvd",
+      "location": {
+        "latitude": 43.64425,
+        "longitude": -79.510141
+      }
+    },
+    {
+      "id": "7032",
+      "name": "Royal York Rd at Thompson Ave",
+      "location": {
+        "latitude": 43.641883,
+        "longitude": -79.509219
+      }
+    },
+    {
+      "id": "7007",
+      "name": "800 Royal York Rd",
+      "location": {
+        "latitude": 43.63922,
+        "longitude": -79.508702
+      }
+    },
+    {
+      "id": "7017",
+      "name": "Royal York Rd at Norseman St",
+      "location": {
+        "latitude": 43.637251,
+        "longitude": -79.507323
+      }
+    },
+    {
+      "id": "6984",
+      "name": "Royal York Rd at Coney Rd",
+      "location": {
+        "latitude": 43.634093,
+        "longitude": -79.505949
+      }
+    },
+    {
+      "id": "7020",
+      "name": "Royal York Rd at Castlebar Rd South Side",
+      "location": {
+        "latitude": 43.632338,
+        "longitude": -79.505182
+      }
+    },
+    {
+      "id": "7043",
+      "name": "Royal York Rd at York View Dr",
+      "location": {
+        "latitude": 43.630923,
+        "longitude": -79.5046
+      }
+    },
+    {
+      "id": "6995",
+      "name": "Royal York Rd at Frankwood Rd",
+      "location": {
+        "latitude": 43.628942,
+        "longitude": -79.503779
+      }
+    },
+    {
+      "id": "7023",
+      "name": "Royal York Rd at The Queensway",
+      "location": {
+        "latitude": 43.626498,
+        "longitude": -79.50282
+      }
+    },
+    {
+      "id": "7028",
+      "name": "Royal York Rd at Sinclair St South Side",
+      "location": {
+        "latitude": 43.624154,
+        "longitude": -79.501817
+      }
+    },
+    {
+      "id": "7008",
+      "name": "Royal York Rd at Evans Ave South Side",
+      "location": {
+        "latitude": 43.621585,
+        "longitude": -79.500782
+      }
+    },
+    {
+      "id": "7014",
+      "name": "Royal York Rd at Newcastle St - Mimico GO Station",
+      "location": {
+        "latitude": 43.616909,
+        "longitude": -79.498777
+      }
+    },
+    {
+      "id": "6977",
+      "name": "Royal York Rd at Cavell Ave South Side",
+      "location": {
+        "latitude": 43.614676,
+        "longitude": -79.497843
+      }
+    },
+    {
+      "id": "7013",
+      "name": "Royal York Rd at Mimico Ave",
+      "location": {
+        "latitude": 43.612353,
+        "longitude": -79.496884
+      }
+    },
+    {
+      "id": "7001",
+      "name": "Royal York Rd at Hillside Ave",
+      "location": {
+        "latitude": 43.610167,
+        "longitude": -79.49594
+      }
+    },
+    {
+      "id": "7031",
+      "name": "Royal York Rd at Symons St",
+      "location": {
+        "latitude": 43.607652,
+        "longitude": -79.494895
+      }
+    },
+    {
+      "id": "6989",
+      "name": "Royal York Rd at Dartmouth Cres",
+      "location": {
+        "latitude": 43.605546,
+        "longitude": -79.494017
+      }
+    },
+    {
+      "id": "13361",
+      "name": "Royal York Rd at Albani St",
+      "location": {
+        "latitude": 43.604343,
+        "longitude": -79.493513
+      }
+    },
+    {
+      "id": "5191",
+      "name": "Lake Shore Blvd West at Miles Rd",
+      "location": {
+        "latitude": 43.607993,
+        "longitude": -79.490263
+      }
+    },
+    {
+      "id": "5194",
+      "name": "Lake Shore Blvd West at Norris Cres",
+      "location": {
+        "latitude": 43.610699,
+        "longitude": -79.489978
+      }
+    },
+    {
+      "id": "15982",
+      "name": "Lake Shore Blvd West at Mimico Ave",
+      "location": {
+        "latitude": 43.613243,
+        "longitude": -79.489484
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "7032",
+      "next_station": "7007",
+      "value": 0.548,
+      "direction": "to Lake Shore"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "7023",
+      "next_station": "7028",
+      "value": 0.47,
+      "direction": "to Lake Shore"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "7013",
+      "next_station": "7001",
+      "value": 0.954,
+      "direction": "to Lake Shore"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "15982",
+      "next_station": "5194",
+      "value": 0.0,
+      "direction": "to Royal York Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "7001",
+      "next_station": "7013",
+      "value": 0.046,
+      "direction": "to Royal York Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "7028",
+      "next_station": "7023",
+      "value": 0.53,
+      "direction": "to Royal York Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "7007",
+      "next_station": "7032",
+      "value": 0.452,
+      "direction": "to Royal York Station"
+    }
+  ]
+}

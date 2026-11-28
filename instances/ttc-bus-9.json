@@ -1,0 +1,408 @@
+{
+  "id": "ttc-bus-9",
+  "name": "Bellamy",
+  "short_name": "9",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 5.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14769",
+      "name": "Scarborough Centre Station",
+      "location": {
+        "latitude": 43.774322,
+        "longitude": -79.257944
+      }
+    },
+    {
+      "id": "9610",
+      "name": "Bushby Dr at McCowan Rd East Side",
+      "location": {
+        "latitude": 43.774587,
+        "longitude": -79.251655
+      }
+    },
+    {
+      "id": "9611",
+      "name": "Grangeway Ave at Progress Ave",
+      "location": {
+        "latitude": 43.776406,
+        "longitude": -79.250367
+      }
+    },
+    {
+      "id": "4534",
+      "name": "705 Progress Ave",
+      "location": {
+        "latitude": 43.777729,
+        "longitude": -79.247221
+      }
+    },
+    {
+      "id": "4539",
+      "name": "Progress Ave at Bellamy Rd North",
+      "location": {
+        "latitude": 43.780003,
+        "longitude": -79.244186
+      }
+    },
+    {
+      "id": "9612",
+      "name": "1148 Bellamy Rd North",
+      "location": {
+        "latitude": 43.778161,
+        "longitude": -79.243197
+      }
+    },
+    {
+      "id": "9613",
+      "name": "1100 Bellamy Rd North",
+      "location": {
+        "latitude": 43.776198,
+        "longitude": -79.242397
+      }
+    },
+    {
+      "id": "354",
+      "name": "Bellamy Rd North at Ellesmere Rd South Side",
+      "location": {
+        "latitude": 43.773883,
+        "longitude": -79.241768
+      }
+    },
+    {
+      "id": "363",
+      "name": "Bellamy Rd North at Lynnbrook Dr",
+      "location": {
+        "latitude": 43.772762,
+        "longitude": -79.241395
+      }
+    },
+    {
+      "id": "367",
+      "name": "Bellamy Rd North at Northleigh Dr",
+      "location": {
+        "latitude": 43.769705,
+        "longitude": -79.240156
+      }
+    },
+    {
+      "id": "346",
+      "name": "Bellamy Rd North at Brimorton Dr",
+      "location": {
+        "latitude": 43.767658,
+        "longitude": -79.239344
+      }
+    },
+    {
+      "id": "360",
+      "name": "Bellamy Rd North at Jarwick Dr",
+      "location": {
+        "latitude": 43.766248,
+        "longitude": -79.23877
+      }
+    },
+    {
+      "id": "343",
+      "name": "Bellamy Rd North at Benleigh Dr South Side",
+      "location": {
+        "latitude": 43.763167,
+        "longitude": -79.237531
+      }
+    },
+    {
+      "id": "342",
+      "name": "Bellamy Rd North at Ben Alder Dr",
+      "location": {
+        "latitude": 43.760089,
+        "longitude": -79.236288
+      }
+    },
+    {
+      "id": "362",
+      "name": "Bellamy Rd North at Lawrence Ave East",
+      "location": {
+        "latitude": 43.757906,
+        "longitude": -79.235467
+      }
+    },
+    {
+      "id": "350",
+      "name": "Bellamy Rd North at Eastpark Blvd South Side",
+      "location": {
+        "latitude": 43.755326,
+        "longitude": -79.234948
+      }
+    },
+    {
+      "id": "348",
+      "name": "Bellamy Rd North at Burnview Cres South Side",
+      "location": {
+        "latitude": 43.753661,
+        "longitude": -79.234194
+      }
+    },
+    {
+      "id": "349",
+      "name": "Bellamy Rd North at Cedar Brae Blvd",
+      "location": {
+        "latitude": 43.751811,
+        "longitude": -79.233421
+      }
+    },
+    {
+      "id": "344",
+      "name": "Bellamy Rd North at Braeburn Blvd South Side",
+      "location": {
+        "latitude": 43.749205,
+        "longitude": -79.232357
+      }
+    },
+    {
+      "id": "364",
+      "name": "Bellamy Rd North at Nelson St South Side",
+      "location": {
+        "latitude": 43.746267,
+        "longitude": -79.2311
+      }
+    },
+    {
+      "id": "16614",
+      "name": "138 Bellamy Rd North",
+      "location": {
+        "latitude": 43.742333,
+        "longitude": -79.229774
+      }
+    },
+    {
+      "id": "353",
+      "name": "Bellamy Rd North at Eglinton Ave East - Eglinton GO Station",
+      "location": {
+        "latitude": 43.740531,
+        "longitude": -79.232292
+      }
+    },
+    {
+      "id": "1040",
+      "name": "Eglinton Ave East at Torrance Rd West Side",
+      "location": {
+        "latitude": 43.739553,
+        "longitude": -79.235824
+      }
+    },
+    {
+      "id": "1293",
+      "name": "McCowan Rd at Eglinton Ave East South Side",
+      "location": {
+        "latitude": 43.73832,
+        "longitude": -79.238182
+      }
+    },
+    {
+      "id": "12094",
+      "name": "McCowan Rd at Bridlegrove Dr",
+      "location": {
+        "latitude": 43.7345,
+        "longitude": -79.236519
+      }
+    },
+    {
+      "id": "1306",
+      "name": "McCowan Rd at Martindale Rd",
+      "location": {
+        "latitude": 43.732898,
+        "longitude": -79.235869
+      }
+    },
+    {
+      "id": "1292",
+      "name": "McCowan Rd at Cree Ave",
+      "location": {
+        "latitude": 43.73082,
+        "longitude": -79.235
+      }
+    },
+    {
+      "id": "1298",
+      "name": "McCowan Rd at Horfield Ave",
+      "location": {
+        "latitude": 43.728523,
+        "longitude": -79.23404
+      }
+    },
+    {
+      "id": "1285",
+      "name": "McCowan Rd at Anson Ave",
+      "location": {
+        "latitude": 43.72664,
+        "longitude": -79.233247
+      }
+    },
+    {
+      "id": "1304",
+      "name": "McCowan Rd at Kingston Rd",
+      "location": {
+        "latitude": 43.72522,
+        "longitude": -79.232658
+      }
+    },
+    {
+      "id": "1212",
+      "name": "Kingston Rd at Neilson Ave West Side",
+      "location": {
+        "latitude": 43.7234,
+        "longitude": -79.23469
+      }
+    },
+    {
+      "id": "1565",
+      "name": "St Clair Ave East at Kingston Rd West Side",
+      "location": {
+        "latitude": 43.721913,
+        "longitude": -79.237176
+      }
+    },
+    {
+      "id": "1560",
+      "name": "St Clair Ave East at Fermoy Rd",
+      "location": {
+        "latitude": 43.721461,
+        "longitude": -79.239054
+      }
+    },
+    {
+      "id": "1555",
+      "name": "St Clair Ave East at Brimley Rd West Side",
+      "location": {
+        "latitude": 43.720854,
+        "longitude": -79.241966
+      }
+    },
+    {
+      "id": "1553",
+      "name": "St Clair Ave East at Andrew Ave",
+      "location": {
+        "latitude": 43.720304,
+        "longitude": -79.24451
+      }
+    },
+    {
+      "id": "4625",
+      "name": "St Clair Ave East at Jeanette St",
+      "location": {
+        "latitude": 43.719753,
+        "longitude": -79.246965
+      }
+    },
+    {
+      "id": "16797",
+      "name": "St Clair Ave East at Midland Ave West Side",
+      "location": {
+        "latitude": 43.718631,
+        "longitude": -79.252181
+      }
+    },
+    {
+      "id": "6115",
+      "name": "St Clair Ave East at Linden Ave - Scarborough GO Station",
+      "location": {
+        "latitude": 43.717955,
+        "longitude": -79.255615
+      }
+    },
+    {
+      "id": "1558",
+      "name": "St Clair Ave East at Danforth Rd",
+      "location": {
+        "latitude": 43.717085,
+        "longitude": -79.259368
+      }
+    },
+    {
+      "id": "1563",
+      "name": "St Clair Ave East at Kennedy Rd",
+      "location": {
+        "latitude": 43.716705,
+        "longitude": -79.261083
+      }
+    },
+    {
+      "id": "1568",
+      "name": "St Clair Ave East at Marsh Rd",
+      "location": {
+        "latitude": 43.715953,
+        "longitude": -79.264399
+      }
+    },
+    {
+      "id": "1571",
+      "name": "St Clair Ave East at North Woodrow Blvd",
+      "location": {
+        "latitude": 43.715452,
+        "longitude": -79.266449
+      }
+    },
+    {
+      "id": "1554",
+      "name": "St Clair Ave East at Birchmount Rd West Side",
+      "location": {
+        "latitude": 43.714145,
+        "longitude": -79.271838
+      }
+    },
+    {
+      "id": "6126",
+      "name": "St Clair Ave East at Santamonica Blvd",
+      "location": {
+        "latitude": 43.713222,
+        "longitude": -79.276424
+      }
+    },
+    {
+      "id": "14055",
+      "name": "Warden Station",
+      "location": {
+        "latitude": 43.712074,
+        "longitude": -79.281556
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "363",
+      "next_station": "367",
+      "value": 0.707,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "1306",
+      "next_station": "1292",
+      "value": 0.884,
+      "direction": "to Warden Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "14055",
+      "next_station": "6126",
+      "value": 0.0,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "1292",
+      "next_station": "1306",
+      "value": 0.116,
+      "direction": "to Scarborough Centre Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "367",
+      "next_station": "363",
+      "value": 0.293,
+      "direction": "to Scarborough Centre Station"
+    }
+  ]
+}

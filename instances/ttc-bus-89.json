@@ -1,0 +1,495 @@
+{
+  "id": "ttc-bus-89",
+  "name": "Weston",
+  "short_name": "89",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 14.0,
+  "max_active_period": "pm",
+  "stops": [
+    {
+      "id": "13467",
+      "name": "St Basil The Great College School",
+      "location": {
+        "latitude": 43.726797,
+        "longitude": -79.533957
+      }
+    },
+    {
+      "id": "8697",
+      "name": "Weston Rd at Bradmore Ave",
+      "location": {
+        "latitude": 43.723203,
+        "longitude": -79.537139
+      }
+    },
+    {
+      "id": "8724",
+      "name": "Weston Rd at Flindon Rd",
+      "location": {
+        "latitude": 43.720773,
+        "longitude": -79.537557
+      }
+    },
+    {
+      "id": "8761",
+      "name": "Weston Rd at Reuben Ave",
+      "location": {
+        "latitude": 43.718805,
+        "longitude": -79.537817
+      }
+    },
+    {
+      "id": "7439",
+      "name": "Weston Rd at Albion Rd South Side",
+      "location": {
+        "latitude": 43.717017,
+        "longitude": -79.537874
+      }
+    },
+    {
+      "id": "7442",
+      "name": "Weston Rd at Dee Ave",
+      "location": {
+        "latitude": 43.711287,
+        "longitude": -79.535271
+      }
+    },
+    {
+      "id": "7441",
+      "name": "Weston Rd at Cardell Ave",
+      "location": {
+        "latitude": 43.709803,
+        "longitude": -79.534726
+      }
+    },
+    {
+      "id": "7444",
+      "name": "Weston Rd at Oak St",
+      "location": {
+        "latitude": 43.707859,
+        "longitude": -79.533756
+      }
+    },
+    {
+      "id": "16052",
+      "name": "Weston Rd at St Phillips Rd",
+      "location": {
+        "latitude": 43.706383,
+        "longitude": -79.532709
+      }
+    },
+    {
+      "id": "8712",
+      "name": "Weston Rd at Coulter Ave",
+      "location": {
+        "latitude": 43.704553,
+        "longitude": -79.528399
+      }
+    },
+    {
+      "id": "6173",
+      "name": "Weston Rd at Church St South Side",
+      "location": {
+        "latitude": 43.7027,
+        "longitude": -79.524832
+      }
+    },
+    {
+      "id": "6175",
+      "name": "Weston Rd at Fern Ave South Side",
+      "location": {
+        "latitude": 43.702116,
+        "longitude": -79.523302
+      }
+    },
+    {
+      "id": "16055",
+      "name": "Weston Rd at Little Ave",
+      "location": {
+        "latitude": 43.701011,
+        "longitude": -79.51964
+      }
+    },
+    {
+      "id": "16057",
+      "name": "Weston Rd at Lawrence Ave West",
+      "location": {
+        "latitude": 43.700163,
+        "longitude": -79.516549
+      }
+    },
+    {
+      "id": "8778",
+      "name": "Weston Rd at Wilby Cres - Weston GO Station",
+      "location": {
+        "latitude": 43.698344,
+        "longitude": -79.511454
+      }
+    },
+    {
+      "id": "8715",
+      "name": "Weston Rd at Denison Rd West",
+      "location": {
+        "latitude": 43.696304,
+        "longitude": -79.508408
+      }
+    },
+    {
+      "id": "8707",
+      "name": "Weston Rd at Clouston Ave",
+      "location": {
+        "latitude": 43.694911,
+        "longitude": -79.506782
+      }
+    },
+    {
+      "id": "14518",
+      "name": "Weston Rd at Sidney Belsey Cres",
+      "location": {
+        "latitude": 43.693345,
+        "longitude": -79.504878
+      }
+    },
+    {
+      "id": "8744",
+      "name": "Weston Rd at Dora Spencer Rd",
+      "location": {
+        "latitude": 43.69223,
+        "longitude": -79.503319
+      }
+    },
+    {
+      "id": "8734",
+      "name": "Weston Rd at Jane St",
+      "location": {
+        "latitude": 43.691391,
+        "longitude": -79.501346
+      }
+    },
+    {
+      "id": "8703",
+      "name": "Weston Rd at Ernest Dockray Ave",
+      "location": {
+        "latitude": 43.690367,
+        "longitude": -79.498854
+      }
+    },
+    {
+      "id": "8694",
+      "name": "Weston Rd at Bartonville Ave West",
+      "location": {
+        "latitude": 43.689401,
+        "longitude": -79.496555
+      }
+    },
+    {
+      "id": "8760",
+      "name": "Weston Rd at Ray Ave",
+      "location": {
+        "latitude": 43.688661,
+        "longitude": -79.494487
+      }
+    },
+    {
+      "id": "8754",
+      "name": "Weston Rd at Oxford Dr South Side",
+      "location": {
+        "latitude": 43.687777,
+        "longitude": -79.491894
+      }
+    },
+    {
+      "id": "16672",
+      "name": "Eglinton Ave West at Weston Rd East Side",
+      "location": {
+        "latitude": 43.68706,
+        "longitude": -79.488921
+      }
+    },
+    {
+      "id": "16746",
+      "name": "Keelesdale Rd at Eglinton Ave West",
+      "location": {
+        "latitude": 43.687574,
+        "longitude": -79.484512
+      }
+    },
+    {
+      "id": "16586",
+      "name": "Mount Dennis Station",
+      "location": {
+        "latitude": 43.688453,
+        "longitude": -79.487701
+      }
+    },
+    {
+      "id": "16329",
+      "name": "Eglinton Ave West at Photography Dr",
+      "location": {
+        "latitude": 43.687716,
+        "longitude": -79.486044
+      }
+    },
+    {
+      "id": "9677",
+      "name": "Weston Rd at Eglinton Ave West South Side",
+      "location": {
+        "latitude": 43.686654,
+        "longitude": -79.489128
+      }
+    },
+    {
+      "id": "7447",
+      "name": "Weston Rd at York Ave",
+      "location": {
+        "latitude": 43.68587,
+        "longitude": -79.487531
+      }
+    },
+    {
+      "id": "13196",
+      "name": "Weston Rd at Dennis Ave",
+      "location": {
+        "latitude": 43.685137,
+        "longitude": -79.485956
+      }
+    },
+    {
+      "id": "8700",
+      "name": "Weston Rd at Bushey Ave",
+      "location": {
+        "latitude": 43.683845,
+        "longitude": -79.483343
+      }
+    },
+    {
+      "id": "8730",
+      "name": "Weston Rd at Humber Blvd",
+      "location": {
+        "latitude": 43.683252,
+        "longitude": -79.480482
+      }
+    },
+    {
+      "id": "8762",
+      "name": "Weston Rd at Rogers Rd South Side",
+      "location": {
+        "latitude": 43.681288,
+        "longitude": -79.4766
+      }
+    },
+    {
+      "id": "8765",
+      "name": "Weston Rd at Seneca Ave",
+      "location": {
+        "latitude": 43.680368,
+        "longitude": -79.475653
+      }
+    },
+    {
+      "id": "8750",
+      "name": "Weston Rd at Northland Ave",
+      "location": {
+        "latitude": 43.678973,
+        "longitude": -79.474256
+      }
+    },
+    {
+      "id": "8749",
+      "name": "Weston Rd at McCormack St",
+      "location": {
+        "latitude": 43.677281,
+        "longitude": -79.472119
+      }
+    },
+    {
+      "id": "11069",
+      "name": "Weston Rd at Gunns Rd South Side",
+      "location": {
+        "latitude": 43.675541,
+        "longitude": -79.470205
+      }
+    },
+    {
+      "id": "14434",
+      "name": "Weston Rd at Birdstone Cres (North)",
+      "location": {
+        "latitude": 43.674271,
+        "longitude": -79.469585
+      }
+    },
+    {
+      "id": "15750",
+      "name": "Weston Rd at St Clair Ave West",
+      "location": {
+        "latitude": 43.672671,
+        "longitude": -79.467774
+      }
+    },
+    {
+      "id": "7902",
+      "name": "Keele St at West Toronto St",
+      "location": {
+        "latitude": 43.670163,
+        "longitude": -79.466669
+      }
+    },
+    {
+      "id": "7894",
+      "name": "Keele St at Junction Rd",
+      "location": {
+        "latitude": 43.667947,
+        "longitude": -79.46573
+      }
+    },
+    {
+      "id": "7887",
+      "name": "Keele St at Dundas St West South Side",
+      "location": {
+        "latitude": 43.665088,
+        "longitude": -79.464501
+      }
+    },
+    {
+      "id": "7883",
+      "name": "Keele St at Annette St",
+      "location": {
+        "latitude": 43.663862,
+        "longitude": -79.464024
+      }
+    },
+    {
+      "id": "7892",
+      "name": "Keele St at Humberside Ave",
+      "location": {
+        "latitude": 43.661716,
+        "longitude": -79.463068
+      }
+    },
+    {
+      "id": "7890",
+      "name": "Keele St at Hillsview Ave",
+      "location": {
+        "latitude": 43.660394,
+        "longitude": -79.46249
+      }
+    },
+    {
+      "id": "7889",
+      "name": "Keele St at Glenlake Ave",
+      "location": {
+        "latitude": 43.658499,
+        "longitude": -79.461695
+      }
+    },
+    {
+      "id": "14706",
+      "name": "Keele Station",
+      "location": {
+        "latitude": 43.655373,
+        "longitude": -79.459836
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "8724",
+      "next_station": "8761",
+      "value": 0.526,
+      "direction": "to Keele Station via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "16052",
+      "next_station": "8712",
+      "value": 0.413,
+      "direction": "to Keele Station via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "16057",
+      "next_station": "8778",
+      "value": 0.901,
+      "direction": "to Keele Station via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "8694",
+      "next_station": "8760",
+      "value": 0.574,
+      "direction": "to Keele Station via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "9677",
+      "next_station": "7447",
+      "value": 0.635,
+      "direction": "to Keele Station via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "8749",
+      "next_station": "11069",
+      "value": 0.277,
+      "direction": "to Keele Station via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "7883",
+      "next_station": "7892",
+      "value": 0.563,
+      "direction": "to Keele Station via Mount Dennis Station"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "7892",
+      "next_station": "7883",
+      "value": 0.437,
+      "direction": "to St Basil The Great College School"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "11069",
+      "next_station": "8749",
+      "value": 0.723,
+      "direction": "to St Basil The Great College School"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "7447",
+      "next_station": "9677",
+      "value": 0.365,
+      "direction": "to St Basil The Great College School"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "8760",
+      "next_station": "8694",
+      "value": 0.426,
+      "direction": "to St Basil The Great College School"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "8778",
+      "next_station": "16057",
+      "value": 0.099,
+      "direction": "to St Basil The Great College School"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "8712",
+      "next_station": "16052",
+      "value": 0.587,
+      "direction": "to St Basil The Great College School"
+    },
+    {
+      "id": "vehicle-14",
+      "current_station": "8761",
+      "next_station": "8724",
+      "value": 0.474,
+      "direction": "to St Basil The Great College School"
+    }
+  ]
+}

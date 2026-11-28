@@ -1,0 +1,291 @@
+{
+  "id": "ttc-bus-167",
+  "name": "Pharmacy North",
+  "short_name": "167",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 2.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14629",
+      "name": "Don Mills Station",
+      "location": {
+        "latitude": 43.775755,
+        "longitude": -79.345605
+      }
+    },
+    {
+      "id": "13705",
+      "name": "Sheppard Ave East at Parkway Forest Dr East Side",
+      "location": {
+        "latitude": 43.775897,
+        "longitude": -79.342662
+      }
+    },
+    {
+      "id": "7190",
+      "name": "2025 Sheppard Ave East",
+      "location": {
+        "latitude": 43.77545,
+        "longitude": -79.335424
+      }
+    },
+    {
+      "id": "13683",
+      "name": "Consumers Rd at Sheppard Ave East South Side",
+      "location": {
+        "latitude": 43.774466,
+        "longitude": -79.331542
+      }
+    },
+    {
+      "id": "7476",
+      "name": "Yorkland Blvd (North) at Consumers Rd West Side",
+      "location": {
+        "latitude": 43.773758,
+        "longitude": -79.332559
+      }
+    },
+    {
+      "id": "7475",
+      "name": "279 Yorkland Blvd (North)",
+      "location": {
+        "latitude": 43.773357,
+        "longitude": -79.334456
+      }
+    },
+    {
+      "id": "7477",
+      "name": "Yorkland Blvd (North) at Yorkland Rd",
+      "location": {
+        "latitude": 43.773014,
+        "longitude": -79.335988
+      }
+    },
+    {
+      "id": "13684",
+      "name": "185 Yorkland Blvd",
+      "location": {
+        "latitude": 43.771262,
+        "longitude": -79.335442
+      }
+    },
+    {
+      "id": "13685",
+      "name": "Yorkland Blvd (South) at Consumers Rd",
+      "location": {
+        "latitude": 43.771042,
+        "longitude": -79.331989
+      }
+    },
+    {
+      "id": "13686",
+      "name": "251 Consumers Rd",
+      "location": {
+        "latitude": 43.77037,
+        "longitude": -79.330219
+      }
+    },
+    {
+      "id": "12352",
+      "name": "501 Consumers Rd",
+      "location": {
+        "latitude": 43.770613,
+        "longitude": -79.327515
+      }
+    },
+    {
+      "id": "13687",
+      "name": "Consumers Rd at Hallcrown Pl",
+      "location": {
+        "latitude": 43.771524,
+        "longitude": -79.323434
+      }
+    },
+    {
+      "id": "7412",
+      "name": "Victoria Park Ave at Esquire Rd",
+      "location": {
+        "latitude": 43.77342,
+        "longitude": -79.321965
+      }
+    },
+    {
+      "id": "8497",
+      "name": "Victoria Park Ave at Sheppard Ave East",
+      "location": {
+        "latitude": 43.775084,
+        "longitude": -79.322721
+      }
+    },
+    {
+      "id": "6745",
+      "name": "Pharmacy Ave at Sheppard Ave East North Side",
+      "location": {
+        "latitude": 43.777067,
+        "longitude": -79.317954
+      }
+    },
+    {
+      "id": "6730",
+      "name": "Opposite 2036 Pharmacy Ave",
+      "location": {
+        "latitude": 43.779418,
+        "longitude": -79.319082
+      }
+    },
+    {
+      "id": "6712",
+      "name": "Pharmacy Ave at Huntingwood Dr",
+      "location": {
+        "latitude": 43.781496,
+        "longitude": -79.319955
+      }
+    },
+    {
+      "id": "6744",
+      "name": "Pharmacy Ave at Rosscowan Gate",
+      "location": {
+        "latitude": 43.785219,
+        "longitude": -79.321597
+      }
+    },
+    {
+      "id": "6680",
+      "name": "Pharmacy Ave at Collingsbrook Blvd",
+      "location": {
+        "latitude": 43.789346,
+        "longitude": -79.323385
+      }
+    },
+    {
+      "id": "6737",
+      "name": "Pharmacy Ave at Pinemeadow Blvd",
+      "location": {
+        "latitude": 43.792638,
+        "longitude": -79.324805
+      }
+    },
+    {
+      "id": "6703",
+      "name": "Pharmacy Ave at Finch Ave East",
+      "location": {
+        "latitude": 43.794107,
+        "longitude": -79.325661
+      }
+    },
+    {
+      "id": "6702",
+      "name": "Pharmacy Ave at Finch Ave East North Side",
+      "location": {
+        "latitude": 43.795092,
+        "longitude": -79.326333
+      }
+    },
+    {
+      "id": "6711",
+      "name": "Pharmacy Ave at Huntingdale Blvd",
+      "location": {
+        "latitude": 43.796249,
+        "longitude": -79.327024
+      }
+    },
+    {
+      "id": "6731",
+      "name": "Opposite 3200 Pharmacy Ave at Walkway to Deerbrook Trail",
+      "location": {
+        "latitude": 43.800107,
+        "longitude": -79.328794
+      }
+    },
+    {
+      "id": "6669",
+      "name": "Pharmacy Ave at Beverly Glen Blvd",
+      "location": {
+        "latitude": 43.801691,
+        "longitude": -79.329506
+      }
+    },
+    {
+      "id": "6726",
+      "name": "Pharmacy Ave at McNicoll Ave",
+      "location": {
+        "latitude": 43.803881,
+        "longitude": -79.330511
+      }
+    },
+    {
+      "id": "6732",
+      "name": "Opposite 3370 Pharmacy Ave",
+      "location": {
+        "latitude": 43.805715,
+        "longitude": -79.331356
+      }
+    },
+    {
+      "id": "6661",
+      "name": "Pharmacy Ave at Arnall Ave",
+      "location": {
+        "latitude": 43.807108,
+        "longitude": -79.331997
+      }
+    },
+    {
+      "id": "6762",
+      "name": "Pharmacy Ave at Walkway to Ecclesfield Dr",
+      "location": {
+        "latitude": 43.809041,
+        "longitude": -79.332875
+      }
+    },
+    {
+      "id": "6707",
+      "name": "Pharmacy Ave at Glendinning Ave",
+      "location": {
+        "latitude": 43.8116,
+        "longitude": -79.333977
+      }
+    },
+    {
+      "id": "9440",
+      "name": "Pharmacy Ave at Walkway to Crayford Dr",
+      "location": {
+        "latitude": 43.813989,
+        "longitude": -79.335042
+      }
+    },
+    {
+      "id": "6754",
+      "name": "Pharmacy Ave at Steeles Ave East",
+      "location": {
+        "latitude": 43.81668,
+        "longitude": -79.336221
+      }
+    },
+    {
+      "id": "10722",
+      "name": "Esna Park Dr Loop at Steeles Ave East",
+      "location": {
+        "latitude": 43.818156,
+        "longitude": -79.336961
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "6712",
+      "next_station": "6744",
+      "value": 0.177,
+      "direction": "to Steeles via Consumers Rd"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "6744",
+      "next_station": "6712",
+      "value": 0.823,
+      "direction": "to Don Mills Station"
+    }
+  ]
+}

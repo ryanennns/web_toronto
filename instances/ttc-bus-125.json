@@ -1,0 +1,169 @@
+{
+  "id": "ttc-bus-125",
+  "name": "Drewry",
+  "short_name": "125",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 4.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14689",
+      "name": "Finch Station",
+      "location": {
+        "latitude": 43.780942,
+        "longitude": -79.414992
+      }
+    },
+    {
+      "id": "3212",
+      "name": "Yonge St at Bishop Ave North Side - Finch Station",
+      "location": {
+        "latitude": 43.782039,
+        "longitude": -79.415929
+      }
+    },
+    {
+      "id": "15447",
+      "name": "5799 Yonge St",
+      "location": {
+        "latitude": 43.784935,
+        "longitude": -79.416634
+      }
+    },
+    {
+      "id": "9269",
+      "name": "Drewry Ave at Yonge St West Side",
+      "location": {
+        "latitude": 43.787075,
+        "longitude": -79.417804
+      }
+    },
+    {
+      "id": "9270",
+      "name": "30 Drewry Ave",
+      "location": {
+        "latitude": 43.786718,
+        "longitude": -79.41949
+      }
+    },
+    {
+      "id": "9271",
+      "name": "Drewry Ave at Fairchild Ave",
+      "location": {
+        "latitude": 43.786246,
+        "longitude": -79.421537
+      }
+    },
+    {
+      "id": "9272",
+      "name": "Drewry Ave at Hilda Ave",
+      "location": {
+        "latitude": 43.785736,
+        "longitude": -79.42395
+      }
+    },
+    {
+      "id": "9273",
+      "name": "Drewry Ave at Norwin St",
+      "location": {
+        "latitude": 43.784883,
+        "longitude": -79.427732
+      }
+    },
+    {
+      "id": "9274",
+      "name": "Drewry Ave at Cactus Ave",
+      "location": {
+        "latitude": 43.784131,
+        "longitude": -79.431237
+      }
+    },
+    {
+      "id": "9275",
+      "name": "Drewry Ave at Grantbrook St",
+      "location": {
+        "latitude": 43.783607,
+        "longitude": -79.433593
+      }
+    },
+    {
+      "id": "9276",
+      "name": "Drewry Ave at Lister Dr",
+      "location": {
+        "latitude": 43.782779,
+        "longitude": -79.43732
+      }
+    },
+    {
+      "id": "9277",
+      "name": "Drewry Ave at Marathon Cres (East)",
+      "location": {
+        "latitude": 43.78207,
+        "longitude": -79.440435
+      }
+    },
+    {
+      "id": "9278",
+      "name": "Drewry Ave at Bathurst St",
+      "location": {
+        "latitude": 43.781163,
+        "longitude": -79.44451
+      }
+    },
+    {
+      "id": "9279",
+      "name": "Antibes Dr (North) at Plum Treeway (South) North Side",
+      "location": {
+        "latitude": 43.781845,
+        "longitude": -79.446507
+      }
+    },
+    {
+      "id": "9280",
+      "name": "Antibes Dr (North) at Torresdale Ave",
+      "location": {
+        "latitude": 43.781966,
+        "longitude": -79.449941
+      }
+    },
+    {
+      "id": "9281",
+      "name": "Antibes Dr (South) at Torresdale Ave East Side",
+      "location": {
+        "latitude": 43.779378,
+        "longitude": -79.451816
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "9270",
+      "next_station": "9271",
+      "value": 0.403,
+      "direction": "to Bathurst (Torresdale)"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "9277",
+      "next_station": "9278",
+      "value": 0.537,
+      "direction": "to Bathurst (Torresdale)"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "9278",
+      "next_station": "9277",
+      "value": 0.463,
+      "direction": "to Finch Station"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "9271",
+      "next_station": "9270",
+      "value": 0.597,
+      "direction": "to Finch Station"
+    }
+  ]
+}

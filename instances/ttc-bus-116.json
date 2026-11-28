@@ -1,0 +1,544 @@
+{
+  "id": "ttc-bus-116",
+  "name": "Morningside",
+  "short_name": "116",
+  "mode": "bus",
+  "color": "#ED1C24",
+  "max_active_vehicles": 13.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "14709",
+      "name": "Kennedy Station - Platform A",
+      "location": {
+        "latitude": 43.732432,
+        "longitude": -79.263523
+      }
+    },
+    {
+      "id": "1037",
+      "name": "Eglinton Ave East at Midland Ave",
+      "location": {
+        "latitude": 43.73431,
+        "longitude": -79.258468
+      }
+    },
+    {
+      "id": "1032",
+      "name": "Eglinton Ave East at Falmouth Ave",
+      "location": {
+        "latitude": 43.735453,
+        "longitude": -79.253308
+      }
+    },
+    {
+      "id": "2259",
+      "name": "Eglinton Ave East at Danforth Rd",
+      "location": {
+        "latitude": 43.736844,
+        "longitude": -79.246727
+      }
+    },
+    {
+      "id": "2292",
+      "name": "Eglinton Ave East at McCowan Rd",
+      "location": {
+        "latitude": 43.738651,
+        "longitude": -79.238637
+      }
+    },
+    {
+      "id": "1039",
+      "name": "Eglinton Ave East at Torrance Rd",
+      "location": {
+        "latitude": 43.739362,
+        "longitude": -79.235449
+      }
+    },
+    {
+      "id": "2244",
+      "name": "Eglinton Ave East at Bellamy Rd North - Eglinton GO Station",
+      "location": {
+        "latitude": 43.740039,
+        "longitude": -79.23221
+      }
+    },
+    {
+      "id": "2290",
+      "name": "Eglinton Ave East at Mason Rd",
+      "location": {
+        "latitude": 43.741584,
+        "longitude": -79.225483
+      }
+    },
+    {
+      "id": "2241",
+      "name": "Eglinton Ave East at Beachell St",
+      "location": {
+        "latitude": 43.742332,
+        "longitude": -79.222161
+      }
+    },
+    {
+      "id": "15903",
+      "name": "Eglinton Ave East at Markham Rd East Side",
+      "location": {
+        "latitude": 43.743171,
+        "longitude": -79.218404
+      }
+    },
+    {
+      "id": "2256",
+      "name": "Eglinton Ave East at Cedar Dr",
+      "location": {
+        "latitude": 43.743769,
+        "longitude": -79.215702
+      }
+    },
+    {
+      "id": "2283",
+      "name": "Eglinton Ave East at Kingston Rd",
+      "location": {
+        "latitude": 43.743796,
+        "longitude": -79.212135
+      }
+    },
+    {
+      "id": "15904",
+      "name": "Kingston Rd at Scarborough Golf Club Rd East Side",
+      "location": {
+        "latitude": 43.746198,
+        "longitude": -79.208997
+      }
+    },
+    {
+      "id": "2680",
+      "name": "Guildwood Pkwy at Kingston Rd South Side",
+      "location": {
+        "latitude": 43.749242,
+        "longitude": -79.205455
+      }
+    },
+    {
+      "id": "2687",
+      "name": "Guildwood Pkwy at Rowatson Rd East Side",
+      "location": {
+        "latitude": 43.747041,
+        "longitude": -79.200909
+      }
+    },
+    {
+      "id": "2681",
+      "name": "Guildwood Pkwy at Livingston Rd",
+      "location": {
+        "latitude": 43.74735,
+        "longitude": -79.199399
+      }
+    },
+    {
+      "id": "2674",
+      "name": "Guildwood Pkwy at Chancery Lane",
+      "location": {
+        "latitude": 43.747927,
+        "longitude": -79.197076
+      }
+    },
+    {
+      "id": "2678",
+      "name": "Guildwood Pkwy at Guild Park and Gardens East Side",
+      "location": {
+        "latitude": 43.748713,
+        "longitude": -79.193517
+      }
+    },
+    {
+      "id": "15135",
+      "name": "Guildwood Pkwy at Galloway Rd",
+      "location": {
+        "latitude": 43.749566,
+        "longitude": -79.18956
+      }
+    },
+    {
+      "id": "2676",
+      "name": "Guildwood Pkwy at Schubert Dr",
+      "location": {
+        "latitude": 43.750274,
+        "longitude": -79.186319
+      }
+    },
+    {
+      "id": "2689",
+      "name": "Guildwood Pkwy at Scarcliff Gardens",
+      "location": {
+        "latitude": 43.751101,
+        "longitude": -79.183093
+      }
+    },
+    {
+      "id": "2946",
+      "name": "Morningside Ave at Greyabbey Trail North Side",
+      "location": {
+        "latitude": 43.753468,
+        "longitude": -79.179805
+      }
+    },
+    {
+      "id": "2944",
+      "name": "Morningside Ave at Fordover Dr",
+      "location": {
+        "latitude": 43.75464,
+        "longitude": -79.180318
+      }
+    },
+    {
+      "id": "2964",
+      "name": "Morningside Ave at Pixley Cres",
+      "location": {
+        "latitude": 43.760016,
+        "longitude": -79.182665
+      }
+    },
+    {
+      "id": "2937",
+      "name": "Morningside Ave at Coronation Dr North Side",
+      "location": {
+        "latitude": 43.762152,
+        "longitude": -79.183604
+      }
+    },
+    {
+      "id": "2940",
+      "name": "Morningside Ave at Danzig St",
+      "location": {
+        "latitude": 43.764773,
+        "longitude": -79.184746
+      }
+    },
+    {
+      "id": "2954",
+      "name": "Morningside Ave at Ling Rd",
+      "location": {
+        "latitude": 43.766498,
+        "longitude": -79.185497
+      }
+    },
+    {
+      "id": "2952",
+      "name": "Morningside Ave at Lawrence Ave East South Side",
+      "location": {
+        "latitude": 43.768225,
+        "longitude": -79.186029
+      }
+    },
+    {
+      "id": "16766",
+      "name": "255 Morningside Ave",
+      "location": {
+        "latitude": 43.769947,
+        "longitude": -79.186503
+      }
+    },
+    {
+      "id": "15280",
+      "name": "Morningside Ave at Kingston Rd",
+      "location": {
+        "latitude": 43.771286,
+        "longitude": -79.187002
+      }
+    },
+    {
+      "id": "2968",
+      "name": "Morningside Ave at Tefft Rd",
+      "location": {
+        "latitude": 43.772365,
+        "longitude": -79.187508
+      }
+    },
+    {
+      "id": "2932",
+      "name": "345 Morningside Ave",
+      "location": {
+        "latitude": 43.775468,
+        "longitude": -79.188826
+      }
+    },
+    {
+      "id": "2962",
+      "name": "Morningside Ave at Opposite Morningside Park",
+      "location": {
+        "latitude": 43.780882,
+        "longitude": -79.19135
+      }
+    },
+    {
+      "id": "2942",
+      "name": "Morningside Ave at Ellesmere Rd",
+      "location": {
+        "latitude": 43.785187,
+        "longitude": -79.193109
+      }
+    },
+    {
+      "id": "2958",
+      "name": "Morningside Ave at Military Trail",
+      "location": {
+        "latitude": 43.788865,
+        "longitude": -79.19396
+      }
+    },
+    {
+      "id": "14327",
+      "name": "Morningside Ave at Cinemart Dr",
+      "location": {
+        "latitude": 43.797707,
+        "longitude": -79.197446
+      }
+    },
+    {
+      "id": "2959",
+      "name": "Morningside Ave at Milner Ave",
+      "location": {
+        "latitude": 43.80012,
+        "longitude": -79.198796
+      }
+    },
+    {
+      "id": "2966",
+      "name": "Morningside Ave at Sheppard Ave East",
+      "location": {
+        "latitude": 43.801848,
+        "longitude": -79.199507
+      }
+    },
+    {
+      "id": "2928",
+      "name": "1275 Morningside Ave",
+      "location": {
+        "latitude": 43.803431,
+        "longitude": -79.200051
+      }
+    },
+    {
+      "id": "2930",
+      "name": "1315 Morningside Ave",
+      "location": {
+        "latitude": 43.805598,
+        "longitude": -79.20091
+      }
+    },
+    {
+      "id": "2935",
+      "name": "Morningside Ave at Casebridge Crt",
+      "location": {
+        "latitude": 43.808784,
+        "longitude": -79.202489
+      }
+    },
+    {
+      "id": "2970",
+      "name": "1415 Morningside Ave",
+      "location": {
+        "latitude": 43.810785,
+        "longitude": -79.203418
+      }
+    },
+    {
+      "id": "2948",
+      "name": "Morningside Ave at Morningview Trail",
+      "location": {
+        "latitude": 43.813343,
+        "longitude": -79.206063
+      }
+    },
+    {
+      "id": "2965",
+      "name": "Morningside Ave at Sewells Rd North Side",
+      "location": {
+        "latitude": 43.816633,
+        "longitude": -79.21143
+      }
+    },
+    {
+      "id": "9499",
+      "name": "Morningside Ave at Halfway Ave",
+      "location": {
+        "latitude": 43.817946,
+        "longitude": -79.213552
+      }
+    },
+    {
+      "id": "14555",
+      "name": "Morningside Ave at Old Finch Ave",
+      "location": {
+        "latitude": 43.818701,
+        "longitude": -79.214714
+      }
+    },
+    {
+      "id": "14556",
+      "name": "Morningside Ave at Staines Rd",
+      "location": {
+        "latitude": 43.819856,
+        "longitude": -79.220785
+      }
+    },
+    {
+      "id": "14446",
+      "name": "Staines Rd at Jacques Rd",
+      "location": {
+        "latitude": 43.82082,
+        "longitude": -79.2207
+      }
+    },
+    {
+      "id": "14081",
+      "name": "Mantis Rd at Poppy Pl (North)",
+      "location": {
+        "latitude": 43.82401,
+        "longitude": -79.222705
+      }
+    },
+    {
+      "id": "14082",
+      "name": "Nightstar Rd at Cranberry Dr",
+      "location": {
+        "latitude": 43.825574,
+        "longitude": -79.224469
+      }
+    },
+    {
+      "id": "14083",
+      "name": "Nightstar Rd at Pogonia St",
+      "location": {
+        "latitude": 43.824774,
+        "longitude": -79.226653
+      }
+    },
+    {
+      "id": "14557",
+      "name": "Nightstar Rd at Wharnsby Dr",
+      "location": {
+        "latitude": 43.823871,
+        "longitude": -79.229293
+      }
+    },
+    {
+      "id": "14969",
+      "name": "Morningside Ave at Nightstar Rd South Side",
+      "location": {
+        "latitude": 43.822569,
+        "longitude": -79.229635
+      }
+    },
+    {
+      "id": "14970",
+      "name": "Morningside Ave at Plantain Way",
+      "location": {
+        "latitude": 43.820848,
+        "longitude": -79.226547
+      }
+    },
+    {
+      "id": "14559",
+      "name": "Morningside Ave at Finch Ave East",
+      "location": {
+        "latitude": 43.819532,
+        "longitude": -79.221383
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-01",
+      "current_station": "1032",
+      "next_station": "2259",
+      "value": 0.889,
+      "direction": "to Finch and Morningside"
+    },
+    {
+      "id": "vehicle-02",
+      "current_station": "2256",
+      "next_station": "2283",
+      "value": 0.315,
+      "direction": "to Finch and Morningside"
+    },
+    {
+      "id": "vehicle-03",
+      "current_station": "2676",
+      "next_station": "2689",
+      "value": 0.324,
+      "direction": "to Finch and Morningside"
+    },
+    {
+      "id": "vehicle-04",
+      "current_station": "2968",
+      "next_station": "2932",
+      "value": 0.026,
+      "direction": "to Finch and Morningside"
+    },
+    {
+      "id": "vehicle-05",
+      "current_station": "2958",
+      "next_station": "14327",
+      "value": 0.841,
+      "direction": "to Finch and Morningside"
+    },
+    {
+      "id": "vehicle-06",
+      "current_station": "2965",
+      "next_station": "9499",
+      "value": 0.647,
+      "direction": "to Finch and Morningside"
+    },
+    {
+      "id": "vehicle-07",
+      "current_station": "14559",
+      "next_station": "14970",
+      "value": 0.0,
+      "direction": "to Kennedy Station - Platform A"
+    },
+    {
+      "id": "vehicle-08",
+      "current_station": "9499",
+      "next_station": "2965",
+      "value": 0.353,
+      "direction": "to Kennedy Station - Platform A"
+    },
+    {
+      "id": "vehicle-09",
+      "current_station": "14327",
+      "next_station": "2958",
+      "value": 0.159,
+      "direction": "to Kennedy Station - Platform A"
+    },
+    {
+      "id": "vehicle-10",
+      "current_station": "2932",
+      "next_station": "2968",
+      "value": 0.974,
+      "direction": "to Kennedy Station - Platform A"
+    },
+    {
+      "id": "vehicle-11",
+      "current_station": "2689",
+      "next_station": "2676",
+      "value": 0.676,
+      "direction": "to Kennedy Station - Platform A"
+    },
+    {
+      "id": "vehicle-12",
+      "current_station": "2283",
+      "next_station": "2256",
+      "value": 0.685,
+      "direction": "to Kennedy Station - Platform A"
+    },
+    {
+      "id": "vehicle-13",
+      "current_station": "2259",
+      "next_station": "1032",
+      "value": 0.111,
+      "direction": "to Kennedy Station - Platform A"
+    }
+  ]
+}
