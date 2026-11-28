@@ -6,7 +6,11 @@ import type {
   TransitVehicleSpec,
 } from "../common/types.ts";
 import { loadState } from "./state.ts";
-import { createVehicleControl, stepVehicle } from "./vehicle-control.ts";
+import {
+  createVehicleControl,
+  directionSteps,
+  stepVehicle,
+} from "./vehicle-control.ts";
 
 const dt = 1 / 20;
 
@@ -192,27 +196,53 @@ test("turns around at the end of the line", () => {
   assert.equal(back.direction, "northbound");
 });
 
-test("an hour of Line 1 keeps every vehicle on the track and under max speed", () => {
+test("turns westbound and eastbound vehicles around too", () => {
+  const line = makeLine();
+  const west = makeVehicle({
+    current_station: "b",
+    next_station: "c",
+    direction: "westbound",
+  });
+  runToNextStop(west, line, 500);
+  assert.equal(west.next_station, "b");
+  assert.equal(west.direction, "eastbound");
+
+  const east = makeVehicle({
+    current_station: "b",
+    next_station: "a",
+    direction: "eastbound",
+  });
+  runToNextStop(east, line, 500);
+  assert.equal(east.next_station, "b");
+  assert.equal(east.direction, "westbound");
+});
+
+test("an hour keeps every vehicle on every line on the track and under max speed", () => {
   const state = loadState();
-  const line = state.transitLines[0];
-  const stopIds = line.stops.map((stop) => stop.id);
-  const visited = line.vehicles.map((v) => new Set([v.current_station]));
   const control = createVehicleControl(state);
+  const visited = state.transitLines.map((line) =>
+    line.vehicles.map((v) => new Set([v.current_station])),
+  );
 
   for (let tick = 0; tick < 60 * 60 * 20; tick++) {
     control(dt);
-    line.vehicles.forEach((v, i) => visited[i].add(v.current_station));
+    state.transitLines.forEach((line, l) =>
+      line.vehicles.forEach((v, i) => visited[l][i].add(v.current_station)),
+    );
   }
 
-  line.vehicles.forEach((vehicle, i) => {
-    assert.ok(vehicle.value >= 0 && vehicle.value <= 1, vehicle.id);
-    assert.ok(vehicle.velocity >= 0 && vehicle.velocity <= 20, vehicle.id);
-    const from = stopIds.indexOf(vehicle.current_station);
-    const step = vehicle.direction === "northbound" ? 1 : -1;
-    assert.equal(stopIds[from + step], vehicle.next_station, vehicle.id);
-    assert.ok(
-      visited[i].size >= 10,
-      `${vehicle.id} only visited ${visited[i].size} stations`,
-    );
+  state.transitLines.forEach((line, l) => {
+    const stopIds = line.stops.map((stop) => stop.id);
+    line.vehicles.forEach((vehicle, i) => {
+      assert.ok(vehicle.value >= 0 && vehicle.value <= 1, vehicle.id);
+      assert.ok(vehicle.velocity >= 0 && vehicle.velocity <= 20, vehicle.id);
+      const from = stopIds.indexOf(vehicle.current_station);
+      const step = directionSteps[vehicle.direction];
+      assert.equal(stopIds[from + step], vehicle.next_station, vehicle.id);
+      assert.ok(
+        visited[l][i].size >= 10,
+        `${vehicle.id} only visited ${visited[l][i].size} stations`,
+      );
+    });
   });
 });

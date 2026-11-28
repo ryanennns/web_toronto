@@ -41,6 +41,6 @@ setInterval(() => {
 
 server.listen(port, () => {
   console.log(
-    `Holding ${state.transitLines.length} transit line(s), ${state.transitLineGeometries.length} geometry, ${state.transitStations.length} stations in memory. Sending ${ticksPerSecond} ticks per second. Listening on port ${port}.`,
+    `Holding ${state.transitLines.length} transit line(s), ${state.transitLineGeometries.length} geometries, ${state.transitStations.length} stations in memory. Sending ${ticksPerSecond} ticks per second. Listening on port ${port}.`,
   );
 });

@@ -6,9 +6,20 @@ import type {
   TransitVehicleSpec,
 } from "../common/types.ts";
 
+// Which way along a line's stops each direction runs: 1 toward higher stop
+// indexes (Line 1 toward Finch, Line 2 toward Kipling), -1 back.
 export const directionSteps: Record<string, 1 | -1> = {
   northbound: 1,
   southbound: -1,
+  westbound: 1,
+  eastbound: -1,
+};
+
+const oppositeDirections: Record<string, string> = {
+  northbound: "southbound",
+  southbound: "northbound",
+  westbound: "eastbound",
+  eastbound: "westbound",
 };
 
 export function nextSpeed(
@@ -56,8 +67,8 @@ function arrive(vehicle: TransitVehicle, line: TransitLine) {
   const here = stops.indexOf(vehicle.next_station);
   let step = directionSteps[vehicle.direction];
   if (stops[here + step] === undefined) {
-    step = step === 1 ? -1 : 1;
-    vehicle.direction = step === 1 ? "northbound" : "southbound";
+    vehicle.direction = oppositeDirections[vehicle.direction];
+    step = directionSteps[vehicle.direction];
   }
   vehicle.current_station = vehicle.next_station;
   vehicle.next_station = stops[here + step];

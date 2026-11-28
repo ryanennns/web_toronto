@@ -6,16 +6,25 @@ import { loadState, validateState, type State } from "./state.ts";
 const state = loadState();
 const copy = (): State => structuredClone(state);
 
-test("state holds Line 1, its geometry and every station", () => {
+test("state holds Lines 1 and 2, their geometry and every station", () => {
   assert.deepEqual(
     state.transitLines.map((line) => line.id),
-    ["ttc-line-1"],
+    ["ttc-line-1", "ttc-line-2"],
   );
   assert.deepEqual(
     state.transitLineGeometries.map((geometry) => geometry.line_id),
-    ["ttc-line-1"],
+    ["ttc-line-1", "ttc-line-2"],
   );
   assert.equal(state.transitStations.length, 5342);
+});
+
+test("Line 2 runs westbound to Kipling and eastbound to Kennedy", () => {
+  const line2 = state.transitLines[1];
+  assert.equal(line2.stops[0].station_id, "ttc-station-kennedy");
+  assert.equal(line2.stops.at(-1)!.station_id, "ttc-station-kipling");
+  const directions = line2.vehicles.map((vehicle) => vehicle.direction);
+  assert.equal(directions.filter((d) => d === "westbound").length, 22);
+  assert.equal(directions.filter((d) => d === "eastbound").length, 23);
 });
 
 test("stations hold only an id, a name and an approximate location", () => {
@@ -24,9 +33,9 @@ test("stations hold only an id, a name and an approximate location", () => {
   }
 });
 
-test("every Line 1 stop has its own point, near its station", () => {
+test("every stop has its own point, near its station", () => {
   const stations = new Map(state.transitStations.map((s) => [s.id, s]));
-  for (const stop of state.transitLines[0].stops) {
+  for (const stop of state.transitLines.flatMap((line) => line.stops)) {
     const station = toLocal(stations.get(stop.station_id)!.location);
     const gap = Math.hypot(
       stop.point.x - station.x,
@@ -57,7 +66,7 @@ test("rejects geometry that does not end at its stops' points", () => {
 
 test("every vehicle starts at rest", () => {
   const vehicles = state.transitLines.flatMap((line) => line.vehicles);
-  assert.equal(vehicles.length, 65);
+  assert.equal(vehicles.length, 65 + 45);
   for (const vehicle of vehicles) assert.equal(vehicle.velocity, 0);
 });
 
@@ -70,13 +79,15 @@ test("rejects a vehicle without a velocity", () => {
   );
 });
 
-test("Line 1 vehicles have a spec", () => {
-  assert.deepEqual(state.transitLines[0].vehicle_spec, {
-    max_speed: 20,
-    time_to_max_speed: 20,
-    time_from_max_speed_to_stop: 12,
-    stop_time: 10,
-  });
+test("Line 1 and Line 2 vehicles share a spec", () => {
+  for (const line of state.transitLines) {
+    assert.deepEqual(line.vehicle_spec, {
+      max_speed: 20,
+      time_to_max_speed: 20,
+      time_from_max_speed_to_stop: 12,
+      stop_time: 10,
+    });
+  }
 });
 
 test("rejects a vehicle_spec without a positive max_speed", () => {

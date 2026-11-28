@@ -13,16 +13,18 @@ export type { State };
 const readJson = <T>(path: string): T =>
   JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 
+const lineDirs = ["line-1", "line-2"];
+
 export function loadState(): State {
   const state: State = {
-    transitLines: [
-      readJson<TransitLine>("../common/lines/line-1/transit-line.json"),
-    ],
-    transitLineGeometries: [
+    transitLines: lineDirs.map((dir) =>
+      readJson<TransitLine>(`../common/lines/${dir}/transit-line.json`),
+    ),
+    transitLineGeometries: lineDirs.map((dir) =>
       readJson<TransitLineGeometry>(
-        "../common/lines/line-1/transit-line-geometry.json",
+        `../common/lines/${dir}/transit-line-geometry.json`,
       ),
-    ],
+    ),
     transitStations: readJson<{ stations: TransitStation[] }>(
       "../common/stations.json",
     ).stations,
