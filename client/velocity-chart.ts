@@ -1,5 +1,3 @@
-import type { VelocityBar } from "./velocity-history.ts";
-
 const WIDTH = 400;
 const HEIGHT = 150;
 const PLOT = { left: 44, right: WIDTH - 6, top: 8, bottom: HEIGHT - 20 };
@@ -19,14 +17,17 @@ function svg<K extends keyof SVGElementTagNameMap>(
 
 export function drawVelocityChart(
   root: SVGSVGElement,
-  bars: VelocityBar[],
+  velocities: number[],
+  secondsPerSample: number,
+  windowSeconds: number,
   maxSpeed: number,
   color: string,
 ) {
-  const top = Math.max(maxSpeed, ...bars.map((bar) => bar.velocity ?? 0));
+  const top = Math.max(maxSpeed, ...velocities);
   const plotWidth = PLOT.right - PLOT.left;
   const plotHeight = PLOT.bottom - PLOT.top;
-  const slot = plotWidth / bars.length;
+  const x = (secondsAgo: number) =>
+    PLOT.right - (secondsAgo / windowSeconds) * plotWidth;
   const y = (velocity: number) => PLOT.bottom - (velocity / top) * plotHeight;
 
   const grid = [0, top / 2, top].flatMap((velocity) => [
@@ -53,7 +54,7 @@ export function drawVelocityChart(
     svg(
       "text",
       {
-        x: PLOT.right - (secondsAgo / bars.length) * plotWidth,
+        x: x(secondsAgo),
         y: HEIGHT - 6,
         "text-anchor":
           secondsAgo === 0 ? "end" : secondsAgo === 90 ? "start" : "middle",
@@ -63,27 +64,37 @@ export function drawVelocityChart(
     ),
   );
 
-  const columns = bars.flatMap((bar, i) => {
-    if (bar.velocity === null) return [];
-    const rect = svg("rect", {
-      class: "velocity-bar",
-      x: PLOT.left + i * slot + slot * 0.1,
-      y: y(bar.velocity),
-      width: slot * 0.8,
-      height: Math.max(0, PLOT.bottom - y(bar.velocity)),
-      fill: color,
-      "fill-opacity": bar.secondsAgo === 0 ? 1 : 0.75,
-    });
-    rect.append(
-      svg(
-        "title",
-        {},
-        `${bar.secondsAgo === 0 ? "this second" : `${bar.secondsAgo} s ago`}: ${bar.velocity.toFixed(1)} m/s`,
-      ),
-    );
-    return [rect];
-  });
+  const points = velocities.map((velocity, i) => ({
+    x: x((velocities.length - 1 - i) * secondsPerSample),
+    y: y(velocity),
+  }));
+  const line = points.map((p) => `${p.x},${p.y}`).join(" ");
+  const shapes = points.length
+    ? [
+        svg("polygon", {
+          points: `${points[0].x},${PLOT.bottom} ${line} ${points.at(-1)!.x},${PLOT.bottom}`,
+          fill: color,
+          "fill-opacity": 0.2,
+        }),
+        svg("polyline", {
+          class: "velocity-line",
+          points: line,
+          fill: "none",
+          stroke: color,
+          "stroke-width": 2,
+          "stroke-linejoin": "round",
+        }),
+        svg("circle", {
+          cx: points.at(-1)!.x,
+          cy: points.at(-1)!.y,
+          r: 3,
+          fill: color,
+          stroke: "#333",
+          "stroke-width": 1,
+        }),
+      ]
+    : [];
 
   root.setAttribute("viewBox", `0 0 ${WIDTH} ${HEIGHT}`);
-  root.replaceChildren(...grid, ...columns, ...labels);
+  root.replaceChildren(...grid, ...shapes, ...labels);
 }

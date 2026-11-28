@@ -54,17 +54,16 @@ function renderVehiclePanel(line: TransitLine, vehicle?: TransitVehicle) {
   vehiclePanel.hidden = !vehicle;
   if (!vehicle) return;
   vehiclePanelTitle.textContent = `${shortId(vehicle)} velocity, last ${historySeconds} s`;
-  const bars = velocityHistory.bars(vehicle.id);
+  const speeds = velocityHistory.samples(vehicle.id);
   drawVelocityChart(
     velocityChart,
-    bars,
+    speeds,
+    velocityHistory.secondsPerSample,
+    historySeconds,
     line.vehicle_spec.max_speed,
     line.color,
   );
   const recorded = velocityHistory.recordedSeconds(vehicle.id);
-  const speeds = bars.flatMap((bar) =>
-    bar.velocity === null ? [] : [bar.velocity],
-  );
   const average = speeds.length
     ? speeds.reduce((sum, v) => sum + v, 0) / speeds.length
     : 0;
