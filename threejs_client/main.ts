@@ -42,11 +42,15 @@ const PLATFORM_HEIGHT = 1.11;
 const STREETCAR_PLATFORM_HEIGHT = 0.3;
 // Each subway or LRT line sits one level below the one before it, in server
 // order, so Line 2 runs under Line 1 where they cross (as at Bloor-Yonge).
-// Every streetcar route shares one street level, a level above Line 1.
+// Streetcars ride the ground: their geometry's z is the street's elevation
+// above the lake (scripts/elevate-lines.ts), times the terrain's relief,
+// from a lake level a level above Line 1.
 const LEVEL_DEPTH = 12;
 const STREETCAR_LEVEL = LEVEL_DEPTH;
-// The terrain cover's lake level: clear of the streetcars on their level.
-const TERRAIN_FLOAT = STREETCAR_LEVEL + 8;
+// The terrain cover's lake level. The cover rises from it with the same
+// ground and relief as the streetcars, so it stays this far above them.
+const TERRAIN_CLEARANCE = 8;
+const TERRAIN_FLOAT = STREETCAR_LEVEL + TERRAIN_CLEARANCE;
 
 const toScene = (p: Vector3D, lift = 0) =>
   new THREE.Vector3(p.x, p.z + lift, -p.y);
@@ -118,6 +122,10 @@ function syncTerrain() {
 }
 for (const input of [terrainShow, terrainOpacity, terrainRelief])
   input.addEventListener("input", syncTerrain);
+// The streetcars follow the relief too, once the slider's let go: their
+// tracks and platforms are rebuilt at it.
+const relief = () => Number(terrainRelief.value);
+terrainRelief.addEventListener("change", () => buildRoutes());
 loadTerrain(import.meta.env.BASE_URL, renderer).then(
   (cover) => {
     terrain = cover;
@@ -191,16 +199,27 @@ interface LineView {
 }
 const views = new Map<string, LineView>();
 
+// The geometry at its level, its own heights (a streetcar's ground) scaled.
 const lowered = (
   geometry: TransitLineGeometry,
   level: number,
+  scale: number,
 ): TransitLineGeometry => ({
   ...geometry,
   segments: geometry.segments.map((segment) => ({
     ...segment,
-    path: segment.path.map((p) => ({ ...p, z: p.z + level })),
+    path: segment.path.map((p) => ({ ...p, z: p.z * scale + level })),
   })),
 });
+
+// Smoothing is the slow part of building a line's tracks, and is linear,
+// so it's done once per geometry and the level and scale applied after.
+const smoothed = new WeakMap<TransitLineGeometry, TransitLineGeometry>();
+function smoothOnce(geometry: TransitLineGeometry) {
+  let smooth = smoothed.get(geometry);
+  if (!smooth) smoothed.set(geometry, (smooth = smoothLineGeometry(geometry)));
+  return smooth;
+}
 
 function trackLine({ track }: LineTrack): Line2 {
   const points = track.points.flatMap((p) => toScene(p, 0.3).toArray());
@@ -229,9 +248,9 @@ function buildRoutes() {
       (g) => g.line_id === line.id,
     );
     if (!geometry) return;
-    const level =
-      line.mode === "streetcar" ? STREETCAR_LEVEL : -below++ * LEVEL_DEPTH;
-    const smooth = smoothLineGeometry(lowered(geometry, level));
+    const street = line.mode === "streetcar";
+    const level = street ? STREETCAR_LEVEL : -below++ * LEVEL_DEPTH;
+    const smooth = lowered(smoothOnce(geometry), level, street ? relief() : 1);
     const tracks = {
       inStopOrder: createLineTrack(
         offsetLineGeometry(smooth, TRACK_SPACING / 2),

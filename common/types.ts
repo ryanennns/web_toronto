@@ -43,6 +43,9 @@ export interface TransitVehicle {
   direction: string;
 }
 
+// Metres from Union Station (common/coordinates.ts): x east, y north, and z
+// up. A streetcar's z is the street's elevation above Lake Ontario's surface
+// (scripts/elevate-lines.ts); the subways' is 0, their levels schematic.
 export interface Vector3D {
   x: number;
   y: number;

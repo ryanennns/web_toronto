@@ -639,3 +639,7 @@ writeFileSync(
     lineText.slice(stopsEnd),
 );
 console.log(`wrote ${stops.length} stop points to ${linePath}`);
+if (line.mode === "streetcar")
+  console.log(
+    `the geometry is flat: run scripts/elevate-lines.ts ${dirname(linePath).split("/").at(-1)} to put it on the ground`,
+  );

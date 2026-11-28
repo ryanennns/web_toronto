@@ -2,6 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { toLocal } from "./coordinates.ts";
+import { distancesAlong } from "./elevation.ts";
+import { decodeTerrain, sampleHeight, type TerrainMeta } from "./terrain.ts";
 import type {
   TransitLine,
   TransitLineGeometry,
@@ -16,6 +18,11 @@ const stations = new Map(
     s.id,
     s,
   ]),
+);
+const terrainMeta: TerrainMeta = read("../threejs_client/public/terrain.json");
+const terrain = decodeTerrain(
+  terrainMeta,
+  readFileSync(new URL("../threejs_client/public/terrain.bin", import.meta.url)),
 );
 const gap = (a: Vector3D, b: Vector3D) =>
   Math.hypot(a.x - b.x, a.y - b.y, a.z - b.z);
@@ -80,6 +87,29 @@ for (const { dir, minTrack, maxTrack } of [
       );
     }
   });
+
+  if (line.mode === "streetcar")
+    test(`${dir}: rides the ground, bridging what it crosses`, () => {
+      const path = geometry.segments.flatMap((s, i) => (i ? s.path.slice(1) : s.path));
+      const along = distancesAlong(path);
+      const offGround: number[] = [];
+      let steepest = 0;
+      for (let i = 0, j = 0; i < path.length; i++) {
+        if (i) assert.ok(along[i] - along[i - 1] <= 20.01, `points ${along[i] - along[i - 1]} m apart`);
+        const ground = sampleHeight(terrain, path[i].x, path[i].y) - terrainMeta.water_level;
+        offGround.push(path[i].z - ground);
+        while (j < path.length - 1 && along[j] - along[i] < 50) j++;
+        if (along[j] - along[i] >= 50)
+          steepest = Math.max(steepest, Math.abs(path[j].z - path[i].z) / (along[j] - along[i]));
+      }
+      const sorted = offGround.map(Math.abs).sort((a, b) => a - b);
+      const median = sorted[Math.floor(sorted.length / 2)];
+      assert.ok(median < 1, `median ${median.toFixed(2)} m off the ground`);
+      // Above the ground over a bridged valley, never far below it.
+      assert.ok(Math.min(...offGround) > -4, `${Math.min(...offGround).toFixed(1)} m under the ground`);
+      assert.ok(Math.max(...offGround) < 15, `${Math.max(...offGround).toFixed(1)} m over the ground`);
+      assert.ok(steepest < 0.07, `a ${(steepest * 100).toFixed(1)}% grade`);
+    });
 
   test(`${dir}: paths follow the track, not straight lines`, () => {
     const track = geometry.segments.reduce((sum, s) => sum + length(s.path), 0);

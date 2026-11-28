@@ -4,9 +4,9 @@ import { terrainMeshArrays } from "./terrain-mesh.ts";
 
 // Toronto's lidar terrain (scripts/build-terrain.ts), draped with its baked
 // relief map (scripts/bake-terrain-map.ts), as a translucent cover over the
-// lines. The tracks are schematic, flat at their levels, so the cover
-// doesn't meet them: it floats above, with the lake at `float` and the
-// ground `relief` times its height above the lake.
+// lines: the lake at `float` and the ground `relief` times its height above
+// the lake. The streetcars ride the same ground at the same relief a little
+// below it; the subways are schematic, flat at their levels underneath.
 
 // A vertex every MESH_CELLS cells of 20 m; the map carries the detail.
 const MESH_CELLS = 4;

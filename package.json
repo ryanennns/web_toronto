@@ -15,6 +15,7 @@
     "export:streetcar": "/Applications/Blender.app/Contents/MacOS/Blender -b ~/code/game/models/ttc_streetcar/gpt-6.2-sol_multiprompt/ttc_streetcar.blend --python scripts/export-train.py -- \"$PWD/threejs_client/public/ttc_streetcar.glb\" \"TTC Flexity Outlook 4425\"",
     "terrain:fetch": "node scripts/build-terrain.ts",
     "terrain:bake": "node scripts/bake-terrain-map.ts",
+    "lines:elevate": "node scripts/elevate-lines.ts",
     "dev": "node dev.ts",
     "test": "node --test \"**/*.test.ts\""
   },
