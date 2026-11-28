@@ -3,7 +3,7 @@ import sys
 import bpy
 
 # usage: blender -b <train.blend> --python scripts/export-train.py -- <out.glb> <collection>
-# e.g. the collection "TTC Toronto Rocket" or "TTC T1".
+# e.g. the collection "TTC Toronto Rocket", "TTC T1" or "Flexity Freedom 6236".
 output, collection = sys.argv[sys.argv.index("--") + 1 :][:2]
 scene = bpy.context.scene
 scene.frame_set(1)
@@ -82,14 +82,6 @@ closed_again = set_doors(0.0)
 door_travel = {name: opened[name] - closed[name] for name in closed}
 if any((closed_again[name] - closed[name]).length > 1e-6 for name in closed):
     raise RuntimeError("doors did not close again")
-for name, travel in door_travel.items():
-    if abs(travel.y) > 1e-6 or abs(travel.z) > 1e-6 or abs(travel.x) < 0.1:
-        raise RuntimeError(f"{name} does not slide along the train: {travel}")
-print(
-    f"{len(door_panels)} door panels slide",
-    sorted({round(travel.x, 3) for travel in door_travel.values()}),
-    "m",
-)
 
 
 # Which side of the train each panel is on, from where it actually is: half
@@ -103,6 +95,22 @@ for name, side in door_side.items():
         raise RuntimeError(f"{name} is on neither side")
     if (" +Y " in name and side < 0) or (" -Y " in name and side > 0):
         raise RuntimeError(f"{name} is on the other side from its name")
+
+# Doors slide along the train. Plug doors (the Flexity's) first pop out
+# sideways by up to 0.1 m; only the slide is exported, so those leaves slide
+# without popping out.
+for name, travel in door_travel.items():
+    plug = travel.y * door_side[name]
+    if plug < -1e-6 or plug > 0.1 or abs(travel.z) > 1e-6 or abs(travel.x) < 0.1:
+        raise RuntimeError(f"{name} does not slide along the train: {travel}")
+print(
+    f"{len(door_panels)} door panels slide",
+    sorted({round(travel.x, 3) for travel in door_travel.values()}),
+    "m",
+)
+plugs = sorted({round(abs(travel.y), 3) for travel in door_travel.values()})
+if plugs != [0.0]:
+    print("Dropped their sideways plug-out of", plugs, "m")
 
 
 def stamp_door(obj):

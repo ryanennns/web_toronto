@@ -13,7 +13,7 @@ export type { State };
 const readJson = <T>(path: string): T =>
   JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 
-const lineDirs = ["line-1", "line-2"];
+const lineDirs = ["line-1", "line-2", "line-5"];
 
 export function loadState(): State {
   const state: State = {

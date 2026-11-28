@@ -7,7 +7,8 @@ import type {
 } from "../common/types.ts";
 
 // Which way along a line's stops each direction runs: 1 toward higher stop
-// indexes (Line 1 toward Finch, Line 2 toward Kipling), -1 back.
+// indexes (Line 1 toward Finch, Line 2 toward Kipling, Line 5 toward Mount
+// Dennis), -1 back.
 export const directionSteps: Record<string, 1 | -1> = {
   northbound: 1,
   southbound: -1,

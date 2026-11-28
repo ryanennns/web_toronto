@@ -1,0 +1,496 @@
+{
+  "id": "ttc-line-5",
+  "name": "Line 5 Eglinton",
+  "short_name": "5",
+  "mode": "light_rail",
+  "color": "#FF8000",
+  "max_active_vehicles": 28.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "16082",
+      "station_id": "ttc-station-kennedy",
+      "point": {
+        "x": 9368.81,
+        "y": 9715.3,
+        "z": 0
+      }
+    },
+    {
+      "id": "16231",
+      "station_id": "ttc-station-ionview",
+      "point": {
+        "x": 8656.15,
+        "y": 9511.37,
+        "z": 0
+      }
+    },
+    {
+      "id": "16229",
+      "station_id": "ttc-station-birchmount",
+      "point": {
+        "x": 8272.96,
+        "y": 9390.88,
+        "z": 0
+      }
+    },
+    {
+      "id": "16086",
+      "station_id": "ttc-station-golden-mile",
+      "point": {
+        "x": 7337.93,
+        "y": 9106.76,
+        "z": 0
+      }
+    },
+    {
+      "id": "16227",
+      "station_id": "ttc-station-hakimi-lebovic",
+      "point": {
+        "x": 7021.3,
+        "y": 9009.11,
+        "z": 0
+      }
+    },
+    {
+      "id": "16225",
+      "station_id": "ttc-station-pharmacy",
+      "point": {
+        "x": 6688.55,
+        "y": 8905.85,
+        "z": 0
+      }
+    },
+    {
+      "id": "16223",
+      "station_id": "ttc-station-o-connor",
+      "point": {
+        "x": 6279.89,
+        "y": 8798.93,
+        "z": 0
+      }
+    },
+    {
+      "id": "16080",
+      "station_id": "ttc-station-sloane",
+      "point": {
+        "x": 5401.94,
+        "y": 8936.49,
+        "z": 0
+      }
+    },
+    {
+      "id": "16221",
+      "station_id": "ttc-station-wynford",
+      "point": {
+        "x": 4263.43,
+        "y": 8701.85,
+        "z": 0
+      }
+    },
+    {
+      "id": "16219",
+      "station_id": "ttc-station-aga-khan-park-museum",
+      "point": {
+        "x": 3778.34,
+        "y": 8513.42,
+        "z": 0
+      }
+    },
+    {
+      "id": "16078",
+      "station_id": "ttc-station-don-valley",
+      "point": {
+        "x": 3325.77,
+        "y": 8327.35,
+        "z": 0
+      }
+    },
+    {
+      "id": "16217",
+      "station_id": "ttc-station-sunnybrook-park",
+      "point": {
+        "x": 2469.02,
+        "y": 7951.37,
+        "z": 0
+      }
+    },
+    {
+      "id": "16076",
+      "station_id": "ttc-station-laird",
+      "point": {
+        "x": 1240.25,
+        "y": 7557.73,
+        "z": 0
+      }
+    },
+    {
+      "id": "16215",
+      "station_id": "ttc-station-leaside",
+      "point": {
+        "x": 248,
+        "y": 7283.24,
+        "z": 0
+      }
+    },
+    {
+      "id": "16213",
+      "station_id": "ttc-station-mount-pleasant",
+      "point": {
+        "x": -801.86,
+        "y": 6987.91,
+        "z": 0
+      }
+    },
+    {
+      "id": "16074",
+      "station_id": "ttc-station-eglinton",
+      "point": {
+        "x": -1462.43,
+        "y": 6801.87,
+        "z": 0
+      }
+    },
+    {
+      "id": "16072",
+      "station_id": "ttc-station-avenue",
+      "point": {
+        "x": -2289.59,
+        "y": 6566.22,
+        "z": 0
+      }
+    },
+    {
+      "id": "16211",
+      "station_id": "ttc-station-chaplin",
+      "point": {
+        "x": -3005.04,
+        "y": 6355.44,
+        "z": 0
+      }
+    },
+    {
+      "id": "16209",
+      "station_id": "ttc-station-forest-hill",
+      "point": {
+        "x": -3658.69,
+        "y": 6162.94,
+        "z": 0
+      }
+    },
+    {
+      "id": "16070",
+      "station_id": "ttc-station-cedarvale",
+      "point": {
+        "x": -4492.06,
+        "y": 5919.89,
+        "z": 0
+      }
+    },
+    {
+      "id": "16207",
+      "station_id": "ttc-station-oakwood",
+      "point": {
+        "x": -5044.26,
+        "y": 5747.55,
+        "z": 0
+      }
+    },
+    {
+      "id": "16205",
+      "station_id": "ttc-station-fairbank",
+      "point": {
+        "x": -5650.03,
+        "y": 5570.43,
+        "z": 0
+      }
+    },
+    {
+      "id": "16084",
+      "station_id": "ttc-station-caledonia",
+      "point": {
+        "x": -6863.84,
+        "y": 5198.63,
+        "z": 0
+      }
+    },
+    {
+      "id": "16203",
+      "station_id": "ttc-station-keelesdale",
+      "point": {
+        "x": -7626.96,
+        "y": 4961.4,
+        "z": 0
+      }
+    },
+    {
+      "id": "16068",
+      "station_id": "ttc-station-mount-dennis",
+      "point": {
+        "x": -8545.16,
+        "y": 4714.52,
+        "z": 0
+      }
+    }
+  ],
+  "vehicle_spec": {
+    "max_speed": 20,
+    "time_to_max_speed": 20,
+    "time_from_max_speed_to_stop": 12,
+    "stop_time": 10
+  },
+  "vehicles": [
+    {
+      "id": "ttc-line-5:vehicle-01",
+      "current_station": "16231",
+      "next_station": "16229",
+      "value": 0.083,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-02",
+      "current_station": "16229",
+      "next_station": "16086",
+      "value": 0.983,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-03",
+      "current_station": "16223",
+      "next_station": "16080",
+      "value": 0.222,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-04",
+      "current_station": "16080",
+      "next_station": "16221",
+      "value": 0.557,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-05",
+      "current_station": "16219",
+      "next_station": "16078",
+      "value": 0.53,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-06",
+      "current_station": "16217",
+      "next_station": "16076",
+      "value": 0.139,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-07",
+      "current_station": "16076",
+      "next_station": "16215",
+      "value": 0.179,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-08",
+      "current_station": "16215",
+      "next_station": "16213",
+      "value": 0.473,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-09",
+      "current_station": "16074",
+      "next_station": "16072",
+      "value": 0.042,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-10",
+      "current_station": "16072",
+      "next_station": "16211",
+      "value": 0.688,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-11",
+      "current_station": "16209",
+      "next_station": "16070",
+      "value": 0.499,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-12",
+      "current_station": "16207",
+      "next_station": "16205",
+      "value": 0.49,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-13",
+      "current_station": "16205",
+      "next_station": "16084",
+      "value": 0.775,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-14",
+      "current_station": "16203",
+      "next_station": "16068",
+      "value": 0.285,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-15",
+      "current_station": "16068",
+      "next_station": "16203",
+      "value": 0.715,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-16",
+      "current_station": "16084",
+      "next_station": "16205",
+      "value": 0.225,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-17",
+      "current_station": "16205",
+      "next_station": "16207",
+      "value": 0.51,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-18",
+      "current_station": "16070",
+      "next_station": "16209",
+      "value": 0.501,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-19",
+      "current_station": "16211",
+      "next_station": "16072",
+      "value": 0.312,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-20",
+      "current_station": "16072",
+      "next_station": "16074",
+      "value": 0.958,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-21",
+      "current_station": "16213",
+      "next_station": "16215",
+      "value": 0.527,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-22",
+      "current_station": "16215",
+      "next_station": "16076",
+      "value": 0.821,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-23",
+      "current_station": "16076",
+      "next_station": "16217",
+      "value": 0.861,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-24",
+      "current_station": "16078",
+      "next_station": "16219",
+      "value": 0.47,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-25",
+      "current_station": "16221",
+      "next_station": "16080",
+      "value": 0.443,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-26",
+      "current_station": "16080",
+      "next_station": "16223",
+      "value": 0.778,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-27",
+      "current_station": "16086",
+      "next_station": "16229",
+      "value": 0.017,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-line-5:vehicle-28",
+      "current_station": "16229",
+      "next_station": "16231",
+      "value": 0.917,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    }
+  ]
+}
