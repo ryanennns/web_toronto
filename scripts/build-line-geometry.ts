@@ -127,16 +127,20 @@ function routeThroughNetwork(path: string): number[] {
   function graphOf(
     file: string,
     factorFor: (way: OsmWay, tags: Record<string, string>) => number | null,
+    directed = false,
   ) {
     const elements = read<{ elements: OsmElement[] }>(file).elements;
     for (const e of elements) if (e.type === "node") nodes.set(e.id, e);
     const edges: Graph = new Map();
-    const cheapest = new Set<number>();
+    const wayOf = new Map<number, number>();
+    // Track tagged railway:preferred_direction (most of Toronto's, loops
+    // included) is only run one way.
+    let runs = { forward: true, backward: true };
     const link = (a: number, b: number, cost: number) => {
       if (!edges.has(a)) edges.set(a, []);
       if (!edges.has(b)) edges.set(b, []);
-      edges.get(a)!.push({ to: b, cost });
-      edges.get(b)!.push({ to: a, cost });
+      if (runs.forward) edges.get(a)!.push({ to: b, cost });
+      if (runs.backward) edges.get(b)!.push({ to: a, cost });
     };
     let ways = 0;
     for (const way of elements) {
@@ -145,6 +149,13 @@ function routeThroughNetwork(path: string): number[] {
       const factor = tags ? factorFor(way, tags) : null;
       if (factor === null) continue;
       ways++;
+      const direction = directed
+        ? tags!["railway:preferred_direction"]
+        : undefined;
+      runs = {
+        forward: direction !== "backward",
+        backward: direction !== "forward",
+      };
       for (let i = 1; i < way.nodes.length; i++) {
         const a = nodes.get(way.nodes[i - 1])!;
         const b = nodes.get(way.nodes[i])!;
@@ -164,24 +175,27 @@ function routeThroughNetwork(path: string): number[] {
             lon: a.lon + (b.lon - a.lon) * t,
           });
           link(previous, id, (length / pieces) * factor);
-          if (factor === 1) cheapest.add(id);
+          wayOf.set(id, way.id);
           previous = id;
         }
         link(previous, b.id, (length / pieces) * factor);
-        if (factor === 1) cheapest.add(a.id).add(b.id);
+        wayOf.set(a.id, way.id).set(b.id, way.id);
       }
     }
-    return { edges, cheapest, ways };
+    return { edges, wayOf, ways };
   }
 
   // Track: the preferred relations' ways at face value, other running track
   // NETWORK_DETOUR times dearer. Yard track (carhouse leads) is left out.
-  const track = graphOf(path, (way, tags) =>
-    tags.railway !== "tram" || tags.service === "yard"
-      ? null
-      : preferredWays.has(way.id)
-        ? 1
-        : NETWORK_DETOUR,
+  const track = graphOf(
+    path,
+    (way, tags) =>
+      tags.railway !== "tram" || tags.service === "yard"
+        ? null
+        : preferredWays.has(way.id)
+          ? 1
+          : NETWORK_DETOUR,
+    true,
   );
   console.log(
     `network: ${track.ways} tram ways, ${track.edges.size} nodes after splitting into ${PIECE} m pieces`,
@@ -209,40 +223,38 @@ function routeThroughNetwork(path: string): number[] {
     }
     return { id: best, gap };
   };
-  // Snap each stop to the route's own track when that's within MAX_SNAP
-  // metres, otherwise to the nearest track (where the route diverts), and
-  // only failing that to a road. A stop at a junction would otherwise often
-  // snap onto the cross street.
-  const counts = { own: 0, other: 0, road: 0 };
-  const snapped = line.stops.map((stop) => {
-    const station = toLocal(stations.get(stop.station_id)!.location);
-    const road = roads && nearest(station, roads.edges.keys());
-    const onRoad = road && road.gap <= MAX_SNAP ? road.id : undefined;
-    const own = nearest(station, track.cheapest);
-    if (own.gap <= MAX_SNAP) {
-      counts.own++;
-      return { track: own.id, road: onRoad };
-    }
-    const any = nearest(station, track.edges.keys());
-    if (any.gap <= MAX_SNAP) {
-      counts.other++;
-      return { track: any.id, road: onRoad };
-    }
-    if (onRoad === undefined)
-      throw new Error(
-        `stop ${stop.id} is ${any.gap.toFixed(0)} m from any tram track${roads ? " and road" : " (try --roads)"}`,
-      );
-    counts.road++;
-    console.log(
-      `stop ${stop.id} ${stations.get(stop.station_id)!.name} is ${any.gap.toFixed(0)} m from any tram track; it's reached by road`,
-    );
-    return { track: undefined, road: onRoad };
-  });
-  console.log(
-    `stops: ${counts.own} on the preferred relations' track, ${counts.other} on other track, ${counts.road} on roads only`,
-  );
 
-  const route = (edges: Graph, from: number, to: number): number[] => {
+  // Candidate snaps for each stop: the nearest point of every track way
+  // within MAX_SNAP. Where a street's two tracks are mapped as one-way ways,
+  // the pole is usually nearer the right one, but not always, so which
+  // candidate each stop uses is chosen for the route as a whole below.
+  type Candidate = { node: number; gap: number; road: boolean };
+  const candidates: Candidate[][] = line.stops.map((stop) => {
+    const station = toLocal(stations.get(stop.station_id)!.location);
+    const byWay = new Map<number, Candidate>();
+    for (const [id, wayId] of track.wayOf) {
+      const p = at(id);
+      const gap = Math.hypot(p.x - station.x, p.y - station.y);
+      if (gap > MAX_SNAP) continue;
+      const best = byWay.get(wayId);
+      if (!best || gap < best.gap)
+        byWay.set(wayId, { node: id, gap, road: false });
+    }
+    if (byWay.size) return [...byWay.values()];
+    // No track near: a diversion over a street without rails.
+    const road = roads && nearest(station, roads.edges.keys());
+    if (!road || road.gap > MAX_SNAP)
+      throw new Error(
+        `stop ${stop.id} is more than ${MAX_SNAP} m from any tram track${roads ? " and road" : " (try --roads)"}`,
+      );
+    console.log(
+      `stop ${stop.id} ${stations.get(stop.station_id)!.name} has no tram track within ${MAX_SNAP} m; it's reached by road`,
+    );
+    return [{ node: road.id, gap: road.gap, road: true }];
+  });
+
+  // Shortest paths from one node to any of several, within a cost bound.
+  const search = (edges: Graph, from: number, bound: number) => {
     const cost = new Map([[from, 0]]);
     const via = new Map<number, number>();
     const queue: Array<[number, number]> = [[0, from]];
@@ -274,9 +286,8 @@ function routeThroughNetwork(path: string): number[] {
     };
     while (queue.length) {
       const [c, id] = pop();
-      if (id === to) break;
-      if (c > cost.get(id)!) continue;
-      for (const { to: next, cost: step } of edges.get(id)!) {
+      if (c > cost.get(id)! || c > bound) continue;
+      for (const { to: next, cost: step } of edges.get(id) ?? []) {
         if (c + step < (cost.get(next) ?? Infinity)) {
           cost.set(next, c + step);
           via.set(next, id);
@@ -284,34 +295,99 @@ function routeThroughNetwork(path: string): number[] {
         }
       }
     }
-    if (!cost.has(to)) throw new Error(`no way from node ${from} to ${to}`);
-    const path = [to];
-    while (path[path.length - 1] !== from) path.push(via.get(path.at(-1)!)!);
-    return path.reverse();
+    const pathTo = (to: number) => {
+      const path = [to];
+      while (path[path.length - 1] !== from) path.push(via.get(path.at(-1)!)!);
+      return path.reverse();
+    };
+    return { cost, pathTo };
   };
 
+  // Viterbi: the cheapest choice of candidates, stop by stop, where a leg
+  // costs its route plus SNAP_WEIGHT per metre its snaps are from the poles.
+  // Legs to or from a stop reached by road follow the roads.
+  const SNAP_WEIGHT = 10;
+  type Step = { total: number; from: number; path: number[] };
+  let best: Step[] = candidates[0].map((c) => ({
+    total: SNAP_WEIGHT * c.gap,
+    from: -1,
+    path: [c.node],
+  }));
+  const steps: Step[][] = [best];
   let roadLegs = 0;
+  for (let i = 1; i < line.stops.length; i++) {
+    const a = toLocal(stations.get(line.stops[i - 1].station_id)!.location);
+    const b = toLocal(stations.get(line.stops[i].station_id)!.location);
+    const bound = 5 * Math.hypot(a.x - b.x, a.y - b.y) + 3000;
+    const byRoad = candidates[i - 1][0].road || candidates[i][0].road;
+    if (byRoad) roadLegs++;
+    const next: Step[] = candidates[i].map(() => ({
+      total: Infinity,
+      from: -1,
+      path: [],
+    }));
+    candidates[i - 1].forEach((c, k) => {
+      if (best[k].total === Infinity) return;
+      // A track stop next to a road stop joins the road at its nearest node.
+      const start =
+        byRoad && !c.road
+          ? nearest(at(c.node), roads!.edges.keys()).id
+          : c.node;
+      const { cost, pathTo } = search(
+        byRoad ? roads!.edges : track.edges,
+        start,
+        bound,
+      );
+      candidates[i].forEach((d, j) => {
+        const end =
+          byRoad && !d.road
+            ? nearest(at(d.node), roads!.edges.keys()).id
+            : d.node;
+        const leg = cost.get(end);
+        if (leg === undefined) return;
+        const total = best[k].total + leg + SNAP_WEIGHT * d.gap;
+        if (total < next[j].total) {
+          const path = pathTo(end);
+          // Off the road and back onto the stop's track.
+          if (start !== c.node) path.unshift(c.node);
+          if (end !== d.node) path.push(d.node);
+          next[j] = { total, from: k, path };
+        }
+      });
+    });
+    if (next.every((s) => s.total === Infinity))
+      throw new Error(
+        `no way from stop ${line.stops[i - 1].id} to ${line.stops[i].id} within ${bound.toFixed(0)}`,
+      );
+    steps.push(next);
+    best = next;
+  }
+
+  // Walk back through the cheapest choices.
+  let k = best.reduce((m, s, j) => (s.total < best[m].total ? j : m), 0);
+  const legs: number[][] = [];
+  const chosen: Candidate[] = [];
+  for (let i = line.stops.length - 1; i >= 0; i--) {
+    chosen.unshift(candidates[i][k]);
+    if (i > 0) legs.unshift(steps[i][k].path);
+    k = steps[i][k].from;
+  }
+  const ownWays = chosen.filter(
+    (c) => !c.road && preferredWays.has(track.wayOf.get(c.node)!),
+  ).length;
+  console.log(
+    `stops: ${ownWays} on the preferred relations' track, ${chosen.filter((c) => !c.road).length - ownWays} on other track, ${chosen.filter((c) => c.road).length} on roads only`,
+  );
+
   const routed: number[] = [];
-  snapped.slice(1).forEach((to, i) => {
-    const from = snapped[i];
-    let leg: number[];
-    if (from.track !== undefined && to.track !== undefined) {
-      leg = route(track.edges, from.track, to.track);
-    } else {
-      if (from.road === undefined || to.road === undefined)
-        throw new Error(
-          `stops ${line.stops[i].id} and ${line.stops[i + 1].id} need a road between them, and one isn't within ${MAX_SNAP} m of a road`,
-        );
-      leg = route(roads!.edges, from.road, to.road);
-      roadLegs++;
-    }
+  legs.forEach((leg, i) => {
     if (!routed.length) {
       routed.push(...leg);
       return;
     }
-    // A stop at a junction can snap onto the cross street's track, a few
-    // metres off the route, which the route then runs into and back out of.
-    // Trim that spur; the stop is projected onto the route below.
+    // A stop at a junction can snap onto the cross street's two-way track,
+    // a few metres off the route, which the route then runs into and back
+    // out of. Trim that spur; the stop is projected onto the route below.
     let spur = 0;
     while (leg.length > 1 && routed.length > 1 && leg[1] === routed.at(-2)) {
       const a = at(routed.pop()!);
@@ -328,7 +404,6 @@ function routeThroughNetwork(path: string): number[] {
         `trimmed a ${spur.toFixed(0)} m spur off the track at stop ${line.stops[i].id}`,
       );
     }
-    // Between track and road the route jumps a few metres, stop to stop.
     routed.push(...(leg[0] === routed.at(-1) ? leg.slice(1) : leg));
   });
   if (roadLegs) console.log(`${roadLegs} legs follow roads, not track`);

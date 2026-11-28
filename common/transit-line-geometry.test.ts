@@ -30,7 +30,8 @@ for (const { dir, minTrack, maxTrack } of [
   { dir: "line-5", minTrack: 18500, maxTrack: 19000 },
   // Streetcars: the routed track's measured length, within 1 %.
   { dir: "streetcar-301", minTrack: 25950, maxTrack: 26450 },
-  { dir: "streetcar-303", minTrack: 13680, maxTrack: 13960 },
+  { dir: "streetcar-303", minTrack: 13690, maxTrack: 13970 },
+  { dir: "streetcar-304", minTrack: 12830, maxTrack: 13090 },
 ]) {
   const line = read<TransitLine>(`./lines/${dir}/transit-line.json`);
   const geometry = read<TransitLineGeometry>(
