@@ -7,7 +7,15 @@ export interface TransitLine {
   max_active_vehicles: number | null;
   max_active_period: "am" | "pm" | null;
   stops: TransitStop[];
+  vehicle_spec: TransitVehicleSpec;
   vehicles: TransitVehicle[];
+}
+
+export interface TransitVehicleSpec {
+  max_speed: number;
+  time_to_max_speed: number;
+  time_from_max_speed_to_stop: number;
+  stop_time: number;
 }
 
 export interface TransitStop {
@@ -31,6 +39,7 @@ export interface TransitVehicle {
   next_station: string;
   value: number;
   velocity: number;
+  stop_time_remaining: number;
   direction: string;
 }
 

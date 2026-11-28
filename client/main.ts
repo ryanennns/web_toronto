@@ -147,6 +147,13 @@ function render() {
     ["Mode", line.mode],
     ["Color", line.color],
     ["Max active vehicles", peak],
+    ["Max speed", `${line.vehicle_spec.max_speed} m/s`],
+    ["Time to max speed", `${line.vehicle_spec.time_to_max_speed} s`],
+    [
+      "Time from max speed to stop",
+      `${line.vehicle_spec.time_from_max_speed_to_stop} s`,
+    ],
+    ["Stop time", `${line.vehicle_spec.stop_time} s`],
   ]) {
     details.append(el("dt", term), el("dd", value));
   }
@@ -179,6 +186,7 @@ function render() {
         "Next station",
         "Value",
         "Velocity (m/s)",
+        "Stop time left (s)",
       ],
       line.vehicles.map((vehicle) => [
         vehicle.id,
@@ -187,6 +195,7 @@ function render() {
         vehicle.next_station,
         vehicle.value.toFixed(3),
         vehicle.velocity.toFixed(1),
+        vehicle.stop_time_remaining.toFixed(1),
       ]),
     ),
   );

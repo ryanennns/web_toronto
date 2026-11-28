@@ -6,6 +6,7 @@ import type {
   TransitLineGeometry,
   TransitStation,
 } from "../common/types.ts";
+import { directionSteps } from "./vehicle-control.ts";
 
 export type { State };
 
@@ -43,10 +44,39 @@ export function validateState(state: State) {
         );
       }
     }
+    const spec = line.vehicle_spec;
+    if (
+      !(spec?.max_speed > 0) ||
+      !(spec.time_to_max_speed > 0) ||
+      !(spec.time_from_max_speed_to_stop > 0) ||
+      !(spec.stop_time >= 0)
+    ) {
+      throw new Error(
+        `${line.id} vehicle_spec needs a positive max_speed, time_to_max_speed and time_from_max_speed_to_stop and a stop_time of at least 0, got ${JSON.stringify(spec)}`,
+      );
+    }
+    const stopIds = line.stops.map((stop) => stop.id);
     for (const vehicle of line.vehicles) {
       if (!Number.isFinite(vehicle.velocity)) {
         throw new Error(
           `${vehicle.id} velocity must be a number, got ${vehicle.velocity}`,
+        );
+      }
+      if (!(vehicle.stop_time_remaining >= 0)) {
+        throw new Error(
+          `${vehicle.id} stop_time_remaining must be at least 0, got ${vehicle.stop_time_remaining}`,
+        );
+      }
+      const step = directionSteps[vehicle.direction];
+      if (step === undefined) {
+        throw new Error(
+          `${vehicle.id} has unknown direction ${vehicle.direction}`,
+        );
+      }
+      const from = stopIds.indexOf(vehicle.current_station);
+      if (from === -1 || stopIds[from + step] !== vehicle.next_station) {
+        throw new Error(
+          `${vehicle.id} runs ${vehicle.current_station} -> ${vehicle.next_station}, which is not the next ${vehicle.direction} stop on ${line.id}`,
         );
       }
     }

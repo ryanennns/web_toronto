@@ -160,6 +160,12 @@
       "station_id": "ttc-station-finch"
     }
   ],
+  "vehicle_spec": {
+    "max_speed": 20,
+    "time_to_max_speed": 20,
+    "time_from_max_speed_to_stop": 20,
+    "stop_time": 10
+  },
   "vehicles": [
     {
       "id": "ttc-line-1:vehicle-01",
@@ -167,6 +173,7 @@
       "next_station": "highway-407",
       "value": 0.451,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -175,6 +182,7 @@
       "next_station": "pioneer-village",
       "value": 0.336,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -183,6 +191,7 @@
       "next_station": "york-university",
       "value": 0.312,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -191,6 +200,7 @@
       "next_station": "finch-west",
       "value": 0.455,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -199,6 +209,7 @@
       "next_station": "downsview-park",
       "value": 0.281,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -207,6 +218,7 @@
       "next_station": "downsview-park",
       "value": 0.973,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -215,6 +227,7 @@
       "next_station": "sheppard-west",
       "value": 0.828,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -223,6 +236,7 @@
       "next_station": "wilson",
       "value": 0.477,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -231,6 +245,7 @@
       "next_station": "yorkdale",
       "value": 0.116,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -239,6 +254,7 @@
       "next_station": "lawrence-west",
       "value": 0.076,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -247,6 +263,7 @@
       "next_station": "glencairn",
       "value": 0.136,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -255,6 +272,7 @@
       "next_station": "eglinton-west",
       "value": 0.526,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -263,6 +281,7 @@
       "next_station": "st-clair-west",
       "value": 0.284,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -271,6 +290,7 @@
       "next_station": "st-clair-west",
       "value": 0.747,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -279,6 +299,7 @@
       "next_station": "dupont",
       "value": 0.425,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -287,6 +308,7 @@
       "next_station": "spadina",
       "value": 0.667,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -295,6 +317,7 @@
       "next_station": "museum",
       "value": 0.895,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -303,6 +326,7 @@
       "next_station": "st-patrick",
       "value": 0.473,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -311,6 +335,7 @@
       "next_station": "union",
       "value": 0.015,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -319,6 +344,7 @@
       "next_station": "queen",
       "value": 0.576,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -327,6 +353,7 @@
       "next_station": "wellesley",
       "value": 0.082,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -335,6 +362,7 @@
       "next_station": "rosedale",
       "value": 0.068,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -343,6 +371,7 @@
       "next_station": "summerhill",
       "value": 0.821,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -351,6 +380,7 @@
       "next_station": "davisville",
       "value": 0.239,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -359,6 +389,7 @@
       "next_station": "eglinton",
       "value": 0.326,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -367,6 +398,7 @@
       "next_station": "lawrence",
       "value": 0.224,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -375,6 +407,7 @@
       "next_station": "lawrence",
       "value": 0.725,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -383,6 +416,7 @@
       "next_station": "york-mills",
       "value": 0.259,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -391,6 +425,7 @@
       "next_station": "york-mills",
       "value": 0.831,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -399,6 +434,7 @@
       "next_station": "sheppard-yonge",
       "value": 0.409,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -407,6 +443,7 @@
       "next_station": "sheppard-yonge",
       "value": 0.99,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -415,6 +452,7 @@
       "next_station": "finch",
       "value": 0.203,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
@@ -423,6 +461,7 @@
       "next_station": "north-york-centre",
       "value": 0.0,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -431,6 +470,7 @@
       "next_station": "north-york-centre",
       "value": 0.797,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -439,6 +479,7 @@
       "next_station": "york-mills",
       "value": 0.01,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -447,6 +488,7 @@
       "next_station": "york-mills",
       "value": 0.591,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -455,6 +497,7 @@
       "next_station": "lawrence",
       "value": 0.169,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -463,6 +506,7 @@
       "next_station": "lawrence",
       "value": 0.741,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -471,6 +515,7 @@
       "next_station": "eglinton",
       "value": 0.275,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -479,6 +524,7 @@
       "next_station": "eglinton",
       "value": 0.776,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -487,6 +533,7 @@
       "next_station": "davisville",
       "value": 0.674,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -495,6 +542,7 @@
       "next_station": "st-clair",
       "value": 0.761,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -503,6 +551,7 @@
       "next_station": "rosedale",
       "value": 0.179,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -511,6 +560,7 @@
       "next_station": "bloor-yonge",
       "value": 0.932,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -519,6 +569,7 @@
       "next_station": "college",
       "value": 0.918,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -527,6 +578,7 @@
       "next_station": "king",
       "value": 0.424,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -535,6 +587,7 @@
       "next_station": "st-andrew",
       "value": 0.985,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -543,6 +596,7 @@
       "next_station": "queens-park",
       "value": 0.527,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -551,6 +605,7 @@
       "next_station": "st-george",
       "value": 0.105,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -559,6 +614,7 @@
       "next_station": "dupont",
       "value": 0.333,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -567,6 +623,7 @@
       "next_station": "st-clair-west",
       "value": 0.575,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -575,6 +632,7 @@
       "next_station": "eglinton-west",
       "value": 0.253,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -583,6 +641,7 @@
       "next_station": "eglinton-west",
       "value": 0.716,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -591,6 +650,7 @@
       "next_station": "glencairn",
       "value": 0.474,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -599,6 +659,7 @@
       "next_station": "lawrence-west",
       "value": 0.864,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -607,6 +668,7 @@
       "next_station": "yorkdale",
       "value": 0.924,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -615,6 +677,7 @@
       "next_station": "wilson",
       "value": 0.884,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -623,6 +686,7 @@
       "next_station": "sheppard-west",
       "value": 0.523,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -631,6 +695,7 @@
       "next_station": "downsview-park",
       "value": 0.172,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -639,6 +704,7 @@
       "next_station": "finch-west",
       "value": 0.027,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -647,6 +713,7 @@
       "next_station": "finch-west",
       "value": 0.719,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -655,6 +722,7 @@
       "next_station": "york-university",
       "value": 0.545,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -663,6 +731,7 @@
       "next_station": "pioneer-village",
       "value": 0.688,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -671,6 +740,7 @@
       "next_station": "highway-407",
       "value": 0.664,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     },
     {
@@ -679,6 +749,7 @@
       "next_station": "vaughan-metropolitan-centre",
       "value": 0.549,
       "velocity": 0,
+      "stop_time_remaining": 0,
       "direction": "southbound"
     }
   ]

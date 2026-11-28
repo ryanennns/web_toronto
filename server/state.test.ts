@@ -40,6 +40,36 @@ test("rejects a vehicle without a velocity", () => {
   );
 });
 
+test("Line 1 vehicles have a spec", () => {
+  assert.deepEqual(state.transitLines[0].vehicle_spec, {
+    max_speed: 20,
+    time_to_max_speed: 20,
+    time_from_max_speed_to_stop: 20,
+    stop_time: 10,
+  });
+});
+
+test("rejects a vehicle_spec without a positive max_speed", () => {
+  const broken = copy();
+  broken.transitLines[0].vehicle_spec.max_speed = 0;
+  assert.throws(() => validateState(broken), /vehicle_spec needs/);
+});
+
+test("rejects a vehicle_spec without a positive time_from_max_speed_to_stop", () => {
+  const broken = copy();
+  broken.transitLines[0].vehicle_spec.time_from_max_speed_to_stop = 0;
+  assert.throws(() => validateState(broken), /vehicle_spec needs/);
+});
+
+test("rejects a vehicle that is not between adjacent stops in its direction", () => {
+  const broken = copy();
+  broken.transitLines[0].vehicles[0].direction = "southbound";
+  assert.throws(
+    () => validateState(broken),
+    /vehicle-01 runs vaughan-metropolitan-centre -> highway-407, which is not the next southbound stop/,
+  );
+});
+
 test("rejects a stop that references an unknown station", () => {
   const broken = copy();
   broken.transitLines[0].stops[3].station_id = "ttc-station-nowhere";

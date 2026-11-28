@@ -1,6 +1,7 @@
 import { createServer } from "node:http";
 import { WebSocket, WebSocketServer } from "ws";
 import { loadState } from "./state.ts";
+import { createVehicleControl } from "./vehicle-control.ts";
 import type { ServerMessage } from "../common/protocol.ts";
 
 const state = loadState();
@@ -10,6 +11,7 @@ console.log(line1);
 
 const port = Number(process.env.PORT ?? 3000);
 const ticksPerSecond = 20;
+const controlVehicles = createVehicleControl(state);
 
 const server = createServer((_req, res) => {
   res.writeHead(404).end();
@@ -25,6 +27,7 @@ sockets.on("connection", (socket) => {
 });
 
 setInterval(() => {
+  controlVehicles(1 / ticksPerSecond);
   const tick = JSON.stringify({
     kind: "lines",
     transitLines: state.transitLines,
