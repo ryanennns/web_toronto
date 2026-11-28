@@ -1,0 +1,25 @@
+{
+  "source": "Ontario Digital Terrain Model (Lidar-Derived), Geospatial Ontario, Ontario Ministry of Natural Resources",
+  "service": "https://ws.geoservices.lrc.gov.on.ca/arcgis5/rest/services/Elevation/Ontario_DTM_LidarDerived/ImageServer",
+  "attribution": "Contains information licensed under the Open Government Licence – Ontario.",
+  "vertical_datum": "CGVD2013 (orthometric metres)",
+  "fetched": "2026-11-28",
+  "format": "uint16le",
+  "width": 2200,
+  "height": 1600,
+  "cell": 20,
+  "west": -22000,
+  "north": 24000,
+  "base": 60,
+  "step": 0.005,
+  "nodata": 0,
+  "land_fraction": 0.7588,
+  "water_level": 74.07,
+  "elevation": {
+    "min": 66.61,
+    "p2": 74.08,
+    "p50": 159.84,
+    "p98": 223.71,
+    "max": 263.99
+  }
+}
