@@ -33,6 +33,7 @@ for (const { dir, minTrack, maxTrack } of [
   { dir: "streetcar-303", minTrack: 13690, maxTrack: 13970 },
   { dir: "streetcar-304", minTrack: 12830, maxTrack: 13090 },
   { dir: "streetcar-305", minTrack: 10650, maxTrack: 10860 },
+  { dir: "streetcar-306", minTrack: 15320, maxTrack: 15630 },
 ]) {
   const line = read<TransitLine>(`./lines/${dir}/transit-line.json`);
   const geometry = read<TransitLineGeometry>(
