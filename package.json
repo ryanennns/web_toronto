@@ -6,8 +6,8 @@
     "node": ">=23.6"
   },
   "scripts": {
-    "start": "node server.ts",
-    "client": "vite",
+    "start": "node server/server.ts",
+    "client": "vite client",
     "dev": "node dev.ts"
   },
   "dependencies": {

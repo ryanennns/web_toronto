@@ -1,4 +1,4 @@
-import type { TransitLine } from "../types.ts";
+import type { TransitLine } from "../common/types.ts";
 
 const requestsPerSecond = 20;
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;

@@ -5,8 +5,11 @@ import { fileURLToPath } from "node:url";
 const port = process.env.PORT ?? "3000";
 const children: ChildProcess[] = [];
 
-function run(name: string, script: string, env: NodeJS.ProcessEnv, onLine?: (line: string) => void) {
-  const child = spawn(process.execPath, [script], {
+const root = fileURLToPath(new URL(".", import.meta.url));
+
+function run(name: string, args: string[], env: NodeJS.ProcessEnv, onLine?: (line: string) => void) {
+  const child = spawn(process.execPath, args, {
+    cwd: root,
     env: { ...process.env, ...env },
     stdio: ["ignore", "pipe", "pipe"],
   });
@@ -34,12 +37,10 @@ function shutdown(code: number) {
 process.on("SIGINT", () => shutdown(0));
 process.on("SIGTERM", () => shutdown(0));
 
-const vite = fileURLToPath(new URL("./node_modules/vite/bin/vite.js", import.meta.url));
-
 let clientStarted = false;
-run("server", "server.ts", { PORT: port }, (line) => {
+run("server", ["server/server.ts"], { PORT: port }, (line) => {
   if (!clientStarted && line.includes("Listening")) {
     clientStarted = true;
-    run("client", vite, { PORT: port });
+    run("client", ["node_modules/vite/bin/vite.js", "client"], { PORT: port });
   }
 });

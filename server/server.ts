@@ -1,10 +1,10 @@
 import { createServer } from "node:http";
 import { readFileSync } from "node:fs";
 import { WebSocketServer } from "ws";
-import type { TransitLine } from "./types.ts";
+import type { TransitLine } from "../common/types.ts";
 
 const line1: TransitLine = JSON.parse(
-  readFileSync(new URL("./transit-line.json", import.meta.url), "utf8"),
+  readFileSync(new URL("../common/transit-line.json", import.meta.url), "utf8"),
 );
 
 const port = Number(process.env.PORT ?? 3000);
