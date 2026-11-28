@@ -9,670 +9,414 @@
   "stops": [
     {
       "id": "14684",
-      "name": "Finch Station",
-      "location": {
-        "latitude": 43.78073,
-        "longitude": -79.414746
-      }
+      "station_id": "ttc-station-finch"
     },
     {
       "id": "15282",
-      "name": "Yonge St at Bishop Ave North Side",
-      "location": {
-        "latitude": 43.782489,
-        "longitude": -79.416016
-      }
+      "station_id": "ttc-stop-15282"
     },
     {
       "id": "14447",
-      "name": "5799 Yonge St",
-      "location": {
-        "latitude": 43.785048,
-        "longitude": -79.41671
-      }
+      "station_id": "ttc-stop-14447"
     },
     {
       "id": "8975",
-      "name": "Yonge St at Cummer Ave",
-      "location": {
-        "latitude": 43.786938,
-        "longitude": -79.41714
-      }
+      "station_id": "ttc-stop-8975"
     },
     {
       "id": "9034",
-      "name": "Yonge St at Patricia Ave",
-      "location": {
-        "latitude": 43.78997,
-        "longitude": -79.417808
-      }
+      "station_id": "ttc-stop-9034"
     },
     {
       "id": "9024",
-      "name": "Yonge St at Madawaska Ave",
-      "location": {
-        "latitude": 43.793657,
-        "longitude": -79.418809
-      }
+      "station_id": "ttc-stop-9024"
     },
     {
       "id": "8955",
-      "name": "Yonge St at Athabaska Ave",
-      "location": {
-        "latitude": 43.795291,
-        "longitude": -79.419203
-      }
+      "station_id": "ttc-stop-8955"
     },
     {
       "id": "9058",
-      "name": "Yonge St at Steeles Ave East",
-      "location": {
-        "latitude": 43.797883,
-        "longitude": -79.419843
-      }
+      "station_id": "ttc-stop-9058"
     },
     {
       "id": "8217",
-      "name": "Steeles Ave East at Dumont St",
-      "location": {
-        "latitude": 43.798569,
-        "longitude": -79.417152
-      }
+      "station_id": "ttc-stop-8217"
     },
     {
       "id": "8246",
-      "name": "Steeles Ave East at Willowdale Ave",
-      "location": {
-        "latitude": 43.79913,
-        "longitude": -79.414582
-      }
+      "station_id": "ttc-stop-8246"
     },
     {
       "id": "8230",
-      "name": "Steeles Ave East at Lillian St East Side",
-      "location": {
-        "latitude": 43.799781,
-        "longitude": -79.41153
-      }
+      "station_id": "ttc-stop-8230"
     },
     {
       "id": "8245",
-      "name": "Steeles Ave East at Walkway to Whitman St",
-      "location": {
-        "latitude": 43.800243,
-        "longitude": -79.409414
-      }
+      "station_id": "ttc-stop-8245"
     },
     {
       "id": "15238",
-      "name": "Steeles Ave East at Maxome Ave",
-      "location": {
-        "latitude": 43.800946,
-        "longitude": -79.406362
-      }
+      "station_id": "ttc-stop-15238"
     },
     {
       "id": "15239",
-      "name": "Steeles Ave East at Conacher Dr",
-      "location": {
-        "latitude": 43.802122,
-        "longitude": -79.401007
-      }
+      "station_id": "ttc-stop-15239"
     },
     {
       "id": "8211",
-      "name": "Steeles Ave East at Bayview Ave",
-      "location": {
-        "latitude": 43.802916,
-        "longitude": -79.39735
-      }
+      "station_id": "ttc-stop-8211"
     },
     {
       "id": "8236",
-      "name": "Steeles Ave East at Tarbert Rd",
-      "location": {
-        "latitude": 43.804084,
-        "longitude": -79.392106
-      }
+      "station_id": "ttc-stop-8236"
     },
     {
       "id": "8226",
-      "name": "Steeles Ave East at Laureleaf Rd",
-      "location": {
-        "latitude": 43.805432,
-        "longitude": -79.385852
-      }
+      "station_id": "ttc-stop-8226"
     },
     {
       "id": "8212",
-      "name": "Steeles Ave East at Bestview Dr East Side",
-      "location": {
-        "latitude": 43.806055,
-        "longitude": -79.382961
-      }
+      "station_id": "ttc-stop-8212"
     },
     {
       "id": "8214",
-      "name": "Steeles Ave East at Bluffwood Dr",
-      "location": {
-        "latitude": 43.807554,
-        "longitude": -79.376213
-      }
+      "station_id": "ttc-stop-8214"
     },
     {
       "id": "8228",
-      "name": "Steeles Ave East at Leslie St",
-      "location": {
-        "latitude": 43.808226,
-        "longitude": -79.372863
-      }
+      "station_id": "ttc-stop-8228"
     },
     {
       "id": "6142",
-      "name": "Steeles Ave East at Waggoners Wells Lane",
-      "location": {
-        "latitude": 43.80991,
-        "longitude": -79.366126
-      }
+      "station_id": "ttc-stop-6142"
     },
     {
       "id": "12816",
-      "name": "Steeles Ave East at Don Mills Rd East Side",
-      "location": {
-        "latitude": 43.811216,
-        "longitude": -79.360112
-      }
+      "station_id": "ttc-stop-12816"
     },
     {
       "id": "8237",
-      "name": "Steeles Ave East at Townsend Rd",
-      "location": {
-        "latitude": 43.811738,
-        "longitude": -79.357697
-      }
+      "station_id": "ttc-stop-8237"
     },
     {
       "id": "13339",
-      "name": "Steeles Ave East at Woodbine Ave",
-      "location": {
-        "latitude": 43.813706,
-        "longitude": -79.348866
-      }
+      "station_id": "ttc-stop-13339"
     },
     {
       "id": "8209",
-      "name": "3381 Steeles Ave East",
-      "location": {
-        "latitude": 43.81478,
-        "longitude": -79.344182
-      }
+      "station_id": "ttc-stop-8209"
     },
     {
       "id": "8243",
-      "name": "Steeles Ave East at Victoria Park Ave",
-      "location": {
-        "latitude": 43.815376,
-        "longitude": -79.341773
-      }
+      "station_id": "ttc-stop-8243"
     },
     {
       "id": "8234",
-      "name": "Steeles Ave East at Pharmacy Ave",
-      "location": {
-        "latitude": 43.816625,
-        "longitude": -79.336828
-      }
+      "station_id": "ttc-stop-8234"
     },
     {
       "id": "8221",
-      "name": "Steeles Ave East at Firebrace Rd",
-      "location": {
-        "latitude": 43.817679,
-        "longitude": -79.33227
-      }
+      "station_id": "ttc-stop-8221"
     },
     {
       "id": "16013",
-      "name": "Steeles Ave East at Ferrier St East Side",
-      "location": {
-        "latitude": 43.818427,
-        "longitude": -79.329259
-      }
+      "station_id": "ttc-stop-16013"
     },
     {
       "id": "9344",
-      "name": "Steeles Ave East at Warden Ave",
-      "location": {
-        "latitude": 43.819426,
-        "longitude": -79.324739
-      }
+      "station_id": "ttc-stop-9344"
     },
     {
       "id": "9345",
-      "name": "Steeles Ave East at Mountcastle Gate",
-      "location": {
-        "latitude": 43.820394,
-        "longitude": -79.320622
-      }
+      "station_id": "ttc-stop-9345"
     },
     {
       "id": "9346",
-      "name": "Steeles Ave East at Birchmount Rd",
-      "location": {
-        "latitude": 43.821204,
-        "longitude": -79.317134
-      }
+      "station_id": "ttc-stop-9346"
     },
     {
       "id": "9347",
-      "name": "Steeles Ave East at Kelvin Grove Ave",
-      "location": {
-        "latitude": 43.822309,
-        "longitude": -79.312378
-      }
+      "station_id": "ttc-stop-9347"
     },
     {
       "id": "9780",
-      "name": "Steeles Ave East at Kennedy Rd",
-      "location": {
-        "latitude": 43.823486,
-        "longitude": -79.307333
-      }
+      "station_id": "ttc-stop-9780"
     },
     {
       "id": "14256",
-      "name": "Steeles Ave East at Redlea Ave",
-      "location": {
-        "latitude": 43.823929,
-        "longitude": -79.30533
-      }
+      "station_id": "ttc-stop-14256"
     },
     {
       "id": "10478",
-      "name": "Steeles Ave East at Milliken GO Station",
-      "location": {
-        "latitude": 43.824582,
-        "longitude": -79.302567
-      }
+      "station_id": "ttc-stop-10478"
     },
     {
       "id": "9781",
-      "name": "Steeles Ave East at Silver Star Blvd",
-      "location": {
-        "latitude": 43.825065,
-        "longitude": -79.300444
-      }
+      "station_id": "ttc-stop-9781"
     },
     {
       "id": "16247",
-      "name": "Steeles Ave East at Midland Ave East Side",
-      "location": {
-        "latitude": 43.825932,
-        "longitude": -79.296916
-      }
+      "station_id": "ttc-stop-16247"
     },
     {
       "id": "9783",
-      "name": "Steeles Ave East at Ashcott St",
-      "location": {
-        "latitude": 43.827008,
-        "longitude": -79.292081
-      }
+      "station_id": "ttc-stop-9783"
     },
     {
       "id": "9828",
-      "name": "Steeles Ave East at Brimley Rd",
-      "location": {
-        "latitude": 43.828058,
-        "longitude": -79.287519
-      }
+      "station_id": "ttc-stop-9828"
     },
     {
       "id": "9881",
-      "name": "Steeles Ave East at Opposite Walkway to Dairis Cres",
-      "location": {
-        "latitude": 43.828963,
-        "longitude": -79.28354
-      }
+      "station_id": "ttc-stop-9881"
     },
     {
       "id": "9829",
-      "name": "Steeles Ave East at Strawberry Hills Dr",
-      "location": {
-        "latitude": 43.829662,
-        "longitude": -79.280495
-      }
+      "station_id": "ttc-stop-9829"
     },
     {
       "id": "9830",
-      "name": "Steeles Ave East at Walkway to Enchanted Hills Cres",
-      "location": {
-        "latitude": 43.830278,
-        "longitude": -79.27779
-      }
+      "station_id": "ttc-stop-9830"
     },
     {
       "id": "10919",
-      "name": "Steeles Ave East at McCowan Rd",
-      "location": {
-        "latitude": 43.830837,
-        "longitude": -79.275525
-      }
+      "station_id": "ttc-stop-10919"
     },
     {
       "id": "12076",
-      "name": "Steeles Ave East at Opposite Walkway to Norn Cres",
-      "location": {
-        "latitude": 43.832127,
-        "longitude": -79.269844
-      }
+      "station_id": "ttc-stop-12076"
     },
     {
       "id": "11606",
-      "name": "Steeles Ave East at Middlefield Rd",
-      "location": {
-        "latitude": 43.832511,
-        "longitude": -79.268102
-      }
+      "station_id": "ttc-stop-11606"
     },
     {
       "id": "14374",
-      "name": "5671 Steeles Ave East",
-      "location": {
-        "latitude": 43.83318,
-        "longitude": -79.265322
-      }
+      "station_id": "ttc-stop-14374"
     },
     {
       "id": "11608",
-      "name": "Steeles Ave East at Shadlock St",
-      "location": {
-        "latitude": 43.834084,
-        "longitude": -79.261385
-      }
+      "station_id": "ttc-stop-11608"
     },
     {
       "id": "14375",
-      "name": "Steeles Ave East at Opposite Walkway to Irenemount Cres",
-      "location": {
-        "latitude": 43.83491,
-        "longitude": -79.257864
-      }
+      "station_id": "ttc-stop-14375"
     },
     {
       "id": "14376",
-      "name": "Steeles Ave East at Marydale Ave",
-      "location": {
-        "latitude": 43.835698,
-        "longitude": -79.254563
-      }
+      "station_id": "ttc-stop-14376"
     },
     {
       "id": "14377",
-      "name": "Steeles Ave East at Markham Rd",
-      "location": {
-        "latitude": 43.836389,
-        "longitude": -79.251567
-      }
+      "station_id": "ttc-stop-14377"
     },
     {
       "id": "14981",
-      "name": "Steeles Ave East at Tapscott Rd",
-      "location": {
-        "latitude": 43.837061,
-        "longitude": -79.248697
-      }
+      "station_id": "ttc-stop-14981"
     },
     {
       "id": "16255",
-      "name": "Steeles Ave East at Morningside Ave",
-      "location": {
-        "latitude": 43.838216,
-        "longitude": -79.243873
-      }
+      "station_id": "ttc-stop-16255"
     },
     {
       "id": "14380",
-      "name": "Steeles Ave East at Staines Rd",
-      "location": {
-        "latitude": 43.840734,
-        "longitude": -79.232774
-      }
+      "station_id": "ttc-stop-14380"
     },
     {
       "id": "14382",
-      "name": "Staines Rd at Quietbrook Cres (North)",
-      "location": {
-        "latitude": 43.8387,
-        "longitude": -79.2323
-      }
+      "station_id": "ttc-stop-14382"
     },
     {
       "id": "14984",
-      "name": "Staines Rd at Solstice Dr",
-      "location": {
-        "latitude": 43.836626,
-        "longitude": -79.231597
-      }
+      "station_id": "ttc-stop-14984"
     },
     {
       "id": "14985",
-      "name": "Staines Rd at Hepatica St",
-      "location": {
-        "latitude": 43.834862,
-        "longitude": -79.230163
-      }
+      "station_id": "ttc-stop-14985"
     },
     {
       "id": "14988",
-      "name": "Staines Rd at Boulderbrook Dr",
-      "location": {
-        "latitude": 43.833043,
-        "longitude": -79.224963
-      }
+      "station_id": "ttc-stop-14988"
     },
     {
       "id": "14266",
-      "name": "Staines Rd at Seasons Dr South Side",
-      "location": {
-        "latitude": 43.830149,
-        "longitude": -79.223612
-      }
+      "station_id": "ttc-stop-14266"
     },
     {
       "id": "14107",
-      "name": "Staines Rd at Warbler Cir",
-      "location": {
-        "latitude": 43.82671,
-        "longitude": -79.221682
-      }
+      "station_id": "ttc-stop-14107"
     },
     {
       "id": "14982",
-      "name": "Staines Rd at Point Rouge Trail",
-      "location": {
-        "latitude": 43.825562,
-        "longitude": -79.220539
-      }
+      "station_id": "ttc-stop-14982"
     },
     {
       "id": "14264",
-      "name": "150 Staines Rd West Side",
-      "location": {
-        "latitude": 43.822964,
-        "longitude": -79.219024
-      }
+      "station_id": "ttc-stop-14264"
     },
     {
       "id": "14086",
-      "name": "Staines Rd at Mantis Rd",
-      "location": {
-        "latitude": 43.821587,
-        "longitude": -79.220303
-      }
+      "station_id": "ttc-stop-14086"
     },
     {
       "id": "14990",
-      "name": "Morningside Ave at Staines Rd North Side",
-      "location": {
-        "latitude": 43.819734,
-        "longitude": -79.221875
-      }
+      "station_id": "ttc-stop-14990"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-53:vehicle-01",
       "current_station": "8975",
       "next_station": "9034",
-      "value": 0.612,
+      "value": 0.86,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "8230",
-      "next_station": "8245",
-      "value": 0.776,
+      "id": "ttc-bus-53:vehicle-02",
+      "current_station": "8245",
+      "next_station": "15238",
+      "value": 0.143,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-53:vehicle-03",
       "current_station": "8236",
       "next_station": "8226",
-      "value": 0.71,
+      "value": 0.841,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-53:vehicle-04",
       "current_station": "6142",
       "next_station": "12816",
-      "value": 0.106,
+      "value": 0.226,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-53:vehicle-05",
       "current_station": "8209",
       "next_station": "8243",
-      "value": 0.372,
+      "value": 0.628,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-53:vehicle-06",
       "current_station": "9344",
       "next_station": "9345",
-      "value": 0.856,
+      "value": 0.984,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-53:vehicle-07",
       "current_station": "9781",
       "next_station": "16247",
-      "value": 0.384,
+      "value": 0.506,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-53:vehicle-08",
       "current_station": "9830",
       "next_station": "10919",
-      "value": 0.377,
+      "value": 0.523,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-53:vehicle-09",
       "current_station": "14375",
       "next_station": "14376",
-      "value": 0.925,
+      "value": 0.997,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-53:vehicle-10",
       "current_station": "14380",
       "next_station": "14382",
-      "value": 0.039,
+      "value": 0.091,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-53:vehicle-11",
       "current_station": "14266",
       "next_station": "14107",
-      "value": 0.913,
+      "value": 0.923,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-53:vehicle-12",
       "current_station": "14107",
       "next_station": "14266",
-      "value": 0.087,
+      "value": 0.077,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-53:vehicle-13",
       "current_station": "14382",
       "next_station": "14380",
-      "value": 0.961,
+      "value": 0.909,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-53:vehicle-14",
       "current_station": "14376",
       "next_station": "14375",
-      "value": 0.075,
+      "value": 0.003,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-53:vehicle-15",
       "current_station": "10919",
       "next_station": "9830",
-      "value": 0.623,
+      "value": 0.477,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-53:vehicle-16",
       "current_station": "16247",
       "next_station": "9781",
-      "value": 0.616,
+      "value": 0.494,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-53:vehicle-17",
       "current_station": "9345",
       "next_station": "9344",
-      "value": 0.144,
+      "value": 0.016,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-bus-53:vehicle-18",
       "current_station": "8243",
       "next_station": "8209",
-      "value": 0.628,
+      "value": 0.372,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-bus-53:vehicle-19",
       "current_station": "12816",
       "next_station": "6142",
-      "value": 0.894,
+      "value": 0.774,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-bus-53:vehicle-20",
       "current_station": "8226",
       "next_station": "8236",
-      "value": 0.29,
+      "value": 0.159,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-21",
-      "current_station": "8245",
-      "next_station": "8230",
-      "value": 0.224,
+      "id": "ttc-bus-53:vehicle-21",
+      "current_station": "15238",
+      "next_station": "8245",
+      "value": 0.857,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-bus-53:vehicle-22",
       "current_station": "9034",
       "next_station": "8975",
-      "value": 0.388,
+      "value": 0.14,
       "direction": "to Finch Station"
     }
   ]

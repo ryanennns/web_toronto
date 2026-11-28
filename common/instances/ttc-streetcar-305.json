@@ -9,365 +9,197 @@
   "stops": [
     {
       "id": "14639",
-      "name": "Broadview Station",
-      "location": {
-        "latitude": 43.677013,
-        "longitude": -79.358147
-      }
+      "station_id": "ttc-station-broadview"
     },
     {
       "id": "3371",
-      "name": "Broadview Ave at Danforth Ave",
-      "location": {
-        "latitude": 43.676342,
-        "longitude": -79.359041
-      }
+      "station_id": "ttc-stop-1755"
     },
     {
       "id": "1769",
-      "name": "Broadview Ave at Wolfrey Ave",
-      "location": {
-        "latitude": 43.674457,
-        "longitude": -79.357342
-      }
+      "station_id": "ttc-stop-1768"
     },
     {
       "id": "1762",
-      "name": "Broadview Ave at Millbrook Cres",
-      "location": {
-        "latitude": 43.672144,
-        "longitude": -79.355165
-      }
+      "station_id": "ttc-stop-1761"
     },
     {
       "id": "1767",
-      "name": "Broadview Ave at Withrow Ave",
-      "location": {
-        "latitude": 43.669859,
-        "longitude": -79.353435
-      }
+      "station_id": "ttc-stop-1766"
     },
     {
       "id": "1760",
-      "name": "Broadview Ave at Langley Ave-Hennick Bridgepoint Hospital",
-      "location": {
-        "latitude": 43.668079,
-        "longitude": -79.353319
-      }
+      "station_id": "ttc-stop-1759"
     },
     {
       "id": "1763",
-      "name": "Broadview Ave at Jack Layton Way",
-      "location": {
-        "latitude": 43.666481,
-        "longitude": -79.353132
-      }
+      "station_id": "ttc-stop-1763"
     },
     {
       "id": "1758",
-      "name": "Broadview Ave at Gerrard St East",
-      "location": {
-        "latitude": 43.665663,
-        "longitude": -79.352794
-      }
+      "station_id": "ttc-stop-1757"
     },
     {
       "id": "9318",
-      "name": "Broadview Ave at Mountstephen St",
-      "location": {
-        "latitude": 43.664096,
-        "longitude": -79.35214
-      }
+      "station_id": "ttc-stop-9317"
     },
     {
       "id": "1756",
-      "name": "Broadview Ave at Dundas St East",
-      "location": {
-        "latitude": 43.6626,
-        "longitude": -79.351506
-      }
+      "station_id": "ttc-stop-1756"
     },
     {
       "id": "2127",
-      "name": "Dundas St East at River St",
-      "location": {
-        "latitude": 43.661284,
-        "longitude": -79.358
-      }
+      "station_id": "ttc-stop-2127"
     },
     {
       "id": "15873",
-      "name": "Dundas St East at Regent Park Blvd",
-      "location": {
-        "latitude": 43.660471,
-        "longitude": -79.361655
-      }
+      "station_id": "ttc-stop-15873"
     },
     {
       "id": "2125",
-      "name": "Dundas St East at Parliament St",
-      "location": {
-        "latitude": 43.65951,
-        "longitude": -79.365882
-      }
+      "station_id": "ttc-stop-2125"
     },
     {
       "id": "2123",
-      "name": "Dundas St East at Ontario St",
-      "location": {
-        "latitude": 43.658961,
-        "longitude": -79.368357
-      }
+      "station_id": "ttc-stop-2123"
     },
     {
       "id": "2131",
-      "name": "Dundas St East at Sherbourne St",
-      "location": {
-        "latitude": 43.658406,
-        "longitude": -79.370878
-      }
+      "station_id": "ttc-stop-2131"
     },
     {
       "id": "2119",
-      "name": "Dundas St East at Jarvis St",
-      "location": {
-        "latitude": 43.657163,
-        "longitude": -79.374378
-      }
+      "station_id": "ttc-stop-2119"
     },
     {
       "id": "2117",
-      "name": "Dundas St East at Church St",
-      "location": {
-        "latitude": 43.656583,
-        "longitude": -79.376993
-      }
+      "station_id": "ttc-stop-2117"
     },
     {
       "id": "2136",
-      "name": "Dundas St East at Yonge St - TMU Station",
-      "location": {
-        "latitude": 43.656426,
-        "longitude": -79.380755
-      }
+      "station_id": "ttc-stop-2136"
     },
     {
       "id": "2143",
-      "name": "Dundas St West at Bay St",
-      "location": {
-        "latitude": 43.655845,
-        "longitude": -79.383493
-      }
+      "station_id": "ttc-stop-2143"
     },
     {
       "id": "2154",
-      "name": "Dundas St West at Chestnut St",
-      "location": {
-        "latitude": 43.655337,
-        "longitude": -79.385867
-      }
+      "station_id": "ttc-stop-2154"
     },
     {
       "id": "2194",
-      "name": "Dundas St West at University Ave - St Patrick Station",
-      "location": {
-        "latitude": 43.654919,
-        "longitude": -79.387813
-      }
+      "station_id": "ttc-stop-2194"
     },
     {
       "id": "2174",
-      "name": "Dundas St West at McCaul St",
-      "location": {
-        "latitude": 43.65441,
-        "longitude": -79.391209
-      }
+      "station_id": "ttc-stop-2174"
     },
     {
       "id": "2147",
-      "name": "Dundas St West at Beverley St",
-      "location": {
-        "latitude": 43.653887,
-        "longitude": -79.393724
-      }
+      "station_id": "ttc-stop-2147"
     },
     {
       "id": "2190",
-      "name": "Dundas St West at Spadina Ave",
-      "location": {
-        "latitude": 43.653064,
-        "longitude": -79.397708
-      }
+      "station_id": "ttc-stop-2190"
     },
     {
       "id": "2157",
-      "name": "Dundas St West at Denison Ave",
-      "location": {
-        "latitude": 43.652113,
-        "longitude": -79.402165
-      }
+      "station_id": "ttc-stop-2157"
     },
     {
       "id": "2141",
-      "name": "Dundas St West at Bathurst St - Toronto Western Hospital",
-      "location": {
-        "latitude": 43.652424,
-        "longitude": -79.405874
-      }
+      "station_id": "ttc-stop-2141"
     },
     {
       "id": "15355",
-      "name": "Dundas St West at Manning Ave",
-      "location": {
-        "latitude": 43.651375,
-        "longitude": -79.410818
-      }
+      "station_id": "ttc-stop-15355"
     },
     {
       "id": "2166",
-      "name": "Dundas St West at Grace St",
-      "location": {
-        "latitude": 43.650777,
-        "longitude": -79.413806
-      }
+      "station_id": "ttc-stop-2166"
     },
     {
       "id": "15356",
-      "name": "Dundas St West at Shaw St",
-      "location": {
-        "latitude": 43.649911,
-        "longitude": -79.418123
-      }
+      "station_id": "ttc-stop-15356"
     },
     {
       "id": "2176",
-      "name": "Dundas St West at Ossington Ave",
-      "location": {
-        "latitude": 43.64943,
-        "longitude": -79.42049
-      }
+      "station_id": "ttc-stop-2176"
     },
     {
       "id": "2159",
-      "name": "Dundas St West at Dovercourt Rd",
-      "location": {
-        "latitude": 43.649513,
-        "longitude": -79.424553
-      }
+      "station_id": "ttc-stop-2159"
     },
     {
       "id": "2183",
-      "name": "Dundas St West at Rusholme Rd",
-      "location": {
-        "latitude": 43.649553,
-        "longitude": -79.426473
-      }
+      "station_id": "ttc-stop-2183"
     },
     {
       "id": "2165",
-      "name": "Dundas St West at Gladstone Ave",
-      "location": {
-        "latitude": 43.649633,
-        "longitude": -79.429626
-      }
+      "station_id": "ttc-stop-2165"
     },
     {
       "id": "2161",
-      "name": "Dundas St West at Dufferin St",
-      "location": {
-        "latitude": 43.649675,
-        "longitude": -79.431314
-      }
+      "station_id": "ttc-stop-2161"
     },
     {
       "id": "2152",
-      "name": "Dundas St West at Brock Ave",
-      "location": {
-        "latitude": 43.649938,
-        "longitude": -79.4355
-      }
+      "station_id": "ttc-stop-2152"
     },
     {
       "id": "2171",
-      "name": "Dundas St West at Lansdowne Ave",
-      "location": {
-        "latitude": 43.650206,
-        "longitude": -79.43948
-      }
+      "station_id": "ttc-stop-2170"
     },
     {
       "id": "990",
-      "name": "Dundas St West at Sterling Rd",
-      "location": {
-        "latitude": 43.650684,
-        "longitude": -79.442777
-      }
+      "station_id": "ttc-stop-990"
     },
     {
       "id": "988",
-      "name": "Dundas St West at Sorauren Ave",
-      "location": {
-        "latitude": 43.651198,
-        "longitude": -79.445012
-      }
+      "station_id": "ttc-stop-988"
     },
     {
       "id": "986",
-      "name": "Dundas St West at Howard Park Ave",
-      "location": {
-        "latitude": 43.651921,
-        "longitude": -79.447458
-      }
+      "station_id": "ttc-stop-986"
     },
     {
       "id": "2182",
-      "name": "Dundas St West at Roncesvalles Ave",
-      "location": {
-        "latitude": 43.653685,
-        "longitude": -79.451357
-      }
+      "station_id": "ttc-stop-2182"
     },
     {
       "id": "2150",
-      "name": "Dundas St West at Bloor St West",
-      "location": {
-        "latitude": 43.6561,
-        "longitude": -79.45233
-      }
+      "station_id": "ttc-stop-2150"
     },
     {
       "id": "14666",
-      "name": "Dundas West Station",
-      "location": {
-        "latitude": 43.656698,
-        "longitude": -79.45346
-      }
+      "station_id": "ttc-station-dundas-west"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-streetcar-305:vehicle-01",
       "current_station": "1760",
       "next_station": "1763",
       "value": 0.295,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-streetcar-305:vehicle-02",
       "current_station": "2117",
       "next_station": "2119",
       "value": 0.455,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-streetcar-305:vehicle-03",
       "current_station": "2141",
       "next_station": "15355",
       "value": 0.795,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-streetcar-305:vehicle-04",
       "current_station": "988",
       "next_station": "990",
       "value": 0.955,

@@ -9,535 +9,315 @@
   "stops": [
     {
       "id": "14709",
-      "name": "Kennedy Station - Platform A",
-      "location": {
-        "latitude": 43.732432,
-        "longitude": -79.263523
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "1037",
-      "name": "Eglinton Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.73431,
-        "longitude": -79.258468
-      }
+      "station_id": "ttc-stop-1037"
     },
     {
       "id": "1032",
-      "name": "Eglinton Ave East at Falmouth Ave",
-      "location": {
-        "latitude": 43.735453,
-        "longitude": -79.253308
-      }
+      "station_id": "ttc-stop-1032"
     },
     {
       "id": "2259",
-      "name": "Eglinton Ave East at Danforth Rd",
-      "location": {
-        "latitude": 43.736844,
-        "longitude": -79.246727
-      }
+      "station_id": "ttc-stop-2259"
     },
     {
       "id": "2292",
-      "name": "Eglinton Ave East at McCowan Rd",
-      "location": {
-        "latitude": 43.738651,
-        "longitude": -79.238637
-      }
+      "station_id": "ttc-stop-2292"
     },
     {
       "id": "1039",
-      "name": "Eglinton Ave East at Torrance Rd",
-      "location": {
-        "latitude": 43.739362,
-        "longitude": -79.235449
-      }
+      "station_id": "ttc-stop-1039"
     },
     {
       "id": "2244",
-      "name": "Eglinton Ave East at Bellamy Rd North - Eglinton GO Station",
-      "location": {
-        "latitude": 43.740039,
-        "longitude": -79.23221
-      }
+      "station_id": "ttc-stop-2244"
     },
     {
       "id": "2290",
-      "name": "Eglinton Ave East at Mason Rd",
-      "location": {
-        "latitude": 43.741584,
-        "longitude": -79.225483
-      }
+      "station_id": "ttc-stop-2290"
     },
     {
       "id": "2241",
-      "name": "Eglinton Ave East at Beachell St",
-      "location": {
-        "latitude": 43.742332,
-        "longitude": -79.222161
-      }
+      "station_id": "ttc-stop-2241"
     },
     {
       "id": "15903",
-      "name": "Eglinton Ave East at Markham Rd East Side",
-      "location": {
-        "latitude": 43.743171,
-        "longitude": -79.218404
-      }
+      "station_id": "ttc-stop-15903"
     },
     {
       "id": "2256",
-      "name": "Eglinton Ave East at Cedar Dr",
-      "location": {
-        "latitude": 43.743769,
-        "longitude": -79.215702
-      }
+      "station_id": "ttc-stop-2256"
     },
     {
       "id": "2283",
-      "name": "Eglinton Ave East at Kingston Rd",
-      "location": {
-        "latitude": 43.743796,
-        "longitude": -79.212135
-      }
+      "station_id": "ttc-stop-2283"
     },
     {
       "id": "15904",
-      "name": "Kingston Rd at Scarborough Golf Club Rd East Side",
-      "location": {
-        "latitude": 43.746198,
-        "longitude": -79.208997
-      }
+      "station_id": "ttc-stop-15904"
     },
     {
       "id": "2680",
-      "name": "Guildwood Pkwy at Kingston Rd South Side",
-      "location": {
-        "latitude": 43.749242,
-        "longitude": -79.205455
-      }
+      "station_id": "ttc-stop-2680"
     },
     {
       "id": "2687",
-      "name": "Guildwood Pkwy at Rowatson Rd East Side",
-      "location": {
-        "latitude": 43.747041,
-        "longitude": -79.200909
-      }
+      "station_id": "ttc-stop-2687"
     },
     {
       "id": "2681",
-      "name": "Guildwood Pkwy at Livingston Rd",
-      "location": {
-        "latitude": 43.74735,
-        "longitude": -79.199399
-      }
+      "station_id": "ttc-stop-2681"
     },
     {
       "id": "2674",
-      "name": "Guildwood Pkwy at Chancery Lane",
-      "location": {
-        "latitude": 43.747927,
-        "longitude": -79.197076
-      }
+      "station_id": "ttc-stop-2674"
     },
     {
       "id": "2678",
-      "name": "Guildwood Pkwy at Guild Park and Gardens East Side",
-      "location": {
-        "latitude": 43.748713,
-        "longitude": -79.193517
-      }
+      "station_id": "ttc-stop-2678"
     },
     {
       "id": "15135",
-      "name": "Guildwood Pkwy at Galloway Rd",
-      "location": {
-        "latitude": 43.749566,
-        "longitude": -79.18956
-      }
+      "station_id": "ttc-stop-15135"
     },
     {
       "id": "2676",
-      "name": "Guildwood Pkwy at Schubert Dr",
-      "location": {
-        "latitude": 43.750274,
-        "longitude": -79.186319
-      }
+      "station_id": "ttc-stop-2676"
     },
     {
       "id": "2689",
-      "name": "Guildwood Pkwy at Scarcliff Gardens",
-      "location": {
-        "latitude": 43.751101,
-        "longitude": -79.183093
-      }
+      "station_id": "ttc-stop-2689"
     },
     {
       "id": "2946",
-      "name": "Morningside Ave at Greyabbey Trail North Side",
-      "location": {
-        "latitude": 43.753468,
-        "longitude": -79.179805
-      }
+      "station_id": "ttc-stop-2946"
     },
     {
       "id": "2944",
-      "name": "Morningside Ave at Fordover Dr",
-      "location": {
-        "latitude": 43.75464,
-        "longitude": -79.180318
-      }
+      "station_id": "ttc-stop-2944"
     },
     {
       "id": "2964",
-      "name": "Morningside Ave at Pixley Cres",
-      "location": {
-        "latitude": 43.760016,
-        "longitude": -79.182665
-      }
+      "station_id": "ttc-stop-2964"
     },
     {
       "id": "2937",
-      "name": "Morningside Ave at Coronation Dr North Side",
-      "location": {
-        "latitude": 43.762152,
-        "longitude": -79.183604
-      }
+      "station_id": "ttc-stop-2937"
     },
     {
       "id": "2940",
-      "name": "Morningside Ave at Danzig St",
-      "location": {
-        "latitude": 43.764773,
-        "longitude": -79.184746
-      }
+      "station_id": "ttc-stop-2940"
     },
     {
       "id": "2954",
-      "name": "Morningside Ave at Ling Rd",
-      "location": {
-        "latitude": 43.766498,
-        "longitude": -79.185497
-      }
+      "station_id": "ttc-stop-2954"
     },
     {
       "id": "2952",
-      "name": "Morningside Ave at Lawrence Ave East South Side",
-      "location": {
-        "latitude": 43.768225,
-        "longitude": -79.186029
-      }
+      "station_id": "ttc-stop-2952"
     },
     {
       "id": "16766",
-      "name": "255 Morningside Ave",
-      "location": {
-        "latitude": 43.769947,
-        "longitude": -79.186503
-      }
+      "station_id": "ttc-stop-16766"
     },
     {
       "id": "15280",
-      "name": "Morningside Ave at Kingston Rd",
-      "location": {
-        "latitude": 43.771286,
-        "longitude": -79.187002
-      }
+      "station_id": "ttc-stop-15280"
     },
     {
       "id": "2968",
-      "name": "Morningside Ave at Tefft Rd",
-      "location": {
-        "latitude": 43.772365,
-        "longitude": -79.187508
-      }
+      "station_id": "ttc-stop-2968"
     },
     {
       "id": "2932",
-      "name": "345 Morningside Ave",
-      "location": {
-        "latitude": 43.775468,
-        "longitude": -79.188826
-      }
+      "station_id": "ttc-stop-2932"
     },
     {
       "id": "2962",
-      "name": "Morningside Ave at Opposite Morningside Park",
-      "location": {
-        "latitude": 43.780882,
-        "longitude": -79.19135
-      }
+      "station_id": "ttc-stop-2962"
     },
     {
       "id": "2942",
-      "name": "Morningside Ave at Ellesmere Rd",
-      "location": {
-        "latitude": 43.785187,
-        "longitude": -79.193109
-      }
+      "station_id": "ttc-stop-2942"
     },
     {
       "id": "2958",
-      "name": "Morningside Ave at Military Trail",
-      "location": {
-        "latitude": 43.788865,
-        "longitude": -79.19396
-      }
+      "station_id": "ttc-stop-2958"
     },
     {
       "id": "14327",
-      "name": "Morningside Ave at Cinemart Dr",
-      "location": {
-        "latitude": 43.797707,
-        "longitude": -79.197446
-      }
+      "station_id": "ttc-stop-14327"
     },
     {
       "id": "2959",
-      "name": "Morningside Ave at Milner Ave",
-      "location": {
-        "latitude": 43.80012,
-        "longitude": -79.198796
-      }
+      "station_id": "ttc-stop-2959"
     },
     {
       "id": "2966",
-      "name": "Morningside Ave at Sheppard Ave East",
-      "location": {
-        "latitude": 43.801848,
-        "longitude": -79.199507
-      }
+      "station_id": "ttc-stop-2966"
     },
     {
       "id": "2928",
-      "name": "1275 Morningside Ave",
-      "location": {
-        "latitude": 43.803431,
-        "longitude": -79.200051
-      }
+      "station_id": "ttc-stop-2928"
     },
     {
       "id": "2930",
-      "name": "1315 Morningside Ave",
-      "location": {
-        "latitude": 43.805598,
-        "longitude": -79.20091
-      }
+      "station_id": "ttc-stop-2930"
     },
     {
       "id": "2935",
-      "name": "Morningside Ave at Casebridge Crt",
-      "location": {
-        "latitude": 43.808784,
-        "longitude": -79.202489
-      }
+      "station_id": "ttc-stop-2935"
     },
     {
       "id": "2970",
-      "name": "1415 Morningside Ave",
-      "location": {
-        "latitude": 43.810785,
-        "longitude": -79.203418
-      }
+      "station_id": "ttc-stop-2970"
     },
     {
       "id": "2948",
-      "name": "Morningside Ave at Morningview Trail",
-      "location": {
-        "latitude": 43.813343,
-        "longitude": -79.206063
-      }
+      "station_id": "ttc-stop-2948"
     },
     {
       "id": "2965",
-      "name": "Morningside Ave at Sewells Rd North Side",
-      "location": {
-        "latitude": 43.816633,
-        "longitude": -79.21143
-      }
+      "station_id": "ttc-stop-2965"
     },
     {
       "id": "9499",
-      "name": "Morningside Ave at Halfway Ave",
-      "location": {
-        "latitude": 43.817946,
-        "longitude": -79.213552
-      }
+      "station_id": "ttc-stop-9499"
     },
     {
       "id": "14555",
-      "name": "Morningside Ave at Old Finch Ave",
-      "location": {
-        "latitude": 43.818701,
-        "longitude": -79.214714
-      }
+      "station_id": "ttc-stop-14555"
     },
     {
       "id": "14556",
-      "name": "Morningside Ave at Staines Rd",
-      "location": {
-        "latitude": 43.819856,
-        "longitude": -79.220785
-      }
+      "station_id": "ttc-stop-14556"
     },
     {
       "id": "14446",
-      "name": "Staines Rd at Jacques Rd",
-      "location": {
-        "latitude": 43.82082,
-        "longitude": -79.2207
-      }
+      "station_id": "ttc-stop-14446"
     },
     {
       "id": "14081",
-      "name": "Mantis Rd at Poppy Pl (North)",
-      "location": {
-        "latitude": 43.82401,
-        "longitude": -79.222705
-      }
+      "station_id": "ttc-stop-14081"
     },
     {
       "id": "14082",
-      "name": "Nightstar Rd at Cranberry Dr",
-      "location": {
-        "latitude": 43.825574,
-        "longitude": -79.224469
-      }
+      "station_id": "ttc-stop-14082"
     },
     {
       "id": "14083",
-      "name": "Nightstar Rd at Pogonia St",
-      "location": {
-        "latitude": 43.824774,
-        "longitude": -79.226653
-      }
+      "station_id": "ttc-stop-14083"
     },
     {
       "id": "14557",
-      "name": "Nightstar Rd at Wharnsby Dr",
-      "location": {
-        "latitude": 43.823871,
-        "longitude": -79.229293
-      }
+      "station_id": "ttc-stop-14557"
     },
     {
       "id": "14969",
-      "name": "Morningside Ave at Nightstar Rd South Side",
-      "location": {
-        "latitude": 43.822569,
-        "longitude": -79.229635
-      }
+      "station_id": "ttc-stop-14969"
     },
     {
       "id": "14970",
-      "name": "Morningside Ave at Plantain Way",
-      "location": {
-        "latitude": 43.820848,
-        "longitude": -79.226547
-      }
+      "station_id": "ttc-stop-14970"
     },
     {
       "id": "14559",
-      "name": "Morningside Ave at Finch Ave East",
-      "location": {
-        "latitude": 43.819532,
-        "longitude": -79.221383
-      }
+      "station_id": "ttc-stop-14559"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-116:vehicle-01",
       "current_station": "1032",
       "next_station": "2259",
-      "value": 0.889,
+      "value": 0.713,
       "direction": "to Finch and Morningside"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-116:vehicle-02",
       "current_station": "2256",
       "next_station": "2283",
-      "value": 0.315,
+      "value": 0.034,
       "direction": "to Finch and Morningside"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-116:vehicle-03",
       "current_station": "2676",
       "next_station": "2689",
-      "value": 0.324,
+      "value": 0.089,
       "direction": "to Finch and Morningside"
     },
     {
-      "id": "vehicle-04",
-      "current_station": "2968",
-      "next_station": "2932",
-      "value": 0.026,
+      "id": "ttc-bus-116:vehicle-04",
+      "current_station": "15280",
+      "next_station": "2968",
+      "value": 0.691,
       "direction": "to Finch and Morningside"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-116:vehicle-05",
       "current_station": "2958",
       "next_station": "14327",
-      "value": 0.841,
+      "value": 0.809,
       "direction": "to Finch and Morningside"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-116:vehicle-06",
       "current_station": "2965",
       "next_station": "9499",
-      "value": 0.647,
+      "value": 0.575,
       "direction": "to Finch and Morningside"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-116:vehicle-07",
       "current_station": "14559",
       "next_station": "14970",
       "value": 0.0,
       "direction": "to Kennedy Station - Platform A"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-116:vehicle-08",
       "current_station": "9499",
       "next_station": "2965",
-      "value": 0.353,
+      "value": 0.425,
       "direction": "to Kennedy Station - Platform A"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-116:vehicle-09",
       "current_station": "14327",
       "next_station": "2958",
-      "value": 0.159,
+      "value": 0.191,
       "direction": "to Kennedy Station - Platform A"
     },
     {
-      "id": "vehicle-10",
-      "current_station": "2932",
-      "next_station": "2968",
-      "value": 0.974,
+      "id": "ttc-bus-116:vehicle-10",
+      "current_station": "2968",
+      "next_station": "15280",
+      "value": 0.309,
       "direction": "to Kennedy Station - Platform A"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-116:vehicle-11",
       "current_station": "2689",
       "next_station": "2676",
-      "value": 0.676,
+      "value": 0.911,
       "direction": "to Kennedy Station - Platform A"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-116:vehicle-12",
       "current_station": "2283",
       "next_station": "2256",
-      "value": 0.685,
+      "value": 0.966,
       "direction": "to Kennedy Station - Platform A"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-116:vehicle-13",
       "current_station": "2259",
       "next_station": "1032",
-      "value": 0.111,
+      "value": 0.287,
       "direction": "to Kennedy Station - Platform A"
     }
   ]

@@ -9,384 +9,208 @@
   "stops": [
     {
       "id": "14802",
-      "name": "Wilson Station",
-      "location": {
-        "latitude": 43.734709,
-        "longitude": -79.450841
-      }
+      "station_id": "ttc-station-wilson"
     },
     {
       "id": "13470",
-      "name": "Opposite 675 Wilson Ave",
-      "location": {
-        "latitude": 43.733006,
-        "longitude": -79.455114
-      }
+      "station_id": "ttc-stop-13470"
     },
     {
       "id": "1656",
-      "name": "Wilson Ave at Dufferin St West Side",
-      "location": {
-        "latitude": 43.732143,
-        "longitude": -79.459421
-      }
+      "station_id": "ttc-stop-1656"
     },
     {
       "id": "8870",
-      "name": "Wilson Ave at Lady York Ave",
-      "location": {
-        "latitude": 43.731296,
-        "longitude": -79.464343
-      }
+      "station_id": "ttc-stop-8870"
     },
     {
       "id": "8857",
-      "name": "Wilson Ave at Garratt Blvd",
-      "location": {
-        "latitude": 43.730462,
-        "longitude": -79.468017
-      }
+      "station_id": "ttc-stop-8857"
     },
     {
       "id": "8876",
-      "name": "Wilson Ave at Murray Rd",
-      "location": {
-        "latitude": 43.729711,
-        "longitude": -79.471403
-      }
+      "station_id": "ttc-stop-8876"
     },
     {
       "id": "8843",
-      "name": "Wilson Ave at Apex Lane",
-      "location": {
-        "latitude": 43.728721,
-        "longitude": -79.475772
-      }
+      "station_id": "ttc-stop-8843"
     },
     {
       "id": "8851",
-      "name": "Wilson Ave at Dubray Ave",
-      "location": {
-        "latitude": 43.728331,
-        "longitude": -79.4775
-      }
+      "station_id": "ttc-stop-8851"
     },
     {
       "id": "8869",
-      "name": "Wilson Ave at Keele St",
-      "location": {
-        "latitude": 43.726925,
-        "longitude": -79.481737
-      }
+      "station_id": "ttc-stop-8869"
     },
     {
       "id": "8833",
-      "name": "Wilson Ave at Agate Rd West Side",
-      "location": {
-        "latitude": 43.725812,
-        "longitude": -79.486393
-      }
+      "station_id": "ttc-stop-8833"
     },
     {
       "id": "8866",
-      "name": "Wilson Ave at Julian Rd West Side - Humber River Hospital",
-      "location": {
-        "latitude": 43.724669,
-        "longitude": -79.491492
-      }
+      "station_id": "ttc-stop-8866"
     },
     {
       "id": "8881",
-      "name": "Wilson Ave at Ridge Rd West Side",
-      "location": {
-        "latitude": 43.723931,
-        "longitude": -79.494594
-      }
+      "station_id": "ttc-stop-8881"
     },
     {
       "id": "8872",
-      "name": "Wilson Ave at Lexfield Ave West Side",
-      "location": {
-        "latitude": 43.723418,
-        "longitude": -79.497052
-      }
+      "station_id": "ttc-stop-8872"
     },
     {
       "id": "8888",
-      "name": "Wilson Ave at William Cragg Dr",
-      "location": {
-        "latitude": 43.722678,
-        "longitude": -79.500338
-      }
+      "station_id": "ttc-stop-8888"
     },
     {
       "id": "8856",
-      "name": "Wilson Ave at Epic Lane Rd",
-      "location": {
-        "latitude": 43.72139,
-        "longitude": -79.506142
-      }
+      "station_id": "ttc-stop-8856"
     },
     {
       "id": "8862",
-      "name": "Wilson Ave at Jane St",
-      "location": {
-        "latitude": 43.721071,
-        "longitude": -79.508391
-      }
+      "station_id": "ttc-stop-8862"
     },
     {
       "id": "16830",
-      "name": "1700 Wilson Ave",
-      "location": {
-        "latitude": 43.720315,
-        "longitude": -79.512079
-      }
+      "station_id": "ttc-stop-16830"
     },
     {
       "id": "15755",
-      "name": "Wilson Ave at Beverly Hills Dr",
-      "location": {
-        "latitude": 43.71926,
-        "longitude": -79.516618
-      }
+      "station_id": "ttc-stop-15755"
     },
     {
       "id": "8844",
-      "name": "Wilson Ave at Clayson Rd West Side",
-      "location": {
-        "latitude": 43.717719,
-        "longitude": -79.523505
-      }
+      "station_id": "ttc-stop-8844"
     },
     {
       "id": "8854",
-      "name": "Wilson Ave at Wendell Ave",
-      "location": {
-        "latitude": 43.716951,
-        "longitude": -79.526937
-      }
+      "station_id": "ttc-stop-8854"
     },
     {
       "id": "8885",
-      "name": "Wilson Ave at Walsh Ave",
-      "location": {
-        "latitude": 43.716009,
-        "longitude": -79.531191
-      }
+      "station_id": "ttc-stop-8885"
     },
     {
       "id": "8524",
-      "name": "Walsh Ave at Weston Rd",
-      "location": {
-        "latitude": 43.717159,
-        "longitude": -79.537219
-      }
+      "station_id": "ttc-stop-8524"
     },
     {
       "id": "6233",
-      "name": "Albion Rd at Weston Rd West Side",
-      "location": {
-        "latitude": 43.717594,
-        "longitude": -79.538481
-      }
+      "station_id": "ttc-stop-6233"
     },
     {
       "id": "6217",
-      "name": "Albion Rd at Armel Crt",
-      "location": {
-        "latitude": 43.721252,
-        "longitude": -79.545458
-      }
+      "station_id": "ttc-stop-6217"
     },
     {
       "id": "14315",
-      "name": "Albion Rd at Shendale Dr",
-      "location": {
-        "latitude": 43.722506,
-        "longitude": -79.547278
-      }
+      "station_id": "ttc-stop-14315"
     },
     {
       "id": "6225",
-      "name": "Albion Rd at Golfdown Dr West Side",
-      "location": {
-        "latitude": 43.72375,
-        "longitude": -79.548765
-      }
+      "station_id": "ttc-stop-6225"
     },
     {
       "id": "6222",
-      "name": "Albion Rd at Elmhurst Dr",
-      "location": {
-        "latitude": 43.725042,
-        "longitude": -79.550293
-      }
+      "station_id": "ttc-stop-6222"
     },
     {
       "id": "11269",
-      "name": "Arcot Blvd at Albion Rd East Side",
-      "location": {
-        "latitude": 43.726957,
-        "longitude": -79.551356
-      }
+      "station_id": "ttc-stop-11269"
     },
     {
       "id": "11270",
-      "name": "Tandridge Cres at Arcot Blvd North Side",
-      "location": {
-        "latitude": 43.728041,
-        "longitude": -79.5496
-      }
+      "station_id": "ttc-stop-11270"
     },
     {
       "id": "11271",
-      "name": "Opposite 840 Tandridge Cres",
-      "location": {
-        "latitude": 43.729251,
-        "longitude": -79.548455
-      }
+      "station_id": "ttc-stop-11271"
     },
     {
       "id": "11265",
-      "name": "75 Tandridge Cres",
-      "location": {
-        "latitude": 43.72896,
-        "longitude": -79.546
-      }
+      "station_id": "ttc-stop-11265"
     },
     {
       "id": "11266",
-      "name": "Tandridge Cres at Byng Ave",
-      "location": {
-        "latitude": 43.727411,
-        "longitude": -79.549047
-      }
+      "station_id": "ttc-stop-11266"
     },
     {
       "id": "11267",
-      "name": "Arcot Blvd at Albion Rd",
-      "location": {
-        "latitude": 43.726996,
-        "longitude": -79.551708
-      }
+      "station_id": "ttc-stop-11267"
     },
     {
       "id": "6219",
-      "name": "Albion Rd at Bankfield Dr",
-      "location": {
-        "latitude": 43.730649,
-        "longitude": -79.554146
-      }
+      "station_id": "ttc-stop-6219"
     },
     {
       "id": "6221",
-      "name": "Albion Rd at Calstock Dr",
-      "location": {
-        "latitude": 43.734052,
-        "longitude": -79.557996
-      }
+      "station_id": "ttc-stop-6221"
     },
     {
       "id": "11566",
-      "name": "Thistle Down Blvd at Albion Rd East Side",
-      "location": {
-        "latitude": 43.735793,
-        "longitude": -79.560798
-      }
+      "station_id": "ttc-stop-11566"
     },
     {
       "id": "11567",
-      "name": "Thistle Down Blvd at Barkwin Dr East Side",
-      "location": {
-        "latitude": 43.737229,
-        "longitude": -79.55876
-      }
+      "station_id": "ttc-stop-11567"
     },
     {
       "id": "11568",
-      "name": "Thistle Down Blvd at Thistle Down Blvd North Side",
-      "location": {
-        "latitude": 43.738261,
-        "longitude": -79.556203
-      }
+      "station_id": "ttc-stop-11568"
     },
     {
       "id": "11569",
-      "name": "Thistle Down Blvd at Dashwood Cres (South)",
-      "location": {
-        "latitude": 43.740063,
-        "longitude": -79.556304
-      }
+      "station_id": "ttc-stop-11569"
     },
     {
       "id": "11570",
-      "name": "Thistle Down Blvd at Kenhill Dr",
-      "location": {
-        "latitude": 43.741274,
-        "longitude": -79.553785
-      }
+      "station_id": "ttc-stop-11570"
     },
     {
       "id": "14959",
-      "name": "Thistle Down Blvd at Atwood Pl",
-      "location": {
-        "latitude": 43.741392,
-        "longitude": -79.550688
-      }
+      "station_id": "ttc-stop-14959"
     },
     {
       "id": "11572",
-      "name": "Thistle Down Blvd at Bridgenorth Cres",
-      "location": {
-        "latitude": 43.738805,
-        "longitude": -79.552533
-      }
+      "station_id": "ttc-stop-11572"
     },
     {
       "id": "11573",
-      "name": "Thistle Down Blvd at Bentwick Cres (East)",
-      "location": {
-        "latitude": 43.737811,
-        "longitude": -79.556739
-      }
+      "station_id": "ttc-stop-11573"
     },
     {
       "id": "11574",
-      "name": "Thistle Down Blvd at Barkwin Dr West Side",
-      "location": {
-        "latitude": 43.737098,
-        "longitude": -79.559458
-      }
+      "station_id": "ttc-stop-11574"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-118:vehicle-01",
       "current_station": "8833",
       "next_station": "8866",
-      "value": 0.666,
+      "value": 0.599,
       "direction": "to Thistle Down via Tandridge"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-118:vehicle-02",
       "current_station": "11266",
       "next_station": "11267",
-      "value": 0.934,
+      "value": 0.89,
       "direction": "to Thistle Down via Tandridge"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-118:vehicle-03",
       "current_station": "11267",
       "next_station": "11266",
-      "value": 0.066,
+      "value": 0.11,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-118:vehicle-04",
       "current_station": "8866",
       "next_station": "8833",
-      "value": 0.334,
+      "value": 0.401,
       "direction": "to Wilson Station"
     }
   ]

@@ -9,606 +9,382 @@
   "stops": [
     {
       "id": "14637",
-      "name": "Broadview Station",
-      "location": {
-        "latitude": 43.676772,
-        "longitude": -79.358451
-      }
+      "station_id": "ttc-station-broadview"
     },
     {
       "id": "3369",
-      "name": "849 Broadview Ave",
-      "location": {
-        "latitude": 43.679214,
-        "longitude": -79.35811
-      }
+      "station_id": "ttc-stop-3369"
     },
     {
       "id": "655",
-      "name": "Broadview Ave at Browning Ave",
-      "location": {
-        "latitude": 43.680882,
-        "longitude": -79.357665
-      }
+      "station_id": "ttc-stop-655"
     },
     {
       "id": "657",
-      "name": "Broadview Ave at Mortimer Ave North Side",
-      "location": {
-        "latitude": 43.684347,
-        "longitude": -79.356745
-      }
+      "station_id": "ttc-stop-657"
     },
     {
       "id": "650",
-      "name": "Broadview Ave at Bater Ave",
-      "location": {
-        "latitude": 43.686963,
-        "longitude": -79.355778
-      }
+      "station_id": "ttc-stop-650"
     },
     {
       "id": "652",
-      "name": "Broadview Ave at Cosburn Ave North Side",
-      "location": {
-        "latitude": 43.688765,
-        "longitude": -79.355049
-      }
+      "station_id": "ttc-stop-652"
     },
     {
       "id": "16620",
-      "name": "Broadview Ave at Don Valley Dr North Side",
-      "location": {
-        "latitude": 43.690789,
-        "longitude": -79.355308
-      }
+      "station_id": "ttc-stop-16620"
     },
     {
       "id": "16622",
-      "name": "O'Connor Dr at Beechwood Dr East Side",
-      "location": {
-        "latitude": 43.692697,
-        "longitude": -79.352853
-      }
+      "station_id": "ttc-stop-16622"
     },
     {
       "id": "4501",
-      "name": "Pape Ave at O'Connor Dr North Side",
-      "location": {
-        "latitude": 43.693657,
-        "longitude": -79.350372
-      }
+      "station_id": "ttc-stop-4501"
     },
     {
       "id": "16697",
-      "name": "Pape Ave at Donlands Ave",
-      "location": {
-        "latitude": 43.696855,
-        "longitude": -79.349152
-      }
+      "station_id": "ttc-stop-16697"
     },
     {
       "id": "2979",
-      "name": "Overlea Blvd at Millwood Rd East Side",
-      "location": {
-        "latitude": 43.702452,
-        "longitude": -79.35223
-      }
+      "station_id": "ttc-stop-2979"
     },
     {
       "id": "2980",
-      "name": "Overlea Blvd at Leaside Park Dr East Side",
-      "location": {
-        "latitude": 43.703699,
-        "longitude": -79.350961
-      }
+      "station_id": "ttc-stop-2980"
     },
     {
       "id": "4520",
-      "name": "Overlea Blvd at Thorncliffe Park Dr (West)",
-      "location": {
-        "latitude": 43.704776,
-        "longitude": -79.349853
-      }
+      "station_id": "ttc-stop-4520"
     },
     {
       "id": "2988",
-      "name": "Overlea Blvd at East York Town Centre (East Side)",
-      "location": {
-        "latitude": 43.706974,
-        "longitude": -79.345216
-      }
+      "station_id": "ttc-stop-2988"
     },
     {
       "id": "8011",
-      "name": "Overlea Blvd at Thorncliffe Park Dr (East)",
-      "location": {
-        "latitude": 43.70725,
-        "longitude": -79.344028
-      }
+      "station_id": "ttc-stop-8011"
     },
     {
       "id": "2987",
-      "name": "Overlea Blvd at William Morgan Dr",
-      "location": {
-        "latitude": 43.707837,
-        "longitude": -79.341551
-      }
+      "station_id": "ttc-stop-2987"
     },
     {
       "id": "1936",
-      "name": "Don Mills Rd at Gateway Blvd (South) North Side",
-      "location": {
-        "latitude": 43.710963,
-        "longitude": -79.33466
-      }
+      "station_id": "ttc-stop-1936"
     },
     {
       "id": "1934",
-      "name": "Don Mills Rd at Gateway Blvd (North)",
-      "location": {
-        "latitude": 43.7142,
-        "longitude": -79.336076
-      }
+      "station_id": "ttc-stop-1934"
     },
     {
       "id": "1972",
-      "name": "Don Mills Rd at St Dennis Dr",
-      "location": {
-        "latitude": 43.716388,
-        "longitude": -79.33703
-      }
+      "station_id": "ttc-stop-1972"
     },
     {
       "id": "15731",
-      "name": "Don Mills Rd at Eglinton Ave East - Don Valley Station",
-      "location": {
-        "latitude": 43.720271,
-        "longitude": -79.338737
-      }
+      "station_id": "ttc-stop-9126"
     },
     {
       "id": "1977",
-      "name": "Don Mills Rd at Wynford Dr",
-      "location": {
-        "latitude": 43.722851,
-        "longitude": -79.339326
-      }
+      "station_id": "ttc-stop-1977"
     },
     {
       "id": "1942",
-      "name": "Don Mills Rd at Green Belt Dr North Side",
-      "location": {
-        "latitude": 43.727486,
-        "longitude": -79.340618
-      }
+      "station_id": "ttc-stop-1942"
     },
     {
       "id": "1922",
-      "name": "Don Mills Rd at The Donway East (South) North Side",
-      "location": {
-        "latitude": 43.732636,
-        "longitude": -79.342026
-      }
+      "station_id": "ttc-stop-1922"
     },
     {
       "id": "1961",
-      "name": "Don Mills Rd at Clock Tower Rd",
-      "location": {
-        "latitude": 43.73428,
-        "longitude": -79.342483
-      }
+      "station_id": "ttc-stop-1961"
     },
     {
       "id": "1946",
-      "name": "Don Mills Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.736801,
-        "longitude": -79.34314
-      }
+      "station_id": "ttc-stop-1946"
     },
     {
       "id": "1920",
-      "name": "Don Mills Rd at The Donway East (North)",
-      "location": {
-        "latitude": 43.740691,
-        "longitude": -79.344191
-      }
+      "station_id": "ttc-stop-1920"
     },
     {
       "id": "1913",
-      "name": "Don Mills Rd at Chipping Rd",
-      "location": {
-        "latitude": 43.744603,
-        "longitude": -79.345239
-      }
+      "station_id": "ttc-stop-1913"
     },
     {
       "id": "1948",
-      "name": "Don Mills Rd at Legato Crt",
-      "location": {
-        "latitude": 43.746211,
-        "longitude": -79.345677
-      }
+      "station_id": "ttc-stop-1948"
     },
     {
       "id": "1930",
-      "name": "Don Mills Rd at Farmcote Rd North Side",
-      "location": {
-        "latitude": 43.74814,
-        "longitude": -79.346186
-      }
+      "station_id": "ttc-stop-1930"
     },
     {
       "id": "1944",
-      "name": "Don Mills Rd at Kern Rd North Side",
-      "location": {
-        "latitude": 43.75035,
-        "longitude": -79.346828
-      }
+      "station_id": "ttc-stop-1944"
     },
     {
       "id": "1957",
-      "name": "Opposite 1450 Don Mills Rd",
-      "location": {
-        "latitude": 43.752754,
-        "longitude": -79.346954
-      }
+      "station_id": "ttc-stop-1957"
     },
     {
       "id": "1979",
-      "name": "Don Mills Rd at York Mills Rd",
-      "location": {
-        "latitude": 43.755636,
-        "longitude": -79.346848
-      }
+      "station_id": "ttc-stop-1979"
     },
     {
       "id": "1955",
-      "name": "Don Mills Rd at Moatfield Dr",
-      "location": {
-        "latitude": 43.758464,
-        "longitude": -79.346899
-      }
+      "station_id": "ttc-stop-1955"
     },
     {
       "id": "1940",
-      "name": "Don Mills Rd at Graydon Hall Dr",
-      "location": {
-        "latitude": 43.761635,
-        "longitude": -79.346994
-      }
+      "station_id": "ttc-stop-1940"
     },
     {
       "id": "1941",
-      "name": "Don Mills Rd at Graydon Hall Pl",
-      "location": {
-        "latitude": 43.765093,
-        "longitude": -79.34674
-      }
+      "station_id": "ttc-stop-1941"
     },
     {
       "id": "1959",
-      "name": "Don Mills Rd at Parkway Forest Dr",
-      "location": {
-        "latitude": 43.769413,
-        "longitude": -79.346352
-      }
+      "station_id": "ttc-stop-1959"
     },
     {
       "id": "15988",
-      "name": "Don Mills Rd at Helen Lu Rd",
-      "location": {
-        "latitude": 43.772806,
-        "longitude": -79.346178
-      }
+      "station_id": "ttc-stop-15988"
     },
     {
       "id": "6349",
-      "name": "Don Mills Rd at Sheppard Ave East North Side",
-      "location": {
-        "latitude": 43.775794,
-        "longitude": -79.347104
-      }
+      "station_id": "ttc-stop-6349"
     },
     {
       "id": "14625",
-      "name": "Don Mills Station",
-      "location": {
-        "latitude": 43.775993,
-        "longitude": -79.3455
-      }
+      "station_id": "ttc-station-don-mills"
     },
     {
       "id": "1949",
-      "name": "Don Mills Rd at Leith Hill Rd North Side",
-      "location": {
-        "latitude": 43.777534,
-        "longitude": -79.347811
-      }
+      "station_id": "ttc-stop-1949"
     },
     {
       "id": "1929",
-      "name": "Don Mills Rd at Fairview Mall Dr North Side",
-      "location": {
-        "latitude": 43.77953,
-        "longitude": -79.348701
-      }
+      "station_id": "ttc-stop-1929"
     },
     {
       "id": "1938",
-      "name": "Don Mills Rd at Godstone Rd",
-      "location": {
-        "latitude": 43.782682,
-        "longitude": -79.348922
-      }
+      "station_id": "ttc-stop-1938"
     },
     {
       "id": "1919",
-      "name": "Don Mills Rd at Deerford Rd",
-      "location": {
-        "latitude": 43.785281,
-        "longitude": -79.35057
-      }
+      "station_id": "ttc-stop-1919"
     },
     {
       "id": "1975",
-      "name": "Don Mills Rd at Van Horne Ave",
-      "location": {
-        "latitude": 43.787246,
-        "longitude": -79.352783
-      }
+      "station_id": "ttc-stop-1975"
     },
     {
       "id": "1967",
-      "name": "Don Mills Rd at Seneca Hill Dr",
-      "location": {
-        "latitude": 43.790161,
-        "longitude": -79.353964
-      }
+      "station_id": "ttc-stop-1967"
     },
     {
       "id": "9140",
-      "name": "Don Mills Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.792415,
-        "longitude": -79.354488
-      }
+      "station_id": "ttc-stop-9140"
     },
     {
       "id": "1966",
-      "name": "Don Mills Rd at Premier Davis Blvd - Seneca Polytechnic",
-      "location": {
-        "latitude": 43.796264,
-        "longitude": -79.355054
-      }
+      "station_id": "ttc-stop-1966"
     },
     {
       "id": "1952",
-      "name": "Don Mills Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.799468,
-        "longitude": -79.353974
-      }
+      "station_id": "ttc-stop-1952"
     },
     {
       "id": "1956",
-      "name": "Don Mills Rd at Mogul Dr",
-      "location": {
-        "latitude": 43.802406,
-        "longitude": -79.353199
-      }
+      "station_id": "ttc-stop-1956"
     },
     {
       "id": "1917",
-      "name": "Don Mills Rd at Cliffwood Rd (South) North Side",
-      "location": {
-        "latitude": 43.805381,
-        "longitude": -79.354928
-      }
+      "station_id": "ttc-stop-1917"
     },
     {
       "id": "1915",
-      "name": "Don Mills Rd at Cliffwood Rd (North)",
-      "location": {
-        "latitude": 43.806959,
-        "longitude": -79.356619
-      }
+      "station_id": "ttc-stop-1915"
     },
     {
       "id": "1933",
-      "name": "Don Mills Rd at Freshmeadow Dr",
-      "location": {
-        "latitude": 43.808831,
-        "longitude": -79.358726
-      }
+      "station_id": "ttc-stop-1933"
     },
     {
       "id": "1974",
-      "name": "Don Mills Rd at Steeles Ave East",
-      "location": {
-        "latitude": 43.81104,
-        "longitude": -79.360513
-      }
+      "station_id": "ttc-stop-1974"
     },
     {
       "id": "6148",
-      "name": "Townsend Rd at Steeles Ave East South Side",
-      "location": {
-        "latitude": 43.811061,
-        "longitude": -79.357307
-      }
+      "station_id": "ttc-stop-6148"
     },
     {
       "id": "3129",
-      "name": "Townsend Rd at Freshmeadow Dr",
-      "location": {
-        "latitude": 43.810118,
-        "longitude": -79.356868
-      }
+      "station_id": "ttc-stop-3129"
     },
     {
       "id": "2646",
-      "name": "Freshmeadow Dr at Don Mills Rd",
-      "location": {
-        "latitude": 43.809241,
-        "longitude": -79.358694
-      }
+      "station_id": "ttc-stop-2646"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-25:vehicle-01",
       "current_station": "655",
       "next_station": "657",
-      "value": 0.813,
+      "value": 0.65,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-25:vehicle-02",
       "current_station": "4501",
       "next_station": "16697",
-      "value": 0.639,
+      "value": 0.483,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-25:vehicle-03",
       "current_station": "4520",
       "next_station": "2988",
-      "value": 0.98,
+      "value": 0.865,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-25:vehicle-04",
       "current_station": "1934",
       "next_station": "1972",
-      "value": 0.828,
+      "value": 0.652,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-25:vehicle-05",
       "current_station": "1942",
       "next_station": "1922",
-      "value": 0.425,
+      "value": 0.35,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-25:vehicle-06",
       "current_station": "1920",
       "next_station": "1913",
-      "value": 0.706,
+      "value": 0.623,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-25:vehicle-07",
       "current_station": "1979",
       "next_station": "1955",
-      "value": 0.608,
+      "value": 0.511,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-25:vehicle-08",
       "current_station": "1959",
       "next_station": "15988",
-      "value": 0.58,
+      "value": 0.515,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-25:vehicle-09",
       "current_station": "1938",
       "next_station": "1919",
-      "value": 0.298,
+      "value": 0.249,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-25:vehicle-10",
       "current_station": "1966",
       "next_station": "1952",
-      "value": 0.094,
+      "value": 0.068,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-25:vehicle-11",
       "current_station": "1933",
       "next_station": "1974",
-      "value": 0.168,
+      "value": 0.157,
       "direction": "to Steeles via Don Valley Station and Don Mills Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-25:vehicle-12",
       "current_station": "1974",
       "next_station": "1933",
-      "value": 0.832,
+      "value": 0.843,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-25:vehicle-13",
       "current_station": "1952",
       "next_station": "1966",
-      "value": 0.906,
+      "value": 0.932,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-25:vehicle-14",
       "current_station": "1919",
       "next_station": "1938",
-      "value": 0.702,
+      "value": 0.751,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-25:vehicle-15",
       "current_station": "15988",
       "next_station": "1959",
-      "value": 0.42,
+      "value": 0.485,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-25:vehicle-16",
       "current_station": "1955",
       "next_station": "1979",
-      "value": 0.392,
+      "value": 0.489,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-25:vehicle-17",
       "current_station": "1913",
       "next_station": "1920",
-      "value": 0.294,
+      "value": 0.377,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-bus-25:vehicle-18",
       "current_station": "1922",
       "next_station": "1942",
-      "value": 0.575,
+      "value": 0.65,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-bus-25:vehicle-19",
       "current_station": "1972",
       "next_station": "1934",
-      "value": 0.172,
+      "value": 0.348,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-bus-25:vehicle-20",
       "current_station": "2988",
       "next_station": "4520",
-      "value": 0.02,
+      "value": 0.135,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-21",
+      "id": "ttc-bus-25:vehicle-21",
       "current_station": "16697",
       "next_station": "4501",
-      "value": 0.361,
+      "value": 0.517,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-bus-25:vehicle-22",
       "current_station": "657",
       "next_station": "655",
-      "value": 0.187,
+      "value": 0.35,
       "direction": "to Broadview Station"
     }
   ]

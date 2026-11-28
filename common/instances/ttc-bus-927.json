@@ -9,385 +9,261 @@
   "stops": [
     {
       "id": "15052",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.638467,
-        "longitude": -79.534689
-      }
+      "station_id": "ttc-station-kipling"
     },
     {
       "id": "2149",
-      "name": "Dundas St West at East Mall Cres",
-      "location": {
-        "latitude": 43.630726,
-        "longitude": -79.549041
-      }
+      "station_id": "ttc-stop-2149"
     },
     {
       "id": "11504",
-      "name": "Highway 27 at Queen's Plate Dr - Woodbine Centre",
-      "location": {
-        "latitude": 43.722448,
-        "longitude": -79.597785
-      }
+      "station_id": "ttc-stop-11504"
     },
     {
       "id": "11272",
-      "name": "Humber College Blvd at Highway 27",
-      "location": {
-        "latitude": 43.730352,
-        "longitude": -79.602333
-      }
+      "station_id": "ttc-stop-11272"
     },
     {
       "id": "15404",
-      "name": "Humber College Bus Terminal",
-      "location": {
-        "latitude": 43.728797,
-        "longitude": -79.605346
-      }
+      "station_id": "ttc-stop-15403"
     },
     {
       "id": "15406",
-      "name": "Humber College Bus Terminal",
-      "location": {
-        "latitude": 43.728595,
-        "longitude": -79.6048
-      }
+      "station_id": "ttc-stop-15403"
     },
     {
       "id": "7860",
-      "name": "Humber College Blvd at Humberline Dr",
-      "location": {
-        "latitude": 43.732116,
-        "longitude": -79.60889
-      }
+      "station_id": "ttc-stop-7860"
     },
     {
       "id": "14254",
-      "name": "Finch Ave West at Humber College Blvd East Side",
-      "location": {
-        "latitude": 43.733914,
-        "longitude": -79.609339
-      }
+      "station_id": "ttc-stop-14254"
     },
     {
       "id": "2600",
-      "name": "Finch Ave West at Halesia Dr",
-      "location": {
-        "latitude": 43.733636,
-        "longitude": -79.606898
-      }
+      "station_id": "ttc-stop-2600"
     },
     {
       "id": "11292",
-      "name": "Finch Ave West at Highway 27",
-      "location": {
-        "latitude": 43.73388,
-        "longitude": -79.603867
-      }
+      "station_id": "ttc-stop-11292"
     },
     {
       "id": "2640",
-      "name": "Finch Ave West at Westmore Dr",
-      "location": {
-        "latitude": 43.734502,
-        "longitude": -79.601178
-      }
+      "station_id": "ttc-stop-2640"
     },
     {
       "id": "2610",
-      "name": "Finch Ave West at John Garland Blvd",
-      "location": {
-        "latitude": 43.735889,
-        "longitude": -79.595065
-      }
+      "station_id": "ttc-stop-2610"
     },
     {
       "id": "11331",
-      "name": "Martin Grove Rd at Finch Ave West North Side",
-      "location": {
-        "latitude": 43.737241,
-        "longitude": -79.591714
-      }
+      "station_id": "ttc-stop-11331"
     },
     {
       "id": "15883",
-      "name": "Martin Grove Rd at Betteridge Lane North Side",
-      "location": {
-        "latitude": 43.73921,
-        "longitude": -79.592753
-      }
+      "station_id": "ttc-stop-15883"
     },
     {
       "id": "5590",
-      "name": "Martin Grove Rd at Albion Rd",
-      "location": {
-        "latitude": 43.741497,
-        "longitude": -79.593786
-      }
+      "station_id": "ttc-stop-5590"
     },
     {
       "id": "5617",
-      "name": "Martin Grove Rd at Garfella Dr",
-      "location": {
-        "latitude": 43.744233,
-        "longitude": -79.595156
-      }
+      "station_id": "ttc-stop-5617"
     },
     {
       "id": "5602",
-      "name": "1915 Martin Grove Rd",
-      "location": {
-        "latitude": 43.746303,
-        "longitude": -79.596177
-      }
+      "station_id": "ttc-stop-5602"
     },
     {
       "id": "5648",
-      "name": "Martin Grove Rd at Smithfield Park",
-      "location": {
-        "latitude": 43.748484,
-        "longitude": -79.597251
-      }
+      "station_id": "ttc-stop-5648"
     },
     {
       "id": "5646",
-      "name": "Martin Grove Rd at Silverstone Dr",
-      "location": {
-        "latitude": 43.75081,
-        "longitude": -79.598364
-      }
+      "station_id": "ttc-stop-5646"
     },
     {
       "id": "9258",
-      "name": "Martin Grove Rd at Royalcrest Rd",
-      "location": {
-        "latitude": 43.752246,
-        "longitude": -79.599103
-      }
+      "station_id": "ttc-stop-9258"
     },
     {
       "id": "9259",
-      "name": "Martin Grove Rd at Gihon Spring Dr",
-      "location": {
-        "latitude": 43.753916,
-        "longitude": -79.599856
-      }
+      "station_id": "ttc-stop-9259"
     },
     {
       "id": "9726",
-      "name": "Martin Grove Rd at Brunello Gate",
-      "location": {
-        "latitude": 43.755992,
-        "longitude": -79.601499
-      }
+      "station_id": "ttc-stop-9726"
     },
     {
       "id": "9835",
-      "name": "Steeles Ave West at Martin Grove Rd West Side",
-      "location": {
-        "latitude": 43.757726,
-        "longitude": -79.604437
-      }
+      "station_id": "ttc-stop-9835"
     },
     {
       "id": "9824",
-      "name": "Steeles Ave West Loop at Martin Grove Rd",
-      "location": {
-        "latitude": 43.756665,
-        "longitude": -79.607838
-      }
+      "station_id": "ttc-stop-9824"
     },
     {
       "id": "10854",
-      "name": "Opposite 6793-6823 Steeles Ave West",
-      "location": {
-        "latitude": 43.756748,
-        "longitude": -79.608612
-      }
+      "station_id": "ttc-stop-10854"
     },
     {
       "id": "10855",
-      "name": "Opposite 6807 Steeles Ave West",
-      "location": {
-        "latitude": 43.756198,
-        "longitude": -79.611243
-      }
+      "station_id": "ttc-stop-10855"
     },
     {
       "id": "10856",
-      "name": "Steeles Ave West at Highway 27 West Side",
-      "location": {
-        "latitude": 43.755416,
-        "longitude": -79.614879
-      }
+      "station_id": "ttc-stop-10856"
     },
     {
       "id": "10857",
-      "name": "Steinway Blvd at Steeles Ave West South Side",
-      "location": {
-        "latitude": 43.753659,
-        "longitude": -79.619736
-      }
+      "station_id": "ttc-stop-10857"
     },
     {
       "id": "10858",
-      "name": "22 Steinway Blvd",
-      "location": {
-        "latitude": 43.751547,
-        "longitude": -79.621338
-      }
+      "station_id": "ttc-stop-10858"
     },
     {
       "id": "10859",
-      "name": "Signal Hill Ave at Steinway Blvd North Side",
-      "location": {
-        "latitude": 43.750913,
-        "longitude": -79.623994
-      }
+      "station_id": "ttc-stop-10859"
     },
     {
       "id": "10860",
-      "name": "Signal Hill Ave at Steeles Ave West",
-      "location": {
-        "latitude": 43.752776,
-        "longitude": -79.624819
-      }
+      "station_id": "ttc-stop-10860"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-927:vehicle-01",
       "current_station": "15052",
       "next_station": "2149",
-      "value": 0.747,
+      "value": 0.821,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-927:vehicle-02",
       "current_station": "2149",
       "next_station": "11504",
-      "value": 0.164,
+      "value": 0.173,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-927:vehicle-03",
       "current_station": "2149",
       "next_station": "11504",
-      "value": 0.36,
+      "value": 0.367,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-927:vehicle-04",
       "current_station": "2149",
       "next_station": "11504",
-      "value": 0.557,
+      "value": 0.562,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-927:vehicle-05",
       "current_station": "2149",
       "next_station": "11504",
-      "value": 0.754,
+      "value": 0.756,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-927:vehicle-06",
       "current_station": "2149",
       "next_station": "11504",
-      "value": 0.951,
+      "value": 0.95,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-927:vehicle-07",
       "current_station": "15406",
       "next_station": "7860",
-      "value": 0.628,
+      "value": 0.792,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-927:vehicle-08",
       "current_station": "15883",
       "next_station": "5590",
-      "value": 0.114,
+      "value": 0.331,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-927:vehicle-09",
       "current_station": "9726",
       "next_station": "9835",
-      "value": 0.605,
+      "value": 0.7,
       "direction": "to Steeles and Signal Hill via Humber College Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-927:vehicle-10",
       "current_station": "10860",
       "next_station": "10859",
       "value": 0.0,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-927:vehicle-11",
       "current_station": "9835",
       "next_station": "9726",
-      "value": 0.395,
+      "value": 0.3,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-927:vehicle-12",
       "current_station": "5590",
       "next_station": "15883",
-      "value": 0.886,
+      "value": 0.669,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-927:vehicle-13",
       "current_station": "7860",
       "next_station": "15406",
-      "value": 0.372,
+      "value": 0.208,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-927:vehicle-14",
       "current_station": "11504",
       "next_station": "2149",
-      "value": 0.049,
+      "value": 0.05,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-927:vehicle-15",
       "current_station": "11504",
       "next_station": "2149",
-      "value": 0.246,
+      "value": 0.244,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-927:vehicle-16",
       "current_station": "11504",
       "next_station": "2149",
-      "value": 0.443,
+      "value": 0.438,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-927:vehicle-17",
       "current_station": "11504",
       "next_station": "2149",
-      "value": 0.64,
+      "value": 0.633,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-bus-927:vehicle-18",
       "current_station": "11504",
       "next_station": "2149",
-      "value": 0.836,
+      "value": 0.827,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-bus-927:vehicle-19",
       "current_station": "2149",
       "next_station": "15052",
-      "value": 0.253,
+      "value": 0.179,
       "direction": "to Kipling Station"
     }
   ]

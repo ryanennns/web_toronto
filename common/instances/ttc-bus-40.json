@@ -9,342 +9,194 @@
   "stops": [
     {
       "id": "14663",
-      "name": "Dundas West Station",
-      "location": {
-        "latitude": 43.656975,
-        "longitude": -79.453099
-      }
+      "station_id": "ttc-station-dundas-west"
     },
     {
       "id": "3490",
-      "name": "Dundas St West at Chelsea Ave North Side",
-      "location": {
-        "latitude": 43.658209,
-        "longitude": -79.452836
-      }
+      "station_id": "ttc-stop-3490"
     },
     {
       "id": "3497",
-      "name": "Dundas St West at Glenlake Ave North Side",
-      "location": {
-        "latitude": 43.660077,
-        "longitude": -79.453638
-      }
+      "station_id": "ttc-stop-3497"
     },
     {
       "id": "3500",
-      "name": "Dundas St West at Humberside Ave",
-      "location": {
-        "latitude": 43.662951,
-        "longitude": -79.456295
-      }
+      "station_id": "ttc-stop-3500"
     },
     {
       "id": "3493",
-      "name": "Dundas St West at Dupont St",
-      "location": {
-        "latitude": 43.664363,
-        "longitude": -79.458505
-      }
+      "station_id": "ttc-stop-3493"
     },
     {
       "id": "3502",
-      "name": "Dundas St West at Indian Grove",
-      "location": {
-        "latitude": 43.665429,
-        "longitude": -79.462163
-      }
+      "station_id": "ttc-stop-3502"
     },
     {
       "id": "3509",
-      "name": "Dundas St West at Keele St",
-      "location": {
-        "latitude": 43.665465,
-        "longitude": -79.464324
-      }
+      "station_id": "ttc-stop-3509"
     },
     {
       "id": "3514",
-      "name": "Dundas St West at Pacific Ave",
-      "location": {
-        "latitude": 43.665505,
-        "longitude": -79.46845
-      }
+      "station_id": "ttc-stop-3514"
     },
     {
       "id": "15984",
-      "name": "Dundas St West at Clendenan Ave",
-      "location": {
-        "latitude": 43.665608,
-        "longitude": -79.473831
-      }
+      "station_id": "ttc-stop-15983"
     },
     {
       "id": "3496",
-      "name": "Dundas St West at Gilmour Ave",
-      "location": {
-        "latitude": 43.665624,
-        "longitude": -79.478748
-      }
+      "station_id": "ttc-stop-3495"
     },
     {
       "id": "3521",
-      "name": "Dundas St West at Runnymede Rd",
-      "location": {
-        "latitude": 43.665646,
-        "longitude": -79.481997
-      }
+      "station_id": "ttc-stop-3521"
     },
     {
       "id": "4455",
-      "name": "Dundas St West at Runnymede Rd West Side",
-      "location": {
-        "latitude": 43.66565,
-        "longitude": -79.482921
-      }
+      "station_id": "ttc-stop-4455"
     },
     {
       "id": "3528",
-      "name": "Dundas St West at Windermere Ave",
-      "location": {
-        "latitude": 43.665676,
-        "longitude": -79.48568
-      }
+      "station_id": "ttc-stop-3528"
     },
     {
       "id": "3527",
-      "name": "Dundas St West at Willard Ave West Side",
-      "location": {
-        "latitude": 43.665718,
-        "longitude": -79.488659
-      }
+      "station_id": "ttc-stop-3527"
     },
     {
       "id": "3505",
-      "name": "Dundas St West at Jane St",
-      "location": {
-        "latitude": 43.665764,
-        "longitude": -79.490945
-      }
+      "station_id": "ttc-stop-3505"
     },
     {
       "id": "9943",
-      "name": "Dundas St West at Jane St West Side",
-      "location": {
-        "latitude": 43.66578,
-        "longitude": -79.492146
-      }
+      "station_id": "ttc-stop-9943"
     },
     {
       "id": "15096",
-      "name": "Opposite 3671 Dundas St West",
-      "location": {
-        "latitude": 43.665792,
-        "longitude": -79.49642
-      }
+      "station_id": "ttc-stop-15096"
     },
     {
       "id": "3522",
-      "name": "Dundas St West at Scarlett Rd",
-      "location": {
-        "latitude": 43.665631,
-        "longitude": -79.499107
-      }
+      "station_id": "ttc-stop-3522"
     },
     {
       "id": "14190",
-      "name": "Dundas St West at Humber Hill Ave",
-      "location": {
-        "latitude": 43.665097,
-        "longitude": -79.501201
-      }
+      "station_id": "ttc-stop-14190"
     },
     {
       "id": "3499",
-      "name": "Dundas St West at Howland St",
-      "location": {
-        "latitude": 43.664017,
-        "longitude": -79.503494
-      }
+      "station_id": "ttc-stop-3499"
     },
     {
       "id": "3512",
-      "name": "Dundas St West at Old Dundas St West Side",
-      "location": {
-        "latitude": 43.661895,
-        "longitude": -79.507489
-      }
+      "station_id": "ttc-stop-3512"
     },
     {
       "id": "3515",
-      "name": "Dundas St West at Prince Edward Dr North",
-      "location": {
-        "latitude": 43.660808,
-        "longitude": -79.510304
-      }
+      "station_id": "ttc-stop-3515"
     },
     {
       "id": "13345",
-      "name": "4242 Dundas St West - Kingsway Mills Plaza",
-      "location": {
-        "latitude": 43.659653,
-        "longitude": -79.513305
-      }
+      "station_id": "ttc-stop-13345"
     },
     {
       "id": "3520",
-      "name": "Dundas St West at Royal York Rd",
-      "location": {
-        "latitude": 43.658997,
-        "longitude": -79.515133
-      }
+      "station_id": "ttc-stop-3520"
     },
     {
       "id": "16424",
-      "name": "Dundas St West at Wimbleton Rd",
-      "location": {
-        "latitude": 43.657052,
-        "longitude": -79.520184
-      }
+      "station_id": "ttc-stop-16424"
     },
     {
       "id": "3511",
-      "name": "Dundas St West at Nottingham Dr",
-      "location": {
-        "latitude": 43.655609,
-        "longitude": -79.522688
-      }
+      "station_id": "ttc-stop-3511"
     },
     {
       "id": "3492",
-      "name": "Dundas St West at Chestnut Hills Cres",
-      "location": {
-        "latitude": 43.653186,
-        "longitude": -79.524855
-      }
+      "station_id": "ttc-stop-3492"
     },
     {
       "id": "3504",
-      "name": "Dundas St West at Islington Ave",
-      "location": {
-        "latitude": 43.65187,
-        "longitude": -79.526097
-      }
+      "station_id": "ttc-stop-3504"
     },
     {
       "id": "763",
-      "name": "Cordova Ave at Dundas St West South Side",
-      "location": {
-        "latitude": 43.648526,
-        "longitude": -79.528396
-      }
+      "station_id": "ttc-stop-763"
     },
     {
       "id": "16380",
-      "name": "Cordova Ave at Central Park Roadway",
-      "location": {
-        "latitude": 43.647913,
-        "longitude": -79.527061
-      }
+      "station_id": "ttc-stop-762"
     },
     {
       "id": "9528",
-      "name": "24 Mabelle Ave",
-      "location": {
-        "latitude": 43.646229,
-        "longitude": -79.526752
-      }
+      "station_id": "ttc-stop-9528"
     },
     {
       "id": "9529",
-      "name": "Opposite 49 Mabelle Ave",
-      "location": {
-        "latitude": 43.645504,
-        "longitude": -79.528623
-      }
+      "station_id": "ttc-stop-9529"
     },
     {
       "id": "9530",
-      "name": "Mabelle Ave at Dundas St West",
-      "location": {
-        "latitude": 43.646426,
-        "longitude": -79.529926
-      }
+      "station_id": "ttc-stop-9530"
     },
     {
       "id": "3519",
-      "name": "Dundas St West at Royalavon Cres",
-      "location": {
-        "latitude": 43.645406,
-        "longitude": -79.531899
-      }
+      "station_id": "ttc-stop-3519"
     },
     {
       "id": "16014",
-      "name": "Dundas St West at Bloor St West",
-      "location": {
-        "latitude": 43.642915,
-        "longitude": -79.532701
-      }
+      "station_id": "ttc-stop-16014"
     },
     {
       "id": "12130",
-      "name": "West Service Rd at St Albans Rd",
-      "location": {
-        "latitude": 43.639282,
-        "longitude": -79.534872
-      }
+      "station_id": "ttc-stop-12130"
     },
     {
       "id": "14724",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.638195,
-        "longitude": -79.534941
-      }
+      "station_id": "ttc-station-kipling"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-40:vehicle-01",
       "current_station": "3509",
       "next_station": "3514",
-      "value": 0.126,
+      "value": 0.241,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-40:vehicle-02",
       "current_station": "14190",
       "next_station": "3499",
-      "value": 0.391,
+      "value": 0.716,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-40:vehicle-03",
       "current_station": "16380",
       "next_station": "9528",
-      "value": 0.191,
+      "value": 0.645,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-40:vehicle-04",
       "current_station": "9528",
       "next_station": "16380",
-      "value": 0.809,
+      "value": 0.355,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-40:vehicle-05",
       "current_station": "3499",
       "next_station": "14190",
-      "value": 0.609,
+      "value": 0.284,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-40:vehicle-06",
       "current_station": "3514",
       "next_station": "3509",
-      "value": 0.874,
+      "value": 0.759,
       "direction": "to Dundas West Station"
     }
   ]

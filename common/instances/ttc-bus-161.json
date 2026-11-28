@@ -9,286 +9,166 @@
   "stops": [
     {
       "id": "14744",
-      "name": "Ossington Station",
-      "location": {
-        "latitude": 43.662251,
-        "longitude": -79.426749
-      }
+      "station_id": "ttc-station-ossington"
     },
     {
       "id": "12343",
-      "name": "Concord Ave at Bloor St West",
-      "location": {
-        "latitude": 43.661842,
-        "longitude": -79.426954
-      }
+      "station_id": "ttc-stop-12343"
     },
     {
       "id": "10302",
-      "name": "Dovercourt Rd at Northumberland St",
-      "location": {
-        "latitude": 43.662158,
-        "longitude": -79.429533
-      }
+      "station_id": "ttc-stop-10302"
     },
     {
       "id": "10303",
-      "name": "Dovercourt Rd at Shanly St",
-      "location": {
-        "latitude": 43.664221,
-        "longitude": -79.430371
-      }
+      "station_id": "ttc-stop-10303"
     },
     {
       "id": "10304",
-      "name": "Dovercourt Rd at Hallam St",
-      "location": {
-        "latitude": 43.667087,
-        "longitude": -79.431564
-      }
+      "station_id": "ttc-stop-10304"
     },
     {
       "id": "10762",
-      "name": "Dovercourt Rd at Dupont St",
-      "location": {
-        "latitude": 43.669562,
-        "longitude": -79.432587
-      }
+      "station_id": "ttc-stop-10762"
     },
     {
       "id": "10763",
-      "name": "Dovercourt Rd at Geary Ave North Side",
-      "location": {
-        "latitude": 43.671083,
-        "longitude": -79.433224
-      }
+      "station_id": "ttc-stop-10763"
     },
     {
       "id": "10764",
-      "name": "Dovercourt Rd at Davenport Rd",
-      "location": {
-        "latitude": 43.67396,
-        "longitude": -79.43443
-      }
+      "station_id": "ttc-stop-10764"
     },
     {
       "id": "5895",
-      "name": "Oakwood Ave at Burlington Cres North Side",
-      "location": {
-        "latitude": 43.677165,
-        "longitude": -79.434813
-      }
+      "station_id": "ttc-stop-5895"
     },
     {
       "id": "5915",
-      "name": "Oakwood Ave at St Clair Ave West",
-      "location": {
-        "latitude": 43.679367,
-        "longitude": -79.435722
-      }
+      "station_id": "ttc-stop-5915"
     },
     {
       "id": "5914",
-      "name": "Oakwood Ave at St Clair Ave West North Side",
-      "location": {
-        "latitude": 43.680177,
-        "longitude": -79.435813
-      }
+      "station_id": "ttc-stop-5914"
     },
     {
       "id": "15986",
-      "name": "Oakwood Ave at Conway Ave North Side",
-      "location": {
-        "latitude": 43.682962,
-        "longitude": -79.436877
-      }
+      "station_id": "ttc-stop-15986"
     },
     {
       "id": "5899",
-      "name": "Oakwood Ave at Earlsdale Ave",
-      "location": {
-        "latitude": 43.685432,
-        "longitude": -79.437922
-      }
+      "station_id": "ttc-stop-5899"
     },
     {
       "id": "6036",
-      "name": "Rogers Rd at Oakwood Ave West Side",
-      "location": {
-        "latitude": 43.687044,
-        "longitude": -79.439442
-      }
+      "station_id": "ttc-stop-6036"
     },
     {
       "id": "6026",
-      "name": "Rogers Rd at Glenholme Ave",
-      "location": {
-        "latitude": 43.686648,
-        "longitude": -79.441179
-      }
+      "station_id": "ttc-stop-6026"
     },
     {
       "id": "6034",
-      "name": "Rogers Rd at Northcliffe Blvd",
-      "location": {
-        "latitude": 43.686109,
-        "longitude": -79.443821
-      }
+      "station_id": "ttc-stop-6034"
     },
     {
       "id": "6021",
-      "name": "Rogers Rd at Dufferin St",
-      "location": {
-        "latitude": 43.685645,
-        "longitude": -79.445975
-      }
+      "station_id": "ttc-stop-6021"
     },
     {
       "id": "6019",
-      "name": "Rogers Rd at Day Ave",
-      "location": {
-        "latitude": 43.685123,
-        "longitude": -79.448015
-      }
+      "station_id": "ttc-stop-6019"
     },
     {
       "id": "11622",
-      "name": "Rogers Rd at Boon Ave",
-      "location": {
-        "latitude": 43.684805,
-        "longitude": -79.449172
-      }
+      "station_id": "ttc-stop-11622"
     },
     {
       "id": "6027",
-      "name": "Rogers Rd at Nairn Ave West Side",
-      "location": {
-        "latitude": 43.684144,
-        "longitude": -79.452164
-      }
+      "station_id": "ttc-stop-6027"
     },
     {
       "id": "6017",
-      "name": "Rogers Rd at Prospect Cemetery",
-      "location": {
-        "latitude": 43.683669,
-        "longitude": -79.45434
-      }
+      "station_id": "ttc-stop-6017"
     },
     {
       "id": "6016",
-      "name": "Rogers Rd at Caledonia Rd",
-      "location": {
-        "latitude": 43.683098,
-        "longitude": -79.457709
-      }
+      "station_id": "ttc-stop-6016"
     },
     {
       "id": "6024",
-      "name": "Rogers Rd at Gilbert Ave",
-      "location": {
-        "latitude": 43.683445,
-        "longitude": -79.459325
-      }
+      "station_id": "ttc-stop-6024"
     },
     {
       "id": "6037",
-      "name": "Rogers Rd at Silverthorn Ave",
-      "location": {
-        "latitude": 43.682877,
-        "longitude": -79.463136
-      }
+      "station_id": "ttc-stop-6037"
     },
     {
       "id": "6029",
-      "name": "Rogers Rd at Kane Ave",
-      "location": {
-        "latitude": 43.682166,
-        "longitude": -79.466393
-      }
+      "station_id": "ttc-stop-6029"
     },
     {
       "id": "4567",
-      "name": "Rogers Rd at Scott Rd",
-      "location": {
-        "latitude": 43.682377,
-        "longitude": -79.468987
-      }
+      "station_id": "ttc-stop-4566"
     },
     {
       "id": "6031",
-      "name": "Rogers Rd at Keele St",
-      "location": {
-        "latitude": 43.68219,
-        "longitude": -79.471323
-      }
+      "station_id": "ttc-stop-6030"
     },
     {
       "id": "11588",
-      "name": "Rogers Rd at Bicknell Ave",
-      "location": {
-        "latitude": 43.682014,
-        "longitude": -79.473592
-      }
+      "station_id": "ttc-stop-11588"
     },
     {
       "id": "4713",
-      "name": "Weston Rd at Rogers Rd North Side",
-      "location": {
-        "latitude": 43.682026,
-        "longitude": -79.477086
-      }
+      "station_id": "ttc-stop-4713"
     },
     {
       "id": "16593",
-      "name": "Mount Dennis Station",
-      "location": {
-        "latitude": 43.688777,
-        "longitude": -79.488464
-      }
+      "station_id": "ttc-station-mount-dennis"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-161:vehicle-01",
       "current_station": "10762",
       "next_station": "10763",
-      "value": 0.71,
+      "value": 0.361,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "6021",
-      "next_station": "6019",
-      "value": 0.141,
+      "id": "ttc-bus-161:vehicle-02",
+      "current_station": "6034",
+      "next_station": "6021",
+      "value": 0.447,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-161:vehicle-03",
       "current_station": "11588",
       "next_station": "4713",
-      "value": 0.786,
+      "value": 0.127,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-161:vehicle-04",
       "current_station": "4713",
       "next_station": "11588",
-      "value": 0.214,
+      "value": 0.873,
       "direction": "to Ossington Station"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "6019",
-      "next_station": "6021",
-      "value": 0.859,
+      "id": "ttc-bus-161:vehicle-05",
+      "current_station": "6021",
+      "next_station": "6034",
+      "value": 0.553,
       "direction": "to Ossington Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-161:vehicle-06",
       "current_station": "10763",
       "next_station": "10762",
-      "value": 0.29,
+      "value": 0.639,
       "direction": "to Ossington Station"
     }
   ]

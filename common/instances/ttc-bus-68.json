@@ -9,668 +9,392 @@
   "stops": [
     {
       "id": "1842",
-      "name": "3450 Danforth Ave",
-      "location": {
-        "latitude": 43.694178,
-        "longitude": -79.275031
-      }
+      "station_id": "ttc-stop-1842"
     },
     {
       "id": "1863",
-      "name": "Danforth Rd at Landry Ave",
-      "location": {
-        "latitude": 43.694796,
-        "longitude": -79.276241
-      }
+      "station_id": "ttc-stop-1863"
     },
     {
       "id": "1623",
-      "name": "Warden Ave at Danforth Rd",
-      "location": {
-        "latitude": 43.697766,
-        "longitude": -79.274961
-      }
+      "station_id": "ttc-stop-1623"
     },
     {
       "id": "1625",
-      "name": "Warden Ave at Mack Ave",
-      "location": {
-        "latitude": 43.700133,
-        "longitude": -79.275932
-      }
+      "station_id": "ttc-stop-1625"
     },
     {
       "id": "1622",
-      "name": "Warden Ave at Cataraqui Cres",
-      "location": {
-        "latitude": 43.702311,
-        "longitude": -79.276824
-      }
+      "station_id": "ttc-stop-1622"
     },
     {
       "id": "15013",
-      "name": "Warden Ave at Firvalley Crt",
-      "location": {
-        "latitude": 43.703967,
-        "longitude": -79.277518
-      }
+      "station_id": "ttc-stop-3160"
     },
     {
       "id": "1626",
-      "name": "673 Warden Ave",
-      "location": {
-        "latitude": 43.705637,
-        "longitude": -79.278232
-      }
+      "station_id": "ttc-stop-1626"
     },
     {
       "id": "1621",
-      "name": "689 Warden Ave",
-      "location": {
-        "latitude": 43.707412,
-        "longitude": -79.278973
-      }
+      "station_id": "ttc-stop-1621"
     },
     {
       "id": "16643",
-      "name": "Warden Station",
-      "location": {
-        "latitude": 43.711198,
-        "longitude": -79.280529
-      }
+      "station_id": "ttc-station-warden"
     },
     {
       "id": "12138",
-      "name": "Warden Ave at Roper Rd - North Commuter Parking Lot",
-      "location": {
-        "latitude": 43.713879,
-        "longitude": -79.281661
-      }
+      "station_id": "ttc-stop-12138"
     },
     {
       "id": "8563",
-      "name": "Warden Ave at Fairfax Cres",
-      "location": {
-        "latitude": 43.716096,
-        "longitude": -79.282539
-      }
+      "station_id": "ttc-stop-8563"
     },
     {
       "id": "8613",
-      "name": "Warden Ave at Upton Rd",
-      "location": {
-        "latitude": 43.718146,
-        "longitude": -79.283427
-      }
+      "station_id": "ttc-stop-8613"
     },
     {
       "id": "8575",
-      "name": "Warden Ave at Hymus Rd",
-      "location": {
-        "latitude": 43.719508,
-        "longitude": -79.284
-      }
+      "station_id": "ttc-stop-8575"
     },
     {
       "id": "8551",
-      "name": "Warden Ave at Comstock Rd",
-      "location": {
-        "latitude": 43.721444,
-        "longitude": -79.284808
-      }
+      "station_id": "ttc-stop-8551"
     },
     {
       "id": "8600",
-      "name": "Warden Ave at Sherry Rd North Side",
-      "location": {
-        "latitude": 43.723671,
-        "longitude": -79.285797
-      }
+      "station_id": "ttc-stop-8600"
     },
     {
       "id": "8593",
-      "name": "781 Warden Ave",
-      "location": {
-        "latitude": 43.724925,
-        "longitude": -79.286309
-      }
+      "station_id": "ttc-stop-8593"
     },
     {
       "id": "8557",
-      "name": "Warden Ave at Eglinton Ave East",
-      "location": {
-        "latitude": 43.727494,
-        "longitude": -79.287359
-      }
+      "station_id": "ttc-stop-8557"
     },
     {
       "id": "8559",
-      "name": "Warden Ave at Eglinton Ave East North Side",
-      "location": {
-        "latitude": 43.728424,
-        "longitude": -79.287699
-      }
+      "station_id": "ttc-stop-8559"
     },
     {
       "id": "8530",
-      "name": "Warden Ave at Ashtonbee Rd",
-      "location": {
-        "latitude": 43.730551,
-        "longitude": -79.288567
-      }
+      "station_id": "ttc-stop-8530"
     },
     {
       "id": "8534",
-      "name": "Warden Ave at Bertrand Ave",
-      "location": {
-        "latitude": 43.732909,
-        "longitude": -79.28951
-      }
+      "station_id": "ttc-stop-8534"
     },
     {
       "id": "8595",
-      "name": "Warden Ave at Minford Ave",
-      "location": {
-        "latitude": 43.737216,
-        "longitude": -79.291294
-      }
+      "station_id": "ttc-stop-8595"
     },
     {
       "id": "8547",
-      "name": "Warden Ave at Castille Ave",
-      "location": {
-        "latitude": 43.740433,
-        "longitude": -79.292601
-      }
+      "station_id": "ttc-stop-8547"
     },
     {
       "id": "14187",
-      "name": "Warden Ave at Frey Cres",
-      "location": {
-        "latitude": 43.74345,
-        "longitude": -79.293834
-      }
+      "station_id": "ttc-stop-14187"
     },
     {
       "id": "8581",
-      "name": "Warden Ave at Lawrence Ave East",
-      "location": {
-        "latitude": 43.745093,
-        "longitude": -79.29451
-      }
+      "station_id": "ttc-stop-8581"
     },
     {
       "id": "8536",
-      "name": "Warden Ave at Boem Ave",
-      "location": {
-        "latitude": 43.748156,
-        "longitude": -79.295755
-      }
+      "station_id": "ttc-stop-8536"
     },
     {
       "id": "8586",
-      "name": "Warden Ave at Manhattan Dr",
-      "location": {
-        "latitude": 43.751817,
-        "longitude": -79.297226
-      }
+      "station_id": "ttc-stop-8586"
     },
     {
       "id": "8611",
-      "name": "Warden Ave at Tower Dr",
-      "location": {
-        "latitude": 43.754307,
-        "longitude": -79.298221
-      }
+      "station_id": "ttc-stop-8611"
     },
     {
       "id": "8562",
-      "name": "Warden Ave at Ellington Dr",
-      "location": {
-        "latitude": 43.757044,
-        "longitude": -79.299326
-      }
+      "station_id": "ttc-stop-8562"
     },
     {
       "id": "8544",
-      "name": "Warden Ave at Canadian Rd",
-      "location": {
-        "latitude": 43.759008,
-        "longitude": -79.300085
-      }
+      "station_id": "ttc-stop-8544"
     },
     {
       "id": "8560",
-      "name": "Warden Ave at Ellesmere Rd",
-      "location": {
-        "latitude": 43.760997,
-        "longitude": -79.300528
-      }
+      "station_id": "ttc-stop-8560"
     },
     {
       "id": "8584",
-      "name": "Warden Ave at Lupin Dr",
-      "location": {
-        "latitude": 43.765746,
-        "longitude": -79.302059
-      }
+      "station_id": "ttc-stop-8584"
     },
     {
       "id": "8591",
-      "name": "Warden Ave at Metropolitan Rd",
-      "location": {
-        "latitude": 43.767101,
-        "longitude": -79.302603
-      }
+      "station_id": "ttc-stop-8591"
     },
     {
       "id": "8529",
-      "name": "Warden Ave at Arkona Dr",
-      "location": {
-        "latitude": 43.772972,
-        "longitude": -79.30511
-      }
+      "station_id": "ttc-stop-8529"
     },
     {
       "id": "8546",
-      "name": "Warden Ave at Cass Ave",
-      "location": {
-        "latitude": 43.775838,
-        "longitude": -79.306372
-      }
+      "station_id": "ttc-stop-8546"
     },
     {
       "id": "8598",
-      "name": "Warden Ave at Sheppard Ave East",
-      "location": {
-        "latitude": 43.778574,
-        "longitude": -79.307628
-      }
+      "station_id": "ttc-stop-8598"
     },
     {
       "id": "8538",
-      "name": "Warden Ave at Bowater Dr",
-      "location": {
-        "latitude": 43.781056,
-        "longitude": -79.308879
-      }
+      "station_id": "ttc-stop-8538"
     },
     {
       "id": "8573",
-      "name": "Warden Ave at Huntingwood Dr",
-      "location": {
-        "latitude": 43.785344,
-        "longitude": -79.310732
-      }
+      "station_id": "ttc-stop-8573"
     },
     {
       "id": "8542",
-      "name": "Warden Ave at Bridletowne Cir (South)",
-      "location": {
-        "latitude": 43.792101,
-        "longitude": -79.313683
-      }
+      "station_id": "ttc-stop-8542"
     },
     {
       "id": "8527",
-      "name": "Warden Ave at Apartments (South of Finch)",
-      "location": {
-        "latitude": 43.794578,
-        "longitude": -79.314803
-      }
+      "station_id": "ttc-stop-8527"
     },
     {
       "id": "8565",
-      "name": "Warden Ave at Finch Ave East",
-      "location": {
-        "latitude": 43.796614,
-        "longitude": -79.315507
-      }
+      "station_id": "ttc-stop-8565"
     },
     {
       "id": "14275",
-      "name": "Opposite 2900 Warden Ave - Bridlewood Mall",
-      "location": {
-        "latitude": 43.799101,
-        "longitude": -79.316801
-      }
+      "station_id": "ttc-stop-14275"
     },
     {
       "id": "8541",
-      "name": "Warden Ave at Bridletowne Cir (North)",
-      "location": {
-        "latitude": 43.801367,
-        "longitude": -79.318512
-      }
+      "station_id": "ttc-stop-8541"
     },
     {
       "id": "8569",
-      "name": "Warden Ave at Glen Springs Dr",
-      "location": {
-        "latitude": 43.804646,
-        "longitude": -79.320021
-      }
+      "station_id": "ttc-stop-8569"
     },
     {
       "id": "8589",
-      "name": "Warden Ave at McNicoll Ave North Side",
-      "location": {
-        "latitude": 43.806712,
-        "longitude": -79.321025
-      }
+      "station_id": "ttc-stop-8589"
     },
     {
       "id": "8616",
-      "name": "Warden Ave at Walkway to Seagrave Cres",
-      "location": {
-        "latitude": 43.809176,
-        "longitude": -79.322148
-      }
+      "station_id": "ttc-stop-8616"
     },
     {
       "id": "8533",
-      "name": "Warden Ave at Bamburgh Cir (South)",
-      "location": {
-        "latitude": 43.811524,
-        "longitude": -79.323201
-      }
+      "station_id": "ttc-stop-8532"
     },
     {
       "id": "10533",
-      "name": "3325 Warden Ave",
-      "location": {
-        "latitude": 43.814261,
-        "longitude": -79.324383
-      }
+      "station_id": "ttc-stop-10533"
     },
     {
       "id": "10534",
-      "name": "Warden Ave at Bamburgh Cir (North)",
-      "location": {
-        "latitude": 43.816083,
-        "longitude": -79.324402
-      }
+      "station_id": "ttc-stop-10534"
     },
     {
       "id": "10535",
-      "name": "Warden Ave at Steeles Ave East",
-      "location": {
-        "latitude": 43.819365,
-        "longitude": -79.324229
-      }
+      "station_id": "ttc-stop-10535"
     },
     {
       "id": "10536",
-      "name": "Warden Ave at Steeles Ave East North Side",
-      "location": {
-        "latitude": 43.820301,
-        "longitude": -79.32448
-      }
+      "station_id": "ttc-stop-10536"
     },
     {
       "id": "14149",
-      "name": "7074 Warden Ave at Warden Centre Plaza",
-      "location": {
-        "latitude": 43.821733,
-        "longitude": -79.324889
-      }
+      "station_id": "ttc-stop-14149"
     },
     {
       "id": "10537",
-      "name": "Warden Ave at Masseyfield Gate",
-      "location": {
-        "latitude": 43.823658,
-        "longitude": -79.325363
-      }
+      "station_id": "ttc-stop-10537"
     },
     {
       "id": "10538",
-      "name": "Warden Ave at Denison St North Side",
-      "location": {
-        "latitude": 43.827921,
-        "longitude": -79.326516
-      }
+      "station_id": "ttc-stop-10538"
     },
     {
       "id": "10539",
-      "name": "7303 Warden Ave",
-      "location": {
-        "latitude": 43.830155,
-        "longitude": -79.327016
-      }
+      "station_id": "ttc-stop-10539"
     },
     {
       "id": "10540",
-      "name": "Warden Ave at McNabb St",
-      "location": {
-        "latitude": 43.832967,
-        "longitude": -79.327788
-      }
+      "station_id": "ttc-stop-10540"
     },
     {
       "id": "10541",
-      "name": "Warden Ave at 14th Ave",
-      "location": {
-        "latitude": 43.837399,
-        "longitude": -79.328885
-      }
+      "station_id": "ttc-stop-10541"
     },
     {
       "id": "10542",
-      "name": "Warden Ave at Enterprise Blvd",
-      "location": {
-        "latitude": 43.848286,
-        "longitude": -79.331592
-      }
+      "station_id": "ttc-stop-10542"
     },
     {
       "id": "14429",
-      "name": "Warden Ave at Clegg Rd",
-      "location": {
-        "latitude": 43.853265,
-        "longitude": -79.333084
-      }
+      "station_id": "ttc-stop-14429"
     },
     {
       "id": "10543",
-      "name": "Warden Ave at Highway 7",
-      "location": {
-        "latitude": 43.855541,
-        "longitude": -79.333641
-      }
+      "station_id": "ttc-stop-10543"
     },
     {
       "id": "10544",
-      "name": "8601 Warden Ave",
-      "location": {
-        "latitude": 43.857684,
-        "longitude": -79.334237
-      }
+      "station_id": "ttc-stop-10544"
     },
     {
       "id": "10545",
-      "name": "Warden Ave at Glencove Dr",
-      "location": {
-        "latitude": 43.859654,
-        "longitude": -79.334719
-      }
+      "station_id": "ttc-stop-10545"
     },
     {
       "id": "10546",
-      "name": "Warden Ave at Carlton Rd",
-      "location": {
-        "latitude": 43.867355,
-        "longitude": -79.336749
-      }
+      "station_id": "ttc-stop-10546"
     },
     {
       "id": "10547",
-      "name": "Warden Ave at 16th Ave",
-      "location": {
-        "latitude": 43.873705,
-        "longitude": -79.338418
-      }
+      "station_id": "ttc-stop-10547"
     },
     {
       "id": "16848",
-      "name": "Warden Ave at Calvert Rd",
-      "location": {
-        "latitude": 43.876746,
-        "longitude": -79.339223
-      }
+      "station_id": "ttc-stop-16848"
     },
     {
       "id": "14245",
-      "name": "Warden Ave at Glenbourne Park Dr",
-      "location": {
-        "latitude": 43.882274,
-        "longitude": -79.34063
-      }
+      "station_id": "ttc-stop-14245"
     },
     {
       "id": "14246",
-      "name": "Warden Ave at Cachet Pkwy",
-      "location": {
-        "latitude": 43.888387,
-        "longitude": -79.342154
-      }
+      "station_id": "ttc-stop-14246"
     },
     {
       "id": "14247",
-      "name": "Warden Ave at Major Mackenzie Dr East",
-      "location": {
-        "latitude": 43.892093,
-        "longitude": -79.343075
-      }
+      "station_id": "ttc-stop-14247"
     },
     {
       "id": "15808",
-      "name": "Major Mackenzie Dr East at Glenbourne Park Dr",
-      "location": {
-        "latitude": 43.892723,
-        "longitude": -79.340551
-      }
+      "station_id": "ttc-stop-15808"
     },
     {
       "id": "14248",
-      "name": "Angus Glen Community Centre Loop at Major Mackenzie Dr East",
-      "location": {
-        "latitude": 43.89459,
-        "longitude": -79.337366
-      }
+      "station_id": "ttc-stop-14248"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-68:vehicle-01",
       "current_station": "1626",
       "next_station": "1621",
-      "value": 0.394,
+      "value": 0.392,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-68:vehicle-02",
       "current_station": "8530",
       "next_station": "8534",
-      "value": 0.401,
+      "value": 0.31,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-68:vehicle-03",
       "current_station": "8611",
       "next_station": "8562",
-      "value": 0.873,
+      "value": 0.808,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-68:vehicle-04",
       "current_station": "8538",
       "next_station": "8573",
-      "value": 0.197,
+      "value": 0.164,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-68:vehicle-05",
       "current_station": "8569",
       "next_station": "8589",
-      "value": 0.994,
+      "value": 0.943,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-68:vehicle-06",
       "current_station": "10539",
       "next_station": "10540",
-      "value": 0.781,
+      "value": 0.748,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-68:vehicle-07",
       "current_station": "10544",
       "next_station": "10545",
-      "value": 0.241,
+      "value": 0.213,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-68:vehicle-08",
       "current_station": "14245",
       "next_station": "14246",
-      "value": 0.278,
+      "value": 0.275,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-68:vehicle-09",
       "current_station": "14246",
       "next_station": "14245",
-      "value": 0.722,
+      "value": 0.725,
       "direction": "to 3450 Danforth Ave"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-68:vehicle-10",
       "current_station": "10545",
       "next_station": "10544",
-      "value": 0.759,
+      "value": 0.787,
       "direction": "to 3450 Danforth Ave"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-68:vehicle-11",
       "current_station": "10540",
       "next_station": "10539",
-      "value": 0.219,
+      "value": 0.252,
       "direction": "to 3450 Danforth Ave"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-68:vehicle-12",
       "current_station": "8589",
       "next_station": "8569",
-      "value": 0.006,
+      "value": 0.057,
       "direction": "to 3450 Danforth Ave"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-68:vehicle-13",
       "current_station": "8573",
       "next_station": "8538",
-      "value": 0.803,
+      "value": 0.836,
       "direction": "to 3450 Danforth Ave"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-68:vehicle-14",
       "current_station": "8562",
       "next_station": "8611",
-      "value": 0.127,
+      "value": 0.192,
       "direction": "to 3450 Danforth Ave"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-68:vehicle-15",
       "current_station": "8534",
       "next_station": "8530",
-      "value": 0.599,
+      "value": 0.69,
       "direction": "to 3450 Danforth Ave"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-68:vehicle-16",
       "current_station": "1621",
       "next_station": "1626",
-      "value": 0.606,
+      "value": 0.608,
       "direction": "to 3450 Danforth Ave"
     }
   ]

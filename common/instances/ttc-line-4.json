@@ -9,72 +9,52 @@
   "stops": [
     {
       "id": "14109",
-      "name": "Don Mills Station - Westbound Platform",
-      "location": {
-        "latitude": 43.775248,
-        "longitude": -79.346189
-      }
+      "station_id": "ttc-station-don-mills"
     },
     {
       "id": "13847",
-      "name": "Leslie Station - Westbound Platform",
-      "location": {
-        "latitude": 43.771248,
-        "longitude": -79.36679
-      }
+      "station_id": "ttc-station-leslie"
     },
     {
       "id": "13846",
-      "name": "Bessarion Station - Westbound Platform",
-      "location": {
-        "latitude": 43.769296,
-        "longitude": -79.376345
-      }
+      "station_id": "ttc-station-bessarion"
     },
     {
       "id": "13843",
-      "name": "Bayview Station - Westbound Platform",
-      "location": {
-        "latitude": 43.766951,
-        "longitude": -79.38673
-      }
+      "station_id": "ttc-station-bayview"
     },
     {
       "id": "13861",
-      "name": "Sheppard-Yonge Station - Subway Platform",
-      "location": {
-        "latitude": 43.761648,
-        "longitude": -79.410091
-      }
+      "station_id": "ttc-station-sheppard-yonge"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-line-4:vehicle-01",
       "current_station": "14109",
       "next_station": "13847",
-      "value": 0.781,
+      "value": 0.791,
       "direction": "to Sheppard-Yonge Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-line-4:vehicle-02",
       "current_station": "13843",
       "next_station": "13861",
-      "value": 0.32,
+      "value": 0.334,
       "direction": "to Sheppard-Yonge Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-line-4:vehicle-03",
       "current_station": "13861",
       "next_station": "13843",
-      "value": 0.68,
+      "value": 0.666,
       "direction": "to Don Mills Station - Westbound Platform"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-line-4:vehicle-04",
       "current_station": "13847",
       "next_station": "14109",
-      "value": 0.219,
+      "value": 0.209,
       "direction": "to Don Mills Station - Westbound Platform"
     }
   ]

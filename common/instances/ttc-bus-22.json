@@ -9,121 +9,73 @@
   "stops": [
     {
       "id": "14644",
-      "name": "Coxwell Station",
-      "location": {
-        "latitude": 43.684135,
-        "longitude": -79.323123
-      }
+      "station_id": "ttc-station-coxwell"
     },
     {
       "id": "1786",
-      "name": "Coxwell Ave at Danforth Ave",
-      "location": {
-        "latitude": 43.683532,
-        "longitude": -79.32377
-      }
+      "station_id": "ttc-stop-1785"
     },
     {
       "id": "1789",
-      "name": "Coxwell Ave at Earl Haig Ave",
-      "location": {
-        "latitude": 43.681321,
-        "longitude": -79.32284
-      }
+      "station_id": "ttc-stop-1789"
     },
     {
       "id": "1792",
-      "name": "Coxwell Ave at Hanson St South Side",
-      "location": {
-        "latitude": 43.679563,
-        "longitude": -79.32213
-      }
+      "station_id": "ttc-stop-1792"
     },
     {
       "id": "14425",
-      "name": "Coxwell Ave at Casci Ave",
-      "location": {
-        "latitude": 43.677393,
-        "longitude": -79.321238
-      }
+      "station_id": "ttc-stop-1783"
     },
     {
       "id": "1791",
-      "name": "Coxwell Ave at Fairford Ave",
-      "location": {
-        "latitude": 43.675524,
-        "longitude": -79.320451
-      }
+      "station_id": "ttc-stop-1791"
     },
     {
       "id": "15132",
-      "name": "Coxwell Ave at Lower Gerrard St East South Side",
-      "location": {
-        "latitude": 43.672485,
-        "longitude": -79.319196
-      }
+      "station_id": "ttc-stop-15132"
     },
     {
       "id": "1797",
-      "name": "Coxwell Ave at Robbins Ave",
-      "location": {
-        "latitude": 43.669844,
-        "longitude": -79.318125
-      }
+      "station_id": "ttc-stop-1796"
     },
     {
       "id": "1788",
-      "name": "Coxwell Ave at Dundas St East",
-      "location": {
-        "latitude": 43.668972,
-        "longitude": -79.317745
-      }
+      "station_id": "ttc-stop-1787"
     },
     {
       "id": "1795",
-      "name": "Coxwell Ave at Queen St East",
-      "location": {
-        "latitude": 43.666692,
-        "longitude": -79.316748
-      }
+      "station_id": "ttc-stop-1795"
     },
     {
       "id": "11845",
-      "name": "Queen St East at Kingston Rd",
-      "location": {
-        "latitude": 43.667029,
-        "longitude": -79.312948
-      }
+      "station_id": "ttc-stop-11845"
     },
     {
       "id": "11181",
-      "name": "Eastern Ave at Queen St East South Side",
-      "location": {
-        "latitude": 43.666788,
-        "longitude": -79.312738
-      }
+      "station_id": "ttc-stop-11181"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-22:vehicle-01",
       "current_station": "1792",
       "next_station": "14425",
-      "value": 0.985,
+      "value": 0.949,
       "direction": "to Queen"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-22:vehicle-02",
       "current_station": "11181",
       "next_station": "11845",
       "value": 0.0,
       "direction": "to Coxwell Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-22:vehicle-03",
       "current_station": "14425",
       "next_station": "1792",
-      "value": 0.015,
+      "value": 0.051,
       "direction": "to Coxwell Station"
     }
   ]

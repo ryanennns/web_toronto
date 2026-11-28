@@ -9,263 +9,151 @@
   "stops": [
     {
       "id": "16391",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.732014,
-        "longitude": -79.263424
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "2753",
-      "name": "Kennedy Rd at Eglinton Ave South Side",
-      "location": {
-        "latitude": 43.731845,
-        "longitude": -79.267992
-      }
+      "station_id": "ttc-stop-2753"
     },
     {
       "id": "2757",
-      "name": "Kennedy Rd at Kenmark Blvd",
-      "location": {
-        "latitude": 43.730282,
-        "longitude": -79.267333
-      }
+      "station_id": "ttc-stop-2757"
     },
     {
       "id": "2759",
-      "name": "Kennedy Rd at Merrian Rd South Side",
-      "location": {
-        "latitude": 43.727149,
-        "longitude": -79.265979
-      }
+      "station_id": "ttc-stop-2759"
     },
     {
       "id": "2755",
-      "name": "Kennedy Rd at Corvette Ave",
-      "location": {
-        "latitude": 43.725354,
-        "longitude": -79.265159
-      }
+      "station_id": "ttc-stop-2755"
     },
     {
       "id": "2754",
-      "name": "Kennedy Rd at Foxridge Dr",
-      "location": {
-        "latitude": 43.724159,
-        "longitude": -79.264676
-      }
+      "station_id": "ttc-stop-2754"
     },
     {
       "id": "2765",
-      "name": "Kennedy Rd at Summer Dr South Side",
-      "location": {
-        "latitude": 43.721863,
-        "longitude": -79.263652
-      }
+      "station_id": "ttc-stop-2765"
     },
     {
       "id": "2747",
-      "name": "Opposite 519 Kennedy Rd (Cemetery)",
-      "location": {
-        "latitude": 43.719412,
-        "longitude": -79.262595
-      }
+      "station_id": "ttc-stop-2747"
     },
     {
       "id": "2763",
-      "name": "Kennedy Rd at St Clair Ave East",
-      "location": {
-        "latitude": 43.716745,
-        "longitude": -79.261559
-      }
+      "station_id": "ttc-stop-2763"
     },
     {
       "id": "2751",
-      "name": "Kennedy Rd at Danforth Rd",
-      "location": {
-        "latitude": 43.714994,
-        "longitude": -79.261065
-      }
+      "station_id": "ttc-stop-2751"
     },
     {
       "id": "1848",
-      "name": "Danforth Rd at Hubert Ave",
-      "location": {
-        "latitude": 43.713943,
-        "longitude": -79.261551
-      }
+      "station_id": "ttc-stop-1848"
     },
     {
       "id": "1854",
-      "name": "Danforth Rd at Marsh Rd",
-      "location": {
-        "latitude": 43.71181,
-        "longitude": -79.26286
-      }
+      "station_id": "ttc-stop-1854"
     },
     {
       "id": "15062",
-      "name": "Danforth Rd at North Woodrow Blvd",
-      "location": {
-        "latitude": 43.710406,
-        "longitude": -79.26451
-      }
+      "station_id": "ttc-stop-15062"
     },
     {
       "id": "1844",
-      "name": "Danforth Rd at Birchmount Rd West Side",
-      "location": {
-        "latitude": 43.706662,
-        "longitude": -79.268473
-      }
+      "station_id": "ttc-stop-1844"
     },
     {
       "id": "16794",
-      "name": "Danforth Rd at Pilkington Dr",
-      "location": {
-        "latitude": 43.704584,
-        "longitude": -79.269724
-      }
+      "station_id": "ttc-stop-16794"
     },
     {
       "id": "16795",
-      "name": "Danforth Rd at Seminoff St",
-      "location": {
-        "latitude": 43.702918,
-        "longitude": -79.270835
-      }
+      "station_id": "ttc-stop-16795"
     },
     {
       "id": "1853",
-      "name": "Danforth Rd at Mack Ave",
-      "location": {
-        "latitude": 43.700261,
-        "longitude": -79.272824
-      }
+      "station_id": "ttc-stop-1853"
     },
     {
       "id": "1856",
-      "name": "Danforth Rd at Medford Ave",
-      "location": {
-        "latitude": 43.69913,
-        "longitude": -79.273592
-      }
+      "station_id": "ttc-stop-1856"
     },
     {
       "id": "9441",
-      "name": "Danforth Rd at Warden Ave",
-      "location": {
-        "latitude": 43.697668,
-        "longitude": -79.274787
-      }
+      "station_id": "ttc-stop-9441"
     },
     {
       "id": "1855",
-      "name": "Danforth Rd at McDonald Ave West Side",
-      "location": {
-        "latitude": 43.695779,
-        "longitude": -79.275837
-      }
+      "station_id": "ttc-stop-1855"
     },
     {
       "id": "1833",
-      "name": "Danforth Ave at Leyton Ave West Side",
-      "location": {
-        "latitude": 43.693513,
-        "longitude": -79.278367
-      }
+      "station_id": "ttc-stop-1833"
     },
     {
       "id": "16741",
-      "name": "Danforth Ave at Byng Ave",
-      "location": {
-        "latitude": 43.693174,
-        "longitude": -79.279907
-      }
+      "station_id": "ttc-stop-872"
     },
     {
       "id": "1836",
-      "name": "Danforth Ave at Pharmacy Ave",
-      "location": {
-        "latitude": 43.692436,
-        "longitude": -79.283201
-      }
+      "station_id": "ttc-stop-1836"
     },
     {
       "id": "1839",
-      "name": "Danforth Ave at Victoria Park Ave",
-      "location": {
-        "latitude": 43.691385,
-        "longitude": -79.28801
-      }
+      "station_id": "ttc-stop-1839"
     },
     {
       "id": "1837",
-      "name": "Danforth Ave at Sibley Ave",
-      "location": {
-        "latitude": 43.690361,
-        "longitude": -79.292442
-      }
+      "station_id": "ttc-stop-910"
     },
     {
       "id": "15926",
-      "name": "Danforth Ave at Dawes Rd",
-      "location": {
-        "latitude": 43.689305,
-        "longitude": -79.297164
-      }
+      "station_id": "ttc-stop-15925"
     },
     {
       "id": "13464",
-      "name": "2666 Danforth Ave",
-      "location": {
-        "latitude": 43.6888,
-        "longitude": -79.299321
-      }
+      "station_id": "ttc-stop-13464"
     },
     {
       "id": "14737",
-      "name": "Main Street Station",
-      "location": {
-        "latitude": 43.689096,
-        "longitude": -79.301708
-      }
+      "station_id": "ttc-station-main-street"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-113:vehicle-01",
       "current_station": "2754",
       "next_station": "2765",
-      "value": 0.561,
+      "value": 0.923,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-113:vehicle-02",
       "current_station": "1853",
       "next_station": "1856",
-      "value": 0.082,
+      "value": 0.625,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-113:vehicle-03",
       "current_station": "14737",
       "next_station": "13464",
       "value": 0.0,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-113:vehicle-04",
       "current_station": "1856",
       "next_station": "1853",
-      "value": 0.918,
+      "value": 0.375,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-113:vehicle-05",
       "current_station": "2765",
       "next_station": "2754",
-      "value": 0.439,
+      "value": 0.077,
       "direction": "to Kennedy Station - Platform B"
     }
   ]

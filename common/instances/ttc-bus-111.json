@@ -9,302 +9,174 @@
   "stops": [
     {
       "id": "14722",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.637963,
-        "longitude": -79.535215
-      }
+      "station_id": "ttc-station-kipling"
     },
     {
       "id": "2138",
-      "name": "Dundas St West at Acorn Ave",
-      "location": {
-        "latitude": 43.637518,
-        "longitude": -79.539041
-      }
+      "station_id": "ttc-stop-2137"
     },
     {
       "id": "5022",
-      "name": "Dundas St West at Poplar Ave",
-      "location": {
-        "latitude": 43.636297,
-        "longitude": -79.54012
-      }
+      "station_id": "ttc-stop-5022"
     },
     {
       "id": "2196",
-      "name": "Dundas St West at Wilmar Rd",
-      "location": {
-        "latitude": 43.634928,
-        "longitude": -79.541384
-      }
+      "station_id": "ttc-stop-2195"
     },
     {
       "id": "2184",
-      "name": "Dundas St West at Shaver Ave South",
-      "location": {
-        "latitude": 43.632336,
-        "longitude": -79.544636
-      }
+      "station_id": "ttc-stop-2184"
     },
     {
       "id": "2178",
-      "name": "Dundas St West at Paulart Dr",
-      "location": {
-        "latitude": 43.631321,
-        "longitude": -79.546629
-      }
+      "station_id": "ttc-stop-2178"
     },
     {
       "id": "2149",
-      "name": "Dundas St West at East Mall Cres",
-      "location": {
-        "latitude": 43.630726,
-        "longitude": -79.549041
-      }
+      "station_id": "ttc-stop-2149"
     },
     {
       "id": "2227",
-      "name": "The East Mall at Yarn Rd",
-      "location": {
-        "latitude": 43.632288,
-        "longitude": -79.553477
-      }
+      "station_id": "ttc-stop-2227"
     },
     {
       "id": "2211",
-      "name": "The East Mall at Gordon Park Dr",
-      "location": {
-        "latitude": 43.634103,
-        "longitude": -79.556423
-      }
+      "station_id": "ttc-stop-2211"
     },
     {
       "id": "2201",
-      "name": "The East Mall at Bloor St West",
-      "location": {
-        "latitude": 43.636832,
-        "longitude": -79.556401
-      }
+      "station_id": "ttc-stop-2201"
     },
     {
       "id": "15951",
-      "name": "The East Mall at Gibbs Rd North Side",
-      "location": {
-        "latitude": 43.63869,
-        "longitude": -79.556951
-      }
+      "station_id": "ttc-stop-15951"
     },
     {
       "id": "2220",
-      "name": "The East Mall at Valhalla Inn Rd North Side",
-      "location": {
-        "latitude": 43.641893,
-        "longitude": -79.557673
-      }
+      "station_id": "ttc-stop-2220"
     },
     {
       "id": "2214",
-      "name": "Opposite 366 The East Mall",
-      "location": {
-        "latitude": 43.64355,
-        "longitude": -79.558383
-      }
+      "station_id": "ttc-stop-2214"
     },
     {
       "id": "16455",
-      "name": "The East Mall and Cantle Path North Side",
-      "location": {
-        "latitude": 43.644279,
-        "longitude": -79.558646
-      }
+      "station_id": "ttc-stop-16455"
     },
     {
       "id": "2204",
-      "name": "The East Mall at Burnhamthorpe Rd",
-      "location": {
-        "latitude": 43.646093,
-        "longitude": -79.559717
-      }
+      "station_id": "ttc-stop-2204"
     },
     {
       "id": "2212",
-      "name": "The East Mall at Keane Ave North Side",
-      "location": {
-        "latitude": 43.649208,
-        "longitude": -79.560313
-      }
+      "station_id": "ttc-stop-2212"
     },
     {
       "id": "2205",
-      "name": "The East Mall at Capri Rd North Side",
-      "location": {
-        "latitude": 43.652678,
-        "longitude": -79.563094
-      }
+      "station_id": "ttc-stop-2205"
     },
     {
       "id": "2216",
-      "name": "The East Mall at Rathburn Rd",
-      "location": {
-        "latitude": 43.654763,
-        "longitude": -79.563999
-      }
+      "station_id": "ttc-stop-2216"
     },
     {
       "id": "2198",
-      "name": "615 The East Mall",
-      "location": {
-        "latitude": 43.657031,
-        "longitude": -79.566765
-      }
+      "station_id": "ttc-stop-2198"
     },
     {
       "id": "2223",
-      "name": "The East Mall at West Deane Park Dr",
-      "location": {
-        "latitude": 43.65915,
-        "longitude": -79.56893
-      }
+      "station_id": "ttc-stop-2223"
     },
     {
       "id": "2219",
-      "name": "The East Mall at Talgarth Rd",
-      "location": {
-        "latitude": 43.662526,
-        "longitude": -79.570449
-      }
+      "station_id": "ttc-stop-2219"
     },
     {
       "id": "2224",
-      "name": "The East Mall at West Deane Valley Rd",
-      "location": {
-        "latitude": 43.666704,
-        "longitude": -79.572201
-      }
+      "station_id": "ttc-stop-2224"
     },
     {
       "id": "10574",
-      "name": "Opposite 900 The East Mall",
-      "location": {
-        "latitude": 43.669751,
-        "longitude": -79.571728
-      }
+      "station_id": "ttc-stop-10574"
     },
     {
       "id": "2209",
-      "name": "The East Mall at Eglinton Ave West",
-      "location": {
-        "latitude": 43.671689,
-        "longitude": -79.571002
-      }
+      "station_id": "ttc-stop-2209"
     },
     {
       "id": "5610",
-      "name": "Martin Grove Rd at Eglinton Ave West North Side",
-      "location": {
-        "latitude": 43.674908,
-        "longitude": -79.563145
-      }
+      "station_id": "ttc-stop-5610"
     },
     {
       "id": "2865",
-      "name": "Martin Grove Rd at Richgrove Dr North Side",
-      "location": {
-        "latitude": 43.677322,
-        "longitude": -79.564238
-      }
+      "station_id": "ttc-stop-2865"
     },
     {
       "id": "2866",
-      "name": "Martin Grove Rd at Sedgeley Dr",
-      "location": {
-        "latitude": 43.679286,
-        "longitude": -79.565154
-      }
+      "station_id": "ttc-stop-2866"
     },
     {
       "id": "2835",
-      "name": "Longbourne Dr at Martin Grove Rd West Side",
-      "location": {
-        "latitude": 43.680803,
-        "longitude": -79.566618
-      }
+      "station_id": "ttc-stop-2835"
     },
     {
       "id": "2834",
-      "name": "44 Longbourne Dr",
-      "location": {
-        "latitude": 43.680204,
-        "longitude": -79.568671
-      }
+      "station_id": "ttc-stop-2834"
     },
     {
       "id": "2837",
-      "name": "Longbourne Dr at Redgrave Dr",
-      "location": {
-        "latitude": 43.67925,
-        "longitude": -79.570117
-      }
+      "station_id": "ttc-stop-2837"
     },
     {
       "id": "2838",
-      "name": "Longbourne Dr at Willowridge Rd",
-      "location": {
-        "latitude": 43.677937,
-        "longitude": -79.571914
-      }
+      "station_id": "ttc-stop-2838"
     },
     {
       "id": "3174",
-      "name": "Willowridge Rd at Richgrove Dr",
-      "location": {
-        "latitude": 43.675751,
-        "longitude": -79.568602
-      }
+      "station_id": "ttc-stop-3174"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-111:vehicle-01",
       "current_station": "2149",
       "next_station": "2227",
-      "value": 0.128,
+      "value": 0.317,
       "direction": "to Eglinton"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-111:vehicle-02",
       "current_station": "2205",
       "next_station": "2216",
-      "value": 0.701,
+      "value": 0.887,
       "direction": "to Eglinton"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-111:vehicle-03",
       "current_station": "5610",
       "next_station": "2865",
-      "value": 0.434,
+      "value": 0.487,
       "direction": "to Eglinton"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-111:vehicle-04",
       "current_station": "2865",
       "next_station": "5610",
-      "value": 0.566,
+      "value": 0.513,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-111:vehicle-05",
       "current_station": "2216",
       "next_station": "2205",
-      "value": 0.299,
+      "value": 0.113,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-111:vehicle-06",
       "current_station": "2227",
       "next_station": "2149",
-      "value": 0.872,
+      "value": 0.683,
       "direction": "to Kipling Station"
     }
   ]

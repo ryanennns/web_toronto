@@ -9,135 +9,75 @@
   "stops": [
     {
       "id": "7083911291",
-      "name": "Lawrence Station",
-      "location": {
-        "latitude": 43.7250655,
-        "longitude": -79.4023132
-      }
+      "station_id": "ttc-station-lawrence"
     },
     {
       "id": "956224003",
-      "name": "West side stop Yonge Street",
-      "location": {
-        "latitude": 43.7249265,
-        "longitude": -79.4024832
-      }
+      "station_id": "ttc-stop-956224003"
     },
     {
       "id": "956224000",
-      "name": "East side stop Yonge Street",
-      "location": {
-        "latitude": 43.725066,
-        "longitude": -79.4017858
-      }
+      "station_id": "ttc-stop-956224000"
     },
     {
       "id": "7045255353",
-      "name": "Weybourne Crescent",
-      "location": {
-        "latitude": 43.7257054,
-        "longitude": -79.3990104
-      }
+      "station_id": "ttc-stop-7045255353"
     },
     {
       "id": "7045255352",
-      "name": "Mount Pleasant Road",
-      "location": {
-        "latitude": 43.7260251,
-        "longitude": -79.3974953
-      }
+      "station_id": "ttc-stop-7045255352"
     },
     {
       "id": "7045255351",
-      "name": "Dinnick Crescent",
-      "location": {
-        "latitude": 43.7264304,
-        "longitude": -79.3955289
-      }
+      "station_id": "ttc-stop-7045255351"
     },
     {
       "id": "4334849701",
-      "name": "Ronan Avenue",
-      "location": {
-        "latitude": 43.7267346,
-        "longitude": -79.394016
-      }
+      "station_id": "ttc-stop-4334849701"
     },
     {
       "id": "1712745872",
-      "name": "Wanless Crescent (West)",
-      "location": {
-        "latitude": 43.7270903,
-        "longitude": -79.3922317
-      }
+      "station_id": "ttc-stop-1712745872"
     },
     {
       "id": "561066209",
-      "name": "Wanless Crescent (East)",
-      "location": {
-        "latitude": 43.7276543,
-        "longitude": -79.3896988
-      }
+      "station_id": "ttc-stop-561066209"
     },
     {
       "id": "4334854612",
-      "name": "Mildenhall Road",
-      "location": {
-        "latitude": 43.728299,
-        "longitude": -79.3866449
-      }
+      "station_id": "ttc-stop-4334854612"
     },
     {
       "id": "4334854841",
-      "name": "Bayview Avenue",
-      "location": {
-        "latitude": 43.7276536,
-        "longitude": -79.3832578
-      }
+      "station_id": "ttc-stop-4334854841"
     },
     {
       "id": "392155849",
-      "name": "Wood Avenue",
-      "location": {
-        "latitude": 43.7270715,
-        "longitude": -79.3820566
-      }
+      "station_id": "ttc-stop-392155849"
     },
     {
       "id": "392156338",
-      "name": "Dawlish Avenue",
-      "location": {
-        "latitude": 43.7243173,
-        "longitude": -79.3797518
-      }
+      "station_id": "ttc-stop-392156338"
     },
     {
       "id": "10262517778",
-      "name": "Wellness Way at Hospital Rd",
-      "location": {
-        "latitude": 43.7213775,
-        "longitude": -79.377767
-      }
+      "station_id": "ttc-stop-10262517778"
     },
     {
       "id": "10262517777",
-      "name": "Hospital Rd at Wellness Way",
-      "location": {
-        "latitude": 43.7217885,
-        "longitude": -79.3767974
-      }
+      "station_id": "ttc-stop-10262517777"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-124:vehicle-01",
       "current_station": "7045255353",
       "next_station": "7045255352",
       "value": 0.67,
       "direction": "to Sunnybrook Health Sciences Centre"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-124:vehicle-02",
       "current_station": "392155849",
       "next_station": "4334854841",
       "value": 0.33,

@@ -9,144 +9,76 @@
   "stops": [
     {
       "id": "14804",
-      "name": "Woodbine Station",
-      "location": {
-        "latitude": 43.68644,
-        "longitude": -79.312471
-      }
+      "station_id": "ttc-station-woodbine"
     },
     {
       "id": "3200",
-      "name": "Woodbine Ave at Milverton Blvd",
-      "location": {
-        "latitude": 43.688716,
-        "longitude": -79.313974
-      }
+      "station_id": "ttc-stop-3200"
     },
     {
       "id": "3203",
-      "name": "Woodbine Ave at Sammon Ave",
-      "location": {
-        "latitude": 43.69101,
-        "longitude": -79.314957
-      }
+      "station_id": "ttc-stop-3203"
     },
     {
       "id": "3199",
-      "name": "Woodbine Ave at Lumsden Ave",
-      "location": {
-        "latitude": 43.692652,
-        "longitude": -79.31567
-      }
+      "station_id": "ttc-stop-3199"
     },
     {
       "id": "3196",
-      "name": "Woodbine Ave at Barker Ave",
-      "location": {
-        "latitude": 43.694244,
-        "longitude": -79.316363
-      }
+      "station_id": "ttc-stop-3196"
     },
     {
       "id": "3198",
-      "name": "Woodbine Ave at Cosburn Ave",
-      "location": {
-        "latitude": 43.696303,
-        "longitude": -79.31725
-      }
+      "station_id": "ttc-stop-3198"
     },
     {
       "id": "8908",
-      "name": "Woodbine Ave at Bracebridge Ave North Side",
-      "location": {
-        "latitude": 43.69795,
-        "longitude": -79.317958
-      }
+      "station_id": "ttc-stop-8908"
     },
     {
       "id": "8907",
-      "name": "Woodbine Ave at O'Connor Dr",
-      "location": {
-        "latitude": 43.699991,
-        "longitude": -79.318853
-      }
+      "station_id": "ttc-stop-8907"
     },
     {
       "id": "5930",
-      "name": "O'Connor Dr at Glenwood Cres",
-      "location": {
-        "latitude": 43.702345,
-        "longitude": -79.315985
-      }
+      "station_id": "ttc-stop-5930"
     },
     {
       "id": "8079",
-      "name": "Sandra Rd at St Clair Ave East",
-      "location": {
-        "latitude": 43.704867,
-        "longitude": -79.314217
-      }
+      "station_id": "ttc-stop-8079"
     },
     {
       "id": "16327",
-      "name": "St Clair Ave East at Marilyn Cres West Side",
-      "location": {
-        "latitude": 43.704919,
-        "longitude": -79.316768
-      }
+      "station_id": "ttc-stop-16327"
     },
     {
       "id": "8140",
-      "name": "St Clair Ave East at Denvale Rd",
-      "location": {
-        "latitude": 43.704594,
-        "longitude": -79.318304
-      }
+      "station_id": "ttc-stop-8140"
     },
     {
       "id": "8023",
-      "name": "Parkview Hill Cres at Woodbine Heights Blvd",
-      "location": {
-        "latitude": 43.704508,
-        "longitude": -79.320606
-      }
+      "station_id": "ttc-stop-8023"
     },
     {
       "id": "8020",
-      "name": "Parkview Hill Cres at Elswick Rd",
-      "location": {
-        "latitude": 43.704685,
-        "longitude": -79.323105
-      }
+      "station_id": "ttc-stop-8020"
     },
     {
       "id": "8017",
-      "name": "Parkview Hill Cres at Alder Rd",
-      "location": {
-        "latitude": 43.703778,
-        "longitude": -79.325212
-      }
+      "station_id": "ttc-stop-8017"
     },
     {
       "id": "8019",
-      "name": "Parkview Hill Cres at Aspen Ave (South)",
-      "location": {
-        "latitude": 43.703603,
-        "longitude": -79.328292
-      }
+      "station_id": "ttc-stop-8019"
     },
     {
       "id": "8018",
-      "name": "Parkview Hill Cres at Aspen Ave (North) East Side",
-      "location": {
-        "latitude": 43.704395,
-        "longitude": -79.328255
-      }
+      "station_id": "ttc-stop-8018"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-93:vehicle-01",
       "current_station": "8018",
       "next_station": "8019",
       "value": 0.0,

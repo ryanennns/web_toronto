@@ -9,122 +9,70 @@
   "stops": [
     {
       "id": "14700",
-      "name": "Jane Station",
-      "location": {
-        "latitude": 43.649911,
-        "longitude": -79.484072
-      }
+      "station_id": "ttc-station-jane"
     },
     {
       "id": "577",
-      "name": "Bloor St West at Riverview Gardens",
-      "location": {
-        "latitude": 43.648688,
-        "longitude": -79.485483
-      }
+      "station_id": "ttc-stop-577"
     },
     {
       "id": "16386",
-      "name": "Bloor St West at Brule Terrace",
-      "location": {
-        "latitude": 43.647842,
-        "longitude": -79.489342
-      }
+      "station_id": "ttc-stop-16386"
     },
     {
       "id": "523",
-      "name": "Bloor St West at Old Mill Trail",
-      "location": {
-        "latitude": 43.649585,
-        "longitude": -79.495066
-      }
+      "station_id": "ttc-stop-523"
     },
     {
       "id": "16408",
-      "name": "Bloor St West at The Kingsway West Side",
-      "location": {
-        "latitude": 43.650065,
-        "longitude": -79.499803
-      }
+      "station_id": "ttc-stop-16408"
     },
     {
       "id": "16407",
-      "name": "Bloor St West at Prince Edward Dr",
-      "location": {
-        "latitude": 43.648823,
-        "longitude": -79.505278
-      }
+      "station_id": "ttc-stop-16407"
     },
     {
       "id": "16406",
-      "name": "Bloor St West at Royal York Rd",
-      "location": {
-        "latitude": 43.647491,
-        "longitude": -79.511164
-      }
+      "station_id": "ttc-stop-16406"
     },
     {
       "id": "15892",
-      "name": "Bloor St West at Montgomery Rd West Side",
-      "location": {
-        "latitude": 43.646671,
-        "longitude": -79.51522
-      }
+      "station_id": "ttc-stop-15892"
     },
     {
       "id": "487",
-      "name": "Bloor St West at Aberfoyle Cres",
-      "location": {
-        "latitude": 43.64582,
-        "longitude": -79.51879
-      }
+      "station_id": "ttc-stop-487"
     },
     {
       "id": "11999",
-      "name": "Bloor St West at Islington Ave",
-      "location": {
-        "latitude": 43.644845,
-        "longitude": -79.52317
-      }
+      "station_id": "ttc-stop-11999"
     },
     {
       "id": "590",
-      "name": "3700 Bloor St West at Resurrection Rd",
-      "location": {
-        "latitude": 43.643174,
-        "longitude": -79.530639
-      }
+      "station_id": "ttc-stop-590"
     },
     {
       "id": "12130",
-      "name": "West Service Rd at St Albans Rd",
-      "location": {
-        "latitude": 43.639282,
-        "longitude": -79.534872
-      }
+      "station_id": "ttc-stop-12130"
     },
     {
       "id": "14719",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.637582,
-        "longitude": -79.535677
-      }
+      "station_id": "ttc-station-kipling"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-149:vehicle-01",
       "current_station": "16406",
       "next_station": "15892",
-      "value": 0.067,
+      "value": 0.163,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-149:vehicle-02",
       "current_station": "15892",
       "next_station": "16406",
-      "value": 0.933,
+      "value": 0.837,
       "direction": "to Jane Station"
     }
   ]

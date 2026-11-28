@@ -9,217 +9,121 @@
   "stops": [
     {
       "id": "14810",
-      "name": "York Mills Station",
-      "location": {
-        "latitude": 43.745263,
-        "longitude": -79.406583
-      }
+      "station_id": "ttc-station-york-mills"
     },
     {
       "id": "11333",
-      "name": "York Mills Rd at Old York Mills Rd",
-      "location": {
-        "latitude": 43.744177,
-        "longitude": -79.404398
-      }
+      "station_id": "ttc-stop-11333"
     },
     {
       "id": "3264",
-      "name": "York Mills Rd at York Ridge Rd",
-      "location": {
-        "latitude": 43.744189,
-        "longitude": -79.401756
-      }
+      "station_id": "ttc-stop-3264"
     },
     {
       "id": "3260",
-      "name": "York Mills Rd at Hedgewood Rd East Side",
-      "location": {
-        "latitude": 43.744875,
-        "longitude": -79.398732
-      }
+      "station_id": "ttc-stop-3260"
     },
     {
       "id": "8398",
-      "name": "Upper Highland Cres at Munro Blvd",
-      "location": {
-        "latitude": 43.746221,
-        "longitude": -79.396657
-      }
+      "station_id": "ttc-stop-8398"
     },
     {
       "id": "8399",
-      "name": "Upper Highland Cres at Owen Blvd",
-      "location": {
-        "latitude": 43.748354,
-        "longitude": -79.397492
-      }
+      "station_id": "ttc-stop-8399"
     },
     {
       "id": "8373",
-      "name": "Tournament Dr at Upper Highland Cres West Side",
-      "location": {
-        "latitude": 43.750932,
-        "longitude": -79.399008
-      }
+      "station_id": "ttc-stop-8373"
     },
     {
       "id": "8372",
-      "name": "Tournament Dr at The Links Rd",
-      "location": {
-        "latitude": 43.750696,
-        "longitude": -79.401724
-      }
+      "station_id": "ttc-stop-8372"
     },
     {
       "id": "8342",
-      "name": "The Links Rd at Lord Seaton Rd",
-      "location": {
-        "latitude": 43.752371,
-        "longitude": -79.401446
-      }
+      "station_id": "ttc-stop-8342"
     },
     {
       "id": "7955",
-      "name": "Lord Seaton Rd at Upper Canada Dr",
-      "location": {
-        "latitude": 43.753327,
-        "longitude": -79.404577
-      }
+      "station_id": "ttc-stop-7955"
     },
     {
       "id": "8389",
-      "name": "Upper Canada Dr at Aldershot Cres",
-      "location": {
-        "latitude": 43.754477,
-        "longitude": -79.404327
-      }
+      "station_id": "ttc-stop-8389"
     },
     {
       "id": "8391",
-      "name": "89 Upper Canada Dr",
-      "location": {
-        "latitude": 43.75529,
-        "longitude": -79.403402
-      }
+      "station_id": "ttc-stop-8391"
     },
     {
       "id": "8396",
-      "name": "Upper Canada Dr at Normandale Cres (West)",
-      "location": {
-        "latitude": 43.756371,
-        "longitude": -79.401439
-      }
+      "station_id": "ttc-stop-8396"
     },
     {
       "id": "8392",
-      "name": "Upper Canada Dr at Fairmeadow Ave",
-      "location": {
-        "latitude": 43.757865,
-        "longitude": -79.399397
-      }
+      "station_id": "ttc-stop-8392"
     },
     {
       "id": "8402",
-      "name": "Upper Canada Dr at Lord Seaton Rd East Side",
-      "location": {
-        "latitude": 43.759698,
-        "longitude": -79.396086
-      }
+      "station_id": "ttc-stop-8402"
     },
     {
       "id": "7984",
-      "name": "Montressor Dr at Troon Crt",
-      "location": {
-        "latitude": 43.75865,
-        "longitude": -79.392075
-      }
+      "station_id": "ttc-stop-7984"
     },
     {
       "id": "8370",
-      "name": "Toba Dr at Montressor Dr East Side",
-      "location": {
-        "latitude": 43.757312,
-        "longitude": -79.39135
-      }
+      "station_id": "ttc-stop-8370"
     },
     {
       "id": "8368",
-      "name": "Toba Dr at Fifeshire Rd",
-      "location": {
-        "latitude": 43.756228,
-        "longitude": -79.390007
-      }
+      "station_id": "ttc-stop-8368"
     },
     {
       "id": "7754",
-      "name": "73 Fifeshire Rd",
-      "location": {
-        "latitude": 43.758551,
-        "longitude": -79.389056
-      }
+      "station_id": "ttc-stop-7754"
     },
     {
       "id": "7755",
-      "name": "Fifeshire Rd at Caldy Crt North Side",
-      "location": {
-        "latitude": 43.760185,
-        "longitude": -79.388493
-      }
+      "station_id": "ttc-stop-7755"
     },
     {
       "id": "7592",
-      "name": "Carluke Cres at Fifeshire Rd (East) West Side",
-      "location": {
-        "latitude": 43.760717,
-        "longitude": -79.388573
-      }
+      "station_id": "ttc-stop-7592"
     },
     {
       "id": "7589",
-      "name": "32 Carluke Cres",
-      "location": {
-        "latitude": 43.760901,
-        "longitude": -79.390001
-      }
+      "station_id": "ttc-stop-7589"
     },
     {
       "id": "7588",
-      "name": "14 Carluke Cres",
-      "location": {
-        "latitude": 43.760454,
-        "longitude": -79.391653
-      }
+      "station_id": "ttc-stop-7588"
     },
     {
       "id": "7591",
-      "name": "Carluke Cres at Fifeshire Rd (West)",
-      "location": {
-        "latitude": 43.759914,
-        "longitude": -79.389549
-      }
+      "station_id": "ttc-stop-7591"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-78:vehicle-01",
       "current_station": "8373",
       "next_station": "8372",
-      "value": 0.588,
+      "value": 0.846,
       "direction": "to Bayview"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-78:vehicle-02",
       "current_station": "7591",
       "next_station": "7588",
       "value": 0.0,
       "direction": "to York Mills Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-78:vehicle-03",
       "current_station": "8372",
       "next_station": "8373",
-      "value": 0.412,
+      "value": 0.154,
       "direction": "to York Mills Station"
     }
   ]

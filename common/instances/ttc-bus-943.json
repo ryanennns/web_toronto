@@ -9,143 +9,91 @@
   "stops": [
     {
       "id": "16393",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.731995,
-        "longitude": -79.262851
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16912",
-      "name": "Tara Mooregate",
-      "location": {
-        "latitude": 43.742683,
-        "longitude": -79.267034
-      }
+      "station_id": "ttc-stop-16912"
     },
     {
       "id": "16914",
-      "name": "Lawrence East",
-      "location": {
-        "latitude": 43.74964,
-        "longitude": -79.269965
-      }
+      "station_id": "ttc-stop-16914"
     },
     {
       "id": "16916",
-      "name": "Ellesmere",
-      "location": {
-        "latitude": 43.766819,
-        "longitude": -79.27646
-      }
+      "station_id": "ttc-stop-16916"
     },
     {
       "id": "16377",
-      "name": "Kennedy Rd at Ellesmere Rd North Side",
-      "location": {
-        "latitude": 43.7665,
-        "longitude": -79.281074
-      }
+      "station_id": "ttc-stop-16377"
     },
     {
       "id": "4094",
-      "name": "Kennedy Rd at Antrim Cres",
-      "location": {
-        "latitude": 43.771564,
-        "longitude": -79.282938
-      }
+      "station_id": "ttc-stop-4094"
     },
     {
       "id": "4127",
-      "name": "Kennedy Rd at Village Green Sq North Side",
-      "location": {
-        "latitude": 43.777591,
-        "longitude": -79.285448
-      }
+      "station_id": "ttc-stop-4127"
     },
     {
       "id": "4121",
-      "name": "Kennedy Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.783126,
-        "longitude": -79.287936
-      }
+      "station_id": "ttc-stop-4121"
     },
     {
       "id": "4081",
-      "name": "Kennedy Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.801081,
-        "longitude": -79.296199
-      }
+      "station_id": "ttc-stop-4081"
     },
     {
       "id": "11562",
-      "name": "Kennedy Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.811954,
-        "longitude": -79.301706
-      }
+      "station_id": "ttc-stop-11562"
     },
     {
       "id": "10511",
-      "name": "Kennedy Rd at Steeles Ave East",
-      "location": {
-        "latitude": 43.823521,
-        "longitude": -79.3068
-      }
+      "station_id": "ttc-stop-10511"
     },
     {
       "id": "10478",
-      "name": "Steeles Ave East at Milliken GO Station",
-      "location": {
-        "latitude": 43.824582,
-        "longitude": -79.302567
-      }
+      "station_id": "ttc-stop-10478"
     },
     {
       "id": "11251",
-      "name": "Midland Ave at Steeles Ave East South Side",
-      "location": {
-        "latitude": 43.825426,
-        "longitude": -79.297157
-      }
+      "station_id": "ttc-stop-11251"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-943:vehicle-01",
       "current_station": "16914",
       "next_station": "16916",
-      "value": 0.167,
+      "value": 0.187,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-943:vehicle-02",
       "current_station": "4121",
       "next_station": "4081",
-      "value": 0.378,
+      "value": 0.388,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-943:vehicle-03",
       "current_station": "11251",
       "next_station": "10478",
       "value": 0.0,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-943:vehicle-04",
       "current_station": "4081",
       "next_station": "4121",
-      "value": 0.622,
+      "value": 0.612,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-943:vehicle-05",
       "current_station": "16916",
       "next_station": "16914",
-      "value": 0.833,
+      "value": 0.813,
       "direction": "to Kennedy Station - Platform B"
     }
   ]

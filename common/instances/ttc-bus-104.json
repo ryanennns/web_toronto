@@ -9,257 +9,141 @@
   "stops": [
     {
       "id": "14653",
-      "name": "Sheppard West Station",
-      "location": {
-        "latitude": 43.749659,
-        "longitude": -79.462575
-      }
+      "station_id": "ttc-station-sheppard-west"
     },
     {
       "id": "11876",
-      "name": "Sheppard Ave West at Banting Ave",
-      "location": {
-        "latitude": 43.750818,
-        "longitude": -79.460115
-      }
+      "station_id": "ttc-stop-11876"
     },
     {
       "id": "11877",
-      "name": "Wilson Heights Blvd at Sheppard Ave West North Side",
-      "location": {
-        "latitude": 43.752189,
-        "longitude": -79.457006
-      }
+      "station_id": "ttc-stop-11877"
     },
     {
       "id": "8896",
-      "name": "Wilson Heights Blvd at Codsell Ave",
-      "location": {
-        "latitude": 43.753614,
-        "longitude": -79.45827
-      }
+      "station_id": "ttc-stop-8896"
     },
     {
       "id": "8905",
-      "name": "Wilson Heights Blvd at Waterloo Ave",
-      "location": {
-        "latitude": 43.75522,
-        "longitude": -79.459703
-      }
+      "station_id": "ttc-stop-8905"
     },
     {
       "id": "8894",
-      "name": "Wilson Heights Blvd at Brighton Ave",
-      "location": {
-        "latitude": 43.756632,
-        "longitude": -79.46094
-      }
+      "station_id": "ttc-stop-8894"
     },
     {
       "id": "8895",
-      "name": "Wilson Heights Blvd at Clifton Ave",
-      "location": {
-        "latitude": 43.758743,
-        "longitude": -79.462791
-      }
+      "station_id": "ttc-stop-8895"
     },
     {
       "id": "9155",
-      "name": "Kennard Ave at William R Allen Rd",
-      "location": {
-        "latitude": 43.759523,
-        "longitude": -79.464436
-      }
+      "station_id": "ttc-stop-9155"
     },
     {
       "id": "1645",
-      "name": "William R Allen Rd at Overbrook Pl",
-      "location": {
-        "latitude": 43.760867,
-        "longitude": -79.464927
-      }
+      "station_id": "ttc-stop-1645"
     },
     {
       "id": "983",
-      "name": "Dufferin St at Stanstead Dr",
-      "location": {
-        "latitude": 43.763075,
-        "longitude": -79.465455
-      }
+      "station_id": "ttc-stop-983"
     },
     {
       "id": "11341",
-      "name": "Opposite 4400 Dufferin St",
-      "location": {
-        "latitude": 43.765369,
-        "longitude": -79.465972
-      }
+      "station_id": "ttc-stop-11341"
     },
     {
       "id": "980",
-      "name": "Dufferin St at Finch Ave West",
-      "location": {
-        "latitude": 43.768709,
-        "longitude": -79.466643
-      }
+      "station_id": "ttc-stop-980"
     },
     {
       "id": "9506",
-      "name": "715 Finch Ave West",
-      "location": {
-        "latitude": 43.769727,
-        "longitude": -79.462373
-      }
+      "station_id": "ttc-stop-9506"
     },
     {
       "id": "3184",
-      "name": "Wilmington Ave at Purdon Dr",
-      "location": {
-        "latitude": 43.767875,
-        "longitude": -79.459821
-      }
+      "station_id": "ttc-stop-3184"
     },
     {
       "id": "16364",
-      "name": "Wilmington Ave at Arlstan Dr",
-      "location": {
-        "latitude": 43.765354,
-        "longitude": -79.45841
-      }
+      "station_id": "ttc-stop-16364"
     },
     {
       "id": "3183",
-      "name": "Wilmington Ave at Overbrook Pl",
-      "location": {
-        "latitude": 43.762891,
-        "longitude": -79.456989
-      }
+      "station_id": "ttc-stop-3183"
     },
     {
       "id": "3179",
-      "name": "Wilmington Ave at Combe Ave",
-      "location": {
-        "latitude": 43.759692,
-        "longitude": -79.455693
-      }
+      "station_id": "ttc-stop-3179"
     },
     {
       "id": "3186",
-      "name": "Wilmington Ave at Searle Ave",
-      "location": {
-        "latitude": 43.757376,
-        "longitude": -79.454731
-      }
+      "station_id": "ttc-stop-3186"
     },
     {
       "id": "3177",
-      "name": "Wilmington Ave at Codsell Ave",
-      "location": {
-        "latitude": 43.755325,
-        "longitude": -79.45387
-      }
+      "station_id": "ttc-stop-3177"
     },
     {
       "id": "3187",
-      "name": "Wilmington Ave at Sheppard Ave West",
-      "location": {
-        "latitude": 43.752832,
-        "longitude": -79.452277
-      }
+      "station_id": "ttc-stop-3187"
     },
     {
       "id": "2473",
-      "name": "Faywood Blvd at Reiner Rd",
-      "location": {
-        "latitude": 43.749763,
-        "longitude": -79.450397
-      }
+      "station_id": "ttc-stop-2473"
     },
     {
       "id": "2464",
-      "name": "Faywood Blvd at Bainbridge Ave",
-      "location": {
-        "latitude": 43.74825,
-        "longitude": -79.449868
-      }
+      "station_id": "ttc-stop-2464"
     },
     {
       "id": "2461",
-      "name": "Faywood Blvd at Joel Swirsky Blvd South Side",
-      "location": {
-        "latitude": 43.745325,
-        "longitude": -79.449224
-      }
+      "station_id": "ttc-stop-2461"
     },
     {
       "id": "2466",
-      "name": "Faywood Blvd at Clanton Park Rd",
-      "location": {
-        "latitude": 43.743861,
-        "longitude": -79.448893
-      }
+      "station_id": "ttc-stop-2466"
     },
     {
       "id": "2467",
-      "name": "Faywood Blvd at Dresden Rd",
-      "location": {
-        "latitude": 43.741404,
-        "longitude": -79.448055
-      }
+      "station_id": "ttc-stop-2467"
     },
     {
       "id": "2468",
-      "name": "Faywood Blvd at Faith Ave",
-      "location": {
-        "latitude": 43.739215,
-        "longitude": -79.447563
-      }
+      "station_id": "ttc-stop-2468"
     },
     {
       "id": "2470",
-      "name": "Faywood Blvd at Goodwill Ave",
-      "location": {
-        "latitude": 43.737002,
-        "longitude": -79.447053
-      }
+      "station_id": "ttc-stop-2470"
     },
     {
       "id": "2462",
-      "name": "Faywood Blvd at Ansford Ave",
-      "location": {
-        "latitude": 43.735933,
-        "longitude": -79.446771
-      }
+      "station_id": "ttc-stop-2462"
     },
     {
       "id": "15465",
-      "name": "Wilson Station",
-      "location": {
-        "latitude": 43.734735,
-        "longitude": -79.450865
-      }
+      "station_id": "ttc-station-wilson"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-104:vehicle-01",
       "current_station": "11341",
       "next_station": "980",
-      "value": 0.602,
+      "value": 0.55,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-104:vehicle-02",
       "current_station": "15465",
       "next_station": "2462",
       "value": 0.0,
       "direction": "to Sheppard West Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-104:vehicle-03",
       "current_station": "980",
       "next_station": "11341",
-      "value": 0.398,
+      "value": 0.45,
       "direction": "to Sheppard West Station"
     }
   ]

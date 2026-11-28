@@ -9,487 +9,251 @@
   "stops": [
     {
       "id": "1375",
-      "name": "Neilson Rd at Crow Trail",
-      "location": {
-        "latitude": 43.812353,
-        "longitude": -79.225946
-      }
+      "station_id": "ttc-stop-1375"
     },
     {
       "id": "868",
-      "name": "Crow Trail at McGinty Pl",
-      "location": {
-        "latitude": 43.813581,
-        "longitude": -79.2284
-      }
+      "station_id": "ttc-stop-868"
     },
     {
       "id": "867",
-      "name": "Crow Trail at Baldoon Rd",
-      "location": {
-        "latitude": 43.813546,
-        "longitude": -79.231021
-      }
+      "station_id": "ttc-stop-867"
     },
     {
       "id": "75",
-      "name": "Baldoon Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.815102,
-        "longitude": -79.232194
-      }
+      "station_id": "ttc-stop-75"
     },
     {
       "id": "11548",
-      "name": "Finchdene Sq (East) at Finchdene Sq (South)",
-      "location": {
-        "latitude": 43.817144,
-        "longitude": -79.23213
-      }
+      "station_id": "ttc-stop-11548"
     },
     {
       "id": "11549",
-      "name": "Finchdene Sq at Torham Pl",
-      "location": {
-        "latitude": 43.819525,
-        "longitude": -79.233091
-      }
+      "station_id": "ttc-stop-11549"
     },
     {
       "id": "11550",
-      "name": "257 Finchdene Sq",
-      "location": {
-        "latitude": 43.82111,
-        "longitude": -79.23489
-      }
+      "station_id": "ttc-stop-11550"
     },
     {
       "id": "11551",
-      "name": "Finchdene Sq at Pullman Crt",
-      "location": {
-        "latitude": 43.820512,
-        "longitude": -79.23776
-      }
+      "station_id": "ttc-stop-11551"
     },
     {
       "id": "11552",
-      "name": "Newgale Gate at Finchdene Sq West Side",
-      "location": {
-        "latitude": 43.818881,
-        "longitude": -79.238096
-      }
+      "station_id": "ttc-stop-11552"
     },
     {
       "id": "16022",
-      "name": "Tapscott Rd at Newgale Gate South Side",
-      "location": {
-        "latitude": 43.818131,
-        "longitude": -79.239856
-      }
+      "station_id": "ttc-stop-16022"
     },
     {
       "id": "11554",
-      "name": "Tapscott Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.814413,
-        "longitude": -79.237381
-      }
+      "station_id": "ttc-stop-11554"
     },
     {
       "id": "2562",
-      "name": "5600 Finch Ave East",
-      "location": {
-        "latitude": 43.813699,
-        "longitude": -79.240113
-      }
+      "station_id": "ttc-stop-2562"
     },
     {
       "id": "2526",
-      "name": "Finch Ave East at Markham Rd",
-      "location": {
-        "latitude": 43.813199,
-        "longitude": -79.242764
-      }
+      "station_id": "ttc-stop-2526"
     },
     {
       "id": "11345",
-      "name": "5310 Finch Ave East",
-      "location": {
-        "latitude": 43.811532,
-        "longitude": -79.250495
-      }
+      "station_id": "ttc-stop-11345"
     },
     {
       "id": "2560",
-      "name": "Finch Ave East at Tiffield Rd",
-      "location": {
-        "latitude": 43.811034,
-        "longitude": -79.252626
-      }
+      "station_id": "ttc-stop-2560"
     },
     {
       "id": "2533",
-      "name": "Finch Ave East at Middlefield Rd",
-      "location": {
-        "latitude": 43.810081,
-        "longitude": -79.257463
-      }
+      "station_id": "ttc-stop-2533"
     },
     {
       "id": "2545",
-      "name": "Finch Ave East at Sandhurst Cir (East)",
-      "location": {
-        "latitude": 43.809001,
-        "longitude": -79.262558
-      }
+      "station_id": "ttc-stop-2545"
     },
     {
       "id": "2529",
-      "name": "Finch Ave East at McCowan Rd",
-      "location": {
-        "latitude": 43.808227,
-        "longitude": -79.26627
-      }
+      "station_id": "ttc-stop-2529"
     },
     {
       "id": "2548",
-      "name": "Finch Ave East at Sandhurst Cir (West)",
-      "location": {
-        "latitude": 43.807357,
-        "longitude": -79.270215
-      }
+      "station_id": "ttc-stop-2548"
     },
     {
       "id": "11332",
-      "name": "4640 Finch Ave East",
-      "location": {
-        "latitude": 43.806496,
-        "longitude": -79.273956
-      }
+      "station_id": "ttc-stop-11332"
     },
     {
       "id": "2498",
-      "name": "Finch Ave East at Brimley Rd",
-      "location": {
-        "latitude": 43.80588,
-        "longitude": -79.277127
-      }
+      "station_id": "ttc-stop-2498"
     },
     {
       "id": "2483",
-      "name": "Finch Ave East at Alexmuir Blvd",
-      "location": {
-        "latitude": 43.804819,
-        "longitude": -79.282003
-      }
+      "station_id": "ttc-stop-2483"
     },
     {
       "id": "2535",
-      "name": "Finch Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.803931,
-        "longitude": -79.286077
-      }
+      "station_id": "ttc-stop-2535"
     },
     {
       "id": "2486",
-      "name": "Finch Ave East at Baylawn Dr",
-      "location": {
-        "latitude": 43.803284,
-        "longitude": -79.28868
-      }
+      "station_id": "ttc-stop-2486"
     },
     {
       "id": "10659",
-      "name": "Finch Ave East at Milliken Blvd",
-      "location": {
-        "latitude": 43.801965,
-        "longitude": -79.294139
-      }
+      "station_id": "ttc-stop-10659"
     },
     {
       "id": "2515",
-      "name": "Finch Ave East at Kennedy Rd",
-      "location": {
-        "latitude": 43.801487,
-        "longitude": -79.29616
-      }
+      "station_id": "ttc-stop-2515"
     },
     {
       "id": "2571",
-      "name": "Finch Ave East at Wayside Ave",
-      "location": {
-        "latitude": 43.80065,
-        "longitude": -79.299471
-      }
+      "station_id": "ttc-stop-2571"
     },
     {
       "id": "2568",
-      "name": "Finch Ave East at Opposite Walkway East of Birchmount Rd",
-      "location": {
-        "latitude": 43.799792,
-        "longitude": -79.303031
-      }
+      "station_id": "ttc-stop-2568"
     },
     {
       "id": "2491",
-      "name": "Finch Ave East at Birchmount Rd",
-      "location": {
-        "latitude": 43.799172,
-        "longitude": -79.305756
-      }
+      "station_id": "ttc-stop-2491"
     },
     {
       "id": "2553",
-      "name": "Opposite 3501 Finch Ave East - St Aidan",
-      "location": {
-        "latitude": 43.798192,
-        "longitude": -79.309772
-      }
+      "station_id": "ttc-stop-2553"
     },
     {
       "id": "2495",
-      "name": "Finch Ave East at Bridletowne Circle (East)",
-      "location": {
-        "latitude": 43.797673,
-        "longitude": -79.312116
-      }
+      "station_id": "ttc-stop-2495"
     },
     {
       "id": "2570",
-      "name": "Finch Ave East at Warden Ave",
-      "location": {
-        "latitude": 43.79697,
-        "longitude": -79.315476
-      }
+      "station_id": "ttc-stop-2570"
     },
     {
       "id": "2496",
-      "name": "Finch Ave East at Bridletowne Circle (West)",
-      "location": {
-        "latitude": 43.796055,
-        "longitude": -79.319098
-      }
+      "station_id": "ttc-stop-2496"
     },
     {
       "id": "2531",
-      "name": "Finch Ave East at Walkway to Huntingdale Blvd",
-      "location": {
-        "latitude": 43.795052,
-        "longitude": -79.323292
-      }
+      "station_id": "ttc-stop-2531"
     },
     {
       "id": "2539",
-      "name": "Finch Ave East at Pharmacy Ave",
-      "location": {
-        "latitude": 43.794498,
-        "longitude": -79.325792
-      }
+      "station_id": "ttc-stop-2539"
     },
     {
       "id": "2566",
-      "name": "Finch Ave East at Victoria Park Ave",
-      "location": {
-        "latitude": 43.793308,
-        "longitude": -79.331145
-      }
+      "station_id": "ttc-stop-2566"
     },
     {
       "id": "2503",
-      "name": "Finch Ave East at Cherokee Blvd",
-      "location": {
-        "latitude": 43.793549,
-        "longitude": -79.336707
-      }
+      "station_id": "ttc-stop-2503"
     },
     {
       "id": "2549",
-      "name": "Finch Ave East at Au Large Blvd - Seneca Polytechnic",
-      "location": {
-        "latitude": 43.793985,
-        "longitude": -79.349573
-      }
+      "station_id": "ttc-stop-2549"
     },
     {
       "id": "2552",
-      "name": "Finch Ave East at Skymark Dr",
-      "location": {
-        "latitude": 43.793347,
-        "longitude": -79.352074
-      }
+      "station_id": "ttc-stop-2552"
     },
     {
       "id": "9617",
-      "name": "Finch Ave East at Don Mills Rd West Side",
-      "location": {
-        "latitude": 43.792602,
-        "longitude": -79.355799
-      }
+      "station_id": "ttc-stop-9617"
     },
     {
       "id": "2492",
-      "name": "Finch Ave East at Brahms Ave",
-      "location": {
-        "latitude": 43.792108,
-        "longitude": -79.357897
-      }
+      "station_id": "ttc-stop-2492"
     },
     {
       "id": "2521",
-      "name": "Finch Ave East at Liszt Gate",
-      "location": {
-        "latitude": 43.790982,
-        "longitude": -79.362961
-      }
+      "station_id": "ttc-stop-2521"
     },
     {
       "id": "2544",
-      "name": "Finch Ave East at Ravel Rd",
-      "location": {
-        "latitude": 43.790454,
-        "longitude": -79.365186
-      }
+      "station_id": "ttc-stop-2544"
     },
     {
       "id": "2519",
-      "name": "Finch Ave East at Leslie St - Old Cummer GO Station",
-      "location": {
-        "latitude": 43.790162,
-        "longitude": -79.369075
-      }
+      "station_id": "ttc-stop-2519"
     },
     {
       "id": "2540",
-      "name": "Finch Ave East at Pineway Blvd",
-      "location": {
-        "latitude": 43.789319,
-        "longitude": -79.373112
-      }
+      "station_id": "ttc-stop-2540"
     },
     {
       "id": "2542",
-      "name": "636 Finch Ave East (Plaza)",
-      "location": {
-        "latitude": 43.787631,
-        "longitude": -79.380817
-      }
+      "station_id": "ttc-stop-2542"
     },
     {
       "id": "2536",
-      "name": "Finch Ave East at Page Ave West Side",
-      "location": {
-        "latitude": 43.786782,
-        "longitude": -79.384733
-      }
+      "station_id": "ttc-stop-2536"
     },
     {
       "id": "2563",
-      "name": "Finch Ave East at Tollerton Ave",
-      "location": {
-        "latitude": 43.786413,
-        "longitude": -79.386577
-      }
+      "station_id": "ttc-stop-2563"
     },
     {
       "id": "2511",
-      "name": "Finch Ave East at Gaspe Rd",
-      "location": {
-        "latitude": 43.785871,
-        "longitude": -79.388957
-      }
+      "station_id": "ttc-stop-2511"
     },
     {
       "id": "9127",
-      "name": "Finch Ave East at Bayview Ave",
-      "location": {
-        "latitude": 43.785219,
-        "longitude": -79.391751
-      }
+      "station_id": "ttc-stop-9127"
     },
     {
       "id": "2576",
-      "name": "Finch Ave East at Winlock Park",
-      "location": {
-        "latitude": 43.784179,
-        "longitude": -79.395886
-      }
+      "station_id": "ttc-stop-2576"
     },
     {
       "id": "2528",
-      "name": "Finch Ave East at Maxome Ave",
-      "location": {
-        "latitude": 43.783459,
-        "longitude": -79.399176
-      }
+      "station_id": "ttc-stop-2528"
     },
     {
       "id": "2573",
-      "name": "Finch Ave East at Wilfred Ave",
-      "location": {
-        "latitude": 43.782881,
-        "longitude": -79.401773
-      }
+      "station_id": "ttc-stop-2573"
     },
     {
       "id": "2523",
-      "name": "Finch Ave East at Longmore St",
-      "location": {
-        "latitude": 43.782313,
-        "longitude": -79.404351
-      }
+      "station_id": "ttc-stop-2523"
     },
     {
       "id": "2575",
-      "name": "Finch Ave East at Willowdale Ave",
-      "location": {
-        "latitude": 43.781737,
-        "longitude": -79.406965
-      }
+      "station_id": "ttc-stop-2575"
     },
     {
       "id": "2508",
-      "name": "Finch Ave East at Dudley Ave",
-      "location": {
-        "latitude": 43.781174,
-        "longitude": -79.409624
-      }
+      "station_id": "ttc-stop-2508"
     },
     {
       "id": "2517",
-      "name": "Finch Ave East at Kenneth Ave",
-      "location": {
-        "latitude": 43.780577,
-        "longitude": -79.412214
-      }
+      "station_id": "ttc-stop-2517"
     },
     {
       "id": "9131",
-      "name": "Finch Ave East at Yonge St - Finch Station",
-      "location": {
-        "latitude": 43.780191,
-        "longitude": -79.414106
-      }
+      "station_id": "ttc-stop-9131"
     },
     {
       "id": "9130",
-      "name": "Finch Ave West at Yonge St West Side",
-      "location": {
-        "latitude": 43.779729,
-        "longitude": -79.416164
-      }
+      "station_id": "ttc-stop-9130"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-339:vehicle-01",
       "current_station": "2560",
       "next_station": "2533",
       "value": 0.67,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-339:vehicle-02",
       "current_station": "2540",
       "next_station": "2519",
       "value": 0.33,

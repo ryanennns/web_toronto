@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ttc:transit-station-set",
+  "title": "TransitStationSet",
+  "description": "stations.json: the network's unique stations and stops. Every TransitLine stop references one by station_id. Deduplication rules: stations.py (validate_line.py checks that no two records would still merge).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["description", "rules", "generated_at", "count", "stations"],
+  "properties": {
+    "description": { "type": "string" },
+    "rules": { "type": "object", "additionalProperties": { "type": "string" } },
+    "generated_at": { "type": "string" },
+    "count": { "type": "integer", "minimum": 1 },
+    "stations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/station" } }
+  },
+  "$defs": {
+    "station": {
+      "title": "TransitStation",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "location"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^ttc-(?:station|stop)-[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "ttc-station-<slug> for rapid-transit stations (e.g. ttc-station-eglinton), ttc-stop-<GTFS stop id> for surface stops."
+        },
+        "name": { "type": "string", "minLength": 1, "description": "e.g. Eglinton Station" },
+        "location": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["latitude", "longitude"],
+          "properties": {
+            "latitude": { "type": "number", "minimum": -90, "maximum": 90 },
+            "longitude": { "type": "number", "minimum": -180, "maximum": 180 }
+          }
+        }
+      }
+    }
+  }
+}

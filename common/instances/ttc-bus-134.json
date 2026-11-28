@@ -9,423 +9,231 @@
   "stops": [
     {
       "id": "14761",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774369,
-        "longitude": -79.25849
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "16529",
-      "name": "McCowan Rd at 300 Consilium Pl",
-      "location": {
-        "latitude": 43.778273,
-        "longitude": -79.253618
-      }
+      "station_id": "ttc-stop-16529"
     },
     {
       "id": "11362",
-      "name": "Opposite 88 Corporate Dr",
-      "location": {
-        "latitude": 43.779955,
-        "longitude": -79.24941
-      }
+      "station_id": "ttc-stop-11362"
     },
     {
       "id": "12100",
-      "name": "Corporate Dr at Lee Centre Dr (West)",
-      "location": {
-        "latitude": 43.780433,
-        "longitude": -79.247143
-      }
+      "station_id": "ttc-stop-12100"
     },
     {
       "id": "13460",
-      "name": "Progress Ave at Bellamy Rd North East Side",
-      "location": {
-        "latitude": 43.780176,
-        "longitude": -79.243159
-      }
+      "station_id": "ttc-stop-13460"
     },
     {
       "id": "4537",
-      "name": "821 Progress Ave",
-      "location": {
-        "latitude": 43.780538,
-        "longitude": -79.241416
-      }
+      "station_id": "ttc-stop-4537"
     },
     {
       "id": "4556",
-      "name": "Progress Ave at Production Dr",
-      "location": {
-        "latitude": 43.780615,
-        "longitude": -79.238949
-      }
+      "station_id": "ttc-stop-4556"
     },
     {
       "id": "4547",
-      "name": "Progress Ave at Estate Dr East Side",
-      "location": {
-        "latitude": 43.781324,
-        "longitude": -79.23551
-      }
+      "station_id": "ttc-stop-4547"
     },
     {
       "id": "11364",
-      "name": "Progress Ave at Markham Rd East Side",
-      "location": {
-        "latitude": 43.781933,
-        "longitude": -79.233259
-      }
+      "station_id": "ttc-stop-11364"
     },
     {
       "id": "6007",
-      "name": "Progress Ave at Roadway to Centennial College",
-      "location": {
-        "latitude": 43.783526,
-        "longitude": -79.231618
-      }
+      "station_id": "ttc-stop-6007"
     },
     {
       "id": "12051",
-      "name": "Progress Ave at Milner Business Crt",
-      "location": {
-        "latitude": 43.78833,
-        "longitude": -79.233194
-      }
+      "station_id": "ttc-stop-12051"
     },
     {
       "id": "12052",
-      "name": "Progress Ave at Milner Ave",
-      "location": {
-        "latitude": 43.789947,
-        "longitude": -79.23395
-      }
+      "station_id": "ttc-stop-12052"
     },
     {
       "id": "12053",
-      "name": "Progress Ave at Rosebank Dr North Side",
-      "location": {
-        "latitude": 43.792409,
-        "longitude": -79.233987
-      }
+      "station_id": "ttc-stop-12053"
     },
     {
       "id": "12054",
-      "name": "Progress Ave at Sheppard Ave East",
-      "location": {
-        "latitude": 43.794411,
-        "longitude": -79.234769
-      }
+      "station_id": "ttc-stop-12054"
     },
     {
       "id": "7252",
-      "name": "Sheppard Ave East at Gateforth Dr",
-      "location": {
-        "latitude": 43.795461,
-        "longitude": -79.230553
-      }
+      "station_id": "ttc-stop-7252"
     },
     {
       "id": "4703",
-      "name": "Washburn Way at Sheppard Ave East North Side",
-      "location": {
-        "latitude": 43.796634,
-        "longitude": -79.227621
-      }
+      "station_id": "ttc-stop-4703"
     },
     {
       "id": "4701",
-      "name": "Washburn Way at Griffen Dr",
-      "location": {
-        "latitude": 43.798171,
-        "longitude": -79.22806
-      }
+      "station_id": "ttc-stop-4701"
     },
     {
       "id": "4705",
-      "name": "Washburn Way at Berner Trail",
-      "location": {
-        "latitude": 43.800727,
-        "longitude": -79.226279
-      }
+      "station_id": "ttc-stop-4705"
     },
     {
       "id": "4702",
-      "name": "Washburn Way at Nahanni Ter",
-      "location": {
-        "latitude": 43.802274,
-        "longitude": -79.224569
-      }
+      "station_id": "ttc-stop-4702"
     },
     {
       "id": "4704",
-      "name": "Washburn Way at Tapscott Rd",
-      "location": {
-        "latitude": 43.804149,
-        "longitude": -79.224085
-      }
+      "station_id": "ttc-stop-4704"
     },
     {
       "id": "4660",
-      "name": "Tapscott Rd at McLevin Ave",
-      "location": {
-        "latitude": 43.804908,
-        "longitude": -79.225741
-      }
+      "station_id": "ttc-stop-4660"
     },
     {
       "id": "4657",
-      "name": "Tapscott Rd at Crow Trail",
-      "location": {
-        "latitude": 43.807698,
-        "longitude": -79.232416
-      }
+      "station_id": "ttc-stop-4657"
     },
     {
       "id": "4664",
-      "name": "Opposite 430 Tapscott Rd - Walkway to Tunmead Square",
-      "location": {
-        "latitude": 43.80948,
-        "longitude": -79.23493
-      }
+      "station_id": "ttc-stop-4664"
     },
     {
       "id": "4662",
-      "name": "Tapscott Rd at Lighthall Cres North Side",
-      "location": {
-        "latitude": 43.810955,
-        "longitude": -79.235578
-      }
+      "station_id": "ttc-stop-4662"
     },
     {
       "id": "4659",
-      "name": "Tapscott Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.814017,
-        "longitude": -79.236857
-      }
+      "station_id": "ttc-stop-4659"
     },
     {
       "id": "11548",
-      "name": "Finchdene Sq (East) at Finchdene Sq (South)",
-      "location": {
-        "latitude": 43.817144,
-        "longitude": -79.23213
-      }
+      "station_id": "ttc-stop-11548"
     },
     {
       "id": "11549",
-      "name": "Finchdene Sq at Torham Pl",
-      "location": {
-        "latitude": 43.819525,
-        "longitude": -79.233091
-      }
+      "station_id": "ttc-stop-11549"
     },
     {
       "id": "11550",
-      "name": "257 Finchdene Sq",
-      "location": {
-        "latitude": 43.82111,
-        "longitude": -79.23489
-      }
+      "station_id": "ttc-stop-11550"
     },
     {
       "id": "11551",
-      "name": "Finchdene Sq at Pullman Crt",
-      "location": {
-        "latitude": 43.820512,
-        "longitude": -79.23776
-      }
+      "station_id": "ttc-stop-11551"
     },
     {
       "id": "11552",
-      "name": "Newgale Gate at Finchdene Sq West Side",
-      "location": {
-        "latitude": 43.818881,
-        "longitude": -79.238096
-      }
+      "station_id": "ttc-stop-11552"
     },
     {
       "id": "16022",
-      "name": "Tapscott Rd at Newgale Gate South Side",
-      "location": {
-        "latitude": 43.818131,
-        "longitude": -79.239856
-      }
+      "station_id": "ttc-stop-16022"
     },
     {
       "id": "11554",
-      "name": "Tapscott Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.814413,
-        "longitude": -79.237381
-      }
+      "station_id": "ttc-stop-11554"
     },
     {
       "id": "2562",
-      "name": "5600 Finch Ave East",
-      "location": {
-        "latitude": 43.813699,
-        "longitude": -79.240113
-      }
+      "station_id": "ttc-stop-2562"
     },
     {
       "id": "2526",
-      "name": "Finch Ave East at Markham Rd",
-      "location": {
-        "latitude": 43.813199,
-        "longitude": -79.242764
-      }
+      "station_id": "ttc-stop-2526"
     },
     {
       "id": "12603",
-      "name": "Markham Rd at Nashdene Rd",
-      "location": {
-        "latitude": 43.820127,
-        "longitude": -79.245947
-      }
+      "station_id": "ttc-stop-10841"
     },
     {
       "id": "13629",
-      "name": "Markham Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.823823,
-        "longitude": -79.247559
-      }
+      "station_id": "ttc-stop-13629"
     },
     {
       "id": "10845",
-      "name": "Ironside Cres at McNicoll Ave North Side",
-      "location": {
-        "latitude": 43.82473,
-        "longitude": -79.246129
-      }
+      "station_id": "ttc-stop-10845"
     },
     {
       "id": "10846",
-      "name": "45 Ironside Cres",
-      "location": {
-        "latitude": 43.827009,
-        "longitude": -79.247112
-      }
+      "station_id": "ttc-stop-10846"
     },
     {
       "id": "10847",
-      "name": "105 Ironside Cres",
-      "location": {
-        "latitude": 43.828637,
-        "longitude": -79.246914
-      }
+      "station_id": "ttc-stop-10847"
     },
     {
       "id": "10849",
-      "name": "Ironside Cres at Tapscott Rd",
-      "location": {
-        "latitude": 43.829072,
-        "longitude": -79.244928
-      }
+      "station_id": "ttc-stop-10849"
     },
     {
       "id": "10850",
-      "name": "1120 Tapscott Rd",
-      "location": {
-        "latitude": 43.827823,
-        "longitude": -79.244068
-      }
+      "station_id": "ttc-stop-10850"
     },
     {
       "id": "10851",
-      "name": "Tapscott Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.826054,
-        "longitude": -79.243336
-      }
+      "station_id": "ttc-stop-10851"
     },
     {
       "id": "10844",
-      "name": "Tapscott Rd at McNicoll Ave West Side",
-      "location": {
-        "latitude": 43.825661,
-        "longitude": -79.244275
-      }
+      "station_id": "ttc-stop-10844"
     },
     {
       "id": "10841",
-      "name": "Markham Rd at Nashdene Rd",
-      "location": {
-        "latitude": 43.820321,
-        "longitude": -79.246455
-      }
+      "station_id": "ttc-stop-10841"
     },
     {
       "id": "2561",
-      "name": "Opposite 5600 Finch Ave East",
-      "location": {
-        "latitude": 43.813554,
-        "longitude": -79.239965
-      }
+      "station_id": "ttc-stop-2561"
     },
     {
       "id": "16369",
-      "name": "Finch Ave East at Tapscott Rd East Side",
-      "location": {
-        "latitude": 43.814291,
-        "longitude": -79.236357
-      }
+      "station_id": "ttc-stop-16369"
     },
     {
       "id": "2484",
-      "name": "Finch Ave East at Baldoon Rd",
-      "location": {
-        "latitude": 43.815123,
-        "longitude": -79.232554
-      }
+      "station_id": "ttc-stop-2484"
     },
     {
       "id": "9327",
-      "name": "Baldoon Rd at Finch Ave East South Side",
-      "location": {
-        "latitude": 43.814883,
-        "longitude": -79.232283
-      }
+      "station_id": "ttc-stop-9327"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-134:vehicle-01",
       "current_station": "6007",
       "next_station": "12051",
-      "value": 0.525,
+      "value": 0.535,
       "direction": "to McNicoll via Tapscott"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-134:vehicle-02",
       "current_station": "11552",
       "next_station": "16022",
-      "value": 0.563,
+      "value": 0.587,
       "direction": "to McNicoll via Tapscott"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-134:vehicle-03",
       "current_station": "9327",
       "next_station": "2484",
       "value": 0.0,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-134:vehicle-04",
       "current_station": "16022",
       "next_station": "11552",
-      "value": 0.437,
+      "value": 0.413,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-134:vehicle-05",
       "current_station": "12051",
       "next_station": "6007",
-      "value": 0.475,
+      "value": 0.465,
       "direction": "to Scarborough Centre Station"
     }
   ]

@@ -9,130 +9,74 @@
   "stops": [
     {
       "id": "14494",
-      "name": "550 Bayview Ave - Evergreen Brick Works",
-      "location": {
-        "latitude": 43.683841,
-        "longitude": -79.364847
-      }
+      "station_id": "ttc-stop-14494"
     },
     {
       "id": "14493",
-      "name": "Bayview Ave at Nesbitt Dr",
-      "location": {
-        "latitude": 43.694139,
-        "longitude": -79.366043
-      }
+      "station_id": "ttc-stop-14493"
     },
     {
       "id": "7525",
-      "name": "Bayview Ave at Moore Ave North Side",
-      "location": {
-        "latitude": 43.697259,
-        "longitude": -79.371767
-      }
+      "station_id": "ttc-stop-7525"
     },
     {
       "id": "14492",
-      "name": "Bayview Ave at McRae Dr",
-      "location": {
-        "latitude": 43.700861,
-        "longitude": -79.373188
-      }
+      "station_id": "ttc-stop-14492"
     },
     {
       "id": "1868",
-      "name": "Davisville Ave at Bayview Ave West Side",
-      "location": {
-        "latitude": 43.702938,
-        "longitude": -79.374563
-      }
+      "station_id": "ttc-stop-1868"
     },
     {
       "id": "1872",
-      "name": "Davisville Ave at Cleveland St",
-      "location": {
-        "latitude": 43.702242,
-        "longitude": -79.377901
-      }
+      "station_id": "ttc-stop-1872"
     },
     {
       "id": "1874",
-      "name": "Davisville Ave at Forman Ave",
-      "location": {
-        "latitude": 43.701721,
-        "longitude": -79.380502
-      }
+      "station_id": "ttc-stop-1874"
     },
     {
       "id": "1870",
-      "name": "Davisville Ave at Belle Ayre Blvd",
-      "location": {
-        "latitude": 43.701157,
-        "longitude": -79.383144
-      }
+      "station_id": "ttc-stop-1870"
     },
     {
       "id": "1876",
-      "name": "Davisville Ave at Mt Pleasant Rd",
-      "location": {
-        "latitude": 43.700417,
-        "longitude": -79.38676
-      }
+      "station_id": "ttc-stop-1876"
     },
     {
       "id": "11581",
-      "name": "Davisville Ave at Mt Pleasant Rd West Side",
-      "location": {
-        "latitude": 43.700276,
-        "longitude": -79.38748
-      }
+      "station_id": "ttc-stop-11581"
     },
     {
       "id": "1865",
-      "name": "Davisville Ave at Acacia Rd",
-      "location": {
-        "latitude": 43.699932,
-        "longitude": -79.389138
-      }
+      "station_id": "ttc-stop-1865"
     },
     {
       "id": "1879",
-      "name": "84 Davisville Ave - Salvation Army",
-      "location": {
-        "latitude": 43.699124,
-        "longitude": -79.393026
-      }
+      "station_id": "ttc-stop-1879"
     },
     {
       "id": "1883",
-      "name": "Davisville Ave at Yonge St",
-      "location": {
-        "latitude": 43.698505,
-        "longitude": -79.395939
-      }
+      "station_id": "ttc-stop-1883"
     },
     {
       "id": "14646",
-      "name": "Davisville Station",
-      "location": {
-        "latitude": 43.697799,
-        "longitude": -79.397014
-      }
+      "station_id": "ttc-station-davisville"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-28:vehicle-01",
       "current_station": "14492",
       "next_station": "1868",
-      "value": 0.036,
+      "value": 0.058,
       "direction": "to Davisville Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-28:vehicle-02",
       "current_station": "1868",
       "next_station": "14492",
-      "value": 0.964,
+      "value": 0.942,
       "direction": "to 550 Bayview Ave - Evergreen Brick Works"
     }
   ]

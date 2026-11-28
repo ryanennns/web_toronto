@@ -9,287 +9,151 @@
   "stops": [
     {
       "id": "16390",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.731978,
-        "longitude": -79.263574
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "3539",
-      "name": "Eglinton Ave East at Kennedy Station",
-      "location": {
-        "latitude": 43.732292,
-        "longitude": -79.267117
-      }
+      "station_id": "ttc-stop-3539"
     },
     {
       "id": "1037",
-      "name": "Eglinton Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.73431,
-        "longitude": -79.258468
-      }
+      "station_id": "ttc-stop-1037"
     },
     {
       "id": "1032",
-      "name": "Eglinton Ave East at Falmouth Ave",
-      "location": {
-        "latitude": 43.735453,
-        "longitude": -79.253308
-      }
+      "station_id": "ttc-stop-1032"
     },
     {
       "id": "2259",
-      "name": "Eglinton Ave East at Danforth Rd",
-      "location": {
-        "latitude": 43.736844,
-        "longitude": -79.246727
-      }
+      "station_id": "ttc-stop-2259"
     },
     {
       "id": "2292",
-      "name": "Eglinton Ave East at McCowan Rd",
-      "location": {
-        "latitude": 43.738651,
-        "longitude": -79.238637
-      }
+      "station_id": "ttc-stop-2292"
     },
     {
       "id": "1039",
-      "name": "Eglinton Ave East at Torrance Rd",
-      "location": {
-        "latitude": 43.739362,
-        "longitude": -79.235449
-      }
+      "station_id": "ttc-stop-1039"
     },
     {
       "id": "2244",
-      "name": "Eglinton Ave East at Bellamy Rd North - Eglinton GO Station",
-      "location": {
-        "latitude": 43.740039,
-        "longitude": -79.23221
-      }
+      "station_id": "ttc-stop-2244"
     },
     {
       "id": "2290",
-      "name": "Eglinton Ave East at Mason Rd",
-      "location": {
-        "latitude": 43.741584,
-        "longitude": -79.225483
-      }
+      "station_id": "ttc-stop-2290"
     },
     {
       "id": "2241",
-      "name": "Eglinton Ave East at Beachell St",
-      "location": {
-        "latitude": 43.742332,
-        "longitude": -79.222161
-      }
+      "station_id": "ttc-stop-2241"
     },
     {
       "id": "15903",
-      "name": "Eglinton Ave East at Markham Rd East Side",
-      "location": {
-        "latitude": 43.743171,
-        "longitude": -79.218404
-      }
+      "station_id": "ttc-stop-15903"
     },
     {
       "id": "2256",
-      "name": "Eglinton Ave East at Cedar Dr",
-      "location": {
-        "latitude": 43.743769,
-        "longitude": -79.215702
-      }
+      "station_id": "ttc-stop-2256"
     },
     {
       "id": "2283",
-      "name": "Eglinton Ave East at Kingston Rd",
-      "location": {
-        "latitude": 43.743796,
-        "longitude": -79.212135
-      }
+      "station_id": "ttc-stop-2283"
     },
     {
       "id": "15904",
-      "name": "Kingston Rd at Scarborough Golf Club Rd East Side",
-      "location": {
-        "latitude": 43.746198,
-        "longitude": -79.208997
-      }
+      "station_id": "ttc-stop-15904"
     },
     {
       "id": "4229",
-      "name": "Kingston Rd at Guildwood Pkwy East Side",
-      "location": {
-        "latitude": 43.74987,
-        "longitude": -79.205505
-      }
+      "station_id": "ttc-stop-4229"
     },
     {
       "id": "15906",
-      "name": "Kingston Rd at Celeste Dr East Side - Guildwood GO Station",
-      "location": {
-        "latitude": 43.757245,
-        "longitude": -79.198945
-      }
+      "station_id": "ttc-stop-15906"
     },
     {
       "id": "15908",
-      "name": "Kingston Rd at Galloway Rd East Side",
-      "location": {
-        "latitude": 43.762214,
-        "longitude": -79.194368
-      }
+      "station_id": "ttc-stop-15908"
     },
     {
       "id": "4255",
-      "name": "Kingston Rd at Poplar Rd",
-      "location": {
-        "latitude": 43.765656,
-        "longitude": -79.191177
-      }
+      "station_id": "ttc-stop-4255"
     },
     {
       "id": "6488",
-      "name": "Kingston Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.767363,
-        "longitude": -79.189589
-      }
+      "station_id": "ttc-stop-6488"
     },
     {
       "id": "6494",
-      "name": "Kingston Rd at Morningside Ave",
-      "location": {
-        "latitude": 43.770097,
-        "longitude": -79.18712
-      }
+      "station_id": "ttc-stop-6494"
     },
     {
       "id": "13466",
-      "name": "Kingston Rd at Old Kingston Rd",
-      "location": {
-        "latitude": 43.773854,
-        "longitude": -79.183177
-      }
+      "station_id": "ttc-stop-13466"
     },
     {
       "id": "6490",
-      "name": "Kingston Rd at Manse Rd",
-      "location": {
-        "latitude": 43.774713,
-        "longitude": -79.178071
-      }
+      "station_id": "ttc-stop-6490"
     },
     {
       "id": "6483",
-      "name": "Kingston Rd at Beechgrove Dr",
-      "location": {
-        "latitude": 43.776158,
-        "longitude": -79.173723
-      }
+      "station_id": "ttc-stop-6483"
     },
     {
       "id": "6492",
-      "name": "Kingston Rd at Military Trail",
-      "location": {
-        "latitude": 43.781511,
-        "longitude": -79.169244
-      }
+      "station_id": "ttc-stop-6492"
     },
     {
       "id": "6489",
-      "name": "Lawson Rd at Highway 2A Overpass",
-      "location": {
-        "latitude": 43.782487,
-        "longitude": -79.16655
-      }
+      "station_id": "ttc-stop-6489"
     },
     {
       "id": "6625",
-      "name": "Highland Creek Overpass at Kingston Rd",
-      "location": {
-        "latitude": 43.784451,
-        "longitude": -79.168491
-      }
+      "station_id": "ttc-stop-6625"
     },
     {
       "id": "14441",
-      "name": "Kingston Rd at Choiceland Blvd",
-      "location": {
-        "latitude": 43.786936,
-        "longitude": -79.164855
-      }
+      "station_id": "ttc-stop-10914"
     },
     {
       "id": "6571",
-      "name": "Meadowvale Rd at Kingston Rd North Side",
-      "location": {
-        "latitude": 43.789314,
-        "longitude": -79.162252
-      }
+      "station_id": "ttc-stop-6571"
     },
     {
       "id": "6565",
-      "name": "Meadowvale Rd at Ellesmere Rd",
-      "location": {
-        "latitude": 43.792363,
-        "longitude": -79.163397
-      }
+      "station_id": "ttc-stop-6565"
     },
     {
       "id": "14316",
-      "name": "Meadowvale Rd at Lavery Trail",
-      "location": {
-        "latitude": 43.795871,
-        "longitude": -79.164864
-      }
+      "station_id": "ttc-stop-14316"
     },
     {
       "id": "6569",
-      "name": "Meadowvale Rd at Generation Blvd",
-      "location": {
-        "latitude": 43.804115,
-        "longitude": -79.168529
-      }
+      "station_id": "ttc-stop-6569"
     },
     {
       "id": "11668",
-      "name": "Meadowvale Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.808077,
-        "longitude": -79.170511
-      }
+      "station_id": "ttc-stop-11668"
     },
     {
       "id": "6573",
-      "name": "Meadowvale Rd at Sheppard Ave East North Side",
-      "location": {
-        "latitude": 43.808976,
-        "longitude": -79.170941
-      }
+      "station_id": "ttc-stop-6573"
     },
     {
       "id": "9343",
-      "name": "Meadowvale Loop at Sheppard Ave East",
-      "location": {
-        "latitude": 43.809148,
-        "longitude": -79.170722
-      }
+      "station_id": "ttc-stop-9343"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-386:vehicle-01",
       "current_station": "2290",
       "next_station": "2241",
       "value": 0.42,
       "direction": "to Sheppard"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-386:vehicle-02",
       "current_station": "6625",
       "next_station": "6489",
       "value": 0.08,

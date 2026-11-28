@@ -9,234 +9,154 @@
   "stops": [
     {
       "id": "14706",
-      "name": "Keele Station",
-      "location": {
-        "latitude": 43.655373,
-        "longitude": -79.459836
-      }
+      "station_id": "ttc-station-keele"
     },
     {
       "id": "7886",
-      "name": "Keele St at Dundas St West",
-      "location": {
-        "latitude": 43.665275,
-        "longitude": -79.464376
-      }
+      "station_id": "ttc-stop-7886"
     },
     {
       "id": "11689",
-      "name": "Keele St at St Clair Ave West",
-      "location": {
-        "latitude": 43.672216,
-        "longitude": -79.467341
-      }
+      "station_id": "ttc-stop-7899"
     },
     {
       "id": "8763",
-      "name": "Weston Rd at Rogers Rd",
-      "location": {
-        "latitude": 43.681291,
-        "longitude": -79.476257
-      }
+      "station_id": "ttc-stop-8763"
     },
     {
       "id": "16595",
-      "name": "Mount Dennis Station",
-      "location": {
-        "latitude": 43.688559,
-        "longitude": -79.488047
-      }
+      "station_id": "ttc-station-mount-dennis"
     },
     {
       "id": "2419",
-      "name": "Eglinton Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.687153,
-        "longitude": -79.489369
-      }
+      "station_id": "ttc-stop-2419"
     },
     {
       "id": "8759",
-      "name": "Weston Rd at Ray Ave",
-      "location": {
-        "latitude": 43.688657,
-        "longitude": -79.493997
-      }
+      "station_id": "ttc-stop-8759"
     },
     {
       "id": "8733",
-      "name": "Weston Rd at Jane St",
-      "location": {
-        "latitude": 43.691277,
-        "longitude": -79.50065
-      }
+      "station_id": "ttc-stop-8733"
     },
     {
       "id": "16058",
-      "name": "Weston Rd at Lawrence Ave West",
-      "location": {
-        "latitude": 43.700325,
-        "longitude": -79.516475
-      }
+      "station_id": "ttc-stop-16057"
     },
     {
       "id": "8704",
-      "name": "Weston Rd at Church St",
-      "location": {
-        "latitude": 43.702978,
-        "longitude": -79.525105
-      }
+      "station_id": "ttc-stop-8704"
     },
     {
       "id": "7443",
-      "name": "Weston Rd at Oak St North Side",
-      "location": {
-        "latitude": 43.708152,
-        "longitude": -79.533625
-      }
+      "station_id": "ttc-stop-7443"
     },
     {
       "id": "7446",
-      "name": "Weston Rd at Walsh Ave",
-      "location": {
-        "latitude": 43.716396,
-        "longitude": -79.537036
-      }
+      "station_id": "ttc-stop-7446"
     },
     {
       "id": "8737",
-      "name": "Weston Rd at Jubilee Cres",
-      "location": {
-        "latitude": 43.725848,
-        "longitude": -79.535589
-      }
+      "station_id": "ttc-stop-8737"
     },
     {
       "id": "8766",
-      "name": "Weston Rd at Sheppard Ave West",
-      "location": {
-        "latitude": 43.733471,
-        "longitude": -79.538003
-      }
+      "station_id": "ttc-stop-8766"
     },
     {
       "id": "8698",
-      "name": "Weston Rd at Bradstock Rd",
-      "location": {
-        "latitude": 43.738874,
-        "longitude": -79.539217
-      }
+      "station_id": "ttc-stop-8698"
     },
     {
       "id": "8741",
-      "name": "Weston Rd at Lanyard Rd",
-      "location": {
-        "latitude": 43.748184,
-        "longitude": -79.541419
-      }
+      "station_id": "ttc-stop-8741"
     },
     {
       "id": "8723",
-      "name": "Weston Rd at Finch Ave West",
-      "location": {
-        "latitude": 43.75179,
-        "longitude": -79.542165
-      }
+      "station_id": "ttc-stop-8723"
     },
     {
       "id": "8753",
-      "name": "Weston Rd at Ormont Dr",
-      "location": {
-        "latitude": 43.764726,
-        "longitude": -79.545136
-      }
+      "station_id": "ttc-stop-8753"
     },
     {
       "id": "11875",
-      "name": "Weston Rd at Steeles Ave West",
-      "location": {
-        "latitude": 43.770129,
-        "longitude": -79.546298
-      }
+      "station_id": "ttc-stop-11875"
     },
     {
       "id": "10651",
-      "name": "Old Weston Rd at Steeles Ave West",
-      "location": {
-        "latitude": 43.77113,
-        "longitude": -79.543542
-      }
+      "station_id": "ttc-stop-10651"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-989:vehicle-01",
       "current_station": "7886",
       "next_station": "11689",
-      "value": 0.568,
+      "value": 0.59,
       "direction": "to Steeles via Mount Dennis Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-989:vehicle-02",
       "current_station": "2419",
       "next_station": "8759",
-      "value": 0.53,
+      "value": 0.649,
       "direction": "to Steeles via Mount Dennis Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-989:vehicle-03",
       "current_station": "8704",
       "next_station": "7443",
-      "value": 0.069,
+      "value": 0.111,
       "direction": "to Steeles via Mount Dennis Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-989:vehicle-04",
       "current_station": "8737",
       "next_station": "8766",
-      "value": 0.449,
+      "value": 0.475,
       "direction": "to Steeles via Mount Dennis Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-989:vehicle-05",
       "current_station": "8723",
       "next_station": "8753",
-      "value": 0.477,
+      "value": 0.482,
       "direction": "to Steeles via Mount Dennis Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-989:vehicle-06",
       "current_station": "8753",
       "next_station": "8723",
-      "value": 0.523,
+      "value": 0.518,
       "direction": "to Keele Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-989:vehicle-07",
       "current_station": "8766",
       "next_station": "8737",
-      "value": 0.551,
+      "value": 0.525,
       "direction": "to Keele Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-989:vehicle-08",
       "current_station": "7443",
       "next_station": "8704",
-      "value": 0.931,
+      "value": 0.889,
       "direction": "to Keele Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-989:vehicle-09",
       "current_station": "8759",
       "next_station": "2419",
-      "value": 0.47,
+      "value": 0.351,
       "direction": "to Keele Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-989:vehicle-10",
       "current_station": "11689",
       "next_station": "7886",
-      "value": 0.432,
+      "value": 0.41,
       "direction": "to Keele Station"
     }
   ]

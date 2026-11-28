@@ -9,209 +9,117 @@
   "stops": [
     {
       "id": "14621",
-      "name": "Leslie Station",
-      "location": {
-        "latitude": 43.770516,
-        "longitude": -79.367765
-      }
+      "station_id": "ttc-station-leslie"
     },
     {
       "id": "14439",
-      "name": "North York General Hospital - Main Entrance",
-      "location": {
-        "latitude": 43.769584,
-        "longitude": -79.363668
-      }
+      "station_id": "ttc-stop-14439"
     },
     {
       "id": "5476",
-      "name": "Leslie St at Sheppard Ave East",
-      "location": {
-        "latitude": 43.771396,
-        "longitude": -79.363948
-      }
+      "station_id": "ttc-stop-5476"
     },
     {
       "id": "9167",
-      "name": "Leslie St at Sheppard Ave East North Side",
-      "location": {
-        "latitude": 43.772252,
-        "longitude": -79.363929
-      }
+      "station_id": "ttc-stop-9167"
     },
     {
       "id": "5457",
-      "name": "Leslie St at Marowyne Dr",
-      "location": {
-        "latitude": 43.774721,
-        "longitude": -79.364412
-      }
+      "station_id": "ttc-stop-5457"
     },
     {
       "id": "5461",
-      "name": "Leslie St at Nymark Ave",
-      "location": {
-        "latitude": 43.778209,
-        "longitude": -79.365155
-      }
+      "station_id": "ttc-stop-5461"
     },
     {
       "id": "5433",
-      "name": "Leslie St at Corning Rd",
-      "location": {
-        "latitude": 43.78177,
-        "longitude": -79.365968
-      }
+      "station_id": "ttc-stop-5433"
     },
     {
       "id": "5490",
-      "name": "Leslie St at Van Horne Ave",
-      "location": {
-        "latitude": 43.783616,
-        "longitude": -79.366381
-      }
+      "station_id": "ttc-stop-5490"
     },
     {
       "id": "5488",
-      "name": "Leslie St at Thorny Vineway (South) North Side",
-      "location": {
-        "latitude": 43.785615,
-        "longitude": -79.366817
-      }
+      "station_id": "ttc-stop-5488"
     },
     {
       "id": "9168",
-      "name": "Leslie St at Thorny Vineway",
-      "location": {
-        "latitude": 43.787707,
-        "longitude": -79.367312
-      }
+      "station_id": "ttc-stop-9168"
     },
     {
       "id": "5442",
-      "name": "Leslie St at Finch Ave East",
-      "location": {
-        "latitude": 43.789655,
-        "longitude": -79.36772
-      }
+      "station_id": "ttc-stop-5442"
     },
     {
       "id": "5471",
-      "name": "Leslie St at Ravel Rd North Side - Old Cummer GO Station",
-      "location": {
-        "latitude": 43.791798,
-        "longitude": -79.36829
-      }
+      "station_id": "ttc-stop-5471"
     },
     {
       "id": "5463",
-      "name": "Leslie St at Old Cummer Ave North Side",
-      "location": {
-        "latitude": 43.794245,
-        "longitude": -79.368828
-      }
+      "station_id": "ttc-stop-5463"
     },
     {
       "id": "5431",
-      "name": "Leslie St at Clansman Blvd",
-      "location": {
-        "latitude": 43.796452,
-        "longitude": -79.369363
-      }
+      "station_id": "ttc-stop-5431"
     },
     {
       "id": "5438",
-      "name": "Leslie St at Dexter Blvd",
-      "location": {
-        "latitude": 43.799369,
-        "longitude": -79.37007
-      }
+      "station_id": "ttc-stop-5438"
     },
     {
       "id": "5460",
-      "name": "Leslie St at McNicoll Ave",
-      "location": {
-        "latitude": 43.801224,
-        "longitude": -79.370502
-      }
+      "station_id": "ttc-stop-5460"
     },
     {
       "id": "5445",
-      "name": "Leslie St at Francine Dr",
-      "location": {
-        "latitude": 43.804785,
-        "longitude": -79.371406
-      }
+      "station_id": "ttc-stop-5445"
     },
     {
       "id": "5480",
-      "name": "Leslie St at Steeles Ave East",
-      "location": {
-        "latitude": 43.808146,
-        "longitude": -79.372255
-      }
+      "station_id": "ttc-stop-5480"
     },
     {
       "id": "6142",
-      "name": "Steeles Ave East at Waggoners Wells Lane",
-      "location": {
-        "latitude": 43.80991,
-        "longitude": -79.366126
-      }
+      "station_id": "ttc-stop-6142"
     },
     {
       "id": "12816",
-      "name": "Steeles Ave East at Don Mills Rd East Side",
-      "location": {
-        "latitude": 43.811216,
-        "longitude": -79.360112
-      }
+      "station_id": "ttc-stop-12816"
     },
     {
       "id": "6148",
-      "name": "Townsend Rd at Steeles Ave East South Side",
-      "location": {
-        "latitude": 43.811061,
-        "longitude": -79.357307
-      }
+      "station_id": "ttc-stop-6148"
     },
     {
       "id": "3129",
-      "name": "Townsend Rd at Freshmeadow Dr",
-      "location": {
-        "latitude": 43.810118,
-        "longitude": -79.356868
-      }
+      "station_id": "ttc-stop-3129"
     },
     {
       "id": "9116",
-      "name": "Freshmeadow Dr at Don Mills Rd",
-      "location": {
-        "latitude": 43.809161,
-        "longitude": -79.358829
-      }
+      "station_id": "ttc-stop-2646"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-151:vehicle-01",
       "current_station": "5490",
       "next_station": "5488",
-      "value": 0.718,
+      "value": 0.796,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-151:vehicle-02",
       "current_station": "9116",
       "next_station": "3129",
       "value": 0.0,
       "direction": "to Leslie Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-151:vehicle-03",
       "current_station": "5488",
       "next_station": "5490",
-      "value": 0.282,
+      "value": 0.204,
       "direction": "to Leslie Station"
     }
   ]

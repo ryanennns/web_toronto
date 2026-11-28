@@ -9,527 +9,271 @@
   "stops": [
     {
       "id": "9170",
-      "name": "Steeles Ave West Loop at Islington Ave",
-      "location": {
-        "latitude": 43.764093,
-        "longitude": -79.576584
-      }
+      "station_id": "ttc-stop-9170"
     },
     {
       "id": "4643",
-      "name": "Steeles Ave West at Islington Ave",
-      "location": {
-        "latitude": 43.764154,
-        "longitude": -79.574983
-      }
+      "station_id": "ttc-stop-4643"
     },
     {
       "id": "8284",
-      "name": "Steeles Ave West at Islington Ave East Side",
-      "location": {
-        "latitude": 43.76433,
-        "longitude": -79.57411
-      }
+      "station_id": "ttc-stop-8284"
     },
     {
       "id": "8272",
-      "name": "Steeles Ave West at Walkway to Plunkett Rd",
-      "location": {
-        "latitude": 43.764965,
-        "longitude": -79.57122
-      }
+      "station_id": "ttc-stop-8272"
     },
     {
       "id": "8271",
-      "name": "Steeles Ave West at Fenmar Dr East Side",
-      "location": {
-        "latitude": 43.766574,
-        "longitude": -79.563755
-      }
+      "station_id": "ttc-stop-8271"
     },
     {
       "id": "8276",
-      "name": "Steeles Ave West at Gaudaur Rd East Side",
-      "location": {
-        "latitude": 43.767387,
-        "longitude": -79.56018
-      }
+      "station_id": "ttc-stop-8276"
     },
     {
       "id": "8313",
-      "name": "Steeles Ave West at Turbine Dr",
-      "location": {
-        "latitude": 43.767809,
-        "longitude": -79.558204
-      }
+      "station_id": "ttc-stop-8313"
     },
     {
       "id": "8260",
-      "name": "Steeles Ave West at Scholes Rd/Barmac Dr",
-      "location": {
-        "latitude": 43.768372,
-        "longitude": -79.555194
-      }
+      "station_id": "ttc-stop-8260"
     },
     {
       "id": "8289",
-      "name": "Steeles Ave West at Klondike Dr",
-      "location": {
-        "latitude": 43.768972,
-        "longitude": -79.552407
-      }
+      "station_id": "ttc-stop-8288"
     },
     {
       "id": "8281",
-      "name": "Steeles Ave West at Irondale Dr",
-      "location": {
-        "latitude": 43.769499,
-        "longitude": -79.549749
-      }
+      "station_id": "ttc-stop-8281"
     },
     {
       "id": "8315",
-      "name": "Steeles Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.770086,
-        "longitude": -79.546903
-      }
+      "station_id": "ttc-stop-8315"
     },
     {
       "id": "10701",
-      "name": "Weston Rd at Garyray Dr",
-      "location": {
-        "latitude": 43.767795,
-        "longitude": -79.546118
-      }
+      "station_id": "ttc-stop-8726"
     },
     {
       "id": "10702",
-      "name": "Weston Rd at Ormont Dr",
-      "location": {
-        "latitude": 43.76496,
-        "longitude": -79.545497
-      }
+      "station_id": "ttc-stop-8753"
     },
     {
       "id": "8702",
-      "name": "Opposite 3689 Weston Rd",
-      "location": {
-        "latitude": 43.763041,
-        "longitude": -79.5451
-      }
+      "station_id": "ttc-stop-8702"
     },
     {
       "id": "8738",
-      "name": "Weston Rd at Kenhar Dr South Side",
-      "location": {
-        "latitude": 43.761317,
-        "longitude": -79.544728
-      }
+      "station_id": "ttc-stop-8738"
     },
     {
       "id": "8692",
-      "name": "3636 Weston Rd",
-      "location": {
-        "latitude": 43.759232,
-        "longitude": -79.544263
-      }
+      "station_id": "ttc-stop-8692"
     },
     {
       "id": "8721",
-      "name": "Weston Rd at Fenmar Dr South Side",
-      "location": {
-        "latitude": 43.756921,
-        "longitude": -79.543747
-      }
+      "station_id": "ttc-stop-8721"
     },
     {
       "id": "8772",
-      "name": "Weston Rd at Toryork Dr",
-      "location": {
-        "latitude": 43.753493,
-        "longitude": -79.542887
-      }
+      "station_id": "ttc-stop-8772"
     },
     {
       "id": "8722",
-      "name": "Weston Rd at Finch Ave West South Side",
-      "location": {
-        "latitude": 43.751644,
-        "longitude": -79.542439
-      }
+      "station_id": "ttc-stop-8722"
     },
     {
       "id": "8742",
-      "name": "Weston Rd at Lanyard Rd",
-      "location": {
-        "latitude": 43.748355,
-        "longitude": -79.54178
-      }
+      "station_id": "ttc-stop-8741"
     },
     {
       "id": "8729",
-      "name": "Weston Rd at Habitant Dr",
-      "location": {
-        "latitude": 43.746053,
-        "longitude": -79.541212
-      }
+      "station_id": "ttc-stop-8728"
     },
     {
       "id": "8732",
-      "name": "Weston Rd at Imogene Ave",
-      "location": {
-        "latitude": 43.742865,
-        "longitude": -79.540501
-      }
+      "station_id": "ttc-stop-8731"
     },
     {
       "id": "8710",
-      "name": "Weston Rd at Coronado Crt",
-      "location": {
-        "latitude": 43.740369,
-        "longitude": -79.539904
-      }
+      "station_id": "ttc-stop-8709"
     },
     {
       "id": "8699",
-      "name": "Weston Rd at Bradstock Rd",
-      "location": {
-        "latitude": 43.739191,
-        "longitude": -79.539595
-      }
+      "station_id": "ttc-stop-8698"
     },
     {
       "id": "8773",
-      "name": "Weston Rd at Verobeach Blvd",
-      "location": {
-        "latitude": 43.738166,
-        "longitude": -79.539385
-      }
+      "station_id": "ttc-stop-8773"
     },
     {
       "id": "8708",
-      "name": "Weston Rd at Coral Gable Dr",
-      "location": {
-        "latitude": 43.73566,
-        "longitude": -79.538805
-      }
+      "station_id": "ttc-stop-6174"
     },
     {
       "id": "16510",
-      "name": "Sheppard Ave West Weston Rd",
-      "location": {
-        "latitude": 43.733812,
-        "longitude": -79.537358
-      }
+      "station_id": "ttc-stop-16510"
     },
     {
       "id": "15386",
-      "name": "Sheppard Ave West at Abraham Welsh Rd East Side",
-      "location": {
-        "latitude": 43.7347,
-        "longitude": -79.533297
-      }
+      "station_id": "ttc-stop-15386"
     },
     {
       "id": "6060",
-      "name": "Sheppard Ave West at Arrow Rd",
-      "location": {
-        "latitude": 43.735485,
-        "longitude": -79.529638
-      }
+      "station_id": "ttc-stop-6060"
     },
     {
       "id": "6084",
-      "name": "Sheppard Ave West at Oakdale Rd",
-      "location": {
-        "latitude": 43.736741,
-        "longitude": -79.523996
-      }
+      "station_id": "ttc-stop-6084"
     },
     {
       "id": "6078",
-      "name": "Sheppard Ave West at Laura Rd East Side",
-      "location": {
-        "latitude": 43.737839,
-        "longitude": -79.519556
-      }
+      "station_id": "ttc-stop-6078"
     },
     {
       "id": "7260",
-      "name": "Opposite 2002-2012 Sheppard Ave West",
-      "location": {
-        "latitude": 43.738511,
-        "longitude": -79.51671
-      }
+      "station_id": "ttc-stop-7260"
     },
     {
       "id": "6067",
-      "name": "Sheppard Ave West at Jane St",
-      "location": {
-        "latitude": 43.73919,
-        "longitude": -79.513494
-      }
+      "station_id": "ttc-stop-6067"
     },
     {
       "id": "6069",
-      "name": "Sheppard Ave West at Jane St East Side",
-      "location": {
-        "latitude": 43.739369,
-        "longitude": -79.512583
-      }
+      "station_id": "ttc-stop-6069"
     },
     {
       "id": "6081",
-      "name": "Sheppard Ave West at Magellan Dr",
-      "location": {
-        "latitude": 43.73954,
-        "longitude": -79.509788
-      }
+      "station_id": "ttc-stop-6080"
     },
     {
       "id": "6082",
-      "name": "Sheppard Ave West at Min Ave",
-      "location": {
-        "latitude": 43.740159,
-        "longitude": -79.507007
-      }
+      "station_id": "ttc-stop-6082"
     },
     {
       "id": "6062",
-      "name": "Sheppard Ave West at Buckland Rd",
-      "location": {
-        "latitude": 43.740796,
-        "longitude": -79.504068
-      }
+      "station_id": "ttc-stop-6062"
     },
     {
       "id": "7291",
-      "name": "Sheppard Ave West at Northover St",
-      "location": {
-        "latitude": 43.741344,
-        "longitude": -79.501572
-      }
+      "station_id": "ttc-stop-7291"
     },
     {
       "id": "6090",
-      "name": "Sheppard Ave West at Downsview Dells Park",
-      "location": {
-        "latitude": 43.742465,
-        "longitude": -79.496512
-      }
+      "station_id": "ttc-stop-6090"
     },
     {
       "id": "16240",
-      "name": "Sheppard Ave West at Sentinel Rd",
-      "location": {
-        "latitude": 43.743701,
-        "longitude": -79.491195
-      }
+      "station_id": "ttc-stop-6087"
     },
     {
       "id": "13437",
-      "name": "Sheppard Ave West at Walkway to Norman Wesley Way",
-      "location": {
-        "latitude": 43.744142,
-        "longitude": -79.489186
-      }
+      "station_id": "ttc-stop-13437"
     },
     {
       "id": "6074",
-      "name": "Sheppard Ave West at Keele St",
-      "location": {
-        "latitude": 43.744618,
-        "longitude": -79.486717
-      }
+      "station_id": "ttc-stop-6074"
     },
     {
       "id": "6070",
-      "name": "Sheppard Ave West at John Drury Dr",
-      "location": {
-        "latitude": 43.748145,
-        "longitude": -79.48255
-      }
+      "station_id": "ttc-stop-6070"
     },
     {
       "id": "6089",
-      "name": "Sheppard Ave West at Tuscan Gate",
-      "location": {
-        "latitude": 43.75246,
-        "longitude": -79.482684
-      }
+      "station_id": "ttc-stop-3113"
     },
     {
       "id": "15631",
-      "name": "Sheppard Ave West at Vitti St - Downsview Park Station",
-      "location": {
-        "latitude": 43.754173,
-        "longitude": -79.480489
-      }
+      "station_id": "ttc-stop-15631"
     },
     {
       "id": "7271",
-      "name": "Sheppard Ave West at Chesswood Dr",
-      "location": {
-        "latitude": 43.755399,
-        "longitude": -79.474597
-      }
+      "station_id": "ttc-stop-7271"
     },
     {
       "id": "3109",
-      "name": "Sheppard Ave West at Yukon Lane",
-      "location": {
-        "latitude": 43.751934,
-        "longitude": -79.46747
-      }
+      "station_id": "ttc-stop-3109"
     },
     {
       "id": "15435",
-      "name": "Sheppard Ave West at William R Allen Rd",
-      "location": {
-        "latitude": 43.750035,
-        "longitude": -79.463663
-      }
+      "station_id": "ttc-stop-15435"
     },
     {
       "id": "13151",
-      "name": "Opposite 1042 Sheppard Ave West- Sheppard West Station",
-      "location": {
-        "latitude": 43.750517,
-        "longitude": -79.461721
-      }
+      "station_id": "ttc-stop-13151"
     },
     {
       "id": "11876",
-      "name": "Sheppard Ave West at Banting Ave",
-      "location": {
-        "latitude": 43.750818,
-        "longitude": -79.460115
-      }
+      "station_id": "ttc-stop-11876"
     },
     {
       "id": "7299",
-      "name": "Sheppard Ave West at Wilson Heights Blvd",
-      "location": {
-        "latitude": 43.75147,
-        "longitude": -79.45706
-      }
+      "station_id": "ttc-stop-7299"
     },
     {
       "id": "3114",
-      "name": "Sheppard Ave West at Wilson Heights Blvd East Side",
-      "location": {
-        "latitude": 43.751748,
-        "longitude": -79.4556
-      }
+      "station_id": "ttc-stop-3114"
     },
     {
       "id": "3110",
-      "name": "Sheppard Ave West at Faywood Blvd",
-      "location": {
-        "latitude": 43.752518,
-        "longitude": -79.452097
-      }
+      "station_id": "ttc-stop-3110"
     },
     {
       "id": "7283",
-      "name": "Sheppard Ave West at Gorman Park Rd",
-      "location": {
-        "latitude": 43.753278,
-        "longitude": -79.448484
-      }
+      "station_id": "ttc-stop-7283"
     },
     {
       "id": "7284",
-      "name": "Sheppard Ave West at Harlock Blvd",
-      "location": {
-        "latitude": 43.753826,
-        "longitude": -79.445872
-      }
+      "station_id": "ttc-stop-7284"
     },
     {
       "id": "7304",
-      "name": "Sheppard Ave West at Yeomans Rd East Side",
-      "location": {
-        "latitude": 43.754366,
-        "longitude": -79.443496
-      }
+      "station_id": "ttc-stop-7304"
     },
     {
       "id": "7263",
-      "name": "Sheppard Ave West at Bathurst St",
-      "location": {
-        "latitude": 43.755315,
-        "longitude": -79.438927
-      }
+      "station_id": "ttc-stop-7263"
     },
     {
       "id": "7264",
-      "name": "Sheppard Ave West at Bathurst St East Side",
-      "location": {
-        "latitude": 43.755487,
-        "longitude": -79.437838
-      }
+      "station_id": "ttc-stop-7264"
     },
     {
       "id": "7261",
-      "name": "555 Sheppard Ave West",
-      "location": {
-        "latitude": 43.756023,
-        "longitude": -79.435093
-      }
+      "station_id": "ttc-stop-7261"
     },
     {
       "id": "7272",
-      "name": "Sheppard Ave West at Don River Blvd",
-      "location": {
-        "latitude": 43.7565,
-        "longitude": -79.432941
-      }
+      "station_id": "ttc-stop-7272"
     },
     {
       "id": "7276",
-      "name": "Sheppard Ave West at Easton Rd",
-      "location": {
-        "latitude": 43.75804,
-        "longitude": -79.426151
-      }
+      "station_id": "ttc-stop-7276"
     },
     {
       "id": "7296",
-      "name": "Sheppard Ave West at Senlac Rd",
-      "location": {
-        "latitude": 43.75877,
-        "longitude": -79.422884
-      }
+      "station_id": "ttc-stop-7296"
     },
     {
       "id": "16232",
-      "name": "Sheppard Ave West at Pewter Rd",
-      "location": {
-        "latitude": 43.759662,
-        "longitude": -79.418889
-      }
+      "station_id": "ttc-stop-16232"
     },
     {
       "id": "9050",
-      "name": "Yonge St at Sheppard Ave West - Sheppard Station",
-      "location": {
-        "latitude": 43.761686,
-        "longitude": -79.411123
-      }
+      "station_id": "ttc-stop-9050"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-384:vehicle-01",
       "current_station": "8692",
       "next_station": "8721",
       "value": 0.92,
       "direction": "to Yonge"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-384:vehicle-02",
       "current_station": "13151",
       "next_station": "15435",
       "value": 0.58,

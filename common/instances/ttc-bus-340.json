@@ -9,199 +9,107 @@
   "stops": [
     {
       "id": "9855",
-      "name": "Edna Ave at Dundas St West",
-      "location": {
-        "latitude": 43.657134,
-        "longitude": -79.453027
-      }
+      "station_id": "ttc-stop-9855"
     },
     {
       "id": "3490",
-      "name": "Dundas St West at Chelsea Ave North Side",
-      "location": {
-        "latitude": 43.658209,
-        "longitude": -79.452836
-      }
+      "station_id": "ttc-stop-3490"
     },
     {
       "id": "3497",
-      "name": "Dundas St West at Glenlake Ave North Side",
-      "location": {
-        "latitude": 43.660077,
-        "longitude": -79.453638
-      }
+      "station_id": "ttc-stop-3497"
     },
     {
       "id": "3500",
-      "name": "Dundas St West at Humberside Ave",
-      "location": {
-        "latitude": 43.662951,
-        "longitude": -79.456295
-      }
+      "station_id": "ttc-stop-3500"
     },
     {
       "id": "3493",
-      "name": "Dundas St West at Dupont St",
-      "location": {
-        "latitude": 43.664363,
-        "longitude": -79.458505
-      }
+      "station_id": "ttc-stop-3493"
     },
     {
       "id": "3502",
-      "name": "Dundas St West at Indian Grove",
-      "location": {
-        "latitude": 43.665429,
-        "longitude": -79.462163
-      }
+      "station_id": "ttc-stop-3502"
     },
     {
       "id": "3509",
-      "name": "Dundas St West at Keele St",
-      "location": {
-        "latitude": 43.665465,
-        "longitude": -79.464324
-      }
+      "station_id": "ttc-stop-3509"
     },
     {
       "id": "3514",
-      "name": "Dundas St West at Pacific Ave",
-      "location": {
-        "latitude": 43.665505,
-        "longitude": -79.46845
-      }
+      "station_id": "ttc-stop-3514"
     },
     {
       "id": "15984",
-      "name": "Dundas St West at Clendenan Ave",
-      "location": {
-        "latitude": 43.665608,
-        "longitude": -79.473831
-      }
+      "station_id": "ttc-stop-15983"
     },
     {
       "id": "3496",
-      "name": "Dundas St West at Gilmour Ave",
-      "location": {
-        "latitude": 43.665624,
-        "longitude": -79.478748
-      }
+      "station_id": "ttc-stop-3495"
     },
     {
       "id": "3521",
-      "name": "Dundas St West at Runnymede Rd",
-      "location": {
-        "latitude": 43.665646,
-        "longitude": -79.481997
-      }
+      "station_id": "ttc-stop-3521"
     },
     {
       "id": "4455",
-      "name": "Dundas St West at Runnymede Rd West Side",
-      "location": {
-        "latitude": 43.66565,
-        "longitude": -79.482921
-      }
+      "station_id": "ttc-stop-4455"
     },
     {
       "id": "3528",
-      "name": "Dundas St West at Windermere Ave",
-      "location": {
-        "latitude": 43.665676,
-        "longitude": -79.48568
-      }
+      "station_id": "ttc-stop-3528"
     },
     {
       "id": "3527",
-      "name": "Dundas St West at Willard Ave West Side",
-      "location": {
-        "latitude": 43.665718,
-        "longitude": -79.488659
-      }
+      "station_id": "ttc-stop-3527"
     },
     {
       "id": "3505",
-      "name": "Dundas St West at Jane St",
-      "location": {
-        "latitude": 43.665764,
-        "longitude": -79.490945
-      }
+      "station_id": "ttc-stop-3505"
     },
     {
       "id": "15421",
-      "name": "St Clair Ave West at Jane St East Side",
-      "location": {
-        "latitude": 43.667174,
-        "longitude": -79.491124
-      }
+      "station_id": "ttc-stop-15421"
     },
     {
       "id": "14895",
-      "name": "St Clair Ave West at Mariposa Ave East Side",
-      "location": {
-        "latitude": 43.667591,
-        "longitude": -79.489328
-      }
+      "station_id": "ttc-stop-14895"
     },
     {
       "id": "13320",
-      "name": "St Clair Ave West at Mould Ave",
-      "location": {
-        "latitude": 43.668068,
-        "longitude": -79.487241
-      }
+      "station_id": "ttc-stop-13320"
     },
     {
       "id": "13343",
-      "name": "St Clair Ave West at Runnymede Rd",
-      "location": {
-        "latitude": 43.668843,
-        "longitude": -79.483773
-      }
+      "station_id": "ttc-stop-13343"
     },
     {
       "id": "7359",
-      "name": "St Clair Ave West at Britannia Ave",
-      "location": {
-        "latitude": 43.669394,
-        "longitude": -79.481314
-      }
+      "station_id": "ttc-stop-7359"
     },
     {
       "id": "7361",
-      "name": "St Clair Ave West at Cobalt Ave",
-      "location": {
-        "latitude": 43.670097,
-        "longitude": -79.478134
-      }
+      "station_id": "ttc-stop-7361"
     },
     {
       "id": "15061",
-      "name": "St Clair Ave West at Mondovi Gate",
-      "location": {
-        "latitude": 43.670715,
-        "longitude": -79.475324
-      }
+      "station_id": "ttc-stop-15061"
     },
     {
       "id": "6534",
-      "name": "Gunns Loop at St Clair Ave West",
-      "location": {
-        "latitude": 43.671855,
-        "longitude": -79.471606
-      }
+      "station_id": "ttc-stop-6534"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-340:vehicle-01",
       "current_station": "3502",
       "next_station": "3509",
       "value": 0.67,
       "direction": "to St Clair and Gunns"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-340:vehicle-02",
       "current_station": "13320",
       "next_station": "14895",
       "value": 0.33,

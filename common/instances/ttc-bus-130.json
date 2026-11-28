@@ -9,249 +9,137 @@
   "stops": [
     {
       "id": "14769",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774322,
-        "longitude": -79.257944
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "16529",
-      "name": "McCowan Rd at 300 Consilium Pl",
-      "location": {
-        "latitude": 43.778273,
-        "longitude": -79.253618
-      }
+      "station_id": "ttc-stop-16529"
     },
     {
       "id": "12078",
-      "name": "McCowan Rd at Highway 401",
-      "location": {
-        "latitude": 43.782557,
-        "longitude": -79.255208
-      }
+      "station_id": "ttc-stop-12078"
     },
     {
       "id": "1308",
-      "name": "McCowan Rd at Milner Ave North Side",
-      "location": {
-        "latitude": 43.785961,
-        "longitude": -79.256495
-      }
+      "station_id": "ttc-stop-1308"
     },
     {
       "id": "1300",
-      "name": "McCowan Rd at Invergordon Ave",
-      "location": {
-        "latitude": 43.787318,
-        "longitude": -79.257047
-      }
+      "station_id": "ttc-stop-1300"
     },
     {
       "id": "1317",
-      "name": "McCowan Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.789465,
-        "longitude": -79.258561
-      }
+      "station_id": "ttc-stop-1317"
     },
     {
       "id": "1310",
-      "name": "McCowan Rd at Nugget Ave",
-      "location": {
-        "latitude": 43.791895,
-        "longitude": -79.259599
-      }
+      "station_id": "ttc-stop-1310"
     },
     {
       "id": "1289",
-      "name": "McCowan Rd at Commander Blvd North Side",
-      "location": {
-        "latitude": 43.796506,
-        "longitude": -79.261528
-      }
+      "station_id": "ttc-stop-1289"
     },
     {
       "id": "1307",
-      "name": "McCowan Rd at Middlefield Rd",
-      "location": {
-        "latitude": 43.798532,
-        "longitude": -79.262287
-      }
+      "station_id": "ttc-stop-1307"
     },
     {
       "id": "6599",
-      "name": "Middlefield Rd at Opposite Walkway to Bushcroft Grove",
-      "location": {
-        "latitude": 43.799133,
-        "longitude": -79.260164
-      }
+      "station_id": "ttc-stop-6599"
     },
     {
       "id": "6583",
-      "name": "Middlefield Rd at Compass Crt",
-      "location": {
-        "latitude": 43.801894,
-        "longitude": -79.256693
-      }
+      "station_id": "ttc-stop-6583"
     },
     {
       "id": "6601",
-      "name": "Middlefield Rd at Opposite Walkway to Buckhurst Cres",
-      "location": {
-        "latitude": 43.805305,
-        "longitude": -79.254551
-      }
+      "station_id": "ttc-stop-6601"
     },
     {
       "id": "13896",
-      "name": "Middlefield Rd at Orator Gate North Side",
-      "location": {
-        "latitude": 43.808245,
-        "longitude": -79.256455
-      }
+      "station_id": "ttc-stop-13896"
     },
     {
       "id": "6585",
-      "name": "Middlefield Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.809741,
-        "longitude": -79.257418
-      }
+      "station_id": "ttc-stop-6585"
     },
     {
       "id": "15539",
-      "name": "Middlefield Rd at Arbor Low Gate",
-      "location": {
-        "latitude": 43.81158,
-        "longitude": -79.258298
-      }
+      "station_id": "ttc-stop-15539"
     },
     {
       "id": "6597",
-      "name": "Middlefield Rd at Richmond Park Blvd",
-      "location": {
-        "latitude": 43.814165,
-        "longitude": -79.259442
-      }
+      "station_id": "ttc-stop-6597"
     },
     {
       "id": "6589",
-      "name": "Middlefield Rd at Nashdene Rd North Side",
-      "location": {
-        "latitude": 43.817581,
-        "longitude": -79.260909
-      }
+      "station_id": "ttc-stop-6589"
     },
     {
       "id": "6587",
-      "name": "Middlefield Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.81994,
-        "longitude": -79.261898
-      }
+      "station_id": "ttc-stop-6587"
     },
     {
       "id": "6562",
-      "name": "McNicoll Ave at Tiffield Rd East Side",
-      "location": {
-        "latitude": 43.820863,
-        "longitude": -79.259952
-      }
+      "station_id": "ttc-stop-6562"
     },
     {
       "id": "10833",
-      "name": "Maybrook Dr at McNicoll Ave North Side",
-      "location": {
-        "latitude": 43.822016,
-        "longitude": -79.259554
-      }
+      "station_id": "ttc-stop-10833"
     },
     {
       "id": "6559",
-      "name": "61 Maybrook Dr",
-      "location": {
-        "latitude": 43.823488,
-        "longitude": -79.260369
-      }
+      "station_id": "ttc-stop-6559"
     },
     {
       "id": "10237",
-      "name": "Maybrook Dr at Newmill Gate",
-      "location": {
-        "latitude": 43.825459,
-        "longitude": -79.261236
-      }
+      "station_id": "ttc-stop-10237"
     },
     {
       "id": "10236",
-      "name": "Maybrook Dr at Passmore Ave",
-      "location": {
-        "latitude": 43.827861,
-        "longitude": -79.261674
-      }
+      "station_id": "ttc-stop-10236"
     },
     {
       "id": "11601",
-      "name": "Passmore Ave at Middlefield Rd",
-      "location": {
-        "latitude": 43.827482,
-        "longitude": -79.265057
-      }
+      "station_id": "ttc-stop-11601"
     },
     {
       "id": "16422",
-      "name": "Middlefield Rd at Select Ave North Side",
-      "location": {
-        "latitude": 43.829747,
-        "longitude": -79.266431
-      }
+      "station_id": "ttc-stop-16422"
     },
     {
       "id": "11605",
-      "name": "Middlefield Rd at Steeles Ave East",
-      "location": {
-        "latitude": 43.832509,
-        "longitude": -79.267626
-      }
+      "station_id": "ttc-stop-11605"
     },
     {
       "id": "10921",
-      "name": "Middlefield Rd at Steeles Ave East North Side",
-      "location": {
-        "latitude": 43.833459,
-        "longitude": -79.267992
-      }
+      "station_id": "ttc-stop-10921"
     },
     {
       "id": "10920",
-      "name": "Middlefield Rd Loop at Steeles Ave East",
-      "location": {
-        "latitude": 43.835135,
-        "longitude": -79.268277
-      }
+      "station_id": "ttc-stop-10920"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-130:vehicle-01",
       "current_station": "1310",
       "next_station": "1289",
-      "value": 0.855,
+      "value": 0.833,
       "direction": "to Steeles via Maybrook"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-130:vehicle-02",
       "current_station": "10920",
       "next_station": "10921",
       "value": 0.0,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-130:vehicle-03",
       "current_station": "1289",
       "next_station": "1310",
-      "value": 0.145,
+      "value": 0.167,
       "direction": "to Scarborough Centre Station"
     }
   ]

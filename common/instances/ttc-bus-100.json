@@ -9,381 +9,245 @@
   "stops": [
     {
       "id": "16925",
-      "name": "Pape Station",
-      "location": {
-        "latitude": 43.679808,
-        "longitude": -79.344875
-      }
+      "station_id": "ttc-station-pape"
     },
     {
       "id": "3004",
-      "name": "Pape Ave at Selkirk St",
-      "location": {
-        "latitude": 43.68208,
-        "longitude": -79.345945
-      }
+      "station_id": "ttc-stop-3004"
     },
     {
       "id": "2999",
-      "name": "Pape Ave at Mortimer Ave",
-      "location": {
-        "latitude": 43.685674,
-        "longitude": -79.347319
-      }
+      "station_id": "ttc-stop-2999"
     },
     {
       "id": "2993",
-      "name": "Pape Ave at Floyd Ave",
-      "location": {
-        "latitude": 43.687418,
-        "longitude": -79.347965
-      }
+      "station_id": "ttc-stop-2993"
     },
     {
       "id": "2991",
-      "name": "Pape Ave at Cosburn Ave",
-      "location": {
-        "latitude": 43.689301,
-        "longitude": -79.348704
-      }
+      "station_id": "ttc-stop-2991"
     },
     {
       "id": "3008",
-      "name": "Pape Ave at Torrens Ave North Side",
-      "location": {
-        "latitude": 43.691684,
-        "longitude": -79.349574
-      }
+      "station_id": "ttc-stop-3008"
     },
     {
       "id": "5989",
-      "name": "Pape Ave at O'Connor Dr",
-      "location": {
-        "latitude": 43.693109,
-        "longitude": -79.350105
-      }
+      "station_id": "ttc-stop-5988"
     },
     {
       "id": "16697",
-      "name": "Pape Ave at Donlands Ave",
-      "location": {
-        "latitude": 43.696855,
-        "longitude": -79.349152
-      }
+      "station_id": "ttc-stop-16697"
     },
     {
       "id": "2979",
-      "name": "Overlea Blvd at Millwood Rd East Side",
-      "location": {
-        "latitude": 43.702452,
-        "longitude": -79.35223
-      }
+      "station_id": "ttc-stop-2979"
     },
     {
       "id": "2980",
-      "name": "Overlea Blvd at Leaside Park Dr East Side",
-      "location": {
-        "latitude": 43.703699,
-        "longitude": -79.350961
-      }
+      "station_id": "ttc-stop-2980"
     },
     {
       "id": "4520",
-      "name": "Overlea Blvd at Thorncliffe Park Dr (West)",
-      "location": {
-        "latitude": 43.704776,
-        "longitude": -79.349853
-      }
+      "station_id": "ttc-stop-4520"
     },
     {
       "id": "2988",
-      "name": "Overlea Blvd at East York Town Centre (East Side)",
-      "location": {
-        "latitude": 43.706974,
-        "longitude": -79.345216
-      }
+      "station_id": "ttc-stop-2988"
     },
     {
       "id": "8011",
-      "name": "Overlea Blvd at Thorncliffe Park Dr (East)",
-      "location": {
-        "latitude": 43.70725,
-        "longitude": -79.344028
-      }
+      "station_id": "ttc-stop-8011"
     },
     {
       "id": "2987",
-      "name": "Overlea Blvd at William Morgan Dr",
-      "location": {
-        "latitude": 43.707837,
-        "longitude": -79.341551
-      }
+      "station_id": "ttc-stop-2987"
     },
     {
       "id": "3635",
-      "name": "Gateway Blvd South Side at Don Mills Rd East Side",
-      "location": {
-        "latitude": 43.710049,
-        "longitude": -79.333744
-      }
+      "station_id": "ttc-stop-3635"
     },
     {
       "id": "9507",
-      "name": "Gateway Blvd at Sunny Glenway (West)",
-      "location": {
-        "latitude": 43.710587,
-        "longitude": -79.331417
-      }
+      "station_id": "ttc-stop-9507"
     },
     {
       "id": "3636",
-      "name": "Gateway Blvd South Side at Grenoble Dr South Side",
-      "location": {
-        "latitude": 43.711661,
-        "longitude": -79.330127
-      }
+      "station_id": "ttc-stop-3636"
     },
     {
       "id": "3692",
-      "name": "Grenoble Dr at Spanbridge Rd North Side",
-      "location": {
-        "latitude": 43.713269,
-        "longitude": -79.32674
-      }
+      "station_id": "ttc-stop-3692"
     },
     {
       "id": "3694",
-      "name": "Grenoble Dr at Vendome Pl West Side",
-      "location": {
-        "latitude": 43.715557,
-        "longitude": -79.328566
-      }
+      "station_id": "ttc-stop-3694"
     },
     {
       "id": "3690",
-      "name": "Grenoble Dr at Grenoble Dr",
-      "location": {
-        "latitude": 43.716171,
-        "longitude": -79.330001
-      }
+      "station_id": "ttc-stop-3690"
     },
     {
       "id": "3476",
-      "name": "Deauville Lane at St Dennis Dr",
-      "location": {
-        "latitude": 43.71805,
-        "longitude": -79.331096
-      }
+      "station_id": "ttc-stop-3476"
     },
     {
       "id": "4727",
-      "name": "St Dennis Dr at Linkwood Lane",
-      "location": {
-        "latitude": 43.719209,
-        "longitude": -79.32776
-      }
+      "station_id": "ttc-stop-4727"
     },
     {
       "id": "11347",
-      "name": "St Dennis Dr at Opposite 195-205-215 Wynford Dr",
-      "location": {
-        "latitude": 43.723589,
-        "longitude": -79.324472
-      }
+      "station_id": "ttc-stop-11347"
     },
     {
       "id": "4721",
-      "name": "Wynford Dr at Eglinton Ave East",
-      "location": {
-        "latitude": 43.72506,
-        "longitude": -79.325723
-      }
+      "station_id": "ttc-stop-4721"
     },
     {
       "id": "4730",
-      "name": "Wynford Dr at Wynford Heights Cres",
-      "location": {
-        "latitude": 43.726526,
-        "longitude": -79.327377
-      }
+      "station_id": "ttc-stop-4730"
     },
     {
       "id": "11259",
-      "name": "1 and 3 Concorde Pl North Side",
-      "location": {
-        "latitude": 43.728143,
-        "longitude": -79.328163
-      }
+      "station_id": "ttc-stop-11259"
     },
     {
       "id": "11229",
-      "name": "Concorde Pl at Concorde Pl Cul De Sac",
-      "location": {
-        "latitude": 43.730036,
-        "longitude": -79.328253
-      }
+      "station_id": "ttc-stop-11229"
     },
     {
       "id": "11230",
-      "name": "Concorde Pl at Concorde Gate South Side",
-      "location": {
-        "latitude": 43.729085,
-        "longitude": -79.328506
-      }
+      "station_id": "ttc-stop-11230"
     },
     {
       "id": "11260",
-      "name": "Concorde Pl at McDonald's Pl",
-      "location": {
-        "latitude": 43.727944,
-        "longitude": -79.328295
-      }
+      "station_id": "ttc-stop-11260"
     },
     {
       "id": "4719",
-      "name": "Wynford Dr at Concorde Pl West Side",
-      "location": {
-        "latitude": 43.727267,
-        "longitude": -79.328478
-      }
+      "station_id": "ttc-stop-4719"
     },
     {
       "id": "4718",
-      "name": "100 Wynford Dr - Bell Canada",
-      "location": {
-        "latitude": 43.726559,
-        "longitude": -79.33177
-      }
+      "station_id": "ttc-stop-4718"
     },
     {
       "id": "4723",
-      "name": "Wynford Dr at Sakura Way",
-      "location": {
-        "latitude": 43.725144,
-        "longitude": -79.333957
-      }
+      "station_id": "ttc-stop-4723"
     },
     {
       "id": "3639",
-      "name": "Gervais Dr at Wynford Dr South Side",
-      "location": {
-        "latitude": 43.723081,
-        "longitude": -79.336445
-      }
+      "station_id": "ttc-stop-3639"
     },
     {
       "id": "16602",
-      "name": "Don Valley Station",
-      "location": {
-        "latitude": 43.72166,
-        "longitude": -79.33738
-      }
+      "station_id": "ttc-station-don-valley"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-100:vehicle-01",
       "current_station": "3004",
       "next_station": "2999",
-      "value": 0.751,
+      "value": 0.783,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-100:vehicle-02",
       "current_station": "5989",
       "next_station": "16697",
-      "value": 0.465,
+      "value": 0.518,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "2980",
-      "next_station": "4520",
-      "value": 0.592,
+      "id": "ttc-bus-100:vehicle-03",
+      "current_station": "4520",
+      "next_station": "2988",
+      "value": 0.012,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-100:vehicle-04",
       "current_station": "2987",
       "next_station": "3635",
-      "value": 0.505,
+      "value": 0.654,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-100:vehicle-05",
       "current_station": "3692",
       "next_station": "3694",
-      "value": 0.486,
+      "value": 0.944,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-100:vehicle-06",
       "current_station": "4727",
       "next_station": "11347",
-      "value": 0.627,
+      "value": 0.931,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-07",
-      "current_station": "11230",
-      "next_station": "11260",
-      "value": 0.305,
+      "id": "ttc-bus-100:vehicle-07",
+      "current_station": "4719",
+      "next_station": "4718",
+      "value": 0.133,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-100:vehicle-08",
       "current_station": "16602",
       "next_station": "3639",
       "value": 0.0,
       "direction": "to Pape Station"
     },
     {
-      "id": "vehicle-09",
-      "current_station": "11260",
-      "next_station": "11230",
-      "value": 0.695,
+      "id": "ttc-bus-100:vehicle-09",
+      "current_station": "4718",
+      "next_station": "4719",
+      "value": 0.867,
       "direction": "to Pape Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-100:vehicle-10",
       "current_station": "11347",
       "next_station": "4727",
-      "value": 0.373,
+      "value": 0.069,
       "direction": "to Pape Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-100:vehicle-11",
       "current_station": "3694",
       "next_station": "3692",
-      "value": 0.514,
+      "value": 0.056,
       "direction": "to Pape Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-100:vehicle-12",
       "current_station": "3635",
       "next_station": "2987",
-      "value": 0.495,
+      "value": 0.346,
       "direction": "to Pape Station"
     },
     {
-      "id": "vehicle-13",
-      "current_station": "4520",
-      "next_station": "2980",
-      "value": 0.408,
+      "id": "ttc-bus-100:vehicle-13",
+      "current_station": "2988",
+      "next_station": "4520",
+      "value": 0.988,
       "direction": "to Pape Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-100:vehicle-14",
       "current_station": "16697",
       "next_station": "5989",
-      "value": 0.535,
+      "value": 0.482,
       "direction": "to Pape Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-100:vehicle-15",
       "current_station": "2999",
       "next_station": "3004",
-      "value": 0.249,
+      "value": 0.217,
       "direction": "to Pape Station"
     }
   ]

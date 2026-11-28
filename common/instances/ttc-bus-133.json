@@ -9,510 +9,306 @@
   "stops": [
     {
       "id": "16390",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.731978,
-        "longitude": -79.263574
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16912",
-      "name": "Tara Mooregate",
-      "location": {
-        "latitude": 43.742683,
-        "longitude": -79.267034
-      }
+      "station_id": "ttc-stop-16912"
     },
     {
       "id": "16914",
-      "name": "Lawrence East",
-      "location": {
-        "latitude": 43.74964,
-        "longitude": -79.269965
-      }
+      "station_id": "ttc-stop-16914"
     },
     {
       "id": "16916",
-      "name": "Ellesmere",
-      "location": {
-        "latitude": 43.766819,
-        "longitude": -79.27646
-      }
+      "station_id": "ttc-stop-16916"
     },
     {
       "id": "16374",
-      "name": "Ellesmere Rd at Midland Ave East Side",
-      "location": {
-        "latitude": 43.767989,
-        "longitude": -79.270397
-      }
+      "station_id": "ttc-stop-16374"
     },
     {
       "id": "1613",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773482,
-        "longitude": -79.261427
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "16334",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774789,
-        "longitude": -79.256643
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "16645",
-      "name": "McCowan Rd at Town Centre Crt South Side",
-      "location": {
-        "latitude": 43.774229,
-        "longitude": -79.252204
-      }
+      "station_id": "ttc-stop-16645"
     },
     {
       "id": "9604",
-      "name": "Ellesmere Rd at McCowan Rd East Side",
-      "location": {
-        "latitude": 43.77225,
-        "longitude": -79.25047
-      }
+      "station_id": "ttc-stop-9604"
     },
     {
       "id": "7711",
-      "name": "Ellesmere Rd at Parkington Cres",
-      "location": {
-        "latitude": 43.773188,
-        "longitude": -79.246369
-      }
+      "station_id": "ttc-stop-7711"
     },
     {
       "id": "7676",
-      "name": "Ellesmere Rd at Bellamy Rd North",
-      "location": {
-        "latitude": 43.774149,
-        "longitude": -79.241959
-      }
+      "station_id": "ttc-stop-7676"
     },
     {
       "id": "1044",
-      "name": "Ellesmere Rd at Dolly Varden Blvd",
-      "location": {
-        "latitude": 43.775626,
-        "longitude": -79.235048
-      }
+      "station_id": "ttc-stop-1044"
     },
     {
       "id": "1048",
-      "name": "Ellesmere Rd at Markham Rd",
-      "location": {
-        "latitude": 43.776245,
-        "longitude": -79.232002
-      }
+      "station_id": "ttc-stop-1048"
     },
     {
       "id": "1046",
-      "name": "Ellesmere Rd at Gander Dr East Side",
-      "location": {
-        "latitude": 43.777555,
-        "longitude": -79.226206
-      }
+      "station_id": "ttc-stop-1046"
     },
     {
       "id": "1052",
-      "name": "Ellesmere Rd at Scarborough Golf Club Rd",
-      "location": {
-        "latitude": 43.778371,
-        "longitude": -79.222373
-      }
+      "station_id": "ttc-stop-1052"
     },
     {
       "id": "1051",
-      "name": "Ellesmere Rd at Orton Park Rd",
-      "location": {
-        "latitude": 43.7796,
-        "longitude": -79.217311
-      }
+      "station_id": "ttc-stop-1051"
     },
     {
       "id": "7704",
-      "name": "Ellesmere Rd at Neilson Rd - Scarborough Health Network Centenary Hospital",
-      "location": {
-        "latitude": 43.782441,
-        "longitude": -79.205092
-      }
+      "station_id": "ttc-stop-7704"
     },
     {
       "id": "11597",
-      "name": "Centenary Hospital Loop at Neilson Rd",
-      "location": {
-        "latitude": 43.78123,
-        "longitude": -79.204142
-      }
+      "station_id": "ttc-stop-11597"
     },
     {
       "id": "1378",
-      "name": "Neilson Rd at Ellesmere Rd North Side",
-      "location": {
-        "latitude": 43.783012,
-        "longitude": -79.205028
-      }
+      "station_id": "ttc-stop-1378"
     },
     {
       "id": "1384",
-      "name": "Neilson Rd at Livonia Pl",
-      "location": {
-        "latitude": 43.78543,
-        "longitude": -79.206107
-      }
+      "station_id": "ttc-stop-1384"
     },
     {
       "id": "1387",
-      "name": "Neilson Rd at Military Trail",
-      "location": {
-        "latitude": 43.787917,
-        "longitude": -79.208112
-      }
+      "station_id": "ttc-stop-1387"
     },
     {
       "id": "1383",
-      "name": "Neilson Rd at Keeler Blvd",
-      "location": {
-        "latitude": 43.790075,
-        "longitude": -79.211457
-      }
+      "station_id": "ttc-stop-1383"
     },
     {
       "id": "1393",
-      "name": "Neilson Rd at Oakmeadow Blvd (North)",
-      "location": {
-        "latitude": 43.791116,
-        "longitude": -79.213303
-      }
+      "station_id": "ttc-stop-1393"
     },
     {
       "id": "1389",
-      "name": "Neilson Rd at Milner Ave North Side",
-      "location": {
-        "latitude": 43.795994,
-        "longitude": -79.216541
-      }
+      "station_id": "ttc-stop-1389"
     },
     {
       "id": "1400",
-      "name": "Neilson Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.797971,
-        "longitude": -79.217375
-      }
+      "station_id": "ttc-stop-1400"
     },
     {
       "id": "1385",
-      "name": "Neilson Rd at Walkway to Blackwater Cres & Kessack Crt",
-      "location": {
-        "latitude": 43.799907,
-        "longitude": -79.218183
-      }
+      "station_id": "ttc-stop-1385"
     },
     {
       "id": "9983",
-      "name": "Neilson Rd at Wickson Trail",
-      "location": {
-        "latitude": 43.801842,
-        "longitude": -79.217723
-      }
+      "station_id": "ttc-stop-9983"
     },
     {
       "id": "1403",
-      "name": "Neilson Rd at Silverbell Grove",
-      "location": {
-        "latitude": 43.804102,
-        "longitude": -79.217064
-      }
+      "station_id": "ttc-stop-1403"
     },
     {
       "id": "1399",
-      "name": "Neilson Rd at Sewells Rd",
-      "location": {
-        "latitude": 43.806417,
-        "longitude": -79.218347
-      }
+      "station_id": "ttc-stop-1399"
     },
     {
       "id": "11329",
-      "name": "1315 and 1319 Neilson Rd",
-      "location": {
-        "latitude": 43.807848,
-        "longitude": -79.219558
-      }
+      "station_id": "ttc-stop-11329"
     },
     {
       "id": "9409",
-      "name": "Neilson Rd at McLevin Ave",
-      "location": {
-        "latitude": 43.8091,
-        "longitude": -79.221269
-      }
+      "station_id": "ttc-stop-9409"
     },
     {
       "id": "16873",
-      "name": "Neilson Rd at Crow Trail",
-      "location": {
-        "latitude": 43.812181,
-        "longitude": -79.225543
-      }
+      "station_id": "ttc-stop-1375"
     },
     {
       "id": "13903",
-      "name": "Neilson Rd at Neilson Park Dr",
-      "location": {
-        "latitude": 43.81439,
-        "longitude": -79.226549
-      }
+      "station_id": "ttc-stop-13903"
     },
     {
       "id": "13904",
-      "name": "Neilson Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.81611,
-        "longitude": -79.227271
-      }
+      "station_id": "ttc-stop-13904"
     },
     {
       "id": "14442",
-      "name": "Finch Ave East at Blackbird Gate",
-      "location": {
-        "latitude": 43.816771,
-        "longitude": -79.224426
-      }
+      "station_id": "ttc-stop-14442"
     },
     {
       "id": "14444",
-      "name": "Finch Ave East at Morningside Ave",
-      "location": {
-        "latitude": 43.81923,
-        "longitude": -79.220758
-      }
+      "station_id": "ttc-stop-14444"
     },
     {
       "id": "14446",
-      "name": "Staines Rd at Jacques Rd",
-      "location": {
-        "latitude": 43.82082,
-        "longitude": -79.2207
-      }
+      "station_id": "ttc-stop-14446"
     },
     {
       "id": "14081",
-      "name": "Mantis Rd at Poppy Pl (North)",
-      "location": {
-        "latitude": 43.82401,
-        "longitude": -79.222705
-      }
+      "station_id": "ttc-stop-14081"
     },
     {
       "id": "14082",
-      "name": "Nightstar Rd at Cranberry Dr",
-      "location": {
-        "latitude": 43.825574,
-        "longitude": -79.224469
-      }
+      "station_id": "ttc-stop-14082"
     },
     {
       "id": "14083",
-      "name": "Nightstar Rd at Pogonia St",
-      "location": {
-        "latitude": 43.824774,
-        "longitude": -79.226653
-      }
+      "station_id": "ttc-stop-14083"
     },
     {
       "id": "14557",
-      "name": "Nightstar Rd at Wharnsby Dr",
-      "location": {
-        "latitude": 43.823871,
-        "longitude": -79.229293
-      }
+      "station_id": "ttc-stop-14557"
     },
     {
       "id": "13906",
-      "name": "Nightstar Rd at Morningside Ave North Side",
-      "location": {
-        "latitude": 43.823402,
-        "longitude": -79.230475
-      }
+      "station_id": "ttc-stop-13906"
     },
     {
       "id": "14104",
-      "name": "2851 Morningside Ave Walkway to Raponi Cir",
-      "location": {
-        "latitude": 43.826549,
-        "longitude": -79.232874
-      }
+      "station_id": "ttc-stop-14104"
     },
     {
       "id": "13907",
-      "name": "Oasis Blvd at Seasons Dr",
-      "location": {
-        "latitude": 43.829031,
-        "longitude": -79.233701
-      }
+      "station_id": "ttc-stop-13907"
     },
     {
       "id": "14105",
-      "name": "Seasons Dr at Canoe Cres (West)",
-      "location": {
-        "latitude": 43.829267,
-        "longitude": -79.228259
-      }
+      "station_id": "ttc-stop-14105"
     },
     {
       "id": "14266",
-      "name": "Staines Rd at Seasons Dr South Side",
-      "location": {
-        "latitude": 43.830149,
-        "longitude": -79.223612
-      }
+      "station_id": "ttc-stop-14266"
     },
     {
       "id": "14107",
-      "name": "Staines Rd at Warbler Cir",
-      "location": {
-        "latitude": 43.82671,
-        "longitude": -79.221682
-      }
+      "station_id": "ttc-stop-14107"
     },
     {
       "id": "14982",
-      "name": "Staines Rd at Point Rouge Trail",
-      "location": {
-        "latitude": 43.825562,
-        "longitude": -79.220539
-      }
+      "station_id": "ttc-stop-14982"
     },
     {
       "id": "14264",
-      "name": "150 Staines Rd West Side",
-      "location": {
-        "latitude": 43.822964,
-        "longitude": -79.219024
-      }
+      "station_id": "ttc-stop-14264"
     },
     {
       "id": "14086",
-      "name": "Staines Rd at Mantis Rd",
-      "location": {
-        "latitude": 43.821587,
-        "longitude": -79.220303
-      }
+      "station_id": "ttc-stop-14086"
     },
     {
       "id": "14445",
-      "name": "Finch Ave East at Morningside Ave West Side",
-      "location": {
-        "latitude": 43.81918,
-        "longitude": -79.221189
-      }
+      "station_id": "ttc-stop-14445"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-133:vehicle-01",
       "current_station": "16912",
       "next_station": "16914",
-      "value": 0.235,
+      "value": 0.278,
       "direction": "to Morningside Heights via Scarborough Centre Stn and Centenary Hospital"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-133:vehicle-02",
       "current_station": "16916",
       "next_station": "16374",
-      "value": 0.451,
+      "value": 0.509,
       "direction": "to Morningside Heights via Scarborough Centre Stn and Centenary Hospital"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-133:vehicle-03",
       "current_station": "7711",
       "next_station": "7676",
-      "value": 0.612,
+      "value": 0.701,
       "direction": "to Morningside Heights via Scarborough Centre Stn and Centenary Hospital"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-133:vehicle-04",
       "current_station": "1051",
       "next_station": "7704",
-      "value": 0.594,
+      "value": 0.621,
       "direction": "to Morningside Heights via Scarborough Centre Stn and Centenary Hospital"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-133:vehicle-05",
       "current_station": "1400",
       "next_station": "1385",
-      "value": 0.266,
+      "value": 0.367,
       "direction": "to Morningside Heights via Scarborough Centre Stn and Centenary Hospital"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-133:vehicle-06",
       "current_station": "14442",
       "next_station": "14444",
-      "value": 0.855,
+      "value": 0.874,
       "direction": "to Morningside Heights via Scarborough Centre Stn and Centenary Hospital"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-133:vehicle-07",
       "current_station": "14105",
       "next_station": "14266",
-      "value": 0.823,
+      "value": 0.829,
       "direction": "to Morningside Heights via Scarborough Centre Stn and Centenary Hospital"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-133:vehicle-08",
       "current_station": "14266",
       "next_station": "14105",
-      "value": 0.177,
+      "value": 0.171,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-133:vehicle-09",
       "current_station": "14444",
       "next_station": "14442",
-      "value": 0.145,
+      "value": 0.126,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-133:vehicle-10",
       "current_station": "1385",
       "next_station": "1400",
-      "value": 0.734,
+      "value": 0.633,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-133:vehicle-11",
       "current_station": "7704",
       "next_station": "1051",
-      "value": 0.406,
+      "value": 0.379,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-133:vehicle-12",
       "current_station": "7676",
       "next_station": "7711",
-      "value": 0.388,
+      "value": 0.299,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-133:vehicle-13",
       "current_station": "16374",
       "next_station": "16916",
-      "value": 0.549,
+      "value": 0.491,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-133:vehicle-14",
       "current_station": "16914",
       "next_station": "16912",
-      "value": 0.765,
+      "value": 0.722,
       "direction": "to Kennedy Station - Platform B"
     }
   ]

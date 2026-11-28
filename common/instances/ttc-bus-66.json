@@ -9,268 +9,164 @@
   "stops": [
     {
       "id": "14742",
-      "name": "Old Mill Station",
-      "location": {
-        "latitude": 43.650156,
-        "longitude": -79.495072
-      }
+      "station_id": "ttc-station-old-mill"
     },
     {
       "id": "16408",
-      "name": "Bloor St West at The Kingsway West Side",
-      "location": {
-        "latitude": 43.650065,
-        "longitude": -79.499803
-      }
+      "station_id": "ttc-stop-16408"
     },
     {
       "id": "6771",
-      "name": "Prince Edward Dr South at Bloor St West South Side",
-      "location": {
-        "latitude": 43.648017,
-        "longitude": -79.505305
-      }
+      "station_id": "ttc-stop-6771"
     },
     {
       "id": "6767",
-      "name": "Prince Edward Dr South at Ashton Manor",
-      "location": {
-        "latitude": 43.64608,
-        "longitude": -79.504461
-      }
+      "station_id": "ttc-stop-6767"
     },
     {
       "id": "6778",
-      "name": "Prince Edward Dr South at Glenroy Ave",
-      "location": {
-        "latitude": 43.643687,
-        "longitude": -79.503444
-      }
+      "station_id": "ttc-stop-6778"
     },
     {
       "id": "6794",
-      "name": "Prince Edward Dr South at Sunnylea Ave West",
-      "location": {
-        "latitude": 43.641652,
-        "longitude": -79.502575
-      }
+      "station_id": "ttc-stop-6794"
     },
     {
       "id": "6777",
-      "name": "Prince Edward Dr South at Glenellen Dr West",
-      "location": {
-        "latitude": 43.639644,
-        "longitude": -79.501717
-      }
+      "station_id": "ttc-stop-6777"
     },
     {
       "id": "6775",
-      "name": "Prince Edward Dr South at Fairmar Ave",
-      "location": {
-        "latitude": 43.637559,
-        "longitude": -79.500826
-      }
+      "station_id": "ttc-stop-6775"
     },
     {
       "id": "13426",
-      "name": "Prince Edward Dr South at Berry Rd",
-      "location": {
-        "latitude": 43.634976,
-        "longitude": -79.499704
-      }
+      "station_id": "ttc-stop-13426"
     },
     {
       "id": "6260",
-      "name": "Berry Rd at Minstrel Dr",
-      "location": {
-        "latitude": 43.635106,
-        "longitude": -79.497939
-      }
+      "station_id": "ttc-stop-6260"
     },
     {
       "id": "6259",
-      "name": "Berry Rd at Glenn Murray Dr",
-      "location": {
-        "latitude": 43.635583,
-        "longitude": -79.495793
-      }
+      "station_id": "ttc-stop-6259"
     },
     {
       "id": "11091",
-      "name": "Berry Rd at Park Lawn Rd",
-      "location": {
-        "latitude": 43.635915,
-        "longitude": -79.494083
-      }
+      "station_id": "ttc-stop-11091"
     },
     {
       "id": "10124",
-      "name": "Park Lawn Rd at Keywell Crt",
-      "location": {
-        "latitude": 43.634822,
-        "longitude": -79.492952
-      }
+      "station_id": "ttc-stop-10124"
     },
     {
       "id": "10125",
-      "name": "Park Lawn Rd at Park Lane",
-      "location": {
-        "latitude": 43.633116,
-        "longitude": -79.492224
-      }
+      "station_id": "ttc-stop-10125"
     },
     {
       "id": "10126",
-      "name": "Park Lawn Rd at Lorne Ave",
-      "location": {
-        "latitude": 43.630874,
-        "longitude": -79.491255
-      }
+      "station_id": "ttc-stop-10126"
     },
     {
       "id": "10127",
-      "name": "Park Lawn Rd at The Queensway South Side",
-      "location": {
-        "latitude": 43.628662,
-        "longitude": -79.490031
-      }
+      "station_id": "ttc-stop-10127"
     },
     {
       "id": "10128",
-      "name": "134 Park Lawn Rd",
-      "location": {
-        "latitude": 43.626778,
-        "longitude": -79.487561
-      }
+      "station_id": "ttc-stop-10128"
     },
     {
       "id": "13697",
-      "name": "Park Lawn Rd at Gardiner Expressway WB On Ramp)",
-      "location": {
-        "latitude": 43.625856,
-        "longitude": -79.486331
-      }
+      "station_id": "ttc-stop-13697"
     },
     {
       "id": "10129",
-      "name": "88 Park Lawn Rd",
-      "location": {
-        "latitude": 43.624275,
-        "longitude": -79.48426
-      }
+      "station_id": "ttc-stop-10129"
     },
     {
       "id": "10130",
-      "name": "Park Lawn Rd at Lake Shore Blvd West",
-      "location": {
-        "latitude": 43.622987,
-        "longitude": -79.481651
-      }
+      "station_id": "ttc-stop-10130"
     },
     {
       "id": "10116",
-      "name": "Marine Parade Dr Loop at Lake Shore Blvd West",
-      "location": {
-        "latitude": 43.622551,
-        "longitude": -79.480911
-      }
+      "station_id": "ttc-stop-10116"
     },
     {
       "id": "14542",
-      "name": "Opposite 2155 Lake Shore Blvd West",
-      "location": {
-        "latitude": 43.625719,
-        "longitude": -79.479637
-      }
+      "station_id": "ttc-stop-14542"
     },
     {
       "id": "14543",
-      "name": "Lake Shore Blvd West at Brookers Lane",
-      "location": {
-        "latitude": 43.62699,
-        "longitude": -79.479017
-      }
+      "station_id": "ttc-stop-14543"
     },
     {
       "id": "14544",
-      "name": "Marine Parade Dr (East) at Lake Shore Blvd West",
-      "location": {
-        "latitude": 43.62998,
-        "longitude": -79.476401
-      }
+      "station_id": "ttc-stop-14544"
     },
     {
       "id": "14545",
-      "name": "58 Marine Parade Dr",
-      "location": {
-        "latitude": 43.626687,
-        "longitude": -79.476853
-      }
+      "station_id": "ttc-stop-14545"
     },
     {
       "id": "16403",
-      "name": "Marine Parade Dr at Silver Moon Dr",
-      "location": {
-        "latitude": 43.624651,
-        "longitude": -79.477619
-      }
+      "station_id": "ttc-stop-16403"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-66:vehicle-01",
       "current_station": "16408",
       "next_station": "6771",
-      "value": 0.806,
+      "value": 0.781,
       "direction": "to Lake Shore"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-66:vehicle-02",
       "current_station": "6775",
       "next_station": "13426",
-      "value": 0.832,
+      "value": 0.802,
       "direction": "to Lake Shore"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-66:vehicle-03",
       "current_station": "10127",
       "next_station": "10128",
-      "value": 0.592,
+      "value": 0.574,
       "direction": "to Lake Shore"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-66:vehicle-04",
       "current_station": "14543",
       "next_station": "14544",
-      "value": 0.544,
+      "value": 0.539,
       "direction": "to Lake Shore"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-66:vehicle-05",
       "current_station": "14544",
       "next_station": "14543",
-      "value": 0.456,
+      "value": 0.461,
       "direction": "to Old Mill Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-66:vehicle-06",
       "current_station": "10128",
       "next_station": "10127",
-      "value": 0.408,
+      "value": 0.426,
       "direction": "to Old Mill Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-66:vehicle-07",
       "current_station": "13426",
       "next_station": "6775",
-      "value": 0.168,
+      "value": 0.198,
       "direction": "to Old Mill Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-66:vehicle-08",
       "current_station": "6771",
       "next_station": "16408",
-      "value": 0.194,
+      "value": 0.219,
       "direction": "to Old Mill Station"
     }
   ]

@@ -9,159 +9,87 @@
   "stops": [
     {
       "id": "6638",
-      "name": "Parliament St at Howard St South Side",
-      "location": {
-        "latitude": 43.671114,
-        "longitude": -79.37085
-      }
+      "station_id": "ttc-stop-6638"
     },
     {
       "id": "6649",
-      "name": "Parliament St at St James Ave South Side",
-      "location": {
-        "latitude": 43.66965,
-        "longitude": -79.370267
-      }
+      "station_id": "ttc-stop-6649"
     },
     {
       "id": "6652",
-      "name": "Parliament St at Wellesley St East South Side",
-      "location": {
-        "latitude": 43.667919,
-        "longitude": -79.369546
-      }
+      "station_id": "ttc-stop-6652"
     },
     {
       "id": "6654",
-      "name": "Parliament St at Winchester St",
-      "location": {
-        "latitude": 43.665936,
-        "longitude": -79.368736
-      }
+      "station_id": "ttc-stop-6654"
     },
     {
       "id": "6634",
-      "name": "Parliament St at Carlton St",
-      "location": {
-        "latitude": 43.664361,
-        "longitude": -79.368101
-      }
+      "station_id": "ttc-stop-6634"
     },
     {
       "id": "6650",
-      "name": "Parliament St at Gerrard St East",
-      "location": {
-        "latitude": 43.662405,
-        "longitude": -79.367314
-      }
+      "station_id": "ttc-stop-6650"
     },
     {
       "id": "6641",
-      "name": "Parliament St at Oak St",
-      "location": {
-        "latitude": 43.660975,
-        "longitude": -79.366731
-      }
+      "station_id": "ttc-stop-6641"
     },
     {
       "id": "6635",
-      "name": "Parliament St at Dundas St East",
-      "location": {
-        "latitude": 43.659597,
-        "longitude": -79.366164
-      }
+      "station_id": "ttc-stop-6635"
     },
     {
       "id": "6647",
-      "name": "Parliament St at Shuter St",
-      "location": {
-        "latitude": 43.657021,
-        "longitude": -79.365124
-      }
+      "station_id": "ttc-stop-6647"
     },
     {
       "id": "6644",
-      "name": "Parliament St at Queen St East",
-      "location": {
-        "latitude": 43.655756,
-        "longitude": -79.364606
-      }
+      "station_id": "ttc-stop-6644"
     },
     {
       "id": "10229",
-      "name": "Parliament St at Richmond St East",
-      "location": {
-        "latitude": 43.654616,
-        "longitude": -79.364127
-      }
+      "station_id": "ttc-stop-10229"
     },
     {
       "id": "6632",
-      "name": "Parliament St at Adelaide St East",
-      "location": {
-        "latitude": 43.653617,
-        "longitude": -79.363704
-      }
+      "station_id": "ttc-stop-6632"
     },
     {
       "id": "6640",
-      "name": "Parliament St at King St East",
-      "location": {
-        "latitude": 43.65278,
-        "longitude": -79.363342
-      }
+      "station_id": "ttc-stop-6640"
     },
     {
       "id": "9535",
-      "name": "Parliament St at Front St East",
-      "location": {
-        "latitude": 43.65167,
-        "longitude": -79.362867
-      }
+      "station_id": "ttc-stop-9535"
     },
     {
       "id": "5996",
-      "name": "Parliament St at Mill St",
-      "location": {
-        "latitude": 43.650273,
-        "longitude": -79.36228
-      }
+      "station_id": "ttc-stop-5996"
     },
     {
       "id": "15512",
-      "name": "Parliament St at Lake Shore Blvd East South Side",
-      "location": {
-        "latitude": 43.647168,
-        "longitude": -79.361601
-      }
+      "station_id": "ttc-stop-15512"
     },
     {
       "id": "15515",
-      "name": "Queens Quay East at Lower Sherbourne St",
-      "location": {
-        "latitude": 43.645321,
-        "longitude": -79.365284
-      }
+      "station_id": "ttc-stop-15515"
     },
     {
       "id": "15128",
-      "name": "Dockside Dr at Queens Quay East",
-      "location": {
-        "latitude": 43.644848,
-        "longitude": -79.365374
-      }
+      "station_id": "ttc-stop-15128"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-365:vehicle-01",
       "current_station": "6634",
       "next_station": "6650",
       "value": 0.42,
       "direction": "to Queens Quay and Sherbourne"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-365:vehicle-02",
       "current_station": "9535",
       "next_station": "6640",
       "value": 0.08,

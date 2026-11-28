@@ -9,282 +9,150 @@
   "stops": [
     {
       "id": "11630",
-      "name": "Dufferin Mall",
-      "location": {
-        "latitude": 43.655795,
-        "longitude": -79.434031
-      }
+      "station_id": "ttc-stop-11630"
     },
     {
       "id": "16006",
-      "name": "Bloor St West at Dufferin St West Side",
-      "location": {
-        "latitude": 43.659913,
-        "longitude": -79.435637
-      }
+      "station_id": "ttc-stop-16006"
     },
     {
       "id": "15322",
-      "name": "Bloor St West at Brock Ave",
-      "location": {
-        "latitude": 43.65917,
-        "longitude": -79.439035
-      }
+      "station_id": "ttc-stop-15322"
     },
     {
       "id": "536",
-      "name": "Bloor St West at Lansdowne Ave",
-      "location": {
-        "latitude": 43.658441,
-        "longitude": -79.442571
-      }
+      "station_id": "ttc-stop-536"
     },
     {
       "id": "592",
-      "name": "Bloor St West at Symington Ave",
-      "location": {
-        "latitude": 43.657389,
-        "longitude": -79.447578
-      }
+      "station_id": "ttc-stop-592"
     },
     {
       "id": "4648",
-      "name": "Symington Ave at Bloor St West North Side",
-      "location": {
-        "latitude": 43.657711,
-        "longitude": -79.447811
-      }
+      "station_id": "ttc-stop-4648"
     },
     {
       "id": "11631",
-      "name": "55 Rankin Cres",
-      "location": {
-        "latitude": 43.658448,
-        "longitude": -79.446615
-      }
+      "station_id": "ttc-stop-11631"
     },
     {
       "id": "4649",
-      "name": "Symington Ave at Bloor St West",
-      "location": {
-        "latitude": 43.657415,
-        "longitude": -79.447871
-      }
+      "station_id": "ttc-stop-4649"
     },
     {
       "id": "507",
-      "name": "Bloor St West at Dundas St West - Bloor GO Station",
-      "location": {
-        "latitude": 43.656441,
-        "longitude": -79.452231
-      }
+      "station_id": "ttc-stop-507"
     },
     {
       "id": "14663",
-      "name": "Dundas West Station",
-      "location": {
-        "latitude": 43.656975,
-        "longitude": -79.453099
-      }
+      "station_id": "ttc-station-dundas-west"
     },
     {
       "id": "9856",
-      "name": "Dundas St West at Bloor St West",
-      "location": {
-        "latitude": 43.656442,
-        "longitude": -79.452572
-      }
+      "station_id": "ttc-stop-2150"
     },
     {
       "id": "2181",
-      "name": "Dundas St West at Roncesvalles Ave East Side",
-      "location": {
-        "latitude": 43.65348,
-        "longitude": -79.451258
-      }
+      "station_id": "ttc-stop-2181"
     },
     {
       "id": "2167",
-      "name": "Dundas St West at Howard Park Ave",
-      "location": {
-        "latitude": 43.652232,
-        "longitude": -79.448522
-      }
+      "station_id": "ttc-stop-2167"
     },
     {
       "id": "987",
-      "name": "Dundas St West at Sorauren Ave",
-      "location": {
-        "latitude": 43.651247,
-        "longitude": -79.445756
-      }
+      "station_id": "ttc-stop-987"
     },
     {
       "id": "991",
-      "name": "Dundas St West at Sterling Rd",
-      "location": {
-        "latitude": 43.650631,
-        "longitude": -79.443251
-      }
+      "station_id": "ttc-stop-990"
     },
     {
       "id": "2170",
-      "name": "Dundas St West at Lansdowne Ave",
-      "location": {
-        "latitude": 43.650111,
-        "longitude": -79.440135
-      }
+      "station_id": "ttc-stop-2170"
     },
     {
       "id": "11632",
-      "name": "Lansdowne Ave at Dundas St West South Side",
-      "location": {
-        "latitude": 43.649559,
-        "longitude": -79.439653
-      }
+      "station_id": "ttc-stop-11632"
     },
     {
       "id": "5219",
-      "name": "Lansdowne Ave at Rideau Ave South Side",
-      "location": {
-        "latitude": 43.646368,
-        "longitude": -79.438986
-      }
+      "station_id": "ttc-stop-5219"
     },
     {
       "id": "5205",
-      "name": "106 Lansdowne Ave",
-      "location": {
-        "latitude": 43.644016,
-        "longitude": -79.438057
-      }
+      "station_id": "ttc-stop-5205"
     },
     {
       "id": "5221",
-      "name": "Lansdowne Ave at Seaforth Ave",
-      "location": {
-        "latitude": 43.642783,
-        "longitude": -79.437588
-      }
+      "station_id": "ttc-stop-5221"
     },
     {
       "id": "5218",
-      "name": "Lansdowne Ave at Queen St West",
-      "location": {
-        "latitude": 43.640886,
-        "longitude": -79.436848
-      }
+      "station_id": "ttc-stop-5218"
     },
     {
       "id": "6852",
-      "name": "Queen St West at Sorauren Ave",
-      "location": {
-        "latitude": 43.639824,
-        "longitude": -79.440785
-      }
+      "station_id": "ttc-stop-6852"
     },
     {
       "id": "6857",
-      "name": "Queen St West at Triller Ave",
-      "location": {
-        "latitude": 43.639319,
-        "longitude": -79.44338
-      }
+      "station_id": "ttc-stop-6857"
     },
     {
       "id": "6849",
-      "name": "Queen St West at Roncesvalles Ave",
-      "location": {
-        "latitude": 43.638864,
-        "longitude": -79.445773
-      }
+      "station_id": "ttc-stop-6849"
     },
     {
       "id": "13479",
-      "name": "St Joseph'S Health Centre at 30 The Queensway",
-      "location": {
-        "latitude": 43.639439,
-        "longitude": -79.450798
-      }
+      "station_id": "ttc-stop-13479"
     },
     {
       "id": "16429",
-      "name": "Queen St West at Roncesvalles Ave East Side",
-      "location": {
-        "latitude": 43.638812,
-        "longitude": -79.445427
-      }
+      "station_id": "ttc-stop-16429"
     },
     {
       "id": "15341",
-      "name": "Queen St West at Triller Ave",
-      "location": {
-        "latitude": 43.639092,
-        "longitude": -79.443874
-      }
+      "station_id": "ttc-stop-6857"
     },
     {
       "id": "10152",
-      "name": "Queen St West at Beaty Ave",
-      "location": {
-        "latitude": 43.639599,
-        "longitude": -79.441272
-      }
+      "station_id": "ttc-stop-10152"
     },
     {
       "id": "11723",
-      "name": "West Lodge Ave at May Robinson Apartments",
-      "location": {
-        "latitude": 43.641943,
-        "longitude": -79.435951
-      }
+      "station_id": "ttc-stop-11723"
     },
     {
       "id": "6840",
-      "name": "Queen St West at Jameson Ave",
-      "location": {
-        "latitude": 43.64039,
-        "longitude": -79.437517
-      }
+      "station_id": "ttc-stop-6840"
     },
     {
       "id": "6835",
-      "name": "Queen St West at Dunn Ave",
-      "location": {
-        "latitude": 43.640919,
-        "longitude": -79.434664
-      }
+      "station_id": "ttc-stop-6835"
     },
     {
       "id": "4186",
-      "name": "King St West at Spencer Ave",
-      "location": {
-        "latitude": 43.638134,
-        "longitude": -79.430997
-      }
+      "station_id": "ttc-stop-4186"
     },
     {
       "id": "11635",
-      "name": "Toronto Rehab - Bickle Centre at 130 Dunn Ave",
-      "location": {
-        "latitude": 43.635202,
-        "longitude": -79.432965
-      }
+      "station_id": "ttc-stop-11635"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-402:vehicle-01",
       "current_station": "5219",
       "next_station": "5205",
-      "value": 0.438,
+      "value": 0.429,
       "direction": "to Queen Elizabeth Hospital"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-402:vehicle-02",
       "current_station": "5205",
       "next_station": "5219",
-      "value": 0.562,
+      "value": 0.571,
       "direction": "to Dufferin Mall"
     }
   ]

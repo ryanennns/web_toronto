@@ -9,416 +9,224 @@
   "stops": [
     {
       "id": "9176",
-      "name": "Steeles Ave East Loop",
-      "location": {
-        "latitude": 43.798341,
-        "longitude": -79.417889
-      }
+      "station_id": "ttc-stop-9176"
     },
     {
       "id": "8217",
-      "name": "Steeles Ave East at Dumont St",
-      "location": {
-        "latitude": 43.798569,
-        "longitude": -79.417152
-      }
+      "station_id": "ttc-stop-8217"
     },
     {
       "id": "10445",
-      "name": "Willowdale Ave at Steeles Ave East South Side",
-      "location": {
-        "latitude": 43.798893,
-        "longitude": -79.414414
-      }
+      "station_id": "ttc-stop-10445"
     },
     {
       "id": "8790",
-      "name": "Willowdale Ave at Abitibi Ave",
-      "location": {
-        "latitude": 43.797687,
-        "longitude": -79.413933
-      }
+      "station_id": "ttc-stop-8790"
     },
     {
       "id": "8817",
-      "name": "Willowdale Ave at Otonabee Ave",
-      "location": {
-        "latitude": 43.796052,
-        "longitude": -79.413261
-      }
+      "station_id": "ttc-stop-8817"
     },
     {
       "id": "8812",
-      "name": "Willowdale Ave at Newton Dr",
-      "location": {
-        "latitude": 43.794679,
-        "longitude": -79.412679
-      }
+      "station_id": "ttc-stop-8812"
     },
     {
       "id": "8796",
-      "name": "Willowdale Ave at Centre Ave",
-      "location": {
-        "latitude": 43.793106,
-        "longitude": -79.412083
-      }
+      "station_id": "ttc-stop-8796"
     },
     {
       "id": "8814",
-      "name": "Willowdale Ave at Northwood Dr",
-      "location": {
-        "latitude": 43.791598,
-        "longitude": -79.411507
-      }
+      "station_id": "ttc-stop-8814"
     },
     {
       "id": "8828",
-      "name": "Willowdale Ave at Wedgewood Dr",
-      "location": {
-        "latitude": 43.79028,
-        "longitude": -79.410949
-      }
+      "station_id": "ttc-stop-8828"
     },
     {
       "id": "16876",
-      "name": "Willowdale Ave at Cummer Ave",
-      "location": {
-        "latitude": 43.788752,
-        "longitude": -79.410063
-      }
+      "station_id": "ttc-stop-16876"
     },
     {
       "id": "8825",
-      "name": "Willowdale Ave at Silverview Dr",
-      "location": {
-        "latitude": 43.786934,
-        "longitude": -79.409788
-      }
+      "station_id": "ttc-stop-8825"
     },
     {
       "id": "8820",
-      "name": "Willowdale Ave at Revcoe Dr South Side",
-      "location": {
-        "latitude": 43.78561,
-        "longitude": -79.409104
-      }
+      "station_id": "ttc-stop-8820"
     },
     {
       "id": "8792",
-      "name": "Willowdale Ave at Bishop Ave",
-      "location": {
-        "latitude": 43.783495,
-        "longitude": -79.408038
-      }
+      "station_id": "ttc-stop-8792"
     },
     {
       "id": "8804",
-      "name": "Willowdale Ave at Finch Ave East",
-      "location": {
-        "latitude": 43.781711,
-        "longitude": -79.407284
-      }
+      "station_id": "ttc-stop-8804"
     },
     {
       "id": "8794",
-      "name": "Willowdale Ave at Byng Ave",
-      "location": {
-        "latitude": 43.778631,
-        "longitude": -79.405942
-      }
+      "station_id": "ttc-stop-8794"
     },
     {
       "id": "8798",
-      "name": "Willowdale Ave at Church Ave",
-      "location": {
-        "latitude": 43.775919,
-        "longitude": -79.404822
-      }
+      "station_id": "ttc-stop-8798"
     },
     {
       "id": "8818",
-      "name": "Willowdale Ave at Parkview Ave South Side",
-      "location": {
-        "latitude": 43.772926,
-        "longitude": -79.403558
-      }
+      "station_id": "ttc-stop-8818"
     },
     {
       "id": "8802",
-      "name": "Willowdale Ave at Empress Ave",
-      "location": {
-        "latitude": 43.771589,
-        "longitude": -79.402991
-      }
+      "station_id": "ttc-stop-8802"
     },
     {
       "id": "8806",
-      "name": "Willowdale Ave at Hillcrest Ave",
-      "location": {
-        "latitude": 43.769824,
-        "longitude": -79.402253
-      }
+      "station_id": "ttc-stop-8806"
     },
     {
       "id": "8807",
-      "name": "Willowdale Ave at Hollywood Ave South Side",
-      "location": {
-        "latitude": 43.767785,
-        "longitude": -79.401378
-      }
+      "station_id": "ttc-stop-8807"
     },
     {
       "id": "16355",
-      "name": "Willowdale Ave at Spring Garden Ave",
-      "location": {
-        "latitude": 43.766461,
-        "longitude": -79.400824
-      }
+      "station_id": "ttc-stop-16355"
     },
     {
       "id": "8823",
-      "name": "Willowdale Ave at Sheppard Ave East",
-      "location": {
-        "latitude": 43.76418,
-        "longitude": -79.399859
-      }
+      "station_id": "ttc-stop-8823"
     },
     {
       "id": "16647",
-      "name": "Sheppard Ave East at Kenneth Ave",
-      "location": {
-        "latitude": 43.76301,
-        "longitude": -79.404502
-      }
+      "station_id": "ttc-stop-16647"
     },
     {
       "id": "1535",
-      "name": "Sheppard Ave East at Doris Ave",
-      "location": {
-        "latitude": 43.762274,
-        "longitude": -79.408102
-      }
+      "station_id": "ttc-stop-1535"
     },
     {
       "id": "14771",
-      "name": "Sheppard-Yonge Station",
-      "location": {
-        "latitude": 43.761885,
-        "longitude": -79.412389
-      }
+      "station_id": "ttc-station-sheppard-yonge"
     },
     {
       "id": "14773",
-      "name": "Sheppard-Yonge Station",
-      "location": {
-        "latitude": 43.761702,
-        "longitude": -79.411916
-      }
+      "station_id": "ttc-station-sheppard-yonge"
     },
     {
       "id": "16233",
-      "name": "Sheppard Ave West at Quilter Rd",
-      "location": {
-        "latitude": 43.759994,
-        "longitude": -79.418241
-      }
+      "station_id": "ttc-stop-16233"
     },
     {
       "id": "7108",
-      "name": "Senlac Rd at Sheppard Ave West North Side",
-      "location": {
-        "latitude": 43.759497,
-        "longitude": -79.422696
-      }
+      "station_id": "ttc-stop-7108"
     },
     {
       "id": "7118",
-      "name": "Senlac Rd at Elmhurst Ave",
-      "location": {
-        "latitude": 43.760422,
-        "longitude": -79.423089
-      }
+      "station_id": "ttc-stop-7118"
     },
     {
       "id": "7109",
-      "name": "Senlac Rd at Burnett Ave",
-      "location": {
-        "latitude": 43.761974,
-        "longitude": -79.423756
-      }
+      "station_id": "ttc-stop-7109"
     },
     {
       "id": "7111",
-      "name": "Senlac Rd at York Cemetery",
-      "location": {
-        "latitude": 43.76448,
-        "longitude": -79.424811
-      }
+      "station_id": "ttc-stop-7111"
     },
     {
       "id": "7125",
-      "name": "Senlac Rd at Park Home Ave North Side",
-      "location": {
-        "latitude": 43.766951,
-        "longitude": -79.425864
-      }
+      "station_id": "ttc-stop-7125"
     },
     {
       "id": "7115",
-      "name": "Senlac Rd at Ellerslie Ave",
-      "location": {
-        "latitude": 43.768501,
-        "longitude": -79.426542
-      }
+      "station_id": "ttc-stop-7115"
     },
     {
       "id": "7114",
-      "name": "Senlac Rd at Churchill Ave",
-      "location": {
-        "latitude": 43.76998,
-        "longitude": -79.427339
-      }
+      "station_id": "ttc-stop-7114"
     },
     {
       "id": "7121",
-      "name": "Senlac Rd at Hounslow Ave North Side",
-      "location": {
-        "latitude": 43.772709,
-        "longitude": -79.428546
-      }
+      "station_id": "ttc-stop-7121"
     },
     {
       "id": "7123",
-      "name": "Senlac Rd at Lurgan Dr",
-      "location": {
-        "latitude": 43.774386,
-        "longitude": -79.429243
-      }
+      "station_id": "ttc-stop-7123"
     },
     {
       "id": "7120",
-      "name": "Senlac Rd at Finch Ave West",
-      "location": {
-        "latitude": 43.775862,
-        "longitude": -79.429872
-      }
+      "station_id": "ttc-stop-7120"
     },
     {
       "id": "6378",
-      "name": "Grantbrook St at Finch Ave West North Side",
-      "location": {
-        "latitude": 43.776728,
-        "longitude": -79.431788
-      }
+      "station_id": "ttc-stop-6378"
     },
     {
       "id": "6413",
-      "name": "Grantbrook St at Hendon Ave",
-      "location": {
-        "latitude": 43.77799,
-        "longitude": -79.432092
-      }
+      "station_id": "ttc-stop-6413"
     },
     {
       "id": "6406",
-      "name": "Grantbrook St at Blake Ave North Side",
-      "location": {
-        "latitude": 43.779985,
-        "longitude": -79.432596
-      }
+      "station_id": "ttc-stop-6406"
     },
     {
       "id": "6408",
-      "name": "Grantbrook St at Charlton Blvd",
-      "location": {
-        "latitude": 43.781063,
-        "longitude": -79.432785
-      }
+      "station_id": "ttc-stop-6408"
     },
     {
       "id": "6411",
-      "name": "Grantbrook St at Drewry Ave",
-      "location": {
-        "latitude": 43.783212,
-        "longitude": -79.433555
-      }
+      "station_id": "ttc-stop-6411"
     },
     {
       "id": "6278",
-      "name": "Cactus Ave at Drewry Ave North Side",
-      "location": {
-        "latitude": 43.784461,
-        "longitude": -79.431457
-      }
+      "station_id": "ttc-stop-6278"
     },
     {
       "id": "6276",
-      "name": "Cactus Ave at Connaught Ave",
-      "location": {
-        "latitude": 43.786105,
-        "longitude": -79.432148
-      }
+      "station_id": "ttc-stop-6276"
     },
     {
       "id": "6281",
-      "name": "Cactus Ave at Homewood Ave",
-      "location": {
-        "latitude": 43.787839,
-        "longitude": -79.432814
-      }
+      "station_id": "ttc-stop-6281"
     },
     {
       "id": "6283",
-      "name": "Cactus Ave at Pleasant Ave",
-      "location": {
-        "latitude": 43.789617,
-        "longitude": -79.433211
-      }
+      "station_id": "ttc-stop-6283"
     },
     {
       "id": "6275",
-      "name": "111 Cactus Ave",
-      "location": {
-        "latitude": 43.791796,
-        "longitude": -79.433834
-      }
+      "station_id": "ttc-stop-6275"
     },
     {
       "id": "6280",
-      "name": "Cactus Ave at Green Bush Rd West Side",
-      "location": {
-        "latitude": 43.793203,
-        "longitude": -79.435872
-      }
+      "station_id": "ttc-stop-6280"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-98:vehicle-01",
       "current_station": "8804",
       "next_station": "8794",
-      "value": 0.89,
+      "value": 0.837,
       "direction": "to Peckham via Sheppard-Yonge Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-98:vehicle-02",
       "current_station": "7114",
       "next_station": "7121",
-      "value": 0.877,
+      "value": 0.936,
       "direction": "to Peckham via Sheppard-Yonge Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-98:vehicle-03",
       "current_station": "7121",
       "next_station": "7114",
-      "value": 0.123,
+      "value": 0.064,
       "direction": "to Steeles Ave East Loop"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-98:vehicle-04",
       "current_station": "8794",
       "next_station": "8804",
-      "value": 0.11,
+      "value": 0.163,
       "direction": "to Steeles Ave East Loop"
     }
   ]

@@ -9,536 +9,340 @@
   "stops": [
     {
       "id": "15577",
-      "name": "Pioneer Village Station",
-      "location": {
-        "latitude": 43.777064,
-        "longitude": -79.50966
-      }
+      "station_id": "ttc-station-pioneer-village"
     },
     {
       "id": "1602",
-      "name": "Steeles Ave West at Northwest Gate",
-      "location": {
-        "latitude": 43.777918,
-        "longitude": -79.510766
-      }
+      "station_id": "ttc-stop-1602"
     },
     {
       "id": "1593",
-      "name": "Steeles Ave West at Murray Ross Pkwy",
-      "location": {
-        "latitude": 43.776613,
-        "longitude": -79.516784
-      }
+      "station_id": "ttc-stop-1593"
     },
     {
       "id": "1173",
-      "name": "Jane St at Steeles Ave West South Side",
-      "location": {
-        "latitude": 43.774891,
-        "longitude": -79.521862
-      }
+      "station_id": "ttc-stop-1173"
     },
     {
       "id": "3904",
-      "name": "Jane St at Hullmar Dr",
-      "location": {
-        "latitude": 43.773357,
-        "longitude": -79.521585
-      }
+      "station_id": "ttc-stop-3904"
     },
     {
       "id": "1159",
-      "name": "Hullmar Dr at Wheelwright Cres (East)",
-      "location": {
-        "latitude": 43.773332,
-        "longitude": -79.524072
-      }
+      "station_id": "ttc-stop-1159"
     },
     {
       "id": "1158",
-      "name": "Hullmar Dr at Peter Kaiser Gate",
-      "location": {
-        "latitude": 43.773259,
-        "longitude": -79.525938
-      }
+      "station_id": "ttc-stop-1158"
     },
     {
       "id": "3736",
-      "name": "Hullmar Dr at Hisey Cres (North)",
-      "location": {
-        "latitude": 43.772535,
-        "longitude": -79.528627
-      }
+      "station_id": "ttc-stop-3736"
     },
     {
       "id": "3739",
-      "name": "Hullmar Dr at Hisey Cres (South)",
-      "location": {
-        "latitude": 43.769975,
-        "longitude": -79.530139
-      }
+      "station_id": "ttc-stop-3739"
     },
     {
       "id": "3730",
-      "name": "Hullmar Dr at Bamford Cres",
-      "location": {
-        "latitude": 43.768561,
-        "longitude": -79.529198
-      }
+      "station_id": "ttc-stop-3730"
     },
     {
       "id": "3745",
-      "name": "Hullmar Dr at Shoreham Dr",
-      "location": {
-        "latitude": 43.767097,
-        "longitude": -79.528588
-      }
+      "station_id": "ttc-stop-3745"
     },
     {
       "id": "3740",
-      "name": "Hullmar Dr at Monaco Crt",
-      "location": {
-        "latitude": 43.76526,
-        "longitude": -79.527908
-      }
+      "station_id": "ttc-stop-3740"
     },
     {
       "id": "3741",
-      "name": "Hullmar Dr at Ruthmar Cres (North)",
-      "location": {
-        "latitude": 43.763868,
-        "longitude": -79.526664
-      }
+      "station_id": "ttc-stop-3741"
     },
     {
       "id": "3743",
-      "name": "Hullmar Dr at Ruthmar Cres (South)",
-      "location": {
-        "latitude": 43.762157,
-        "longitude": -79.526239
-      }
+      "station_id": "ttc-stop-3743"
     },
     {
       "id": "3733",
-      "name": "Hullmar Dr at Bloomington Cres (East)",
-      "location": {
-        "latitude": 43.761282,
-        "longitude": -79.523517
-      }
+      "station_id": "ttc-stop-3733"
     },
     {
       "id": "16759",
-      "name": "Jane St at York Gate Blvd",
-      "location": {
-        "latitude": 43.761601,
-        "longitude": -79.518819
-      }
+      "station_id": "ttc-stop-16759"
     },
     {
       "id": "9146",
-      "name": "4148 Jane St",
-      "location": {
-        "latitude": 43.75959,
-        "longitude": -79.518409
-      }
+      "station_id": "ttc-stop-9146"
     },
     {
       "id": "3891",
-      "name": "Jane St at Finch Ave West South Side",
-      "location": {
-        "latitude": 43.756377,
-        "longitude": -79.517646
-      }
+      "station_id": "ttc-stop-3891"
     },
     {
       "id": "3892",
-      "name": "Jane St at Firgrove Cres (North) South Side",
-      "location": {
-        "latitude": 43.754548,
-        "longitude": -79.517122
-      }
+      "station_id": "ttc-stop-3892"
     },
     {
       "id": "3893",
-      "name": "Jane St at Firgrove Cres (South) South Side",
-      "location": {
-        "latitude": 43.750435,
-        "longitude": -79.516103
-      }
+      "station_id": "ttc-stop-3893"
     },
     {
       "id": "3885",
-      "name": "Jane St at Eddystone Ave",
-      "location": {
-        "latitude": 43.749223,
-        "longitude": -79.515798
-      }
+      "station_id": "ttc-stop-3884"
     },
     {
       "id": "16885",
-      "name": "Jane St at Grandravine Dr",
-      "location": {
-        "latitude": 43.747219,
-        "longitude": -79.515249
-      }
+      "station_id": "ttc-stop-3899"
     },
     {
       "id": "3876",
-      "name": "Jane St at Courage Ave South Side",
-      "location": {
-        "latitude": 43.744734,
-        "longitude": -79.514671
-      }
+      "station_id": "ttc-stop-3876"
     },
     {
       "id": "3930",
-      "name": "Jane St at Stanley Rd",
-      "location": {
-        "latitude": 43.743153,
-        "longitude": -79.514309
-      }
+      "station_id": "ttc-stop-3930"
     },
     {
       "id": "3873",
-      "name": "Jane St at Clair Rd",
-      "location": {
-        "latitude": 43.741335,
-        "longitude": -79.513842
-      }
+      "station_id": "ttc-stop-3873"
     },
     {
       "id": "3921",
-      "name": "Jane St at Sheppard Ave West",
-      "location": {
-        "latitude": 43.739514,
-        "longitude": -79.513403
-      }
+      "station_id": "ttc-stop-3921"
     },
     {
       "id": "10616",
-      "name": "Jane St at Sheppard Ave West South Side",
-      "location": {
-        "latitude": 43.738911,
-        "longitude": -79.513248
-      }
+      "station_id": "ttc-stop-10616"
     },
     {
       "id": "3897",
-      "name": "Jane St at Giltspur Dr",
-      "location": {
-        "latitude": 43.734721,
-        "longitude": -79.512059
-      }
+      "station_id": "ttc-stop-3897"
     },
     {
       "id": "14257",
-      "name": "Jane St at Troutbrooke Dr",
-      "location": {
-        "latitude": 43.732087,
-        "longitude": -79.511437
-      }
+      "station_id": "ttc-stop-14257"
     },
     {
       "id": "3870",
-      "name": "Jane St at Chalkfarm Dr (North) South Side",
-      "location": {
-        "latitude": 43.728927,
-        "longitude": -79.510792
-      }
+      "station_id": "ttc-stop-3870"
     },
     {
       "id": "3859",
-      "name": "Opposite 2265 Jane St",
-      "location": {
-        "latitude": 43.727438,
-        "longitude": -79.510353
-      }
+      "station_id": "ttc-stop-3859"
     },
     {
       "id": "3871",
-      "name": "Jane St at Chalkfarm Dr (South) South Side",
-      "location": {
-        "latitude": 43.72463,
-        "longitude": -79.509687
-      }
+      "station_id": "ttc-stop-3871"
     },
     {
       "id": "3939",
-      "name": "Jane St at William Cragg Dr",
-      "location": {
-        "latitude": 43.72265,
-        "longitude": -79.509187
-      }
+      "station_id": "ttc-stop-3939"
     },
     {
       "id": "3941",
-      "name": "Jane St at Wilson Ave South Side",
-      "location": {
-        "latitude": 43.720429,
-        "longitude": -79.508641
-      }
+      "station_id": "ttc-stop-3941"
     },
     {
       "id": "3866",
-      "name": "Jane St at Beverly Hills Dr",
-      "location": {
-        "latitude": 43.719192,
-        "longitude": -79.508348
-      }
+      "station_id": "ttc-stop-3866"
     },
     {
       "id": "16877",
-      "name": "Jane St at Gordon Mackay Rd",
-      "location": {
-        "latitude": 43.71583,
-        "longitude": -79.50741
-      }
+      "station_id": "ttc-stop-16877"
     },
     {
       "id": "3872",
-      "name": "Jane St at Church St",
-      "location": {
-        "latitude": 43.709495,
-        "longitude": -79.505694
-      }
+      "station_id": "ttc-stop-3872"
     },
     {
       "id": "15153",
-      "name": "Jane St at John St",
-      "location": {
-        "latitude": 43.706726,
-        "longitude": -79.504932
-      }
+      "station_id": "ttc-stop-15152"
     },
     {
       "id": "3907",
-      "name": "Jane St at Lawrence Ave West",
-      "location": {
-        "latitude": 43.703114,
-        "longitude": -79.503968
-      }
+      "station_id": "ttc-stop-3907"
     },
     {
       "id": "2740",
-      "name": "Jane St at Wright Ave",
-      "location": {
-        "latitude": 43.701092,
-        "longitude": -79.503411
-      }
+      "station_id": "ttc-stop-2740"
     },
     {
       "id": "2737",
-      "name": "Jane St at Harding Ave",
-      "location": {
-        "latitude": 43.699747,
-        "longitude": -79.503069
-      }
+      "station_id": "ttc-stop-2736"
     },
     {
       "id": "16878",
-      "name": "Jane St at Denison Rd East South Side",
-      "location": {
-        "latitude": 43.697076,
-        "longitude": -79.502366
-      }
+      "station_id": "ttc-stop-16878"
     },
     {
       "id": "3935",
-      "name": "Jane St at Weston Rd",
-      "location": {
-        "latitude": 43.69169,
-        "longitude": -79.501113
-      }
+      "station_id": "ttc-stop-3935"
     },
     {
       "id": "16880",
-      "name": "Jane St at Emmett Ave",
-      "location": {
-        "latitude": 43.690302,
-        "longitude": -79.500747
-      }
+      "station_id": "ttc-stop-16880"
     },
     {
       "id": "2366",
-      "name": "Eglinton Ave West at Jane St East Side",
-      "location": {
-        "latitude": 43.68452,
-        "longitude": -79.498076
-      }
+      "station_id": "ttc-stop-2366"
     },
     {
       "id": "16194",
-      "name": "Opposite 3574 Eglinton Ave West",
-      "location": {
-        "latitude": 43.686259,
-        "longitude": -79.49217
-      }
+      "station_id": "ttc-stop-16194"
     },
     {
       "id": "9383",
-      "name": "Eglinton Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.68671,
-        "longitude": -79.489925
-      }
+      "station_id": "ttc-stop-9383"
     },
     {
       "id": "16746",
-      "name": "Keelesdale Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.687574,
-        "longitude": -79.484512
-      }
+      "station_id": "ttc-stop-16746"
     },
     {
       "id": "16598",
-      "name": "Mount Dennis Station",
-      "location": {
-        "latitude": 43.688793,
-        "longitude": -79.486942
-      }
+      "station_id": "ttc-station-mount-dennis"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-35:vehicle-01",
       "current_station": "1593",
       "next_station": "1173",
-      "value": 0.126,
+      "value": 0.03,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-35:vehicle-02",
       "current_station": "3736",
       "next_station": "3739",
-      "value": 0.763,
+      "value": 0.599,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-35:vehicle-03",
       "current_station": "3733",
       "next_station": "16759",
-      "value": 0.359,
+      "value": 0.204,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-35:vehicle-04",
       "current_station": "3892",
       "next_station": "3893",
-      "value": 0.738,
+      "value": 0.595,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "3921",
-      "next_station": "10616",
-      "value": 0.391,
+      "id": "ttc-bus-35:vehicle-05",
+      "current_station": "3873",
+      "next_station": "3921",
+      "value": 0.755,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-06",
-      "current_station": "3859",
-      "next_station": "3871",
-      "value": 0.137,
+      "id": "ttc-bus-35:vehicle-06",
+      "current_station": "3870",
+      "next_station": "3859",
+      "value": 0.755,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-35:vehicle-07",
       "current_station": "16877",
       "next_station": "3872",
-      "value": 0.158,
+      "value": 0.028,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-08",
-      "current_station": "3907",
-      "next_station": "2740",
-      "value": 0.237,
+      "id": "ttc-bus-35:vehicle-08",
+      "current_station": "15153",
+      "next_station": "3907",
+      "value": 0.879,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-35:vehicle-09",
       "current_station": "3935",
       "next_station": "16880",
-      "value": 0.926,
+      "value": 0.214,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-35:vehicle-10",
       "current_station": "16194",
       "next_station": "9383",
-      "value": 0.96,
+      "value": 0.321,
       "direction": "to Mount Dennis Station via Hullmar"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-35:vehicle-11",
       "current_station": "9383",
       "next_station": "16194",
-      "value": 0.04,
+      "value": 0.679,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-35:vehicle-12",
       "current_station": "16880",
       "next_station": "3935",
-      "value": 0.074,
+      "value": 0.786,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-13",
-      "current_station": "2740",
-      "next_station": "3907",
-      "value": 0.763,
+      "id": "ttc-bus-35:vehicle-13",
+      "current_station": "3907",
+      "next_station": "15153",
+      "value": 0.121,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-35:vehicle-14",
       "current_station": "3872",
       "next_station": "16877",
-      "value": 0.842,
+      "value": 0.972,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-15",
-      "current_station": "3871",
-      "next_station": "3859",
-      "value": 0.863,
+      "id": "ttc-bus-35:vehicle-15",
+      "current_station": "3859",
+      "next_station": "3870",
+      "value": 0.245,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-16",
-      "current_station": "10616",
-      "next_station": "3921",
-      "value": 0.609,
+      "id": "ttc-bus-35:vehicle-16",
+      "current_station": "3921",
+      "next_station": "3873",
+      "value": 0.245,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-35:vehicle-17",
       "current_station": "3893",
       "next_station": "3892",
-      "value": 0.262,
+      "value": 0.405,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-bus-35:vehicle-18",
       "current_station": "16759",
       "next_station": "3733",
-      "value": 0.641,
+      "value": 0.796,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-bus-35:vehicle-19",
       "current_station": "3739",
       "next_station": "3736",
-      "value": 0.237,
+      "value": 0.401,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-bus-35:vehicle-20",
       "current_station": "1173",
       "next_station": "1593",
-      "value": 0.874,
+      "value": 0.97,
       "direction": "to Pioneer Village Station"
     }
   ]

@@ -9,80 +9,44 @@
   "stops": [
     {
       "id": "4450",
-      "name": "Runnymede Loop at Dundas St West",
-      "location": {
-        "latitude": 43.665824,
-        "longitude": -79.482355
-      }
+      "station_id": "ttc-stop-4450"
     },
     {
       "id": "15827",
-      "name": "Dundas St West at Runnymede Rd",
-      "location": {
-        "latitude": 43.665493,
-        "longitude": -79.481638
-      }
+      "station_id": "ttc-stop-3521"
     },
     {
       "id": "3495",
-      "name": "Dundas St West at Gilmour Ave",
-      "location": {
-        "latitude": 43.665481,
-        "longitude": -79.479365
-      }
+      "station_id": "ttc-stop-3495"
     },
     {
       "id": "15983",
-      "name": "Dundas St West at Clendenan Ave",
-      "location": {
-        "latitude": 43.665447,
-        "longitude": -79.473744
-      }
+      "station_id": "ttc-stop-15983"
     },
     {
       "id": "5119",
-      "name": "High Park Ave at Dundas St West South Side",
-      "location": {
-        "latitude": 43.66514,
-        "longitude": -79.470272
-      }
+      "station_id": "ttc-stop-5119"
     },
     {
       "id": "5118",
-      "name": "High Park Ave at Annette St",
-      "location": {
-        "latitude": 43.663019,
-        "longitude": -79.469398
-      }
+      "station_id": "ttc-stop-5118"
     },
     {
       "id": "5121",
-      "name": "High Park Ave at Humberside Ave",
-      "location": {
-        "latitude": 43.660548,
-        "longitude": -79.468349
-      }
+      "station_id": "ttc-stop-5121"
     },
     {
       "id": "5120",
-      "name": "High Park Ave at Glenlake Ave",
-      "location": {
-        "latitude": 43.657296,
-        "longitude": -79.466955
-      }
+      "station_id": "ttc-stop-5120"
     },
     {
       "id": "14695",
-      "name": "High Park Station",
-      "location": {
-        "latitude": 43.65397,
-        "longitude": -79.466354
-      }
+      "station_id": "ttc-station-high-park"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-30:vehicle-01",
       "current_station": "14695",
       "next_station": "5120",
       "value": 0.0,

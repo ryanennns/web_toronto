@@ -9,175 +9,107 @@
   "stops": [
     {
       "id": "16760",
-      "name": "Toronto Pearson Airport - Viscount Station",
-      "location": {
-        "latitude": 43.689608,
-        "longitude": -79.615454
-      }
+      "station_id": "ttc-stop-16760"
     },
     {
       "id": "16694",
-      "name": "American Dr at Viscount Rd",
-      "location": {
-        "latitude": 43.691303,
-        "longitude": -79.619645
-      }
+      "station_id": "ttc-stop-16694"
     },
     {
       "id": "4751",
-      "name": "Airport Rd at Jetliner Rd East Side",
-      "location": {
-        "latitude": 43.685805,
-        "longitude": -79.606252
-      }
+      "station_id": "ttc-stop-4751"
     },
     {
       "id": "4975",
-      "name": "Dixon Rd at Carlingview Dr",
-      "location": {
-        "latitude": 43.686589,
-        "longitude": -79.595728
-      }
+      "station_id": "ttc-stop-4975"
     },
     {
       "id": "5003",
-      "name": "Dixon Rd at Skyway Ave",
-      "location": {
-        "latitude": 43.687734,
-        "longitude": -79.587111
-      }
+      "station_id": "ttc-stop-5003"
     },
     {
       "id": "11504",
-      "name": "Highway 27 at Queen's Plate Dr - Woodbine Centre",
-      "location": {
-        "latitude": 43.722448,
-        "longitude": -79.597785
-      }
+      "station_id": "ttc-stop-11504"
     },
     {
       "id": "11272",
-      "name": "Humber College Blvd at Highway 27",
-      "location": {
-        "latitude": 43.730352,
-        "longitude": -79.602333
-      }
+      "station_id": "ttc-stop-11272"
     },
     {
       "id": "15406",
-      "name": "Humber College Bus Terminal",
-      "location": {
-        "latitude": 43.728595,
-        "longitude": -79.6048
-      }
+      "station_id": "ttc-stop-15403"
     },
     {
       "id": "12064",
-      "name": "Humberline Dr at Humber College Blvd West Side",
-      "location": {
-        "latitude": 43.731956,
-        "longitude": -79.609689
-      }
+      "station_id": "ttc-stop-12064"
     },
     {
       "id": "11030",
-      "name": "Humberline Dr at Holyoake Cres (East) West Side",
-      "location": {
-        "latitude": 43.731879,
-        "longitude": -79.612198
-      }
+      "station_id": "ttc-stop-11030"
     },
     {
       "id": "11032",
-      "name": "Humberline Dr at Woodlot Cres (West)",
-      "location": {
-        "latitude": 43.732149,
-        "longitude": -79.614745
-      }
+      "station_id": "ttc-stop-11032"
     },
     {
       "id": "13473",
-      "name": "Humberline Dr at Viewcrest Cir",
-      "location": {
-        "latitude": 43.732276,
-        "longitude": -79.617211
-      }
+      "station_id": "ttc-stop-13473"
     },
     {
       "id": "11417",
-      "name": "Humberwood Blvd at Honeyview Pl",
-      "location": {
-        "latitude": 43.733402,
-        "longitude": -79.619198
-      }
+      "station_id": "ttc-stop-11417"
     },
     {
       "id": "12199",
-      "name": "Humberwood Blvd at Topbank Dr",
-      "location": {
-        "latitude": 43.730432,
-        "longitude": -79.619758
-      }
+      "station_id": "ttc-stop-12199"
     },
     {
       "id": "11848",
-      "name": "Humberwood Blvd at Pinecone Dr",
-      "location": {
-        "latitude": 43.729112,
-        "longitude": -79.620083
-      }
+      "station_id": "ttc-stop-11848"
     },
     {
       "id": "14514",
-      "name": "Humberwood Blvd at Morning Star Dr",
-      "location": {
-        "latitude": 43.726267,
-        "longitude": -79.622332
-      }
+      "station_id": "ttc-stop-14513"
     },
     {
       "id": "11289",
-      "name": "Humberwood Blvd Loop at View Green Cres",
-      "location": {
-        "latitude": 43.724472,
-        "longitude": -79.621226
-      }
+      "station_id": "ttc-stop-11289"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-906:vehicle-01",
       "current_station": "4751",
       "next_station": "4975",
-      "value": 0.625,
+      "value": 0.608,
       "direction": "to Humberwood via Humber College Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-906:vehicle-02",
       "current_station": "5003",
       "next_station": "11504",
-      "value": 0.832,
+      "value": 0.821,
       "direction": "to Humberwood via Humber College Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-906:vehicle-03",
       "current_station": "11289",
       "next_station": "14514",
       "value": 0.0,
       "direction": "to Toronto Pearson Airport - Viscount Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-906:vehicle-04",
       "current_station": "11504",
       "next_station": "5003",
-      "value": 0.168,
+      "value": 0.179,
       "direction": "to Toronto Pearson Airport - Viscount Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-906:vehicle-05",
       "current_station": "4975",
       "next_station": "4751",
-      "value": 0.375,
+      "value": 0.392,
       "direction": "to Toronto Pearson Airport - Viscount Station"
     }
   ]

@@ -9,400 +9,232 @@
   "stops": [
     {
       "id": "14649",
-      "name": "Donlands Station",
-      "location": {
-        "latitude": 43.680846,
-        "longitude": -79.33779
-      }
+      "station_id": "ttc-station-donlands"
     },
     {
       "id": "16478",
-      "name": "Donlands Ave at Milverton Blvd",
-      "location": {
-        "latitude": 43.683606,
-        "longitude": -79.338496
-      }
+      "station_id": "ttc-stop-16478"
     },
     {
       "id": "970",
-      "name": "Donlands Ave at Sammon Ave",
-      "location": {
-        "latitude": 43.685734,
-        "longitude": -79.339384
-      }
+      "station_id": "ttc-stop-970"
     },
     {
       "id": "965",
-      "name": "Donlands Ave at Mortimer Ave",
-      "location": {
-        "latitude": 43.687481,
-        "longitude": -79.340084
-      }
+      "station_id": "ttc-stop-965"
     },
     {
       "id": "964",
-      "name": "Donlands Ave at Memorial Park Ave",
-      "location": {
-        "latitude": 43.689286,
-        "longitude": -79.340814
-      }
+      "station_id": "ttc-stop-964"
     },
     {
       "id": "961",
-      "name": "Donlands Ave at Cosburn Ave",
-      "location": {
-        "latitude": 43.691019,
-        "longitude": -79.341513
-      }
+      "station_id": "ttc-stop-961"
     },
     {
       "id": "969",
-      "name": "Donlands Ave at Plains Rd",
-      "location": {
-        "latitude": 43.692886,
-        "longitude": -79.342285
-      }
+      "station_id": "ttc-stop-969"
     },
     {
       "id": "968",
-      "name": "Donlands Ave at O'Connor Dr",
-      "location": {
-        "latitude": 43.694547,
-        "longitude": -79.342941
-      }
+      "station_id": "ttc-stop-968"
     },
     {
       "id": "9446",
-      "name": "Donlands Ave at Wolverton Ave",
-      "location": {
-        "latitude": 43.696232,
-        "longitude": -79.345562
-      }
+      "station_id": "ttc-stop-9446"
     },
     {
       "id": "9447",
-      "name": "Donlands Ave at Millwood Rd",
-      "location": {
-        "latitude": 43.697193,
-        "longitude": -79.34892
-      }
+      "station_id": "ttc-stop-9447"
     },
     {
       "id": "5753",
-      "name": "Millwood Rd at Overlea Blvd North Side",
-      "location": {
-        "latitude": 43.702117,
-        "longitude": -79.353246
-      }
+      "station_id": "ttc-stop-5753"
     },
     {
       "id": "7982",
-      "name": "Millwood Rd at Village Station Rd",
-      "location": {
-        "latitude": 43.701944,
-        "longitude": -79.357766
-      }
+      "station_id": "ttc-stop-7982"
     },
     {
       "id": "5136",
-      "name": "Laird Dr at Canvarco Rd",
-      "location": {
-        "latitude": 43.703666,
-        "longitude": -79.360705
-      }
+      "station_id": "ttc-stop-5136"
     },
     {
       "id": "5140",
-      "name": "Laird Dr at Esandar Dr North Side",
-      "location": {
-        "latitude": 43.70517,
-        "longitude": -79.36129
-      }
+      "station_id": "ttc-stop-5140"
     },
     {
       "id": "5141",
-      "name": "Laird Dr at Industrial St",
-      "location": {
-        "latitude": 43.707189,
-        "longitude": -79.362124
-      }
+      "station_id": "ttc-stop-5141"
     },
     {
       "id": "5138",
-      "name": "Laird Dr at Commercial Rd North Side",
-      "location": {
-        "latitude": 43.708794,
-        "longitude": -79.362723
-      }
+      "station_id": "ttc-stop-5138"
     },
     {
       "id": "16141",
-      "name": "Laird Dr at Wicksteed Ave North Side",
-      "location": {
-        "latitude": 43.710605,
-        "longitude": -79.3635
-      }
+      "station_id": "ttc-stop-16141"
     },
     {
       "id": "2284",
-      "name": "Eglinton Ave East at Laird Dr East Side",
-      "location": {
-        "latitude": 43.713677,
-        "longitude": -79.363762
-      }
+      "station_id": "ttc-stop-2284"
     },
     {
       "id": "2252",
-      "name": "Eglinton Ave East at Brentcliffe Rd",
-      "location": {
-        "latitude": 43.714457,
-        "longitude": -79.359905
-      }
+      "station_id": "ttc-stop-2252"
     },
     {
       "id": "5439",
-      "name": "Leslie St at Eglinton Ave East North Side",
-      "location": {
-        "latitude": 43.71835,
-        "longitude": -79.350236
-      }
+      "station_id": "ttc-stop-5439"
     },
     {
       "id": "15069",
-      "name": "1103 Leslie St",
-      "location": {
-        "latitude": 43.720734,
-        "longitude": -79.349584
-      }
+      "station_id": "ttc-stop-15069"
     },
     {
       "id": "9159",
-      "name": "1121 Leslie St",
-      "location": {
-        "latitude": 43.722327,
-        "longitude": -79.348968
-      }
+      "station_id": "ttc-stop-9159"
     },
     {
       "id": "5424",
-      "name": "1125 Leslie St North Side",
-      "location": {
-        "latitude": 43.725082,
-        "longitude": -79.348915
-      }
+      "station_id": "ttc-stop-5424"
     },
     {
       "id": "16949",
-      "name": "1155 Leslie St",
-      "location": {
-        "latitude": 43.726655,
-        "longitude": -79.350299
-      }
+      "station_id": "ttc-stop-16949"
     },
     {
       "id": "16144",
-      "name": "Leslie St at Overland Dr North Side",
-      "location": {
-        "latitude": 43.730716,
-        "longitude": -79.354473
-      }
+      "station_id": "ttc-stop-16144"
     },
     {
       "id": "5459",
-      "name": "Leslie St at Marshfield Crt",
-      "location": {
-        "latitude": 43.732103,
-        "longitude": -79.355219
-      }
+      "station_id": "ttc-stop-5459"
     },
     {
       "id": "5455",
-      "name": "Leslie St at Lawrence Ave East",
-      "location": {
-        "latitude": 43.734288,
-        "longitude": -79.355687
-      }
+      "station_id": "ttc-stop-5455"
     },
     {
       "id": "5453",
-      "name": "Leslie St at Lawrence Ave East North Side",
-      "location": {
-        "latitude": 43.735046,
-        "longitude": -79.355901
-      }
+      "station_id": "ttc-stop-5453"
     },
     {
       "id": "5484",
-      "name": "Leslie St at Talwood Dr (South)",
-      "location": {
-        "latitude": 43.738194,
-        "longitude": -79.356653
-      }
+      "station_id": "ttc-stop-5484"
     },
     {
       "id": "5481",
-      "name": "Leslie St at Talwood Dr (North)",
-      "location": {
-        "latitude": 43.74077,
-        "longitude": -79.357205
-      }
+      "station_id": "ttc-stop-5481"
     },
     {
       "id": "5427",
-      "name": "Leslie St at Bond Ave",
-      "location": {
-        "latitude": 43.743601,
-        "longitude": -79.357806
-      }
+      "station_id": "ttc-stop-5427"
     },
     {
       "id": "5478",
-      "name": "Leslie St at Southwell Dr North Side",
-      "location": {
-        "latitude": 43.746257,
-        "longitude": -79.358382
-      }
+      "station_id": "ttc-stop-5478"
     },
     {
       "id": "9158",
-      "name": "Leslie St at Ballyronan Rd",
-      "location": {
-        "latitude": 43.749395,
-        "longitude": -79.359037
-      }
+      "station_id": "ttc-stop-9158"
     },
     {
       "id": "5492",
-      "name": "Leslie St at York Mills Rd",
-      "location": {
-        "latitude": 43.75271,
-        "longitude": -79.359741
-      }
+      "station_id": "ttc-stop-5492"
     },
     {
       "id": "5432",
-      "name": "Leslie St at Coldwater Rd",
-      "location": {
-        "latitude": 43.754732,
-        "longitude": -79.360222
-      }
+      "station_id": "ttc-stop-5432"
     },
     {
       "id": "5451",
-      "name": "Leslie St at Kirkwood Rd North Side",
-      "location": {
-        "latitude": 43.757087,
-        "longitude": -79.36075
-      }
+      "station_id": "ttc-stop-5451"
     },
     {
       "id": "5421",
-      "name": "Leslie St at Bannatyne Dr North Side",
-      "location": {
-        "latitude": 43.758903,
-        "longitude": -79.361143
-      }
+      "station_id": "ttc-stop-5421"
     },
     {
       "id": "10757",
-      "name": "Leslie St at Lesmill Rd",
-      "location": {
-        "latitude": 43.763557,
-        "longitude": -79.361675
-      }
+      "station_id": "ttc-stop-10757"
     },
     {
       "id": "5447",
-      "name": "Leslie St at Opposite Oriole GO Station North Side",
-      "location": {
-        "latitude": 43.767866,
-        "longitude": -79.363778
-      }
+      "station_id": "ttc-stop-5447"
     },
     {
       "id": "5450",
-      "name": "Leslie St at Esther Shiner Blvd - North York General Hospital",
-      "location": {
-        "latitude": 43.769218,
-        "longitude": -79.364041
-      }
+      "station_id": "ttc-stop-5450"
     },
     {
       "id": "13691",
-      "name": "Old Leslie St at 1200 Sheppard Ave East",
-      "location": {
-        "latitude": 43.771772,
-        "longitude": -79.367133
-      }
+      "station_id": "ttc-stop-13691"
     },
     {
       "id": "14620",
-      "name": "Leslie Station",
-      "location": {
-        "latitude": 43.77041,
-        "longitude": -79.367644
-      }
+      "station_id": "ttc-station-leslie"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-51:vehicle-01",
       "current_station": "961",
       "next_station": "969",
       "value": 0.877,
       "direction": "to Leslie Station via Laird Station"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "5138",
-      "next_station": "16141",
-      "value": 0.107,
+      "id": "ttc-bus-51:vehicle-02",
+      "current_station": "5141",
+      "next_station": "5138",
+      "value": 0.997,
       "direction": "to Leslie Station via Laird Station"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "16949",
-      "next_station": "16144",
-      "value": 0.023,
+      "id": "ttc-bus-51:vehicle-03",
+      "current_station": "5424",
+      "next_station": "16949",
+      "value": 0.841,
       "direction": "to Leslie Station via Laird Station"
     },
     {
-      "id": "vehicle-04",
-      "current_station": "9158",
-      "next_station": "5492",
-      "value": 0.164,
+      "id": "ttc-bus-51:vehicle-04",
+      "current_station": "5478",
+      "next_station": "9158",
+      "value": 0.976,
       "direction": "to Leslie Station via Laird Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-51:vehicle-05",
       "current_station": "14620",
       "next_station": "13691",
       "value": 0.0,
       "direction": "to Donlands Station"
     },
     {
-      "id": "vehicle-06",
-      "current_station": "5492",
-      "next_station": "9158",
-      "value": 0.836,
+      "id": "ttc-bus-51:vehicle-06",
+      "current_station": "9158",
+      "next_station": "5478",
+      "value": 0.024,
       "direction": "to Donlands Station"
     },
     {
-      "id": "vehicle-07",
-      "current_station": "16144",
-      "next_station": "16949",
-      "value": 0.977,
+      "id": "ttc-bus-51:vehicle-07",
+      "current_station": "16949",
+      "next_station": "5424",
+      "value": 0.159,
       "direction": "to Donlands Station"
     },
     {
-      "id": "vehicle-08",
-      "current_station": "16141",
-      "next_station": "5138",
-      "value": 0.893,
+      "id": "ttc-bus-51:vehicle-08",
+      "current_station": "5138",
+      "next_station": "5141",
+      "value": 0.003,
       "direction": "to Donlands Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-51:vehicle-09",
       "current_station": "969",
       "next_station": "961",
       "value": 0.123,

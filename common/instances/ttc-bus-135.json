@@ -9,194 +9,106 @@
   "stops": [
     {
       "id": "14739",
-      "name": "Main Street Station",
-      "location": {
-        "latitude": 43.689215,
-        "longitude": -79.301272
-      }
+      "station_id": "ttc-station-main-street"
     },
     {
       "id": "5532",
-      "name": "Main St at Danforth Ave South Side - Danforth GO Station",
-      "location": {
-        "latitude": 43.687857,
-        "longitude": -79.301868
-      }
+      "station_id": "ttc-stop-5532"
     },
     {
       "id": "13923",
-      "name": "Main St at Gerrard St East",
-      "location": {
-        "latitude": 43.684182,
-        "longitude": -79.300207
-      }
+      "station_id": "ttc-stop-5533"
     },
     {
       "id": "9682",
-      "name": "Gerrard St East at Osborne Ave",
-      "location": {
-        "latitude": 43.684444,
-        "longitude": -79.297542
-      }
+      "station_id": "ttc-stop-9682"
     },
     {
       "id": "9683",
-      "name": "Gerrard St East at Malvern Ave",
-      "location": {
-        "latitude": 43.685056,
-        "longitude": -79.294792
-      }
+      "station_id": "ttc-stop-9683"
     },
     {
       "id": "9685",
-      "name": "Gerrard St East at Scarborough Rd",
-      "location": {
-        "latitude": 43.68611,
-        "longitude": -79.28993
-      }
+      "station_id": "ttc-stop-9685"
     },
     {
       "id": "9686",
-      "name": "Gerrard St East at Victoria Park Ave",
-      "location": {
-        "latitude": 43.686811,
-        "longitude": -79.286674
-      }
+      "station_id": "ttc-stop-9686"
     },
     {
       "id": "13474",
-      "name": "Gerrard St East at Blantyre Ave East Side",
-      "location": {
-        "latitude": 43.687475,
-        "longitude": -79.283636
-      }
+      "station_id": "ttc-stop-13474"
     },
     {
       "id": "9688",
-      "name": "Gerrard St East at Rathmore Ave",
-      "location": {
-        "latitude": 43.688041,
-        "longitude": -79.280959
-      }
+      "station_id": "ttc-stop-9688"
     },
     {
       "id": "9689",
-      "name": "Gerrard St East at Clonmore Dr",
-      "location": {
-        "latitude": 43.688532,
-        "longitude": -79.278699
-      }
+      "station_id": "ttc-stop-9689"
     },
     {
       "id": "9690",
-      "name": "Clonmore Dr at Queensbury Ave",
-      "location": {
-        "latitude": 43.690487,
-        "longitude": -79.276666
-      }
+      "station_id": "ttc-stop-9690"
     },
     {
       "id": "9691",
-      "name": "Clonmore Dr at Cornell Ave",
-      "location": {
-        "latitude": 43.691478,
-        "longitude": -79.275328
-      }
+      "station_id": "ttc-stop-9691"
     },
     {
       "id": "8572",
-      "name": "Warden Ave at Hollis Ave North Side",
-      "location": {
-        "latitude": 43.693189,
-        "longitude": -79.27304
-      }
+      "station_id": "ttc-stop-8572"
     },
     {
       "id": "8553",
-      "name": "Warden Ave at Danforth Ave",
-      "location": {
-        "latitude": 43.694237,
-        "longitude": -79.273479
-      }
+      "station_id": "ttc-stop-8553"
     },
     {
       "id": "8555",
-      "name": "Warden Ave at Danforth Rd",
-      "location": {
-        "latitude": 43.697015,
-        "longitude": -79.274631
-      }
+      "station_id": "ttc-stop-8555"
     },
     {
       "id": "1623",
-      "name": "Warden Ave at Danforth Rd",
-      "location": {
-        "latitude": 43.697766,
-        "longitude": -79.274961
-      }
+      "station_id": "ttc-stop-1623"
     },
     {
       "id": "1625",
-      "name": "Warden Ave at Mack Ave",
-      "location": {
-        "latitude": 43.700133,
-        "longitude": -79.275932
-      }
+      "station_id": "ttc-stop-1625"
     },
     {
       "id": "1622",
-      "name": "Warden Ave at Cataraqui Cres",
-      "location": {
-        "latitude": 43.702311,
-        "longitude": -79.276824
-      }
+      "station_id": "ttc-stop-1622"
     },
     {
       "id": "15013",
-      "name": "Warden Ave at Firvalley Crt",
-      "location": {
-        "latitude": 43.703967,
-        "longitude": -79.277518
-      }
+      "station_id": "ttc-stop-3160"
     },
     {
       "id": "1626",
-      "name": "673 Warden Ave",
-      "location": {
-        "latitude": 43.705637,
-        "longitude": -79.278232
-      }
+      "station_id": "ttc-stop-1626"
     },
     {
       "id": "1621",
-      "name": "689 Warden Ave",
-      "location": {
-        "latitude": 43.707412,
-        "longitude": -79.278973
-      }
+      "station_id": "ttc-stop-1621"
     },
     {
       "id": "16641",
-      "name": "Warden Station",
-      "location": {
-        "latitude": 43.710346,
-        "longitude": -79.280206
-      }
+      "station_id": "ttc-station-warden"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-135:vehicle-01",
       "current_station": "9689",
       "next_station": "9690",
-      "value": 0.546,
+      "value": 0.623,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-135:vehicle-02",
       "current_station": "9690",
       "next_station": "9689",
-      "value": 0.454,
+      "value": 0.377,
       "direction": "to Main Street Station"
     }
   ]

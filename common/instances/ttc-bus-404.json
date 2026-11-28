@@ -9,418 +9,218 @@
   "stops": [
     {
       "id": "14859",
-      "name": "Coxwell Station",
-      "location": {
-        "latitude": 43.68397,
-        "longitude": -79.322979
-      }
+      "station_id": "ttc-station-coxwell"
     },
     {
       "id": "4903",
-      "name": "Coxwell Ave at Glebeholme Blvd",
-      "location": {
-        "latitude": 43.685691,
-        "longitude": -79.324472
-      }
+      "station_id": "ttc-stop-4903"
     },
     {
       "id": "4914",
-      "name": "Coxwell Ave at Springdale Blvd",
-      "location": {
-        "latitude": 43.687212,
-        "longitude": -79.32509
-      }
+      "station_id": "ttc-stop-4914"
     },
     {
       "id": "4912",
-      "name": "Coxwell Ave at Sammon Ave",
-      "location": {
-        "latitude": 43.68867,
-        "longitude": -79.325674
-      }
+      "station_id": "ttc-stop-4912"
     },
     {
       "id": "11657",
-      "name": "Michael Garron Hospital",
-      "location": {
-        "latitude": 43.689524,
-        "longitude": -79.326019
-      }
+      "station_id": "ttc-stop-11657"
     },
     {
       "id": "4907",
-      "name": "Coxwell Ave at Mortimer Ave - Michael Garron Hospital",
-      "location": {
-        "latitude": 43.690393,
-        "longitude": -79.326395
-      }
+      "station_id": "ttc-stop-4907"
     },
     {
       "id": "5785",
-      "name": "Mortimer Ave at Knight St",
-      "location": {
-        "latitude": 43.691012,
-        "longitude": -79.32416
-      }
+      "station_id": "ttc-stop-5785"
     },
     {
       "id": "5779",
-      "name": "Mortimer Ave at Glebemount Ave",
-      "location": {
-        "latitude": 43.691335,
-        "longitude": -79.320811
-      }
+      "station_id": "ttc-stop-5779"
     },
     {
       "id": "5796",
-      "name": "Mortimer Ave at Woodmount Ave",
-      "location": {
-        "latitude": 43.691885,
-        "longitude": -79.318293
-      }
+      "station_id": "ttc-stop-5796"
     },
     {
       "id": "3196",
-      "name": "Woodbine Ave at Barker Ave",
-      "location": {
-        "latitude": 43.694244,
-        "longitude": -79.316363
-      }
+      "station_id": "ttc-stop-3196"
     },
     {
       "id": "3198",
-      "name": "Woodbine Ave at Cosburn Ave",
-      "location": {
-        "latitude": 43.696303,
-        "longitude": -79.31725
-      }
+      "station_id": "ttc-stop-3198"
     },
     {
       "id": "8908",
-      "name": "Woodbine Ave at Bracebridge Ave North Side",
-      "location": {
-        "latitude": 43.69795,
-        "longitude": -79.317958
-      }
+      "station_id": "ttc-stop-8908"
     },
     {
       "id": "13476",
-      "name": "Cedarvale Ave at Stan Wadlow Park",
-      "location": {
-        "latitude": 43.698314,
-        "longitude": -79.316375
-      }
+      "station_id": "ttc-stop-13476"
     },
     {
       "id": "1779",
-      "name": "Cosburn Ave at Gledhill Ave",
-      "location": {
-        "latitude": 43.69693,
-        "longitude": -79.313427
-      }
+      "station_id": "ttc-stop-1779"
     },
     {
       "id": "11659",
-      "name": "9 Haldon Ave - East York Acres",
-      "location": {
-        "latitude": 43.698307,
-        "longitude": -79.311541
-      }
+      "station_id": "ttc-stop-11659"
     },
     {
       "id": "1781",
-      "name": "Cosburn Ave at Westlake Cres East Side",
-      "location": {
-        "latitude": 43.697362,
-        "longitude": -79.310059
-      }
+      "station_id": "ttc-stop-1781"
     },
     {
       "id": "3167",
-      "name": "Westlake Ave at Hamstead Ave",
-      "location": {
-        "latitude": 43.696561,
-        "longitude": -79.309265
-      }
+      "station_id": "ttc-stop-3166"
     },
     {
       "id": "5521",
-      "name": "Lumsden Ave at Barrington Ave East Side",
-      "location": {
-        "latitude": 43.695184,
-        "longitude": -79.303012
-      }
+      "station_id": "ttc-stop-5521"
     },
     {
       "id": "5056",
-      "name": "Eastdale Ave at Goodwood Park Cres",
-      "location": {
-        "latitude": 43.694608,
-        "longitude": -79.300771
-      }
+      "station_id": "ttc-stop-5056"
     },
     {
       "id": "5057",
-      "name": "Eastdale Ave at Secord Ave",
-      "location": {
-        "latitude": 43.693358,
-        "longitude": -79.30024
-      }
+      "station_id": "ttc-stop-5057"
     },
     {
       "id": "1894",
-      "name": "Dawes Rd at Goodwood Park Crt",
-      "location": {
-        "latitude": 43.694804,
-        "longitude": -79.297225
-      }
+      "station_id": "ttc-stop-1894"
     },
     {
       "id": "11660",
-      "name": "200 Dawes Rd - True Davidson Acres",
-      "location": {
-        "latitude": 43.695471,
-        "longitude": -79.29753
-      }
+      "station_id": "ttc-stop-11660"
     },
     {
       "id": "11255",
-      "name": "Dawes Rd at Crescent Town Rd North Side",
-      "location": {
-        "latitude": 43.696877,
-        "longitude": -79.297108
-      }
+      "station_id": "ttc-stop-11255"
     },
     {
       "id": "1898",
-      "name": "Dawes Rd at Park Vista",
-      "location": {
-        "latitude": 43.697875,
-        "longitude": -79.296925
-      }
+      "station_id": "ttc-stop-1898"
     },
     {
       "id": "13621",
-      "name": "Dawes Rd at Brenton St",
-      "location": {
-        "latitude": 43.701231,
-        "longitude": -79.296853
-      }
+      "station_id": "ttc-stop-13621"
     },
     {
       "id": "15608",
-      "name": "10 Gower St - Gower Park Place",
-      "location": {
-        "latitude": 43.702167,
-        "longitude": -79.297834
-      }
+      "station_id": "ttc-stop-15608"
     },
     {
       "id": "15585",
-      "name": "1150 Victoria Park Ave - No Frills",
-      "location": {
-        "latitude": 43.708327,
-        "longitude": -79.295914
-      }
+      "station_id": "ttc-stop-15585"
     },
     {
       "id": "1892",
-      "name": "Dawes Rd at Ferris Rd South Side",
-      "location": {
-        "latitude": 43.705884,
-        "longitude": -79.295669
-      }
+      "station_id": "ttc-stop-1892"
     },
     {
       "id": "1885",
-      "name": "Dawes Rd at Beth St",
-      "location": {
-        "latitude": 43.704516,
-        "longitude": -79.296462
-      }
+      "station_id": "ttc-stop-1885"
     },
     {
       "id": "1897",
-      "name": "Dawes Rd at Gower St",
-      "location": {
-        "latitude": 43.702372,
-        "longitude": -79.297052
-      }
+      "station_id": "ttc-stop-1897"
     },
     {
       "id": "1891",
-      "name": "Dawes Rd at Donora Dr South Side",
-      "location": {
-        "latitude": 43.700206,
-        "longitude": -79.297083
-      }
+      "station_id": "ttc-stop-1891"
     },
     {
       "id": "13346",
-      "name": "Dawes Rd at Park Vista South Side",
-      "location": {
-        "latitude": 43.697984,
-        "longitude": -79.297192
-      }
+      "station_id": "ttc-stop-13346"
     },
     {
       "id": "14295",
-      "name": "Crescent Town Rd at Victoria Park Ave",
-      "location": {
-        "latitude": 43.696332,
-        "longitude": -79.290958
-      }
+      "station_id": "ttc-stop-14295"
     },
     {
       "id": "14787",
-      "name": "Victoria Park Station",
-      "location": {
-        "latitude": 43.694134,
-        "longitude": -79.288543
-      }
+      "station_id": "ttc-station-victoria-park"
     },
     {
       "id": "14962",
-      "name": "Victoria Park Ave at Denton Ave",
-      "location": {
-        "latitude": 43.692935,
-        "longitude": -79.289196
-      }
+      "station_id": "ttc-stop-11348"
     },
     {
       "id": "4690",
-      "name": "Victoria Park Ave at Danforth Ave",
-      "location": {
-        "latitude": 43.691357,
-        "longitude": -79.288525
-      }
+      "station_id": "ttc-stop-4689"
     },
     {
       "id": "11662",
-      "name": "3003 Danforth Ave - Shoppers World",
-      "location": {
-        "latitude": 43.689995,
-        "longitude": -79.288807
-      }
+      "station_id": "ttc-stop-11662"
     },
     {
       "id": "15609",
-      "name": "2490 Gerrard St East",
-      "location": {
-        "latitude": 43.687873,
-        "longitude": -79.285345
-      }
+      "station_id": "ttc-stop-15609"
     },
     {
       "id": "4696",
-      "name": "Victoria Park Ave at Swanwick Ave",
-      "location": {
-        "latitude": 43.685254,
-        "longitude": -79.285963
-      }
+      "station_id": "ttc-stop-4695"
     },
     {
       "id": "9414",
-      "name": "Victoria Park Ave at Woodale Ave",
-      "location": {
-        "latitude": 43.683422,
-        "longitude": -79.28521
-      }
+      "station_id": "ttc-stop-9414"
     },
     {
       "id": "9415",
-      "name": "Victoria Park Ave at Meadow Ave",
-      "location": {
-        "latitude": 43.681801,
-        "longitude": -79.28454
-      }
+      "station_id": "ttc-stop-9415"
     },
     {
       "id": "2795",
-      "name": "Kingston Rd at Scarborough Rd",
-      "location": {
-        "latitude": 43.680614,
-        "longitude": -79.287061
-      }
+      "station_id": "ttc-stop-2794"
     },
     {
       "id": "2767",
-      "name": "Kingston Rd at Beech Ave",
-      "location": {
-        "latitude": 43.680314,
-        "longitude": -79.29052
-      }
+      "station_id": "ttc-stop-2766"
     },
     {
       "id": "16007",
-      "name": "828 Kingston Rd - Glen Stewart Acres",
-      "location": {
-        "latitude": 43.680223,
-        "longitude": -79.291981
-      }
+      "station_id": "ttc-stop-16007"
     },
     {
       "id": "2779",
-      "name": "Kingston Rd at Glen Manor Dr",
-      "location": {
-        "latitude": 43.679631,
-        "longitude": -79.294644
-      }
+      "station_id": "ttc-stop-2779"
     },
     {
       "id": "2766",
-      "name": "Kingston Rd at Beech Ave",
-      "location": {
-        "latitude": 43.680164,
-        "longitude": -79.290892
-      }
+      "station_id": "ttc-stop-2766"
     },
     {
       "id": "2794",
-      "name": "Kingston Rd at Scarborough Rd",
-      "location": {
-        "latitude": 43.680468,
-        "longitude": -79.287193
-      }
+      "station_id": "ttc-stop-2794"
     },
     {
       "id": "2768",
-      "name": "Kingston Rd at Bingham Ave",
-      "location": {
-        "latitude": 43.680647,
-        "longitude": -79.285096
-      }
+      "station_id": "ttc-stop-2768"
     },
     {
       "id": "4265",
-      "name": "Kingston Rd at Victoria Park Ave",
-      "location": {
-        "latitude": 43.680713,
-        "longitude": -79.284309
-      }
+      "station_id": "ttc-stop-4265"
     },
     {
       "id": "16008",
-      "name": "1091 Kingston Rd - Henley Gardens",
-      "location": {
-        "latitude": 43.680638,
-        "longitude": -79.282913
-      }
+      "station_id": "ttc-stop-16008"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-404:vehicle-01",
       "current_station": "15608",
       "next_station": "15585",
-      "value": 0.701,
+      "value": 0.717,
       "direction": "to Kingston Rd"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-404:vehicle-02",
       "current_station": "15585",
       "next_station": "15608",
-      "value": 0.299,
+      "value": 0.283,
       "direction": "to Coxwell Station"
     }
   ]

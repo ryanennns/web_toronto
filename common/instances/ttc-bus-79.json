@@ -9,394 +9,234 @@
   "stops": [
     {
       "id": "14756",
-      "name": "Runnymede Station",
-      "location": {
-        "latitude": 43.651787,
-        "longitude": -79.475714
-      }
+      "station_id": "ttc-station-runnymede"
     },
     {
       "id": "7053",
-      "name": "Runnymede Rd at Colbeck St North Side",
-      "location": {
-        "latitude": 43.655055,
-        "longitude": -79.477786
-      }
+      "station_id": "ttc-stop-7053"
     },
     {
       "id": "7060",
-      "name": "Runnymede Rd at Glenwood Ave North Side",
-      "location": {
-        "latitude": 43.657137,
-        "longitude": -79.47866
-      }
+      "station_id": "ttc-stop-7060"
     },
     {
       "id": "7073",
-      "name": "Runnymede Rd at Webb Ave",
-      "location": {
-        "latitude": 43.658554,
-        "longitude": -79.479255
-      }
+      "station_id": "ttc-stop-7073"
     },
     {
       "id": "7047",
-      "name": "Runnymede Rd at Annette St",
-      "location": {
-        "latitude": 43.659951,
-        "longitude": -79.47988
-      }
+      "station_id": "ttc-stop-7047"
     },
     {
       "id": "7064",
-      "name": "Runnymede Rd at Maher Ave",
-      "location": {
-        "latitude": 43.662105,
-        "longitude": -79.480571
-      }
+      "station_id": "ttc-stop-7064"
     },
     {
       "id": "7070",
-      "name": "Runnymede Rd at St John's Rd",
-      "location": {
-        "latitude": 43.663697,
-        "longitude": -79.48124
-      }
+      "station_id": "ttc-stop-7070"
     },
     {
       "id": "7057",
-      "name": "Runnymede Rd at Dundas St West",
-      "location": {
-        "latitude": 43.665365,
-        "longitude": -79.481933
-      }
+      "station_id": "ttc-stop-7057"
     },
     {
       "id": "7058",
-      "name": "Runnymede Rd at Dundas St West North Side",
-      "location": {
-        "latitude": 43.666091,
-        "longitude": -79.482223
-      }
+      "station_id": "ttc-stop-7058"
     },
     {
       "id": "7068",
-      "name": "Runnymede Rd at St Clair Ave West",
-      "location": {
-        "latitude": 43.668822,
-        "longitude": -79.483369
-      }
+      "station_id": "ttc-stop-7068"
     },
     {
       "id": "7062",
-      "name": "Runnymede Rd at Henrietta St",
-      "location": {
-        "latitude": 43.670564,
-        "longitude": -79.484123
-      }
+      "station_id": "ttc-stop-7062"
     },
     {
       "id": "6417",
-      "name": "Henrietta St at Castleton Ave",
-      "location": {
-        "latitude": 43.670324,
-        "longitude": -79.486237
-      }
+      "station_id": "ttc-stop-6417"
     },
     {
       "id": "6800",
-      "name": "Pritchard Ave at Mould Ave",
-      "location": {
-        "latitude": 43.670686,
-        "longitude": -79.487855
-      }
+      "station_id": "ttc-stop-6800"
     },
     {
       "id": "6795",
-      "name": "Pritchard Ave at Batavia Ave West Side",
-      "location": {
-        "latitude": 43.670196,
-        "longitude": -79.490056
-      }
+      "station_id": "ttc-stop-6795"
     },
     {
       "id": "6797",
-      "name": "Pritchard Ave at Jane St",
-      "location": {
-        "latitude": 43.669628,
-        "longitude": -79.492607
-      }
+      "station_id": "ttc-stop-6797"
     },
     {
       "id": "6395",
-      "name": "Foxwell St at Jane St West Side",
-      "location": {
-        "latitude": 43.671537,
-        "longitude": -79.494259
-      }
+      "station_id": "ttc-stop-6395"
     },
     {
       "id": "6394",
-      "name": "Foxwell St at Duern St",
-      "location": {
-        "latitude": 43.671065,
-        "longitude": -79.495697
-      }
+      "station_id": "ttc-stop-6393"
     },
     {
       "id": "6392",
-      "name": "Foxwell St at Bruton Rd",
-      "location": {
-        "latitude": 43.670129,
-        "longitude": -79.498562
-      }
+      "station_id": "ttc-stop-6392"
     },
     {
       "id": "6398",
-      "name": "Foxwell St at Scarlett Rd",
-      "location": {
-        "latitude": 43.669481,
-        "longitude": -79.501455
-      }
+      "station_id": "ttc-stop-6398"
     },
     {
       "id": "7090",
-      "name": "Scarlett Rd at Ellins Ave",
-      "location": {
-        "latitude": 43.670712,
-        "longitude": -79.502634
-      }
+      "station_id": "ttc-stop-7090"
     },
     {
       "id": "7086",
-      "name": "Scarlett Rd at Edinborough Crt North Side",
-      "location": {
-        "latitude": 43.672596,
-        "longitude": -79.503958
-      }
+      "station_id": "ttc-stop-7086"
     },
     {
       "id": "7082",
-      "name": "Scarlett Rd at East Dr",
-      "location": {
-        "latitude": 43.676759,
-        "longitude": -79.505786
-      }
+      "station_id": "ttc-stop-7082"
     },
     {
       "id": "7084",
-      "name": "Scarlett Rd at Edenbridge Dr North Side",
-      "location": {
-        "latitude": 43.681165,
-        "longitude": -79.508941
-      }
+      "station_id": "ttc-stop-7084"
     },
     {
       "id": "7088",
-      "name": "Scarlett Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.683715,
-        "longitude": -79.51102
-      }
+      "station_id": "ttc-stop-7088"
     },
     {
       "id": "7099",
-      "name": "Scarlett Rd at Richview Rd North Side",
-      "location": {
-        "latitude": 43.685771,
-        "longitude": -79.51242
-      }
+      "station_id": "ttc-stop-7099"
     },
     {
       "id": "7093",
-      "name": "Scarlett Rd at La Rose Ave North Side",
-      "location": {
-        "latitude": 43.687137,
-        "longitude": -79.513122
-      }
+      "station_id": "ttc-stop-7093"
     },
     {
       "id": "7076",
-      "name": "Scarlett Rd at Chapman Rd North Side",
-      "location": {
-        "latitude": 43.689295,
-        "longitude": -79.514336
-      }
+      "station_id": "ttc-stop-7076"
     },
     {
       "id": "13451",
-      "name": "Scarlett Rd at Saxony Cres",
-      "location": {
-        "latitude": 43.690849,
-        "longitude": -79.515696
-      }
+      "station_id": "ttc-stop-13451"
     },
     {
       "id": "7102",
-      "name": "Scarlett Rd at Scarlettwood Crt North Side",
-      "location": {
-        "latitude": 43.692838,
-        "longitude": -79.517514
-      }
+      "station_id": "ttc-stop-7102"
     },
     {
       "id": "7103",
-      "name": "Scarlett Rd at Tilden Cres",
-      "location": {
-        "latitude": 43.694185,
-        "longitude": -79.518704
-      }
+      "station_id": "ttc-stop-7103"
     },
     {
       "id": "15675",
-      "name": "Scarlett Rd at Hill Garden Rd",
-      "location": {
-        "latitude": 43.696108,
-        "longitude": -79.520729
-      }
+      "station_id": "ttc-stop-15675"
     },
     {
       "id": "7096",
-      "name": "Scarlett Rd at Lawrence Ave West",
-      "location": {
-        "latitude": 43.697994,
-        "longitude": -79.522914
-      }
+      "station_id": "ttc-stop-7096"
     },
     {
       "id": "5377",
-      "name": "Lawrence Ave West at Hickory Tree Rd",
-      "location": {
-        "latitude": 43.699064,
-        "longitude": -79.520142
-      }
+      "station_id": "ttc-stop-5377"
     },
     {
       "id": "5414",
-      "name": "Lawrence Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.699921,
-        "longitude": -79.516784
-      }
+      "station_id": "ttc-stop-5414"
     },
     {
       "id": "5397",
-      "name": "Lawrence Ave West at Ralph St - Weston GO Station",
-      "location": {
-        "latitude": 43.701092,
-        "longitude": -79.511712
-      }
+      "station_id": "ttc-stop-5397"
     },
     {
       "id": "5395",
-      "name": "Lawrence Ave West at Pine St",
-      "location": {
-        "latitude": 43.701855,
-        "longitude": -79.508389
-      }
+      "station_id": "ttc-stop-5395"
     },
     {
       "id": "2824",
-      "name": "Lawrence Ave West at Jane St",
-      "location": {
-        "latitude": 43.702738,
-        "longitude": -79.504198
-      }
+      "station_id": "ttc-stop-2824"
     },
     {
       "id": "3206",
-      "name": "Wright Ave at Jane St West Side",
-      "location": {
-        "latitude": 43.700766,
-        "longitude": -79.503809
-      }
+      "station_id": "ttc-stop-3206"
     },
     {
       "id": "3205",
-      "name": "Wright Ave at Gibson Ave West Side",
-      "location": {
-        "latitude": 43.700147,
-        "longitude": -79.5065
-      }
+      "station_id": "ttc-stop-3205"
     },
     {
       "id": "3021",
-      "name": "Pine St at Lawrence Ave West",
-      "location": {
-        "latitude": 43.701353,
-        "longitude": -79.507916
-      }
+      "station_id": "ttc-stop-3021"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "7073",
-      "next_station": "7047",
-      "value": 0.963,
+      "id": "ttc-bus-79:vehicle-01",
+      "current_station": "7047",
+      "next_station": "7064",
+      "value": 0.056,
       "direction": "to Lawrence & Jane via Pritchard/Foxwell"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-79:vehicle-02",
       "current_station": "6795",
       "next_station": "6797",
-      "value": 0.927,
+      "value": 0.999,
       "direction": "to Lawrence & Jane via Pritchard/Foxwell"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-79:vehicle-03",
       "current_station": "7082",
       "next_station": "7084",
-      "value": 0.273,
+      "value": 0.292,
       "direction": "to Lawrence & Jane via Pritchard/Foxwell"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-79:vehicle-04",
       "current_station": "7102",
       "next_station": "7103",
-      "value": 0.29,
+      "value": 0.325,
       "direction": "to Lawrence & Jane via Pritchard/Foxwell"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-79:vehicle-05",
       "current_station": "5395",
       "next_station": "2824",
-      "value": 0.033,
+      "value": 0.039,
       "direction": "to Lawrence & Jane via Pritchard/Foxwell"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-79:vehicle-06",
       "current_station": "2824",
       "next_station": "5395",
-      "value": 0.967,
+      "value": 0.961,
       "direction": "to Runnymede Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-79:vehicle-07",
       "current_station": "7103",
       "next_station": "7102",
-      "value": 0.71,
+      "value": 0.675,
       "direction": "to Runnymede Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-79:vehicle-08",
       "current_station": "7084",
       "next_station": "7082",
-      "value": 0.727,
+      "value": 0.708,
       "direction": "to Runnymede Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-79:vehicle-09",
       "current_station": "6797",
       "next_station": "6795",
-      "value": 0.073,
+      "value": 0.001,
       "direction": "to Runnymede Station"
     },
     {
-      "id": "vehicle-10",
-      "current_station": "7047",
-      "next_station": "7073",
-      "value": 0.037,
+      "id": "ttc-bus-79:vehicle-10",
+      "current_station": "7064",
+      "next_station": "7047",
+      "value": 0.944,
       "direction": "to Runnymede Station"
     }
   ]

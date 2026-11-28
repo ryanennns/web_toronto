@@ -9,719 +9,463 @@
   "stops": [
     {
       "id": "16603",
-      "name": "Don Valley Station",
-      "location": {
-        "latitude": 43.721601,
-        "longitude": -79.337678
-      }
+      "station_id": "ttc-station-don-valley"
     },
     {
       "id": "16748",
-      "name": "Wynford Dr at Don Mills Rd",
-      "location": {
-        "latitude": 43.723157,
-        "longitude": -79.339184
-      }
+      "station_id": "ttc-stop-16748"
     },
     {
       "id": "1942",
-      "name": "Don Mills Rd at Green Belt Dr North Side",
-      "location": {
-        "latitude": 43.727486,
-        "longitude": -79.340618
-      }
+      "station_id": "ttc-stop-1942"
     },
     {
       "id": "1922",
-      "name": "Don Mills Rd at The Donway East (South) North Side",
-      "location": {
-        "latitude": 43.732636,
-        "longitude": -79.342026
-      }
+      "station_id": "ttc-stop-1922"
     },
     {
       "id": "1961",
-      "name": "Don Mills Rd at Clock Tower Rd",
-      "location": {
-        "latitude": 43.73428,
-        "longitude": -79.342483
-      }
+      "station_id": "ttc-stop-1961"
     },
     {
       "id": "1946",
-      "name": "Don Mills Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.736801,
-        "longitude": -79.34314
-      }
+      "station_id": "ttc-stop-1946"
     },
     {
       "id": "5259",
-      "name": "Lawrence Ave East at The Donway East",
-      "location": {
-        "latitude": 43.737567,
-        "longitude": -79.341124
-      }
+      "station_id": "ttc-stop-5259"
     },
     {
       "id": "5275",
-      "name": "Lawrence Ave East at Greenland Rd East Side",
-      "location": {
-        "latitude": 43.738331,
-        "longitude": -79.337526
-      }
+      "station_id": "ttc-stop-5275"
     },
     {
       "id": "5313",
-      "name": "Lawrence Ave East at Railside Rd (West) East Side",
-      "location": {
-        "latitude": 43.740739,
-        "longitude": -79.323821
-      }
+      "station_id": "ttc-stop-5313"
     },
     {
       "id": "5312",
-      "name": "Lawrence Ave East at Railside Rd (East)",
-      "location": {
-        "latitude": 43.741041,
-        "longitude": -79.319697
-      }
+      "station_id": "ttc-stop-5312"
     },
     {
       "id": "5245",
-      "name": "Lawrence Ave East at Carnforth Rd East Side",
-      "location": {
-        "latitude": 43.741391,
-        "longitude": -79.313816
-      }
+      "station_id": "ttc-stop-5245"
     },
     {
       "id": "5328",
-      "name": "Lawrence Ave East at Victoria Park Ave",
-      "location": {
-        "latitude": 43.741897,
-        "longitude": -79.310081
-      }
+      "station_id": "ttc-stop-5326"
     },
     {
       "id": "16527",
-      "name": "Lawrence Ave East at Townley Ave",
-      "location": {
-        "latitude": 43.742522,
-        "longitude": -79.30756
-      }
+      "station_id": "ttc-stop-16527"
     },
     {
       "id": "5305",
-      "name": "Lawrence Ave East at Pharmacy Ave",
-      "location": {
-        "latitude": 43.743031,
-        "longitude": -79.304863
-      }
+      "station_id": "ttc-stop-5305"
     },
     {
       "id": "16526",
-      "name": "Lawrence Ave East at Elinor Ave",
-      "location": {
-        "latitude": 43.743935,
-        "longitude": -79.300902
-      }
+      "station_id": "ttc-stop-16526"
     },
     {
       "id": "5330",
-      "name": "Lawrence Ave East at Warden Ave",
-      "location": {
-        "latitude": 43.745187,
-        "longitude": -79.295013
-      }
+      "station_id": "ttc-stop-5329"
     },
     {
       "id": "5255",
-      "name": "Lawrence Ave East at Crockford Blvd",
-      "location": {
-        "latitude": 43.745931,
-        "longitude": -79.291536
-      }
+      "station_id": "ttc-stop-5255"
     },
     {
       "id": "5325",
-      "name": "Lawrence Ave East at Underwriters Rd",
-      "location": {
-        "latitude": 43.746625,
-        "longitude": -79.288269
-      }
+      "station_id": "ttc-stop-5325"
     },
     {
       "id": "11676",
-      "name": "Lawrence Ave East at Birchmount Rd",
-      "location": {
-        "latitude": 43.747291,
-        "longitude": -79.285133
-      }
+      "station_id": "ttc-stop-11676"
     },
     {
       "id": "16611",
-      "name": "2231 Lawrence Ave East",
-      "location": {
-        "latitude": 43.748429,
-        "longitude": -79.279828
-      }
+      "station_id": "ttc-stop-16611"
     },
     {
       "id": "5279",
-      "name": "Lawrence Ave East at Kennedy Rd East Side",
-      "location": {
-        "latitude": 43.74948,
-        "longitude": -79.274276
-      }
+      "station_id": "ttc-stop-5279"
     },
     {
       "id": "14730",
-      "name": "Lawrence East Station",
-      "location": {
-        "latitude": 43.750667,
-        "longitude": -79.270497
-      }
+      "station_id": "ttc-stop-14728"
     },
     {
       "id": "5311",
-      "name": "Lawrence Ave East at Prudential Dr East Side",
-      "location": {
-        "latitude": 43.751064,
-        "longitude": -79.266658
-      }
+      "station_id": "ttc-stop-5311"
     },
     {
       "id": "5294",
-      "name": "Lawrence Ave East at Midland Ave East Side",
-      "location": {
-        "latitude": 43.751579,
-        "longitude": -79.264207
-      }
+      "station_id": "ttc-stop-5294"
     },
     {
       "id": "9930",
-      "name": "Lawrence Ave East at Brockley Dr East Side",
-      "location": {
-        "latitude": 43.752153,
-        "longitude": -79.261408
-      }
+      "station_id": "ttc-stop-9930"
     },
     {
       "id": "5286",
-      "name": "Lawrence Ave East at Marcos Blvd",
-      "location": {
-        "latitude": 43.752704,
-        "longitude": -79.258639
-      }
+      "station_id": "ttc-stop-5286"
     },
     {
       "id": "5239",
-      "name": "Lawrence Ave East at Brimley Rd",
-      "location": {
-        "latitude": 43.753319,
-        "longitude": -79.255596
-      }
+      "station_id": "ttc-stop-5239"
     },
     {
       "id": "5229",
-      "name": "Lawrence Ave East at Barrymore Rd",
-      "location": {
-        "latitude": 43.754129,
-        "longitude": -79.251669
-      }
+      "station_id": "ttc-stop-5229"
     },
     {
       "id": "16865",
-      "name": "Lawrence Ave E at Valparaiso Ave - Scarborough General Hospital",
-      "location": {
-        "latitude": 43.755141,
-        "longitude": -79.24689
-      }
+      "station_id": "ttc-stop-16865"
     },
     {
       "id": "5242",
-      "name": "Lawrence Ave East at Burnview Cres East Side",
-      "location": {
-        "latitude": 43.756645,
-        "longitude": -79.239711
-      }
+      "station_id": "ttc-stop-5242"
     },
     {
       "id": "5235",
-      "name": "Lawrence Ave East at Ben Stanton Blvd East Side",
-      "location": {
-        "latitude": 43.756956,
-        "longitude": -79.238185
-      }
+      "station_id": "ttc-stop-5235"
     },
     {
       "id": "5233",
-      "name": "Lawrence Ave East at Bellamy Rd North",
-      "location": {
-        "latitude": 43.757514,
-        "longitude": -79.23561
-      }
+      "station_id": "ttc-stop-5233"
     },
     {
       "id": "5273",
-      "name": "Lawrence Ave East at Greencedar Circt East Side",
-      "location": {
-        "latitude": 43.758141,
-        "longitude": -79.232683
-      }
+      "station_id": "ttc-stop-5273"
     },
     {
       "id": "5307",
-      "name": "Lawrence Ave East at Cedarbrae Mall",
-      "location": {
-        "latitude": 43.758704,
-        "longitude": -79.229975
-      }
+      "station_id": "ttc-stop-5307"
     },
     {
       "id": "9503",
-      "name": "Lawrence Ave East at Markham Rd",
-      "location": {
-        "latitude": 43.759631,
-        "longitude": -79.225553
-      }
+      "station_id": "ttc-stop-9503"
     },
     {
       "id": "5274",
-      "name": "Lawrence Ave East at Greencrest Circt East Side",
-      "location": {
-        "latitude": 43.760144,
-        "longitude": -79.223083
-      }
+      "station_id": "ttc-stop-5274"
     },
     {
       "id": "5264",
-      "name": "Lawrence Ave East at Fortune Gate East Side",
-      "location": {
-        "latitude": 43.760842,
-        "longitude": -79.219824
-      }
+      "station_id": "ttc-stop-5264"
     },
     {
       "id": "5316",
-      "name": "Lawrence Ave East at Scarborough Golf Club Rd",
-      "location": {
-        "latitude": 43.761645,
-        "longitude": -79.216118
-      }
+      "station_id": "ttc-stop-5316"
     },
     {
       "id": "5297",
-      "name": "Lawrence Ave East at Mossbank Dr",
-      "location": {
-        "latitude": 43.762725,
-        "longitude": -79.211184
-      }
+      "station_id": "ttc-stop-5297"
     },
     {
       "id": "5319",
-      "name": "Lawrence Ave East at Susan St",
-      "location": {
-        "latitude": 43.763163,
-        "longitude": -79.209074
-      }
+      "station_id": "ttc-stop-5319"
     },
     {
       "id": "5299",
-      "name": "Lawrence Ave East at Orton Park Rd",
-      "location": {
-        "latitude": 43.763877,
-        "longitude": -79.205766
-      }
+      "station_id": "ttc-stop-5299"
     },
     {
       "id": "5302",
-      "name": "Lawrence Ave East at Overture Rd",
-      "location": {
-        "latitude": 43.765307,
-        "longitude": -79.199552
-      }
+      "station_id": "ttc-stop-5302"
     },
     {
       "id": "5266",
-      "name": "Lawrence Ave East at Galloway Rd",
-      "location": {
-        "latitude": 43.765979,
-        "longitude": -79.196566
-      }
+      "station_id": "ttc-stop-5266"
     },
     {
       "id": "5228",
-      "name": "4121 Lawrence Ave East",
-      "location": {
-        "latitude": 43.766708,
-        "longitude": -79.193248
-      }
+      "station_id": "ttc-stop-5228"
     },
     {
       "id": "5281",
-      "name": "Lawrence Ave East at Kingston Rd",
-      "location": {
-        "latitude": 43.767433,
-        "longitude": -79.190127
-      }
+      "station_id": "ttc-stop-5281"
     },
     {
       "id": "4423",
-      "name": "Lawrence Ave East at Morningside Ave",
-      "location": {
-        "latitude": 43.76821,
-        "longitude": -79.186546
-      }
+      "station_id": "ttc-stop-4423"
     },
     {
       "id": "4419",
-      "name": "Lawrence Ave East at Ling Rd",
-      "location": {
-        "latitude": 43.769003,
-        "longitude": -79.18293
-      }
+      "station_id": "ttc-stop-4419"
     },
     {
       "id": "4418",
-      "name": "Lawrence Ave East at Homestead Rd",
-      "location": {
-        "latitude": 43.769641,
-        "longitude": -79.180335
-      }
+      "station_id": "ttc-stop-4418"
     },
     {
       "id": "5284",
-      "name": "Lawrence Ave East at Manse Rd East Side",
-      "location": {
-        "latitude": 43.770643,
-        "longitude": -79.175848
-      }
+      "station_id": "ttc-stop-5284"
     },
     {
       "id": "4425",
-      "name": "Lawrence Ave East at Valia Rd",
-      "location": {
-        "latitude": 43.771392,
-        "longitude": -79.172549
-      }
+      "station_id": "ttc-stop-4425"
     },
     {
       "id": "4422",
-      "name": "Lawrence Ave East at Megan Ave",
-      "location": {
-        "latitude": 43.771806,
-        "longitude": -79.170693
-      }
+      "station_id": "ttc-stop-4422"
     },
     {
       "id": "11185",
-      "name": "Lawrence Ave East at Morning Dew Rd",
-      "location": {
-        "latitude": 43.772188,
-        "longitude": -79.169034
-      }
+      "station_id": "ttc-stop-11185"
     },
     {
       "id": "4414",
-      "name": "Lawrence Ave East at Bennett Rd",
-      "location": {
-        "latitude": 43.772716,
-        "longitude": -79.16665
-      }
+      "station_id": "ttc-stop-4414"
     },
     {
       "id": "4413",
-      "name": "Lawrence Ave East at Beechgrove Dr",
-      "location": {
-        "latitude": 43.7737,
-        "longitude": -79.161987
-      }
+      "station_id": "ttc-stop-4413"
     },
     {
       "id": "5291",
-      "name": "Lawrence Ave East at Meadowvale Rd East Side",
-      "location": {
-        "latitude": 43.775069,
-        "longitude": -79.156041
-      }
+      "station_id": "ttc-stop-5291"
     },
     {
       "id": "5303",
-      "name": "Lawrence Ave East at Paulander Ave",
-      "location": {
-        "latitude": 43.775814,
-        "longitude": -79.15299
-      }
+      "station_id": "ttc-stop-5303"
     },
     {
       "id": "5251",
-      "name": "Lawrence Ave East at Cherryhill Ave",
-      "location": {
-        "latitude": 43.776343,
-        "longitude": -79.150675
-      }
+      "station_id": "ttc-stop-5251"
     },
     {
       "id": "16250",
-      "name": "Lawrence Ave East at Centennial Rd East Side",
-      "location": {
-        "latitude": 43.777376,
-        "longitude": -79.146048
-      }
+      "station_id": "ttc-stop-16250"
     },
     {
       "id": "5250",
-      "name": "Lawrence Ave East at Bridgeport Dr",
-      "location": {
-        "latitude": 43.778477,
-        "longitude": -79.140996
-      }
+      "station_id": "ttc-stop-5250"
     },
     {
       "id": "5310",
-      "name": "Lawrence Ave East at Port Union Rd",
-      "location": {
-        "latitude": 43.779434,
-        "longitude": -79.136915
-      }
+      "station_id": "ttc-stop-5310"
     },
     {
       "id": "6530",
-      "name": "Rouge Hill GO Station Loop",
-      "location": {
-        "latitude": 43.780905,
-        "longitude": -79.129822
-      }
+      "station_id": "ttc-stop-5519"
     },
     {
       "id": "9967",
-      "name": "Lawrence Ave East at Stotts Ter",
-      "location": {
-        "latitude": 43.782983,
-        "longitude": -79.128003
-      }
+      "station_id": "ttc-stop-9967"
     },
     {
       "id": "9969",
-      "name": "Lawrence Ave East at Opposite Walkway to Ridgewood Rd",
-      "location": {
-        "latitude": 43.786215,
-        "longitude": -79.12498
-      }
+      "station_id": "ttc-stop-9969"
     },
     {
       "id": "9970",
-      "name": "Starspray Loop at Lawrence Ave East",
-      "location": {
-        "latitude": 43.788634,
-        "longitude": -79.123111
-      }
+      "station_id": "ttc-stop-9970"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "1942",
-      "next_station": "1922",
-      "value": 0.009,
+      "id": "ttc-bus-54:vehicle-01",
+      "current_station": "16748",
+      "next_station": "1942",
+      "value": 0.75,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-54:vehicle-02",
       "current_station": "5259",
       "next_station": "5275",
-      "value": 0.628,
+      "value": 0.228,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-54:vehicle-03",
       "current_station": "5313",
       "next_station": "5312",
-      "value": 0.532,
+      "value": 0.196,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-04",
-      "current_station": "5305",
-      "next_station": "16526",
-      "value": 0.148,
+      "id": "ttc-bus-54:vehicle-04",
+      "current_station": "16527",
+      "next_station": "5305",
+      "value": 0.758,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "5325",
-      "next_station": "11676",
-      "value": 0.305,
+      "id": "ttc-bus-54:vehicle-05",
+      "current_station": "5255",
+      "next_station": "5325",
+      "value": 0.936,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-06",
-      "current_station": "14730",
-      "next_station": "5311",
-      "value": 0.011,
+      "id": "ttc-bus-54:vehicle-06",
+      "current_station": "5279",
+      "next_station": "14730",
+      "value": 0.745,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-54:vehicle-07",
       "current_station": "5239",
       "next_station": "5229",
-      "value": 0.583,
+      "value": 0.354,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-54:vehicle-08",
       "current_station": "5235",
       "next_station": "5233",
-      "value": 0.732,
+      "value": 0.422,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-09",
-      "current_station": "5264",
-      "next_station": "5316",
-      "value": 0.141,
+      "id": "ttc-bus-54:vehicle-09",
+      "current_station": "5274",
+      "next_station": "5264",
+      "value": 0.946,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-54:vehicle-10",
       "current_station": "5299",
       "next_station": "5302",
-      "value": 0.55,
+      "value": 0.454,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-54:vehicle-11",
       "current_station": "4423",
       "next_station": "4419",
-      "value": 0.309,
+      "value": 0.17,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-54:vehicle-12",
       "current_station": "11185",
       "next_station": "4414",
-      "value": 0.21,
+      "value": 0.041,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-54:vehicle-13",
       "current_station": "5303",
       "next_station": "5251",
-      "value": 0.587,
+      "value": 0.457,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-54:vehicle-14",
       "current_station": "5310",
       "next_station": "6530",
-      "value": 0.312,
+      "value": 0.313,
       "direction": "to Starspray"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-54:vehicle-15",
       "current_station": "9970",
       "next_station": "9969",
       "value": 0.0,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-54:vehicle-16",
       "current_station": "6530",
       "next_station": "5310",
-      "value": 0.688,
+      "value": 0.687,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-54:vehicle-17",
       "current_station": "5251",
       "next_station": "5303",
-      "value": 0.413,
+      "value": 0.543,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-bus-54:vehicle-18",
       "current_station": "4414",
       "next_station": "11185",
-      "value": 0.79,
+      "value": 0.959,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-bus-54:vehicle-19",
       "current_station": "4419",
       "next_station": "4423",
-      "value": 0.691,
+      "value": 0.83,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-bus-54:vehicle-20",
       "current_station": "5302",
       "next_station": "5299",
-      "value": 0.45,
+      "value": 0.546,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-21",
-      "current_station": "5316",
-      "next_station": "5264",
-      "value": 0.859,
+      "id": "ttc-bus-54:vehicle-21",
+      "current_station": "5264",
+      "next_station": "5274",
+      "value": 0.054,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-bus-54:vehicle-22",
       "current_station": "5233",
       "next_station": "5235",
-      "value": 0.268,
+      "value": 0.578,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-23",
+      "id": "ttc-bus-54:vehicle-23",
       "current_station": "5229",
       "next_station": "5239",
-      "value": 0.417,
+      "value": 0.646,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-24",
-      "current_station": "5311",
-      "next_station": "14730",
-      "value": 0.989,
+      "id": "ttc-bus-54:vehicle-24",
+      "current_station": "14730",
+      "next_station": "5279",
+      "value": 0.255,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-25",
-      "current_station": "11676",
-      "next_station": "5325",
-      "value": 0.695,
+      "id": "ttc-bus-54:vehicle-25",
+      "current_station": "5325",
+      "next_station": "5255",
+      "value": 0.064,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-26",
-      "current_station": "16526",
-      "next_station": "5305",
-      "value": 0.852,
+      "id": "ttc-bus-54:vehicle-26",
+      "current_station": "5305",
+      "next_station": "16527",
+      "value": 0.242,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-27",
+      "id": "ttc-bus-54:vehicle-27",
       "current_station": "5312",
       "next_station": "5313",
-      "value": 0.468,
+      "value": 0.804,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-28",
+      "id": "ttc-bus-54:vehicle-28",
       "current_station": "5275",
       "next_station": "5259",
-      "value": 0.372,
+      "value": 0.772,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-29",
-      "current_station": "1922",
-      "next_station": "1942",
-      "value": 0.991,
+      "id": "ttc-bus-54:vehicle-29",
+      "current_station": "1942",
+      "next_station": "16748",
+      "value": 0.25,
       "direction": "to Don Valley Station"
     }
   ]

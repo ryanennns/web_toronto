@@ -9,564 +9,440 @@
   "stops": [
     {
       "id": "13865",
-      "name": "Kennedy Station - Westbound Platform",
-      "location": {
-        "latitude": 43.732149,
-        "longitude": -79.264785
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "13731",
-      "name": "Warden Station - Westbound Platform",
-      "location": {
-        "latitude": 43.710949,
-        "longitude": -79.279085
-      }
+      "station_id": "ttc-station-warden"
     },
     {
       "id": "13733",
-      "name": "Victoria Park Station - Westbound Platform",
-      "location": {
-        "latitude": 43.694649,
-        "longitude": -79.289485
-      }
+      "station_id": "ttc-station-victoria-park"
     },
     {
       "id": "13736",
-      "name": "Main Street Station - Westbound Platform",
-      "location": {
-        "latitude": 43.688949,
-        "longitude": -79.302386
-      }
+      "station_id": "ttc-station-main-street"
     },
     {
       "id": "13737",
-      "name": "Woodbine Station - Westbound Platform",
-      "location": {
-        "latitude": 43.686349,
-        "longitude": -79.313986
-      }
+      "station_id": "ttc-station-woodbine"
     },
     {
       "id": "13740",
-      "name": "Coxwell Station - Westbound Platform",
-      "location": {
-        "latitude": 43.684249,
-        "longitude": -79.323686
-      }
+      "station_id": "ttc-station-coxwell"
     },
     {
       "id": "13741",
-      "name": "Greenwood Station - Westbound Platform",
-      "location": {
-        "latitude": 43.682849,
-        "longitude": -79.329987
-      }
+      "station_id": "ttc-station-greenwood"
     },
     {
       "id": "13744",
-      "name": "Donlands Station - Westbound Platform",
-      "location": {
-        "latitude": 43.680949,
-        "longitude": -79.339187
-      }
+      "station_id": "ttc-station-donlands"
     },
     {
       "id": "13745",
-      "name": "Pape Station - Westbound Platform",
-      "location": {
-        "latitude": 43.679649,
-        "longitude": -79.345787
-      }
+      "station_id": "ttc-station-pape"
     },
     {
       "id": "13747",
-      "name": "Chester Station - Westbound Platform",
-      "location": {
-        "latitude": 43.678351,
-        "longitude": -79.352537
-      }
+      "station_id": "ttc-station-chester"
     },
     {
       "id": "13750",
-      "name": "Broadview Station - Westbound Platform",
-      "location": {
-        "latitude": 43.676349,
-        "longitude": -79.359588
-      }
+      "station_id": "ttc-station-broadview"
     },
     {
       "id": "13751",
-      "name": "Castle Frank Station - Westbound Platform",
-      "location": {
-        "latitude": 43.673549,
-        "longitude": -79.369788
-      }
+      "station_id": "ttc-station-castle-frank"
     },
     {
       "id": "13754",
-      "name": "Sherbourne Station - Westbound Platform",
-      "location": {
-        "latitude": 43.672174,
-        "longitude": -79.376173
-      }
+      "station_id": "ttc-station-sherbourne"
     },
     {
       "id": "13755",
-      "name": "Yonge Station - Westbound Platform",
-      "location": {
-        "latitude": 43.671049,
-        "longitude": -79.386789
-      }
+      "station_id": "ttc-station-bloor-yonge"
     },
     {
       "id": "13758",
-      "name": "Bay Station - Westbound Platform",
-      "location": {
-        "latitude": 43.669849,
-        "longitude": -79.391789
-      }
+      "station_id": "ttc-station-bay"
     },
     {
       "id": "13855",
-      "name": "St George Station - Westbound Platform",
-      "location": {
-        "latitude": 43.668249,
-        "longitude": -79.399689
-      }
+      "station_id": "ttc-station-st-george"
     },
     {
       "id": "13851",
-      "name": "Spadina Station - Westbound Platform",
-      "location": {
-        "latitude": 43.666949,
-        "longitude": -79.405689
-      }
+      "station_id": "ttc-station-spadina"
     },
     {
       "id": "13759",
-      "name": "Bathurst Station - Westbound Platform",
-      "location": {
-        "latitude": 43.665649,
-        "longitude": -79.41229
-      }
+      "station_id": "ttc-station-bathurst"
     },
     {
       "id": "13762",
-      "name": "Christie Station - Westbound Platform",
-      "location": {
-        "latitude": 43.664149,
-        "longitude": -79.41899
-      }
+      "station_id": "ttc-station-christie"
     },
     {
       "id": "13763",
-      "name": "Ossington Station - Westbound Platform",
-      "location": {
-        "latitude": 43.662049,
-        "longitude": -79.42789
-      }
+      "station_id": "ttc-station-ossington"
     },
     {
       "id": "13766",
-      "name": "Dufferin Station - Westbound Platform",
-      "location": {
-        "latitude": 43.660549,
-        "longitude": -79.43569
-      }
+      "station_id": "ttc-station-dufferin"
     },
     {
       "id": "13767",
-      "name": "Lansdowne Station - Westbound Platform",
-      "location": {
-        "latitude": 43.659314,
-        "longitude": -79.442471
-      }
+      "station_id": "ttc-station-lansdowne"
     },
     {
       "id": "13770",
-      "name": "Dundas West Station - Westbound Platform",
-      "location": {
-        "latitude": 43.657149,
-        "longitude": -79.452791
-      }
+      "station_id": "ttc-station-dundas-west"
     },
     {
       "id": "13771",
-      "name": "Keele Station - Westbound Platform",
-      "location": {
-        "latitude": 43.655349,
-        "longitude": -79.460391
-      }
+      "station_id": "ttc-station-keele"
     },
     {
       "id": "13774",
-      "name": "High Park Station - Westbound Platform",
-      "location": {
-        "latitude": 43.653549,
-        "longitude": -79.468691
-      }
+      "station_id": "ttc-station-high-park"
     },
     {
       "id": "13775",
-      "name": "Runnymede Station - Westbound Platform",
-      "location": {
-        "latitude": 43.651749,
-        "longitude": -79.476692
-      }
+      "station_id": "ttc-station-runnymede"
     },
     {
       "id": "13778",
-      "name": "Jane Station - Westbound Platform",
-      "location": {
-        "latitude": 43.649749,
-        "longitude": -79.484592
-      }
+      "station_id": "ttc-station-jane"
     },
     {
       "id": "13779",
-      "name": "Old Mill Station - Westbound Platform",
-      "location": {
-        "latitude": 43.650048,
-        "longitude": -79.494892
-      }
+      "station_id": "ttc-station-old-mill"
     },
     {
       "id": "13782",
-      "name": "Royal York Station - Westbound Platform",
-      "location": {
-        "latitude": 43.648348,
-        "longitude": -79.510493
-      }
+      "station_id": "ttc-station-royal-york"
     },
     {
       "id": "13783",
-      "name": "Islington Station - Westbound Platform",
-      "location": {
-        "latitude": 43.645248,
-        "longitude": -79.524994
-      }
+      "station_id": "ttc-station-islington"
     },
     {
       "id": "14948",
-      "name": "Kipling Station - Subway Platform",
-      "location": {
-        "latitude": 43.637392,
-        "longitude": -79.535892
-      }
+      "station_id": "ttc-station-kipling"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-line-2:vehicle-01",
       "current_station": "13865",
       "next_station": "13731",
       "value": 0.218,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-line-2:vehicle-02",
       "current_station": "13865",
       "next_station": "13731",
-      "value": 0.653,
+      "value": 0.655,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-line-2:vehicle-03",
       "current_station": "13731",
       "next_station": "13733",
-      "value": 0.116,
+      "value": 0.121,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-line-2:vehicle-04",
       "current_station": "13731",
       "next_station": "13733",
-      "value": 0.688,
+      "value": 0.695,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-line-2:vehicle-05",
       "current_station": "13733",
       "next_station": "13736",
-      "value": 0.428,
+      "value": 0.442,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-line-2:vehicle-06",
       "current_station": "13736",
       "next_station": "13737",
-      "value": 0.457,
+      "value": 0.479,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-line-2:vehicle-07",
       "current_station": "13737",
       "next_station": "13740",
-      "value": 0.752,
+      "value": 0.782,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-line-2:vehicle-08",
       "current_station": "13741",
       "next_station": "13744",
-      "value": 0.532,
+      "value": 0.569,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-line-2:vehicle-09",
       "current_station": "13745",
       "next_station": "13747",
-      "value": 0.413,
+      "value": 0.471,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-line-2:vehicle-10",
       "current_station": "13750",
       "next_station": "13751",
-      "value": 0.232,
+      "value": 0.273,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-line-2:vehicle-11",
       "current_station": "13751",
       "next_station": "13754",
-      "value": 0.873,
+      "value": 0.947,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-line-2:vehicle-12",
       "current_station": "13755",
       "next_station": "13758",
-      "value": 0.498,
+      "value": 0.671,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-line-2:vehicle-13",
       "current_station": "13855",
       "next_station": "13851",
-      "value": 0.534,
+      "value": 0.786,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-line-2:vehicle-14",
       "current_station": "13759",
       "next_station": "13762",
-      "value": 0.633,
+      "value": 0.572,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-line-2:vehicle-15",
       "current_station": "13763",
       "next_station": "13766",
-      "value": 0.28,
+      "value": 0.233,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-line-2:vehicle-16",
       "current_station": "13767",
       "next_station": "13770",
-      "value": 0.13,
+      "value": 0.099,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-line-2:vehicle-17",
       "current_station": "13770",
       "next_station": "13771",
-      "value": 0.606,
+      "value": 0.57,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-line-2:vehicle-18",
       "current_station": "13774",
       "next_station": "13775",
-      "value": 0.283,
+      "value": 0.255,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-line-2:vehicle-19",
       "current_station": "13775",
       "next_station": "13778",
-      "value": 0.978,
+      "value": 0.956,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-line-2:vehicle-20",
       "current_station": "13779",
       "next_station": "13782",
-      "value": 0.235,
+      "value": 0.226,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-21",
+      "id": "ttc-line-2:vehicle-21",
       "current_station": "13782",
       "next_station": "13783",
-      "value": 0.14,
+      "value": 0.134,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-line-2:vehicle-22",
       "current_station": "13783",
       "next_station": "14948",
-      "value": 0.077,
+      "value": 0.074,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-23",
+      "id": "ttc-line-2:vehicle-23",
       "current_station": "14948",
       "next_station": "13783",
       "value": 0.0,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-24",
+      "id": "ttc-line-2:vehicle-24",
       "current_station": "14948",
       "next_station": "13783",
-      "value": 0.923,
+      "value": 0.926,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-25",
+      "id": "ttc-line-2:vehicle-25",
       "current_station": "13783",
       "next_station": "13782",
-      "value": 0.86,
+      "value": 0.866,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-26",
+      "id": "ttc-line-2:vehicle-26",
       "current_station": "13782",
       "next_station": "13779",
-      "value": 0.765,
+      "value": 0.774,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-27",
+      "id": "ttc-line-2:vehicle-27",
       "current_station": "13778",
       "next_station": "13775",
-      "value": 0.022,
+      "value": 0.044,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-28",
+      "id": "ttc-line-2:vehicle-28",
       "current_station": "13775",
       "next_station": "13774",
-      "value": 0.717,
+      "value": 0.745,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-29",
+      "id": "ttc-line-2:vehicle-29",
       "current_station": "13771",
       "next_station": "13770",
-      "value": 0.394,
+      "value": 0.43,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-30",
+      "id": "ttc-line-2:vehicle-30",
       "current_station": "13770",
       "next_station": "13767",
-      "value": 0.87,
+      "value": 0.901,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-31",
+      "id": "ttc-line-2:vehicle-31",
       "current_station": "13766",
       "next_station": "13763",
-      "value": 0.72,
+      "value": 0.767,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-32",
+      "id": "ttc-line-2:vehicle-32",
       "current_station": "13762",
       "next_station": "13759",
-      "value": 0.367,
+      "value": 0.428,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-33",
+      "id": "ttc-line-2:vehicle-33",
       "current_station": "13851",
       "next_station": "13855",
-      "value": 0.466,
+      "value": 0.214,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-34",
+      "id": "ttc-line-2:vehicle-34",
       "current_station": "13758",
       "next_station": "13755",
-      "value": 0.502,
+      "value": 0.329,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-35",
+      "id": "ttc-line-2:vehicle-35",
       "current_station": "13754",
       "next_station": "13751",
-      "value": 0.127,
+      "value": 0.053,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-36",
+      "id": "ttc-line-2:vehicle-36",
       "current_station": "13751",
       "next_station": "13750",
-      "value": 0.768,
+      "value": 0.727,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-37",
+      "id": "ttc-line-2:vehicle-37",
       "current_station": "13747",
       "next_station": "13745",
-      "value": 0.587,
+      "value": 0.529,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-38",
+      "id": "ttc-line-2:vehicle-38",
       "current_station": "13744",
       "next_station": "13741",
-      "value": 0.468,
+      "value": 0.431,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-39",
+      "id": "ttc-line-2:vehicle-39",
       "current_station": "13740",
       "next_station": "13737",
-      "value": 0.248,
+      "value": 0.218,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-40",
+      "id": "ttc-line-2:vehicle-40",
       "current_station": "13737",
       "next_station": "13736",
-      "value": 0.543,
+      "value": 0.521,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-41",
+      "id": "ttc-line-2:vehicle-41",
       "current_station": "13736",
       "next_station": "13733",
-      "value": 0.572,
+      "value": 0.558,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-42",
+      "id": "ttc-line-2:vehicle-42",
       "current_station": "13733",
       "next_station": "13731",
-      "value": 0.312,
+      "value": 0.305,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-43",
+      "id": "ttc-line-2:vehicle-43",
       "current_station": "13733",
       "next_station": "13731",
-      "value": 0.884,
+      "value": 0.879,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-44",
+      "id": "ttc-line-2:vehicle-44",
       "current_station": "13731",
       "next_station": "13865",
-      "value": 0.347,
+      "value": 0.345,
       "direction": "to Kennedy Station - Westbound Platform"
     },
     {
-      "id": "vehicle-45",
+      "id": "ttc-line-2:vehicle-45",
       "current_station": "13731",
       "next_station": "13865",
       "value": 0.782,

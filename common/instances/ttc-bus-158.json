@@ -9,230 +9,138 @@
   "stops": [
     {
       "id": "16583",
-      "name": "Keelesdale Station",
-      "location": {
-        "latitude": 43.690763,
-        "longitude": -79.474988
-      }
+      "station_id": "ttc-station-keelesdale"
     },
     {
       "id": "16199",
-      "name": "Trethewey Dr at Clearview Hts",
-      "location": {
-        "latitude": 43.693225,
-        "longitude": -79.47833
-      }
+      "station_id": "ttc-stop-16199"
     },
     {
       "id": "3147",
-      "name": "Trethewey Dr at Paulson Rd",
-      "location": {
-        "latitude": 43.693882,
-        "longitude": -79.482066
-      }
+      "station_id": "ttc-stop-3147"
     },
     {
       "id": "3142",
-      "name": "Trethewey Dr at Todd Baylis Blvd",
-      "location": {
-        "latitude": 43.695244,
-        "longitude": -79.487345
-      }
+      "station_id": "ttc-stop-3142"
     },
     {
       "id": "3132",
-      "name": "572 Trethewey Dr",
-      "location": {
-        "latitude": 43.696832,
-        "longitude": -79.491399
-      }
+      "station_id": "ttc-stop-3132"
     },
     {
       "id": "3134",
-      "name": "Trethewey Dr at Brookhaven Dr",
-      "location": {
-        "latitude": 43.696992,
-        "longitude": -79.493473
-      }
+      "station_id": "ttc-stop-3134"
     },
     {
       "id": "15678",
-      "name": "665 Trethewey Dr",
-      "location": {
-        "latitude": 43.697287,
-        "longitude": -79.49767
-      }
+      "station_id": "ttc-stop-15678"
     },
     {
       "id": "3145",
-      "name": "Trethewey Dr at Jane St",
-      "location": {
-        "latitude": 43.697693,
-        "longitude": -79.502135
-      }
+      "station_id": "ttc-stop-3145"
     },
     {
       "id": "2736",
-      "name": "Jane St at Harding Ave",
-      "location": {
-        "latitude": 43.699462,
-        "longitude": -79.50268
-      }
+      "station_id": "ttc-stop-2736"
     },
     {
       "id": "15045",
-      "name": "Jane St at Wright Ave",
-      "location": {
-        "latitude": 43.700676,
-        "longitude": -79.503047
-      }
+      "station_id": "ttc-stop-2740"
     },
     {
       "id": "16133",
-      "name": "Lawrence Ave West at Jane St West Side",
-      "location": {
-        "latitude": 43.7029,
-        "longitude": -79.504744
-      }
+      "station_id": "ttc-stop-16133"
     },
     {
       "id": "5396",
-      "name": "Lawrence Ave West at Pine St",
-      "location": {
-        "latitude": 43.702096,
-        "longitude": -79.508129
-      }
+      "station_id": "ttc-stop-5395"
     },
     {
       "id": "5398",
-      "name": "Lawrence Ave West at Ralph St West Side",
-      "location": {
-        "latitude": 43.70106,
-        "longitude": -79.512602
-      }
+      "station_id": "ttc-stop-5398"
     },
     {
       "id": "5415",
-      "name": "Lawrence Ave West at Weston Rd - Weston GO Station",
-      "location": {
-        "latitude": 43.700276,
-        "longitude": -79.516006
-      }
+      "station_id": "ttc-stop-5415"
     },
     {
       "id": "16056",
-      "name": "Weston Rd at Elsmere Ave",
-      "location": {
-        "latitude": 43.701048,
-        "longitude": -79.519092
-      }
+      "station_id": "ttc-stop-16056"
     },
     {
       "id": "6176",
-      "name": "Weston Rd at Fern Ave",
-      "location": {
-        "latitude": 43.702351,
-        "longitude": -79.523516
-      }
+      "station_id": "ttc-stop-6176"
     },
     {
       "id": "8704",
-      "name": "Weston Rd at Church St",
-      "location": {
-        "latitude": 43.702978,
-        "longitude": -79.525105
-      }
+      "station_id": "ttc-stop-8704"
     },
     {
       "id": "8711",
-      "name": "Weston Rd at Coulter Ave North Side",
-      "location": {
-        "latitude": 43.704727,
-        "longitude": -79.528464
-      }
+      "station_id": "ttc-stop-8711"
     },
     {
       "id": "16053",
-      "name": "Weston Rd at St Phillips Rd",
-      "location": {
-        "latitude": 43.706366,
-        "longitude": -79.532048
-      }
+      "station_id": "ttc-stop-16052"
     },
     {
       "id": "7443",
-      "name": "Weston Rd at Oak St North Side",
-      "location": {
-        "latitude": 43.708152,
-        "longitude": -79.533625
-      }
+      "station_id": "ttc-stop-7443"
     },
     {
       "id": "14262",
-      "name": "Weston Rd at Cardell Ave",
-      "location": {
-        "latitude": 43.709503,
-        "longitude": -79.5343
-      }
+      "station_id": "ttc-stop-7441"
     },
     {
       "id": "9931",
-      "name": "Knob Hill Dr at Weston Rd",
-      "location": {
-        "latitude": 43.71131,
-        "longitude": -79.534253
-      }
+      "station_id": "ttc-stop-9931"
     },
     {
       "id": "5873",
-      "name": "Oak St at Weston Rd",
-      "location": {
-        "latitude": 43.708091,
-        "longitude": -79.532567
-      }
+      "station_id": "ttc-stop-5873"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-158:vehicle-01",
       "current_station": "3147",
       "next_station": "3142",
-      "value": 0.83,
+      "value": 0.803,
       "direction": "to Weston Rd and Oak"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-158:vehicle-02",
       "current_station": "16133",
       "next_station": "5396",
-      "value": 0.683,
+      "value": 0.65,
       "direction": "to Weston Rd and Oak"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-158:vehicle-03",
       "current_station": "8711",
       "next_station": "16053",
-      "value": 0.743,
+      "value": 0.722,
       "direction": "to Weston Rd and Oak"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-158:vehicle-04",
       "current_station": "16053",
       "next_station": "8711",
-      "value": 0.257,
+      "value": 0.278,
       "direction": "to Keelesdale Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-158:vehicle-05",
       "current_station": "5396",
       "next_station": "16133",
-      "value": 0.317,
+      "value": 0.35,
       "direction": "to Keelesdale Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-158:vehicle-06",
       "current_station": "3142",
       "next_station": "3147",
-      "value": 0.17,
+      "value": 0.197,
       "direction": "to Keelesdale Station"
     }
   ]

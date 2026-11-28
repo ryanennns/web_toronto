@@ -9,595 +9,359 @@
   "stops": [
     {
       "id": "14617",
-      "name": "Bathurst Station",
-      "location": {
-        "latitude": 43.666061,
-        "longitude": -79.411065
-      }
+      "station_id": "ttc-station-bathurst"
     },
     {
       "id": "92",
-      "name": "Bathurst St at Barton Ave",
-      "location": {
-        "latitude": 43.668015,
-        "longitude": -79.412233
-      }
+      "station_id": "ttc-stop-92"
     },
     {
       "id": "219",
-      "name": "Bathurst St at Wells St",
-      "location": {
-        "latitude": 43.670003,
-        "longitude": -79.413019
-      }
+      "station_id": "ttc-stop-219"
     },
     {
       "id": "128",
-      "name": "Bathurst St at Dupont St",
-      "location": {
-        "latitude": 43.67305,
-        "longitude": -79.41422
-      }
+      "station_id": "ttc-stop-128"
     },
     {
       "id": "153",
-      "name": "Bathurst St at Bridgman Ave",
-      "location": {
-        "latitude": 43.674989,
-        "longitude": -79.414992
-      }
+      "station_id": "ttc-stop-153"
     },
     {
       "id": "117",
-      "name": "Bathurst St at Davenport Rd",
-      "location": {
-        "latitude": 43.676508,
-        "longitude": -79.415591
-      }
+      "station_id": "ttc-stop-117"
     },
     {
       "id": "180",
-      "name": "Bathurst St at Nina St",
-      "location": {
-        "latitude": 43.679716,
-        "longitude": -79.416855
-      }
+      "station_id": "ttc-stop-180"
     },
     {
       "id": "9951",
-      "name": "Bathurst Street at St Clair Ave West",
-      "location": {
-        "latitude": 43.682754,
-        "longitude": -79.41807
-      }
+      "station_id": "ttc-stop-9951"
     },
     {
       "id": "211",
-      "name": "Bathurst St at Tichester Rd",
-      "location": {
-        "latitude": 43.685297,
-        "longitude": -79.41907
-      }
+      "station_id": "ttc-stop-211"
     },
     {
       "id": "168",
-      "name": "Bathurst St at Lonsdale Rd",
-      "location": {
-        "latitude": 43.68686,
-        "longitude": -79.419702
-      }
+      "station_id": "ttc-stop-168"
     },
     {
       "id": "101",
-      "name": "Bathurst St at Burton Rd",
-      "location": {
-        "latitude": 43.691765,
-        "longitude": -79.421687
-      }
+      "station_id": "ttc-stop-101"
     },
     {
       "id": "132",
-      "name": "Bathurst St at Elderwood Dr",
-      "location": {
-        "latitude": 43.695157,
-        "longitude": -79.423089
-      }
+      "station_id": "ttc-stop-132"
     },
     {
       "id": "87",
-      "name": "Bathurst St at Ava Rd",
-      "location": {
-        "latitude": 43.697848,
-        "longitude": -79.424179
-      }
+      "station_id": "ttc-stop-87"
     },
     {
       "id": "130",
-      "name": "Bathurst St at Eglinton Ave West North Side",
-      "location": {
-        "latitude": 43.701447,
-        "longitude": -79.425469
-      }
+      "station_id": "ttc-stop-130"
     },
     {
       "id": "214",
-      "name": "Bathurst St at Vesta Dr",
-      "location": {
-        "latitude": 43.703148,
-        "longitude": -79.425728
-      }
+      "station_id": "ttc-stop-214"
     },
     {
       "id": "195",
-      "name": "Bathurst St at Roselawn Ave",
-      "location": {
-        "latitude": 43.705064,
-        "longitude": -79.426195
-      }
+      "station_id": "ttc-stop-195"
     },
     {
       "id": "98",
-      "name": "Bathurst St at Briar Hill Ave",
-      "location": {
-        "latitude": 43.707753,
-        "longitude": -79.426888
-      }
+      "station_id": "ttc-stop-98"
     },
     {
       "id": "171",
-      "name": "Bathurst St at Lytton Blvd",
-      "location": {
-        "latitude": 43.71038,
-        "longitude": -79.427533
-      }
+      "station_id": "ttc-stop-171"
     },
     {
       "id": "143",
-      "name": "Bathurst St at Glencairn Ave",
-      "location": {
-        "latitude": 43.71225,
-        "longitude": -79.427979
-      }
+      "station_id": "ttc-stop-143"
     },
     {
       "id": "145",
-      "name": "Bathurst St at Glengrove Ave",
-      "location": {
-        "latitude": 43.714109,
-        "longitude": -79.428447
-      }
+      "station_id": "ttc-stop-145"
     },
     {
       "id": "197",
-      "name": "Bathurst St at Shelborne Ave",
-      "location": {
-        "latitude": 43.715842,
-        "longitude": -79.428833
-      }
+      "station_id": "ttc-stop-197"
     },
     {
       "id": "102",
-      "name": "Bathurst St at Caribou Rd",
-      "location": {
-        "latitude": 43.71753,
-        "longitude": -79.429253
-      }
+      "station_id": "ttc-stop-102"
     },
     {
       "id": "165",
-      "name": "Bathurst St at Lawrence Ave West",
-      "location": {
-        "latitude": 43.719105,
-        "longitude": -79.42961
-      }
+      "station_id": "ttc-stop-165"
     },
     {
       "id": "124",
-      "name": "Bathurst St at Douglas Ave",
-      "location": {
-        "latitude": 43.720714,
-        "longitude": -79.429983
-      }
+      "station_id": "ttc-stop-124"
     },
     {
       "id": "224",
-      "name": "Bathurst St at Woburn Ave",
-      "location": {
-        "latitude": 43.722434,
-        "longitude": -79.430385
-      }
+      "station_id": "ttc-stop-224"
     },
     {
       "id": "135",
-      "name": "Bathurst St at Fairlawn Ave",
-      "location": {
-        "latitude": 43.724694,
-        "longitude": -79.430905
-      }
+      "station_id": "ttc-stop-135"
     },
     {
       "id": "175",
-      "name": "Bathurst St at Melrose Ave",
-      "location": {
-        "latitude": 43.727244,
-        "longitude": -79.431501
-      }
+      "station_id": "ttc-stop-175"
     },
     {
       "id": "94",
-      "name": "Bathurst St at Baycrest Ave",
-      "location": {
-        "latitude": 43.729521,
-        "longitude": -79.432022
-      }
+      "station_id": "ttc-stop-94"
     },
     {
       "id": "91",
-      "name": "Bathurst St at Bannockburn Ave",
-      "location": {
-        "latitude": 43.731194,
-        "longitude": -79.43241
-      }
+      "station_id": "ttc-stop-91"
     },
     {
       "id": "158",
-      "name": "Bathurst St at Joicey Blvd",
-      "location": {
-        "latitude": 43.733827,
-        "longitude": -79.433052
-      }
+      "station_id": "ttc-stop-158"
     },
     {
       "id": "221",
-      "name": "Bathurst St at Wilson Ave",
-      "location": {
-        "latitude": 43.737188,
-        "longitude": -79.433814
-      }
+      "station_id": "ttc-stop-221"
     },
     {
       "id": "220",
-      "name": "Bathurst St at Southbourne Ave",
-      "location": {
-        "latitude": 43.738382,
-        "longitude": -79.434132
-      }
+      "station_id": "ttc-stop-220"
     },
     {
       "id": "15196",
-      "name": "Bathurst St at Invermay Ave",
-      "location": {
-        "latitude": 43.741398,
-        "longitude": -79.434877
-      }
+      "station_id": "ttc-stop-15196"
     },
     {
       "id": "188",
-      "name": "Bathurst St at Raeburn Ave",
-      "location": {
-        "latitude": 43.744162,
-        "longitude": -79.435564
-      }
+      "station_id": "ttc-stop-188"
     },
     {
       "id": "227",
-      "name": "Bathurst St at York Downs Dr",
-      "location": {
-        "latitude": 43.747065,
-        "longitude": -79.436285
-      }
+      "station_id": "ttc-stop-227"
     },
     {
       "id": "16095",
-      "name": "Bathurst St at Danby Ave",
-      "location": {
-        "latitude": 43.74881,
-        "longitude": -79.436735
-      }
+      "station_id": "ttc-stop-16095"
     },
     {
       "id": "89",
-      "name": "Bathurst St at Raoul Wallenberg Rd",
-      "location": {
-        "latitude": 43.750654,
-        "longitude": -79.437155
-      }
+      "station_id": "ttc-stop-89"
     },
     {
       "id": "174",
-      "name": "Bathurst St at Mcallister Rd North Side",
-      "location": {
-        "latitude": 43.753514,
-        "longitude": -79.437841
-      }
+      "station_id": "ttc-stop-174"
     },
     {
       "id": "199",
-      "name": "Bathurst St at Sheppard Ave West",
-      "location": {
-        "latitude": 43.755214,
-        "longitude": -79.43823
-      }
+      "station_id": "ttc-stop-199"
     },
     {
       "id": "108",
-      "name": "Bathurst St at Codsell Ave",
-      "location": {
-        "latitude": 43.758401,
-        "longitude": -79.43901
-      }
+      "station_id": "ttc-stop-108"
     },
     {
       "id": "226",
-      "name": "Opposite 4600 Bathurst St",
-      "location": {
-        "latitude": 43.762333,
-        "longitude": -79.439959
-      }
+      "station_id": "ttc-stop-226"
     },
     {
       "id": "133",
-      "name": "Bathurst St at Ellerslie Ave North Side",
-      "location": {
-        "latitude": 43.765906,
-        "longitude": -79.440833
-      }
+      "station_id": "ttc-stop-133"
     },
     {
       "id": "155",
-      "name": "Bathurst St at Horsham Ave",
-      "location": {
-        "latitude": 43.768449,
-        "longitude": -79.441504
-      }
+      "station_id": "ttc-stop-155"
     },
     {
       "id": "205",
-      "name": "Bathurst St at Stafford Rd",
-      "location": {
-        "latitude": 43.7703,
-        "longitude": -79.441951
-      }
+      "station_id": "ttc-stop-205"
     },
     {
       "id": "230",
-      "name": "Bathurst St at Yorkview Dr",
-      "location": {
-        "latitude": 43.772251,
-        "longitude": -79.442408
-      }
+      "station_id": "ttc-stop-230"
     },
     {
       "id": "136",
-      "name": "Bathurst St at Finch Ave West",
-      "location": {
-        "latitude": 43.773623,
-        "longitude": -79.44272
-      }
+      "station_id": "ttc-stop-136"
     },
     {
       "id": "85",
-      "name": "4979 Bathurst St",
-      "location": {
-        "latitude": 43.775615,
-        "longitude": -79.443268
-      }
+      "station_id": "ttc-stop-85"
     },
     {
       "id": "15813",
-      "name": "Opposite 5720 Bathurst St",
-      "location": {
-        "latitude": 43.777364,
-        "longitude": -79.443767
-      }
+      "station_id": "ttc-stop-15813"
     },
     {
       "id": "125",
-      "name": "Bathurst St at Drewry Ave",
-      "location": {
-        "latitude": 43.780932,
-        "longitude": -79.444599
-      }
+      "station_id": "ttc-stop-125"
     },
     {
       "id": "184",
-      "name": "Bathurst St at Patricia Ave North Side",
-      "location": {
-        "latitude": 43.78418,
-        "longitude": -79.44541
-      }
+      "station_id": "ttc-stop-184"
     },
     {
       "id": "122",
-      "name": "Bathurst St at Dewlane Dr",
-      "location": {
-        "latitude": 43.78586,
-        "longitude": -79.445832
-      }
+      "station_id": "ttc-stop-122"
     },
     {
       "id": "183",
-      "name": "6101 Bathurst St",
-      "location": {
-        "latitude": 43.787443,
-        "longitude": -79.446244
-      }
+      "station_id": "ttc-stop-183"
     },
     {
       "id": "1056",
-      "name": "Fisherville Rd at Bathurst St West Side",
-      "location": {
-        "latitude": 43.79026,
-        "longitude": -79.446185
-      }
+      "station_id": "ttc-stop-1056"
     },
     {
       "id": "761",
-      "name": "Carpenter Rd at Steeles Ave West",
-      "location": {
-        "latitude": 43.79187,
-        "longitude": -79.447447
-      }
+      "station_id": "ttc-stop-761"
     },
     {
       "id": "1585",
-      "name": "Steeles Ave West at Bathurst St East Side",
-      "location": {
-        "latitude": 43.792559,
-        "longitude": -79.444561
-      }
+      "station_id": "ttc-stop-1585"
     },
     {
       "id": "1617",
-      "name": "Village Gate at Steeles Ave West",
-      "location": {
-        "latitude": 43.792558,
-        "longitude": -79.440731
-      }
+      "station_id": "ttc-stop-1617"
     },
     {
       "id": "1138",
-      "name": "Greenwin Village Rd at Elise Ter (West)",
-      "location": {
-        "latitude": 43.791763,
-        "longitude": -79.442132
-      }
+      "station_id": "ttc-stop-1138"
     },
     {
       "id": "1139",
-      "name": "Greenwin Village Rd at Regatta Cres",
-      "location": {
-        "latitude": 43.791195,
-        "longitude": -79.442929
-      }
+      "station_id": "ttc-stop-1139"
     },
     {
       "id": "1136",
-      "name": "Greenwin Village Rd at Bathurst St",
-      "location": {
-        "latitude": 43.790855,
-        "longitude": -79.444642
-      }
+      "station_id": "ttc-stop-1136"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-7:vehicle-01",
       "current_station": "128",
       "next_station": "153",
-      "value": 0.35,
+      "value": 0.239,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-7:vehicle-02",
       "current_station": "168",
       "next_station": "101",
-      "value": 0.485,
+      "value": 0.447,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-7:vehicle-03",
       "current_station": "214",
       "next_station": "195",
-      "value": 0.894,
+      "value": 0.808,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-04",
-      "current_station": "124",
-      "next_station": "224",
-      "value": 0.028,
+      "id": "ttc-bus-7:vehicle-04",
+      "current_station": "165",
+      "next_station": "124",
+      "value": 0.944,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-7:vehicle-05",
       "current_station": "158",
       "next_station": "221",
-      "value": 0.849,
+      "value": 0.816,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-7:vehicle-06",
       "current_station": "89",
       "next_station": "174",
-      "value": 0.671,
+      "value": 0.642,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-07",
-      "current_station": "155",
-      "next_station": "205",
-      "value": 0.01,
+      "id": "ttc-bus-7:vehicle-07",
+      "current_station": "133",
+      "next_station": "155",
+      "value": 0.986,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-7:vehicle-08",
       "current_station": "184",
       "next_station": "122",
-      "value": 0.105,
+      "value": 0.088,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-7:vehicle-09",
       "current_station": "1136",
       "next_station": "1139",
       "value": 0.0,
       "direction": "to Bathurst Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-7:vehicle-10",
       "current_station": "122",
       "next_station": "184",
-      "value": 0.895,
+      "value": 0.912,
       "direction": "to Bathurst Station"
     },
     {
-      "id": "vehicle-11",
-      "current_station": "205",
-      "next_station": "155",
-      "value": 0.99,
+      "id": "ttc-bus-7:vehicle-11",
+      "current_station": "155",
+      "next_station": "133",
+      "value": 0.014,
       "direction": "to Bathurst Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-7:vehicle-12",
       "current_station": "174",
       "next_station": "89",
-      "value": 0.329,
+      "value": 0.358,
       "direction": "to Bathurst Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-7:vehicle-13",
       "current_station": "221",
       "next_station": "158",
-      "value": 0.151,
+      "value": 0.184,
       "direction": "to Bathurst Station"
     },
     {
-      "id": "vehicle-14",
-      "current_station": "224",
-      "next_station": "124",
-      "value": 0.972,
+      "id": "ttc-bus-7:vehicle-14",
+      "current_station": "124",
+      "next_station": "165",
+      "value": 0.056,
       "direction": "to Bathurst Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-7:vehicle-15",
       "current_station": "195",
       "next_station": "214",
-      "value": 0.106,
+      "value": 0.192,
       "direction": "to Bathurst Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-7:vehicle-16",
       "current_station": "101",
       "next_station": "168",
-      "value": 0.515,
+      "value": 0.553,
       "direction": "to Bathurst Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-7:vehicle-17",
       "current_station": "153",
       "next_station": "128",
-      "value": 0.65,
+      "value": 0.761,
       "direction": "to Bathurst Station"
     }
   ]

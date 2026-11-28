@@ -9,156 +9,108 @@
   "stops": [
     {
       "id": "15886",
-      "name": "Centennial College Bus Terminal",
-      "location": {
-        "latitude": 43.786119,
-        "longitude": -79.229493
-      }
+      "station_id": "ttc-stop-15886"
     },
     {
       "id": "6005",
-      "name": "Progress Ave at Markham Rd West Side",
-      "location": {
-        "latitude": 43.781656,
-        "longitude": -79.234801
-      }
+      "station_id": "ttc-stop-6005"
     },
     {
       "id": "12099",
-      "name": "Corporate Dr at Lee Centre Dr (West) West Side",
-      "location": {
-        "latitude": 43.780521,
-        "longitude": -79.24748
-      }
+      "station_id": "ttc-stop-12099"
     },
     {
       "id": "9609",
-      "name": "Bushby Dr at McCowan Rd - McCowan Rt Station",
-      "location": {
-        "latitude": 43.774745,
-        "longitude": -79.251924
-      }
+      "station_id": "ttc-stop-9609"
     },
     {
       "id": "14766",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774499,
-        "longitude": -79.257246
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "1612",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773658,
-        "longitude": -79.261533
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "7697",
-      "name": "Ellesmere Rd at Midland Ave",
-      "location": {
-        "latitude": 43.768149,
-        "longitude": -79.270795
-      }
+      "station_id": "ttc-stop-7697"
     },
     {
       "id": "16917",
-      "name": "Ellesmere",
-      "location": {
-        "latitude": 43.76647,
-        "longitude": -79.276535
-      }
+      "station_id": "ttc-stop-16916"
     },
     {
       "id": "16915",
-      "name": "Lawrence East",
-      "location": {
-        "latitude": 43.749381,
-        "longitude": -79.270003
-      }
+      "station_id": "ttc-stop-16914"
     },
     {
       "id": "16913",
-      "name": "Tara Mooregate",
-      "location": {
-        "latitude": 43.742028,
-        "longitude": -79.266923
-      }
+      "station_id": "ttc-stop-16913"
     },
     {
       "id": "16453",
-      "name": "Kennedy Station Drop-off Platform",
-      "location": {
-        "latitude": 43.732229,
-        "longitude": -79.263511
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16381",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.731718,
-        "longitude": -79.263836
-      }
+      "station_id": "ttc-station-kennedy"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-903:vehicle-01",
       "current_station": "6005",
       "next_station": "12099",
-      "value": 0.419,
+      "value": 0.412,
       "direction": "to Kennedy Stn via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-903:vehicle-02",
       "current_station": "1612",
       "next_station": "7697",
-      "value": 0.055,
+      "value": 0.034,
       "direction": "to Kennedy Stn via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-903:vehicle-03",
       "current_station": "16917",
       "next_station": "16915",
-      "value": 0.385,
+      "value": 0.375,
       "direction": "to Kennedy Stn via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-903:vehicle-04",
       "current_station": "16913",
       "next_station": "16453",
-      "value": 0.091,
+      "value": 0.032,
       "direction": "to Kennedy Stn via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-903:vehicle-05",
       "current_station": "16453",
       "next_station": "16913",
-      "value": 0.909,
+      "value": 0.968,
       "direction": "to Centennial College Bus Terminal"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-903:vehicle-06",
       "current_station": "16915",
       "next_station": "16917",
-      "value": 0.615,
+      "value": 0.625,
       "direction": "to Centennial College Bus Terminal"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-903:vehicle-07",
       "current_station": "7697",
       "next_station": "1612",
-      "value": 0.945,
+      "value": 0.966,
       "direction": "to Centennial College Bus Terminal"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-903:vehicle-08",
       "current_station": "12099",
       "next_station": "6005",
-      "value": 0.581,
+      "value": 0.588,
       "direction": "to Centennial College Bus Terminal"
     }
   ]

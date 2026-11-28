@@ -6,8 +6,13 @@ export interface TransitLine {
   color: string;
   max_active_vehicles: number | null;
   max_active_period: "am" | "pm" | null;
-  stops: TransitStation[];
+  stops: TransitStop[];
   vehicles: TransitVehicle[];
+}
+
+export interface TransitStop {
+  id: string;
+  station_id: string;
 }
 
 export interface TransitStation {
@@ -17,6 +22,19 @@ export interface TransitStation {
     latitude: number;
     longitude: number;
   };
+}
+
+export interface TransitStationSet {
+  description: string;
+  rules: Record<string, string>;
+  generated_at: string;
+  count: number;
+  stations: TransitStation[];
+}
+
+export interface LineSnapshot {
+  line: TransitLine;
+  stations: TransitStation[];
 }
 
 export interface TransitVehicle {

@@ -9,527 +9,271 @@
   "stops": [
     {
       "id": "6976",
-      "name": "Royal York Rd at Bloor St West",
-      "location": {
-        "latitude": 43.647184,
-        "longitude": -79.511128
-      }
+      "station_id": "ttc-stop-6976"
     },
     {
       "id": "1513",
-      "name": "Royal York Rd at King Georges Rd",
-      "location": {
-        "latitude": 43.649956,
-        "longitude": -79.512407
-      }
+      "station_id": "ttc-stop-1513"
     },
     {
       "id": "1520",
-      "name": "Royal York Rd at Tremayne Ave",
-      "location": {
-        "latitude": 43.651534,
-        "longitude": -79.513105
-      }
+      "station_id": "ttc-stop-1520"
     },
     {
       "id": "1515",
-      "name": "Royal York Rd at Kingsgrove Blvd",
-      "location": {
-        "latitude": 43.653388,
-        "longitude": -79.513913
-      }
+      "station_id": "ttc-stop-1515"
     },
     {
       "id": "1521",
-      "name": "Royal York Rd at Usher Ave",
-      "location": {
-        "latitude": 43.655551,
-        "longitude": -79.514837
-      }
+      "station_id": "ttc-stop-1521"
     },
     {
       "id": "1511",
-      "name": "Royal York Rd at Dundas St West",
-      "location": {
-        "latitude": 43.657704,
-        "longitude": -79.515878
-      }
+      "station_id": "ttc-stop-1511"
     },
     {
       "id": "1518",
-      "name": "Royal York Rd at Strath Humber Crt",
-      "location": {
-        "latitude": 43.661189,
-        "longitude": -79.517388
-      }
+      "station_id": "ttc-stop-1518"
     },
     {
       "id": "1510",
-      "name": "Royal York Rd at Ashley Park Rd (North) North Side",
-      "location": {
-        "latitude": 43.663913,
-        "longitude": -79.518628
-      }
+      "station_id": "ttc-stop-1510"
     },
     {
       "id": "6971",
-      "name": "Royal York Rd at Anglesey Blvd North Side",
-      "location": {
-        "latitude": 43.666023,
-        "longitude": -79.519512
-      }
+      "station_id": "ttc-stop-6971"
     },
     {
       "id": "7024",
-      "name": "Royal York Rd at Romney Rd",
-      "location": {
-        "latitude": 43.669159,
-        "longitude": -79.520846
-      }
+      "station_id": "ttc-stop-7024"
     },
     {
       "id": "6996",
-      "name": "Royal York Rd at Glendarling Rd",
-      "location": {
-        "latitude": 43.671004,
-        "longitude": -79.521641
-      }
+      "station_id": "ttc-stop-6996"
     },
     {
       "id": "6981",
-      "name": "Royal York Rd at Bell Royal Crt North Side",
-      "location": {
-        "latitude": 43.672553,
-        "longitude": -79.5223
-      }
+      "station_id": "ttc-stop-6981"
     },
     {
       "id": "6985",
-      "name": "Royal York Rd at Country Club Dr",
-      "location": {
-        "latitude": 43.674485,
-        "longitude": -79.523222
-      }
+      "station_id": "ttc-stop-6985"
     },
     {
       "id": "7018",
-      "name": "Royal York Rd at North Dr North Side",
-      "location": {
-        "latitude": 43.677231,
-        "longitude": -79.524277
-      }
+      "station_id": "ttc-stop-7018"
     },
     {
       "id": "6970",
-      "name": "Royal York Rd at Allanhurst Dr",
-      "location": {
-        "latitude": 43.679236,
-        "longitude": -79.525162
-      }
+      "station_id": "ttc-stop-6970"
     },
     {
       "id": "6993",
-      "name": "Royal York Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.682095,
-        "longitude": -79.526306
-      }
+      "station_id": "ttc-stop-6993"
     },
     {
       "id": "7002",
-      "name": "Royal York Rd at La Rose Ave",
-      "location": {
-        "latitude": 43.684028,
-        "longitude": -79.527197
-      }
+      "station_id": "ttc-stop-7002"
     },
     {
       "id": "7029",
-      "name": "Royal York Rd at Renault Cres North Side",
-      "location": {
-        "latitude": 43.686157,
-        "longitude": -79.52813
-      }
+      "station_id": "ttc-stop-7029"
     },
     {
       "id": "6979",
-      "name": "Royal York Rd at Chapman Rd",
-      "location": {
-        "latitude": 43.687475,
-        "longitude": -79.528699
-      }
+      "station_id": "ttc-stop-6979"
     },
     {
       "id": "7034",
-      "name": "Royal York Rd at Trehorne Dr",
-      "location": {
-        "latitude": 43.690289,
-        "longitude": -79.529987
-      }
+      "station_id": "ttc-stop-7034"
     },
     {
       "id": "7038",
-      "name": "Royal York Rd at Weston Wood Rd North Side",
-      "location": {
-        "latitude": 43.692098,
-        "longitude": -79.530804
-      }
+      "station_id": "ttc-stop-7038"
     },
     {
       "id": "7040",
-      "name": "Royal York Rd at Yorkleigh Ave",
-      "location": {
-        "latitude": 43.694162,
-        "longitude": -79.531677
-      }
+      "station_id": "ttc-stop-7040"
     },
     {
       "id": "7005",
-      "name": "Royal York Rd at Lawrence Ave West",
-      "location": {
-        "latitude": 43.696011,
-        "longitude": -79.532473
-      }
+      "station_id": "ttc-stop-7005"
     },
     {
       "id": "7026",
-      "name": "Royal York Rd at Royaleigh Ave",
-      "location": {
-        "latitude": 43.698515,
-        "longitude": -79.533557
-      }
+      "station_id": "ttc-stop-7026"
     },
     {
       "id": "6991",
-      "name": "Royal York Rd at Dixon Rd",
-      "location": {
-        "latitude": 43.699615,
-        "longitude": -79.533986
-      }
+      "station_id": "ttc-stop-6991"
     },
     {
       "id": "7365",
-      "name": "St Phillips Rd at Riverview Heights North Side",
-      "location": {
-        "latitude": 43.703316,
-        "longitude": -79.531666
-      }
+      "station_id": "ttc-stop-7365"
     },
     {
       "id": "7368",
-      "name": "St Phillips Rd at Weston Rd",
-      "location": {
-        "latitude": 43.70584,
-        "longitude": -79.532167
-      }
+      "station_id": "ttc-stop-7368"
     },
     {
       "id": "7443",
-      "name": "Weston Rd at Oak St North Side",
-      "location": {
-        "latitude": 43.708152,
-        "longitude": -79.533625
-      }
+      "station_id": "ttc-stop-7443"
     },
     {
       "id": "14262",
-      "name": "Weston Rd at Cardell Ave",
-      "location": {
-        "latitude": 43.709503,
-        "longitude": -79.5343
-      }
+      "station_id": "ttc-stop-7441"
     },
     {
       "id": "7445",
-      "name": "Weston Rd at Knob Hill Dr",
-      "location": {
-        "latitude": 43.710855,
-        "longitude": -79.534766
-      }
+      "station_id": "ttc-stop-7445"
     },
     {
       "id": "7446",
-      "name": "Weston Rd at Walsh Ave",
-      "location": {
-        "latitude": 43.716396,
-        "longitude": -79.537036
-      }
+      "station_id": "ttc-stop-7446"
     },
     {
       "id": "8777",
-      "name": "Weston Rd at Wallasey Ave",
-      "location": {
-        "latitude": 43.718479,
-        "longitude": -79.537597
-      }
+      "station_id": "ttc-stop-8777"
     },
     {
       "id": "8727",
-      "name": "Weston Rd at Gaydon Ave",
-      "location": {
-        "latitude": 43.720275,
-        "longitude": -79.537346
-      }
+      "station_id": "ttc-stop-8727"
     },
     {
       "id": "8771",
-      "name": "Weston Rd at Sunset Trail",
-      "location": {
-        "latitude": 43.72174,
-        "longitude": -79.537093
-      }
+      "station_id": "ttc-stop-8771"
     },
     {
       "id": "8693",
-      "name": "Weston Rd at Aura Lea Blvd",
-      "location": {
-        "latitude": 43.723246,
-        "longitude": -79.536833
-      }
+      "station_id": "ttc-stop-8693"
     },
     {
       "id": "8737",
-      "name": "Weston Rd at Jubilee Cres",
-      "location": {
-        "latitude": 43.725848,
-        "longitude": -79.535589
-      }
+      "station_id": "ttc-stop-8737"
     },
     {
       "id": "8690",
-      "name": "Weston Rd at Burgundy Crt North Side",
-      "location": {
-        "latitude": 43.729288,
-        "longitude": -79.535903
-      }
+      "station_id": "ttc-stop-8690"
     },
     {
       "id": "8745",
-      "name": "Weston Rd at Mainshep Rd North Side",
-      "location": {
-        "latitude": 43.73191,
-        "longitude": -79.537535
-      }
+      "station_id": "ttc-stop-8745"
     },
     {
       "id": "8766",
-      "name": "Weston Rd at Sheppard Ave West",
-      "location": {
-        "latitude": 43.733471,
-        "longitude": -79.538003
-      }
+      "station_id": "ttc-stop-8766"
     },
     {
       "id": "6174",
-      "name": "Weston Rd at Coral Gable Dr",
-      "location": {
-        "latitude": 43.735517,
-        "longitude": -79.538468
-      }
+      "station_id": "ttc-stop-6174"
     },
     {
       "id": "8698",
-      "name": "Weston Rd at Bradstock Rd",
-      "location": {
-        "latitude": 43.738874,
-        "longitude": -79.539217
-      }
+      "station_id": "ttc-stop-8698"
     },
     {
       "id": "8709",
-      "name": "Weston Rd at Coronado Crt",
-      "location": {
-        "latitude": 43.740185,
-        "longitude": -79.539566
-      }
+      "station_id": "ttc-stop-8709"
     },
     {
       "id": "8731",
-      "name": "Weston Rd at Imogene Ave",
-      "location": {
-        "latitude": 43.742618,
-        "longitude": -79.540119
-      }
+      "station_id": "ttc-stop-8731"
     },
     {
       "id": "8728",
-      "name": "Weston Rd at Habitant Dr",
-      "location": {
-        "latitude": 43.745851,
-        "longitude": -79.540889
-      }
+      "station_id": "ttc-stop-8728"
     },
     {
       "id": "8688",
-      "name": "3395 Weston Rd",
-      "location": {
-        "latitude": 43.747195,
-        "longitude": -79.541201
-      }
+      "station_id": "ttc-stop-8688"
     },
     {
       "id": "8741",
-      "name": "Weston Rd at Lanyard Rd",
-      "location": {
-        "latitude": 43.748184,
-        "longitude": -79.541419
-      }
+      "station_id": "ttc-stop-8741"
     },
     {
       "id": "8723",
-      "name": "Weston Rd at Finch Ave West",
-      "location": {
-        "latitude": 43.75179,
-        "longitude": -79.542165
-      }
+      "station_id": "ttc-stop-8723"
     },
     {
       "id": "9104",
-      "name": "Weston Rd at Toryork Dr",
-      "location": {
-        "latitude": 43.753169,
-        "longitude": -79.542526
-      }
+      "station_id": "ttc-stop-8772"
     },
     {
       "id": "8720",
-      "name": "Weston Rd at Fenmar Dr North Side",
-      "location": {
-        "latitude": 43.758067,
-        "longitude": -79.543677
-      }
+      "station_id": "ttc-stop-8720"
     },
     {
       "id": "8739",
-      "name": "Weston Rd at Kenhar Dr",
-      "location": {
-        "latitude": 43.761598,
-        "longitude": -79.544474
-      }
+      "station_id": "ttc-stop-8739"
     },
     {
       "id": "8701",
-      "name": "3689 Weston Rd",
-      "location": {
-        "latitude": 43.762893,
-        "longitude": -79.544763
-      }
+      "station_id": "ttc-stop-8701"
     },
     {
       "id": "8753",
-      "name": "Weston Rd at Ormont Dr",
-      "location": {
-        "latitude": 43.764726,
-        "longitude": -79.545136
-      }
+      "station_id": "ttc-stop-8753"
     },
     {
       "id": "8726",
-      "name": "Weston Rd at Garyray Dr",
-      "location": {
-        "latitude": 43.767534,
-        "longitude": -79.545753
-      }
+      "station_id": "ttc-stop-8726"
     },
     {
       "id": "14064",
-      "name": "Weston Rd at Steeles Ave West",
-      "location": {
-        "latitude": 43.769223,
-        "longitude": -79.546118
-      }
+      "station_id": "ttc-stop-14064"
     },
     {
       "id": "8297",
-      "name": "Steeles Ave West at Pearce Rd",
-      "location": {
-        "latitude": 43.769841,
-        "longitude": -79.54938
-      }
+      "station_id": "ttc-stop-8297"
     },
     {
       "id": "8288",
-      "name": "Steeles Ave West at Klondike Dr",
-      "location": {
-        "latitude": 43.76923,
-        "longitude": -79.552088
-      }
+      "station_id": "ttc-stop-8288"
     },
     {
       "id": "8303",
-      "name": "Steeles Ave West at Scholes Rd/Barmac Dr",
-      "location": {
-        "latitude": 43.768748,
-        "longitude": -79.554719
-      }
+      "station_id": "ttc-stop-8260"
     },
     {
       "id": "8312",
-      "name": "Steeles Ave West at Turbine Dr West Side",
-      "location": {
-        "latitude": 43.767973,
-        "longitude": -79.558138
-      }
+      "station_id": "ttc-stop-8312"
     },
     {
       "id": "8277",
-      "name": "Steeles Ave West at Gaudaur Rd",
-      "location": {
-        "latitude": 43.767589,
-        "longitude": -79.560311
-      }
+      "station_id": "ttc-stop-8277"
     },
     {
       "id": "8298",
-      "name": "Steeles Ave West at Pine Valley Dr",
-      "location": {
-        "latitude": 43.766739,
-        "longitude": -79.564649
-      }
+      "station_id": "ttc-stop-8298"
     },
     {
       "id": "8273",
-      "name": "Steeles Ave West at Walkway to Friuli Crt",
-      "location": {
-        "latitude": 43.765154,
-        "longitude": -79.571975
-      }
+      "station_id": "ttc-stop-8273"
     },
     {
       "id": "8283",
-      "name": "Steeles Ave West at Islington Ave",
-      "location": {
-        "latitude": 43.764537,
-        "longitude": -79.574602
-      }
+      "station_id": "ttc-stop-4643"
     },
     {
       "id": "8285",
-      "name": "Steeles Ave West at Islington Ave Loop",
-      "location": {
-        "latitude": 43.764147,
-        "longitude": -79.576339
-      }
+      "station_id": "ttc-stop-8285"
     },
     {
       "id": "9822",
-      "name": "Steeles Ave West at Kipling Ave",
-      "location": {
-        "latitude": 43.759773,
-        "longitude": -79.589707
-      }
+      "station_id": "ttc-stop-9822"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-373:vehicle-01",
       "current_station": "6993",
       "next_station": "7002",
       "value": 0.92,
       "direction": "to Steeles and Kipling"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-373:vehicle-02",
       "current_station": "8720",
       "next_station": "9104",
       "value": 0.58,

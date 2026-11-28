@@ -9,760 +9,608 @@
   "stops": [
     {
       "id": "vaughan-metropolitan-centre",
-      "name": "Vaughan Metropolitan Centre",
-      "location": {
-        "latitude": 43.794198,
-        "longitude": -79.527513
-      }
+      "station_id": "ttc-station-vaughan-metropolitan-centre"
     },
     {
       "id": "highway-407",
-      "name": "Highway 407",
-      "location": {
-        "latitude": 43.783289,
-        "longitude": -79.52315
-      }
+      "station_id": "ttc-station-highway-407"
     },
     {
       "id": "pioneer-village",
-      "name": "Pioneer Village",
-      "location": {
-        "latitude": 43.776822,
-        "longitude": -79.509306
-      }
+      "station_id": "ttc-station-pioneer-village"
     },
     {
       "id": "york-university",
-      "name": "York University",
-      "location": {
-        "latitude": 43.774083,
-        "longitude": -79.499649
-      }
+      "station_id": "ttc-station-york-university"
     },
     {
       "id": "finch-west",
-      "name": "Finch West",
-      "location": {
-        "latitude": 43.764645,
-        "longitude": -79.491368
-      }
+      "station_id": "ttc-station-finch-west"
     },
     {
       "id": "downsview-park",
-      "name": "Downsview Park",
-      "location": {
-        "latitude": 43.753736,
-        "longitude": -79.477545
-      }
+      "station_id": "ttc-station-downsview-park"
     },
     {
       "id": "sheppard-west",
-      "name": "Sheppard West",
-      "location": {
-        "latitude": 43.749273,
-        "longitude": -79.462301
-      }
+      "station_id": "ttc-station-sheppard-west"
     },
     {
       "id": "wilson",
-      "name": "Wilson",
-      "location": {
-        "latitude": 43.734482,
-        "longitude": -79.450163
-      }
+      "station_id": "ttc-station-wilson"
     },
     {
       "id": "yorkdale",
-      "name": "Yorkdale",
-      "location": {
-        "latitude": 43.723973,
-        "longitude": -79.447318
-      }
+      "station_id": "ttc-station-yorkdale"
     },
     {
       "id": "lawrence-west",
-      "name": "Lawrence West",
-      "location": {
-        "latitude": 43.714251,
-        "longitude": -79.443594
-      }
+      "station_id": "ttc-station-lawrence-west"
     },
     {
       "id": "glencairn",
-      "name": "Glencairn",
-      "location": {
-        "latitude": 43.707928,
-        "longitude": -79.440244
-      }
+      "station_id": "ttc-station-glencairn"
     },
     {
       "id": "eglinton-west",
-      "name": "Eglinton West",
-      "location": {
-        "latitude": 43.700052,
-        "longitude": -79.436436
-      }
+      "station_id": "ttc-station-cedarvale"
     },
     {
       "id": "st-clair-west",
-      "name": "St Clair West",
-      "location": {
-        "latitude": 43.684294,
-        "longitude": -79.41498
-      }
+      "station_id": "ttc-station-st-clair-west"
     },
     {
       "id": "dupont",
-      "name": "Dupont",
-      "location": {
-        "latitude": 43.67496,
-        "longitude": -79.407109
-      }
+      "station_id": "ttc-station-dupont"
     },
     {
       "id": "spadina",
-      "name": "Spadina",
-      "location": {
-        "latitude": 43.669255,
-        "longitude": -79.404915
-      }
+      "station_id": "ttc-station-spadina"
     },
     {
       "id": "st-george",
-      "name": "St George",
-      "location": {
-        "latitude": 43.668402,
-        "longitude": -79.398814
-      }
+      "station_id": "ttc-station-st-george"
     },
     {
       "id": "museum",
-      "name": "Museum",
-      "location": {
-        "latitude": 43.666823,
-        "longitude": -79.393411
-      }
+      "station_id": "ttc-station-museum"
     },
     {
       "id": "queens-park",
-      "name": "Queen's Park",
-      "location": {
-        "latitude": 43.659891,
-        "longitude": -79.390235
-      }
+      "station_id": "ttc-station-queen-s-park"
     },
     {
       "id": "st-patrick",
-      "name": "St Patrick",
-      "location": {
-        "latitude": 43.654805,
-        "longitude": -79.388333
-      }
+      "station_id": "ttc-station-st-patrick"
     },
     {
       "id": "osgoode",
-      "name": "Osgoode",
-      "location": {
-        "latitude": 43.650736,
-        "longitude": -79.386579
-      }
+      "station_id": "ttc-station-osgoode"
     },
     {
       "id": "st-andrew",
-      "name": "St Andrew",
-      "location": {
-        "latitude": 43.647824,
-        "longitude": -79.38496
-      }
+      "station_id": "ttc-station-st-andrew"
     },
     {
       "id": "union",
-      "name": "Union",
-      "location": {
-        "latitude": 43.645612,
-        "longitude": -79.380217
-      }
+      "station_id": "ttc-station-union"
     },
     {
       "id": "king",
-      "name": "King",
-      "location": {
-        "latitude": 43.648948,
-        "longitude": -79.377724
-      }
+      "station_id": "ttc-station-king"
     },
     {
       "id": "queen",
-      "name": "Queen",
-      "location": {
-        "latitude": 43.652962,
-        "longitude": -79.379453
-      }
+      "station_id": "ttc-station-queen"
     },
     {
       "id": "dundas",
-      "name": "Dundas",
-      "location": {
-        "latitude": 43.656559,
-        "longitude": -79.381003
-      }
+      "station_id": "ttc-station-dundas"
     },
     {
       "id": "college",
-      "name": "College",
-      "location": {
-        "latitude": 43.660669,
-        "longitude": -79.382775
-      }
+      "station_id": "ttc-station-college"
     },
     {
       "id": "wellesley",
-      "name": "Wellesley",
-      "location": {
-        "latitude": 43.66531,
-        "longitude": -79.383692
-      }
+      "station_id": "ttc-station-wellesley"
     },
     {
       "id": "bloor-yonge",
-      "name": "Bloor–Yonge",
-      "location": {
-        "latitude": 43.670604,
-        "longitude": -79.385623
-      }
+      "station_id": "ttc-station-bloor-yonge"
     },
     {
       "id": "rosedale",
-      "name": "Rosedale",
-      "location": {
-        "latitude": 43.677015,
-        "longitude": -79.388637
-      }
+      "station_id": "ttc-station-rosedale"
     },
     {
       "id": "summerhill",
-      "name": "Summerhill",
-      "location": {
-        "latitude": 43.68161,
-        "longitude": -79.390449
-      }
+      "station_id": "ttc-station-summerhill"
     },
     {
       "id": "st-clair",
-      "name": "St Clair",
-      "location": {
-        "latitude": 43.688319,
-        "longitude": -79.393343
-      }
+      "station_id": "ttc-station-st-clair"
     },
     {
       "id": "davisville",
-      "name": "Davisville",
-      "location": {
-        "latitude": 43.697782,
-        "longitude": -79.397172
-      }
+      "station_id": "ttc-station-davisville"
     },
     {
       "id": "eglinton",
-      "name": "Eglinton",
-      "location": {
-        "latitude": 43.706129,
-        "longitude": -79.398464
-      }
+      "station_id": "ttc-station-eglinton"
     },
     {
       "id": "lawrence",
-      "name": "Lawrence",
-      "location": {
-        "latitude": 43.72635,
-        "longitude": -79.402419
-      }
+      "station_id": "ttc-station-lawrence"
     },
     {
       "id": "york-mills",
-      "name": "York Mills",
-      "location": {
-        "latitude": 43.744063,
-        "longitude": -79.405982
-      }
+      "station_id": "ttc-station-york-mills"
     },
     {
       "id": "sheppard-yonge",
-      "name": "Sheppard–Yonge",
-      "location": {
-        "latitude": 43.761334,
-        "longitude": -79.410816
-      }
+      "station_id": "ttc-station-sheppard-yonge"
     },
     {
       "id": "north-york-centre",
-      "name": "North York Centre",
-      "location": {
-        "latitude": 43.768682,
-        "longitude": -79.412608
-      }
+      "station_id": "ttc-station-north-york-centre"
     },
     {
       "id": "finch",
-      "name": "Finch",
-      "location": {
-        "latitude": 43.78131,
-        "longitude": -79.415834
-      }
+      "station_id": "ttc-station-finch"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-line-1:vehicle-01",
       "current_station": "vaughan-metropolitan-centre",
       "next_station": "highway-407",
       "value": 0.451,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-line-1:vehicle-02",
       "current_station": "highway-407",
       "next_station": "pioneer-village",
       "value": 0.336,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-line-1:vehicle-03",
       "current_station": "pioneer-village",
       "next_station": "york-university",
       "value": 0.312,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-line-1:vehicle-04",
       "current_station": "york-university",
       "next_station": "finch-west",
       "value": 0.455,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-line-1:vehicle-05",
       "current_station": "finch-west",
       "next_station": "downsview-park",
       "value": 0.281,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-line-1:vehicle-06",
       "current_station": "finch-west",
       "next_station": "downsview-park",
       "value": 0.973,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-line-1:vehicle-07",
       "current_station": "downsview-park",
       "next_station": "sheppard-west",
       "value": 0.828,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-line-1:vehicle-08",
       "current_station": "sheppard-west",
       "next_station": "wilson",
       "value": 0.477,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-line-1:vehicle-09",
       "current_station": "wilson",
       "next_station": "yorkdale",
       "value": 0.116,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-line-1:vehicle-10",
       "current_station": "yorkdale",
       "next_station": "lawrence-west",
       "value": 0.076,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-line-1:vehicle-11",
       "current_station": "lawrence-west",
       "next_station": "glencairn",
       "value": 0.136,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-line-1:vehicle-12",
       "current_station": "glencairn",
       "next_station": "eglinton-west",
       "value": 0.526,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-line-1:vehicle-13",
       "current_station": "eglinton-west",
       "next_station": "st-clair-west",
       "value": 0.284,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-line-1:vehicle-14",
       "current_station": "eglinton-west",
       "next_station": "st-clair-west",
       "value": 0.747,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-line-1:vehicle-15",
       "current_station": "st-clair-west",
       "next_station": "dupont",
       "value": 0.425,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-line-1:vehicle-16",
       "current_station": "dupont",
       "next_station": "spadina",
       "value": 0.667,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-line-1:vehicle-17",
       "current_station": "st-george",
       "next_station": "museum",
       "value": 0.895,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-line-1:vehicle-18",
       "current_station": "queens-park",
       "next_station": "st-patrick",
       "value": 0.473,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-line-1:vehicle-19",
       "current_station": "st-andrew",
       "next_station": "union",
       "value": 0.015,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-line-1:vehicle-20",
       "current_station": "king",
       "next_station": "queen",
       "value": 0.576,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-21",
+      "id": "ttc-line-1:vehicle-21",
       "current_station": "college",
       "next_station": "wellesley",
       "value": 0.082,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-line-1:vehicle-22",
       "current_station": "bloor-yonge",
       "next_station": "rosedale",
       "value": 0.068,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-23",
+      "id": "ttc-line-1:vehicle-23",
       "current_station": "rosedale",
       "next_station": "summerhill",
       "value": 0.821,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-24",
+      "id": "ttc-line-1:vehicle-24",
       "current_station": "st-clair",
       "next_station": "davisville",
       "value": 0.239,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-25",
+      "id": "ttc-line-1:vehicle-25",
       "current_station": "davisville",
       "next_station": "eglinton",
       "value": 0.326,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-26",
+      "id": "ttc-line-1:vehicle-26",
       "current_station": "eglinton",
       "next_station": "lawrence",
       "value": 0.224,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-27",
+      "id": "ttc-line-1:vehicle-27",
       "current_station": "eglinton",
       "next_station": "lawrence",
       "value": 0.725,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-28",
+      "id": "ttc-line-1:vehicle-28",
       "current_station": "lawrence",
       "next_station": "york-mills",
       "value": 0.259,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-29",
+      "id": "ttc-line-1:vehicle-29",
       "current_station": "lawrence",
       "next_station": "york-mills",
       "value": 0.831,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-30",
+      "id": "ttc-line-1:vehicle-30",
       "current_station": "york-mills",
       "next_station": "sheppard-yonge",
       "value": 0.409,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-31",
+      "id": "ttc-line-1:vehicle-31",
       "current_station": "york-mills",
       "next_station": "sheppard-yonge",
       "value": 0.99,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-32",
+      "id": "ttc-line-1:vehicle-32",
       "current_station": "north-york-centre",
       "next_station": "finch",
       "value": 0.203,
       "direction": "northbound"
     },
     {
-      "id": "vehicle-33",
+      "id": "ttc-line-1:vehicle-33",
       "current_station": "finch",
       "next_station": "north-york-centre",
       "value": 0.0,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-34",
+      "id": "ttc-line-1:vehicle-34",
       "current_station": "finch",
       "next_station": "north-york-centre",
       "value": 0.797,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-35",
+      "id": "ttc-line-1:vehicle-35",
       "current_station": "sheppard-yonge",
       "next_station": "york-mills",
       "value": 0.01,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-36",
+      "id": "ttc-line-1:vehicle-36",
       "current_station": "sheppard-yonge",
       "next_station": "york-mills",
       "value": 0.591,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-37",
+      "id": "ttc-line-1:vehicle-37",
       "current_station": "york-mills",
       "next_station": "lawrence",
       "value": 0.169,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-38",
+      "id": "ttc-line-1:vehicle-38",
       "current_station": "york-mills",
       "next_station": "lawrence",
       "value": 0.741,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-39",
+      "id": "ttc-line-1:vehicle-39",
       "current_station": "lawrence",
       "next_station": "eglinton",
       "value": 0.275,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-40",
+      "id": "ttc-line-1:vehicle-40",
       "current_station": "lawrence",
       "next_station": "eglinton",
       "value": 0.776,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-41",
+      "id": "ttc-line-1:vehicle-41",
       "current_station": "eglinton",
       "next_station": "davisville",
       "value": 0.674,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-42",
+      "id": "ttc-line-1:vehicle-42",
       "current_station": "davisville",
       "next_station": "st-clair",
       "value": 0.761,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-43",
+      "id": "ttc-line-1:vehicle-43",
       "current_station": "summerhill",
       "next_station": "rosedale",
       "value": 0.179,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-44",
+      "id": "ttc-line-1:vehicle-44",
       "current_station": "rosedale",
       "next_station": "bloor-yonge",
       "value": 0.932,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-45",
+      "id": "ttc-line-1:vehicle-45",
       "current_station": "wellesley",
       "next_station": "college",
       "value": 0.918,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-46",
+      "id": "ttc-line-1:vehicle-46",
       "current_station": "queen",
       "next_station": "king",
       "value": 0.424,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-47",
+      "id": "ttc-line-1:vehicle-47",
       "current_station": "union",
       "next_station": "st-andrew",
       "value": 0.985,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-48",
+      "id": "ttc-line-1:vehicle-48",
       "current_station": "st-patrick",
       "next_station": "queens-park",
       "value": 0.527,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-49",
+      "id": "ttc-line-1:vehicle-49",
       "current_station": "museum",
       "next_station": "st-george",
       "value": 0.105,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-50",
+      "id": "ttc-line-1:vehicle-50",
       "current_station": "spadina",
       "next_station": "dupont",
       "value": 0.333,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-51",
+      "id": "ttc-line-1:vehicle-51",
       "current_station": "dupont",
       "next_station": "st-clair-west",
       "value": 0.575,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-52",
+      "id": "ttc-line-1:vehicle-52",
       "current_station": "st-clair-west",
       "next_station": "eglinton-west",
       "value": 0.253,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-53",
+      "id": "ttc-line-1:vehicle-53",
       "current_station": "st-clair-west",
       "next_station": "eglinton-west",
       "value": 0.716,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-54",
+      "id": "ttc-line-1:vehicle-54",
       "current_station": "eglinton-west",
       "next_station": "glencairn",
       "value": 0.474,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-55",
+      "id": "ttc-line-1:vehicle-55",
       "current_station": "glencairn",
       "next_station": "lawrence-west",
       "value": 0.864,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-56",
+      "id": "ttc-line-1:vehicle-56",
       "current_station": "lawrence-west",
       "next_station": "yorkdale",
       "value": 0.924,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-57",
+      "id": "ttc-line-1:vehicle-57",
       "current_station": "yorkdale",
       "next_station": "wilson",
       "value": 0.884,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-58",
+      "id": "ttc-line-1:vehicle-58",
       "current_station": "wilson",
       "next_station": "sheppard-west",
       "value": 0.523,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-59",
+      "id": "ttc-line-1:vehicle-59",
       "current_station": "sheppard-west",
       "next_station": "downsview-park",
       "value": 0.172,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-60",
+      "id": "ttc-line-1:vehicle-60",
       "current_station": "downsview-park",
       "next_station": "finch-west",
       "value": 0.027,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-61",
+      "id": "ttc-line-1:vehicle-61",
       "current_station": "downsview-park",
       "next_station": "finch-west",
       "value": 0.719,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-62",
+      "id": "ttc-line-1:vehicle-62",
       "current_station": "finch-west",
       "next_station": "york-university",
       "value": 0.545,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-63",
+      "id": "ttc-line-1:vehicle-63",
       "current_station": "york-university",
       "next_station": "pioneer-village",
       "value": 0.688,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-64",
+      "id": "ttc-line-1:vehicle-64",
       "current_station": "pioneer-village",
       "next_station": "highway-407",
       "value": 0.664,
       "direction": "southbound"
     },
     {
-      "id": "vehicle-65",
+      "id": "ttc-line-1:vehicle-65",
       "current_station": "highway-407",
       "next_station": "vaughan-metropolitan-centre",
       "value": 0.549,

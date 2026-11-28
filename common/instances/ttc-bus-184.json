@@ -9,88 +9,48 @@
   "stops": [
     {
       "id": "14820",
-      "name": "Wilson Station",
-      "location": {
-        "latitude": 43.734918,
-        "longitude": -79.451104
-      }
+      "station_id": "ttc-station-wilson"
     },
     {
       "id": "13470",
-      "name": "Opposite 675 Wilson Ave",
-      "location": {
-        "latitude": 43.733006,
-        "longitude": -79.455114
-      }
+      "station_id": "ttc-stop-13470"
     },
     {
       "id": "1656",
-      "name": "Wilson Ave at Dufferin St West Side",
-      "location": {
-        "latitude": 43.732143,
-        "longitude": -79.459421
-      }
+      "station_id": "ttc-stop-1656"
     },
     {
       "id": "1267",
-      "name": "Maniza Rd at Regent Rd",
-      "location": {
-        "latitude": 43.732257,
-        "longitude": -79.463087
-      }
+      "station_id": "ttc-stop-1267"
     },
     {
       "id": "1268",
-      "name": "Maniza Rd at Spalding Rd",
-      "location": {
-        "latitude": 43.734032,
-        "longitude": -79.463844
-      }
+      "station_id": "ttc-stop-1268"
     },
     {
       "id": "1266",
-      "name": "Maniza Rd at Plewes Rd",
-      "location": {
-        "latitude": 43.734903,
-        "longitude": -79.464216
-      }
+      "station_id": "ttc-stop-1266"
     },
     {
       "id": "1265",
-      "name": "Maniza Rd at Gilley Rd",
-      "location": {
-        "latitude": 43.735734,
-        "longitude": -79.464573
-      }
+      "station_id": "ttc-stop-1265"
     },
     {
       "id": "11194",
-      "name": "Maniza Rd at Home Rd",
-      "location": {
-        "latitude": 43.736487,
-        "longitude": -79.464898
-      }
+      "station_id": "ttc-stop-11194"
     },
     {
       "id": "11450",
-      "name": "Maniza Rd at Powell Rd",
-      "location": {
-        "latitude": 43.7375,
-        "longitude": -79.465327
-      }
+      "station_id": "ttc-stop-11450"
     },
     {
       "id": "11451",
-      "name": "Ancaster Rd at Powell Rd South Side",
-      "location": {
-        "latitude": 43.73656,
-        "longitude": -79.467968
-      }
+      "station_id": "ttc-stop-11451"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-184:vehicle-01",
       "current_station": "11451",
       "next_station": "11450",
       "value": 0.0,

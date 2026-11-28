@@ -9,241 +9,133 @@
   "stops": [
     {
       "id": "14810",
-      "name": "York Mills Station",
-      "location": {
-        "latitude": 43.745263,
-        "longitude": -79.406583
-      }
+      "station_id": "ttc-station-york-mills"
     },
     {
       "id": "11333",
-      "name": "York Mills Rd at Old York Mills Rd",
-      "location": {
-        "latitude": 43.744177,
-        "longitude": -79.404398
-      }
+      "station_id": "ttc-stop-11333"
     },
     {
       "id": "3264",
-      "name": "York Mills Rd at York Ridge Rd",
-      "location": {
-        "latitude": 43.744189,
-        "longitude": -79.401756
-      }
+      "station_id": "ttc-stop-3264"
     },
     {
       "id": "3260",
-      "name": "York Mills Rd at Hedgewood Rd East Side",
-      "location": {
-        "latitude": 43.744875,
-        "longitude": -79.398732
-      }
+      "station_id": "ttc-stop-3260"
     },
     {
       "id": "3262",
-      "name": "York Mills Rd at Highland Cres",
-      "location": {
-        "latitude": 43.745354,
-        "longitude": -79.396532
-      }
+      "station_id": "ttc-stop-3262"
     },
     {
       "id": "3254",
-      "name": "York Mills Rd at Cedarwood Ave East Side",
-      "location": {
-        "latitude": 43.74593,
-        "longitude": -79.393792
-      }
+      "station_id": "ttc-stop-3254"
     },
     {
       "id": "3252",
-      "name": "York Mills Rd at Birchwood Ave",
-      "location": {
-        "latitude": 43.746313,
-        "longitude": -79.392079
-      }
+      "station_id": "ttc-stop-3252"
     },
     {
       "id": "3257",
-      "name": "York Mills Rd at Fenn Ave",
-      "location": {
-        "latitude": 43.746927,
-        "longitude": -79.389067
-      }
+      "station_id": "ttc-stop-3257"
     },
     {
       "id": "3259",
-      "name": "York Mills Rd at Glenridge Ave",
-      "location": {
-        "latitude": 43.747477,
-        "longitude": -79.386471
-      }
+      "station_id": "ttc-stop-3259"
     },
     {
       "id": "9188",
-      "name": "York Mills Rd at Bayview Ave",
-      "location": {
-        "latitude": 43.74787,
-        "longitude": -79.384519
-      }
+      "station_id": "ttc-stop-9188"
     },
     {
       "id": "7468",
-      "name": "York Mills Rd at Harrison Rd",
-      "location": {
-        "latitude": 43.749601,
-        "longitude": -79.378889
-      }
+      "station_id": "ttc-stop-7468"
     },
     {
       "id": "7472",
-      "name": "York Mills Rd at Sandfield Rd",
-      "location": {
-        "latitude": 43.750392,
-        "longitude": -79.375099
-      }
+      "station_id": "ttc-stop-7472"
     },
     {
       "id": "7467",
-      "name": "York Mills Rd at Chipstead Rd",
-      "location": {
-        "latitude": 43.751336,
-        "longitude": -79.370548
-      }
+      "station_id": "ttc-stop-7467"
     },
     {
       "id": "7465",
-      "name": "York Mills Rd at Banbury Rd (East)",
-      "location": {
-        "latitude": 43.752361,
-        "longitude": -79.365634
-      }
+      "station_id": "ttc-stop-7465"
     },
     {
       "id": "5432",
-      "name": "Leslie St at Coldwater Rd",
-      "location": {
-        "latitude": 43.754732,
-        "longitude": -79.360222
-      }
+      "station_id": "ttc-stop-5432"
     },
     {
       "id": "6245",
-      "name": "Bannatyne Dr at Leslie St West Side",
-      "location": {
-        "latitude": 43.758647,
-        "longitude": -79.361938
-      }
+      "station_id": "ttc-stop-6245"
     },
     {
       "id": "6248",
-      "name": "Bannatyne Dr at Riderwood Dr",
-      "location": {
-        "latitude": 43.758184,
-        "longitude": -79.364079
-      }
+      "station_id": "ttc-stop-6248"
     },
     {
       "id": "6241",
-      "name": "Bannatyne Dr at Beaverhall Dr",
-      "location": {
-        "latitude": 43.758947,
-        "longitude": -79.365919
-      }
+      "station_id": "ttc-stop-6241"
     },
     {
       "id": "6243",
-      "name": "Bannatyne Dr at Davean Dr",
-      "location": {
-        "latitude": 43.760329,
-        "longitude": -79.368381
-      }
+      "station_id": "ttc-stop-6243"
     },
     {
       "id": "6244",
-      "name": "Bannatyne Dr at Dunlace Dr",
-      "location": {
-        "latitude": 43.761706,
-        "longitude": -79.372206
-      }
+      "station_id": "ttc-stop-6244"
     },
     {
       "id": "6250",
-      "name": "Bannatyne Dr at Silvergrove Rd",
-      "location": {
-        "latitude": 43.763725,
-        "longitude": -79.373719
-      }
+      "station_id": "ttc-stop-6250"
     },
     {
       "id": "7455",
-      "name": "Woodsworth Rd at Hopperton Dr (West)",
-      "location": {
-        "latitude": 43.764788,
-        "longitude": -79.372891
-      }
+      "station_id": "ttc-stop-7455"
     },
     {
       "id": "10654",
-      "name": "Woodsworth Rd at Hopperton Dr (East)",
-      "location": {
-        "latitude": 43.764877,
-        "longitude": -79.371434
-      }
+      "station_id": "ttc-stop-10654"
     },
     {
       "id": "7457",
-      "name": "Woodsworth Rd at Northey Dr (West)",
-      "location": {
-        "latitude": 43.764973,
-        "longitude": -79.370236
-      }
+      "station_id": "ttc-stop-7457"
     },
     {
       "id": "7454",
-      "name": "241 Woodsworth Rd",
-      "location": {
-        "latitude": 43.764943,
-        "longitude": -79.368031
-      }
+      "station_id": "ttc-stop-7454"
     },
     {
       "id": "7456",
-      "name": "Woodsworth Rd at Northey Dr (East) - Walkway to Oriole GO Station",
-      "location": {
-        "latitude": 43.7646,
-        "longitude": -79.365274
-      }
+      "station_id": "ttc-stop-7456"
     },
     {
       "id": "6343",
-      "name": "Davean Dr at Woodsworth Rd West Side",
-      "location": {
-        "latitude": 43.76265,
-        "longitude": -79.364615
-      }
+      "station_id": "ttc-stop-6343"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-115:vehicle-01",
       "current_station": "9188",
       "next_station": "7468",
-      "value": 0.678,
+      "value": 0.794,
       "direction": "to Leslie"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-115:vehicle-02",
       "current_station": "6343",
       "next_station": "7456",
       "value": 0.0,
       "direction": "to York Mills Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-115:vehicle-03",
       "current_station": "7468",
       "next_station": "9188",
-      "value": 0.322,
+      "value": 0.206,
       "direction": "to York Mills Station"
     }
   ]

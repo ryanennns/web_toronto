@@ -9,246 +9,174 @@
   "stops": [
     {
       "id": "10935",
-      "name": "Union Station",
-      "location": {
-        "latitude": 43.645652,
-        "longitude": -79.37921
-      }
+      "station_id": "ttc-station-union"
     },
     {
       "id": "10946",
-      "name": "Queens Quay/Ferry Docks Station",
-      "location": {
-        "latitude": 43.641422,
-        "longitude": -79.377093
-      }
+      "station_id": "ttc-stop-10946"
     },
     {
       "id": "15333",
-      "name": "Queens Quay West at Harbourfront Centre",
-      "location": {
-        "latitude": 43.639782,
-        "longitude": -79.381319
-      }
+      "station_id": "ttc-stop-15333"
     },
     {
       "id": "6864",
-      "name": "Queens Quay West at Rees St West Side",
-      "location": {
-        "latitude": 43.63876,
-        "longitude": -79.387157
-      }
+      "station_id": "ttc-stop-6864"
     },
     {
       "id": "12085",
-      "name": "Spadina Ave at Queens Quay West North Side",
-      "location": {
-        "latitude": 43.638141,
-        "longitude": -79.39201
-      }
+      "station_id": "ttc-stop-12085"
     },
     {
       "id": "10777",
-      "name": "Spadina Ave at Bremner Blvd North Side",
-      "location": {
-        "latitude": 43.641232,
-        "longitude": -79.393194
-      }
+      "station_id": "ttc-stop-10777"
     },
     {
       "id": "7346",
-      "name": "Spadina Ave at Front St West North Side",
-      "location": {
-        "latitude": 43.643182,
-        "longitude": -79.394027
-      }
+      "station_id": "ttc-stop-7346"
     },
     {
       "id": "7353",
-      "name": "Spadina Ave at King St West North Side",
-      "location": {
-        "latitude": 43.645998,
-        "longitude": -79.395149
-      }
+      "station_id": "ttc-stop-7353"
     },
     {
       "id": "11985",
-      "name": "Spadina Ave at Richmond St West",
-      "location": {
-        "latitude": 43.6476,
-        "longitude": -79.395827
-      }
+      "station_id": "ttc-stop-11985"
     },
     {
       "id": "7355",
-      "name": "Spadina Ave at Queen St West North Side",
-      "location": {
-        "latitude": 43.649178,
-        "longitude": -79.396495
-      }
+      "station_id": "ttc-stop-7355"
     },
     {
       "id": "7356",
-      "name": "Spadina Ave at Sullivan St North Side",
-      "location": {
-        "latitude": 43.651288,
-        "longitude": -79.397326
-      }
+      "station_id": "ttc-stop-7356"
     },
     {
       "id": "7349",
-      "name": "Spadina Ave at Dundas St West North Side",
-      "location": {
-        "latitude": 43.653388,
-        "longitude": -79.398172
-      }
+      "station_id": "ttc-stop-7349"
     },
     {
       "id": "11986",
-      "name": "Spadina Ave at Nassau St",
-      "location": {
-        "latitude": 43.655658,
-        "longitude": -79.399071
-      }
+      "station_id": "ttc-stop-11986"
     },
     {
       "id": "7347",
-      "name": "Spadina Ave at College St North Side",
-      "location": {
-        "latitude": 43.658504,
-        "longitude": -79.400214
-      }
+      "station_id": "ttc-stop-7347"
     },
     {
       "id": "7358",
-      "name": "Spadina Ave at Willcocks St",
-      "location": {
-        "latitude": 43.661123,
-        "longitude": -79.401263
-      }
+      "station_id": "ttc-stop-7358"
     },
     {
       "id": "7351",
-      "name": "Spadina Ave at Harbord St North Side",
-      "location": {
-        "latitude": 43.663544,
-        "longitude": -79.402228
-      }
+      "station_id": "ttc-stop-7351"
     },
     {
       "id": "7357",
-      "name": "Spadina Ave at Sussex Ave",
-      "location": {
-        "latitude": 43.664513,
-        "longitude": -79.40261
-      }
+      "station_id": "ttc-stop-7357"
     },
     {
       "id": "14816",
-      "name": "Spadina Station",
-      "location": {
-        "latitude": 43.667221,
-        "longitude": -79.403665
-      }
+      "station_id": "ttc-station-spadina"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-streetcar-510:vehicle-01",
       "current_station": "10935",
       "next_station": "10946",
-      "value": 0.733,
+      "value": 0.73,
       "direction": "to Spadina Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-streetcar-510:vehicle-02",
       "current_station": "15333",
       "next_station": "6864",
-      "value": 0.442,
+      "value": 0.504,
       "direction": "to Spadina Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-streetcar-510:vehicle-03",
       "current_station": "12085",
       "next_station": "10777",
-      "value": 0.188,
+      "value": 0.382,
       "direction": "to Spadina Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-streetcar-510:vehicle-04",
       "current_station": "7346",
       "next_station": "7353",
-      "value": 0.665,
+      "value": 0.998,
       "direction": "to Spadina Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-streetcar-510:vehicle-05",
       "current_station": "7356",
       "next_station": "7349",
-      "value": 0.043,
+      "value": 0.65,
       "direction": "to Spadina Station"
     },
     {
-      "id": "vehicle-06",
-      "current_station": "11986",
-      "next_station": "7347",
-      "value": 0.722,
-      "direction": "to Spadina Station"
-    },
-    {
-      "id": "vehicle-07",
-      "current_station": "7351",
-      "next_station": "7357",
-      "value": 0.52,
-      "direction": "to Spadina Station"
-    },
-    {
-      "id": "vehicle-08",
-      "current_station": "7357",
-      "next_station": "7351",
-      "value": 0.48,
-      "direction": "to Union Station"
-    },
-    {
-      "id": "vehicle-09",
+      "id": "ttc-streetcar-510:vehicle-06",
       "current_station": "7347",
-      "next_station": "11986",
-      "value": 0.278,
+      "next_station": "7358",
+      "value": 0.315,
+      "direction": "to Spadina Station"
+    },
+    {
+      "id": "ttc-streetcar-510:vehicle-07",
+      "current_station": "7357",
+      "next_station": "14816",
+      "value": 0.309,
+      "direction": "to Spadina Station"
+    },
+    {
+      "id": "ttc-streetcar-510:vehicle-08",
+      "current_station": "14816",
+      "next_station": "7357",
+      "value": 0.691,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-streetcar-510:vehicle-09",
+      "current_station": "7358",
+      "next_station": "7347",
+      "value": 0.685,
+      "direction": "to Union Station"
+    },
+    {
+      "id": "ttc-streetcar-510:vehicle-10",
       "current_station": "7349",
       "next_station": "7356",
-      "value": 0.957,
+      "value": 0.35,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-streetcar-510:vehicle-11",
       "current_station": "7353",
       "next_station": "7346",
-      "value": 0.335,
+      "value": 0.002,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-streetcar-510:vehicle-12",
       "current_station": "10777",
       "next_station": "12085",
-      "value": 0.812,
+      "value": 0.618,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-streetcar-510:vehicle-13",
       "current_station": "6864",
       "next_station": "15333",
-      "value": 0.558,
+      "value": 0.496,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-streetcar-510:vehicle-14",
       "current_station": "10946",
       "next_station": "10935",
-      "value": 0.267,
+      "value": 0.27,
       "direction": "to Union Station"
     }
   ]

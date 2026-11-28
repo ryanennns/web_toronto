@@ -9,135 +9,75 @@
   "stops": [
     {
       "id": "7495",
-      "name": "Arrow Rd at Deerhide Cres (South)",
-      "location": {
-        "latitude": 43.747641,
-        "longitude": -79.530249
-      }
+      "station_id": "ttc-stop-7495"
     },
     {
       "id": "7502",
-      "name": "Arrow Rd at Pemican Crt North Side",
-      "location": {
-        "latitude": 43.749441,
-        "longitude": -79.532558
-      }
+      "station_id": "ttc-stop-7502"
     },
     {
       "id": "13457",
-      "name": "1111 Arrow Rd",
-      "location": {
-        "latitude": 43.751265,
-        "longitude": -79.534408
-      }
+      "station_id": "ttc-stop-13457"
     },
     {
       "id": "7497",
-      "name": "Arrow Rd at Finch Ave West",
-      "location": {
-        "latitude": 43.753006,
-        "longitude": -79.535911
-      }
+      "station_id": "ttc-stop-7497"
     },
     {
       "id": "2622",
-      "name": "Finch Ave West at Oakdale Rd - Humber Reactivation Care",
-      "location": {
-        "latitude": 43.755759,
-        "longitude": -79.524467
-      }
+      "station_id": "ttc-stop-2622"
     },
     {
       "id": "2597",
-      "name": "Finch Ave West at Elana Dr",
-      "location": {
-        "latitude": 43.756605,
-        "longitude": -79.520829
-      }
+      "station_id": "ttc-stop-2597"
     },
     {
       "id": "3891",
-      "name": "Jane St at Finch Ave West South Side",
-      "location": {
-        "latitude": 43.756377,
-        "longitude": -79.517646
-      }
+      "station_id": "ttc-stop-3891"
     },
     {
       "id": "3892",
-      "name": "Jane St at Firgrove Cres (North) South Side",
-      "location": {
-        "latitude": 43.754548,
-        "longitude": -79.517122
-      }
+      "station_id": "ttc-stop-3892"
     },
     {
       "id": "3893",
-      "name": "Jane St at Firgrove Cres (South) South Side",
-      "location": {
-        "latitude": 43.750435,
-        "longitude": -79.516103
-      }
+      "station_id": "ttc-stop-3893"
     },
     {
       "id": "3885",
-      "name": "Jane St at Eddystone Ave",
-      "location": {
-        "latitude": 43.749223,
-        "longitude": -79.515798
-      }
+      "station_id": "ttc-stop-3884"
     },
     {
       "id": "16885",
-      "name": "Jane St at Grandravine Dr",
-      "location": {
-        "latitude": 43.747219,
-        "longitude": -79.515249
-      }
+      "station_id": "ttc-stop-3899"
     },
     {
       "id": "3876",
-      "name": "Jane St at Courage Ave South Side",
-      "location": {
-        "latitude": 43.744734,
-        "longitude": -79.514671
-      }
+      "station_id": "ttc-stop-3876"
     },
     {
       "id": "3930",
-      "name": "Jane St at Stanley Rd",
-      "location": {
-        "latitude": 43.743153,
-        "longitude": -79.514309
-      }
+      "station_id": "ttc-stop-3930"
     },
     {
       "id": "3873",
-      "name": "Jane St at Clair Rd",
-      "location": {
-        "latitude": 43.741335,
-        "longitude": -79.513842
-      }
+      "station_id": "ttc-stop-3873"
     },
     {
       "id": "3921",
-      "name": "Jane St at Sheppard Ave West",
-      "location": {
-        "latitude": 43.739514,
-        "longitude": -79.513403
-      }
+      "station_id": "ttc-stop-3921"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-99:vehicle-01",
       "current_station": "7497",
       "next_station": "2622",
       "value": 0.67,
       "direction": "to Jane"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-99:vehicle-02",
       "current_station": "3876",
       "next_station": "16885",
       "value": 0.33,

@@ -9,317 +9,185 @@
   "stops": [
     {
       "id": "14738",
-      "name": "Main Street Station",
-      "location": {
-        "latitude": 43.689158,
-        "longitude": -79.301482
-      }
+      "station_id": "ttc-station-main-street"
     },
     {
       "id": "2855",
-      "name": "Main St at Doncaster Ave",
-      "location": {
-        "latitude": 43.691558,
-        "longitude": -79.303255
-      }
+      "station_id": "ttc-stop-2855"
     },
     {
       "id": "9457",
-      "name": "Barrington Ave at Secord Ave",
-      "location": {
-        "latitude": 43.692496,
-        "longitude": -79.302235
-      }
+      "station_id": "ttc-stop-9457"
     },
     {
       "id": "9458",
-      "name": "Secord Ave at Palmer Ave East Side",
-      "location": {
-        "latitude": 43.693011,
-        "longitude": -79.300461
-      }
+      "station_id": "ttc-stop-9458"
     },
     {
       "id": "9459",
-      "name": "Eastdale Ave at Goodwood Park Cres North Side",
-      "location": {
-        "latitude": 43.69475,
-        "longitude": -79.300684
-      }
+      "station_id": "ttc-stop-9459"
     },
     {
       "id": "9460",
-      "name": "Lumsden Ave at Barrington Ave",
-      "location": {
-        "latitude": 43.695338,
-        "longitude": -79.302815
-      }
+      "station_id": "ttc-stop-9460"
     },
     {
       "id": "9461",
-      "name": "Lumsden Ave at Main St",
-      "location": {
-        "latitude": 43.694929,
-        "longitude": -79.304642
-      }
+      "station_id": "ttc-stop-9461"
     },
     {
       "id": "3168",
-      "name": "Westlake Ave at Wallington Ave",
-      "location": {
-        "latitude": 43.695028,
-        "longitude": -79.308431
-      }
+      "station_id": "ttc-stop-3168"
     },
     {
       "id": "3166",
-      "name": "Westlake Ave at Hamstead Ave",
-      "location": {
-        "latitude": 43.696423,
-        "longitude": -79.309042
-      }
+      "station_id": "ttc-stop-3166"
     },
     {
       "id": "1782",
-      "name": "Cosburn Ave at Westlake Cres West Side",
-      "location": {
-        "latitude": 43.697384,
-        "longitude": -79.310489
-      }
+      "station_id": "ttc-stop-1782"
     },
     {
       "id": "2228",
-      "name": "East York Acres Parking Lot at Haldon Ave",
-      "location": {
-        "latitude": 43.697877,
-        "longitude": -79.311402
-      }
+      "station_id": "ttc-stop-2228"
     },
     {
       "id": "1780",
-      "name": "Cosburn Ave at Gledhill Ave",
-      "location": {
-        "latitude": 43.697067,
-        "longitude": -79.313067
-      }
+      "station_id": "ttc-stop-1779"
     },
     {
       "id": "1778",
-      "name": "Cosburn Ave at Cedarvale Ave",
-      "location": {
-        "latitude": 43.696958,
-        "longitude": -79.315328
-      }
+      "station_id": "ttc-stop-1778"
     },
     {
       "id": "9462",
-      "name": "Cosburn Ave at Woodbine Ave",
-      "location": {
-        "latitude": 43.696509,
-        "longitude": -79.317285
-      }
+      "station_id": "ttc-stop-9462"
     },
     {
       "id": "9630",
-      "name": "Cosburn Ave at Woodmount Ave",
-      "location": {
-        "latitude": 43.696005,
-        "longitude": -79.319587
-      }
+      "station_id": "ttc-stop-9630"
     },
     {
       "id": "9463",
-      "name": "Cosburn Ave at Roblin Ave",
-      "location": {
-        "latitude": 43.695386,
-        "longitude": -79.322445
-      }
+      "station_id": "ttc-stop-9463"
     },
     {
       "id": "9479",
-      "name": "Cosburn Ave at Binswood Ave West Side",
-      "location": {
-        "latitude": 43.694897,
-        "longitude": -79.324715
-      }
+      "station_id": "ttc-stop-9479"
     },
     {
       "id": "9464",
-      "name": "Cosburn Ave at Coxwell Ave",
-      "location": {
-        "latitude": 43.694223,
-        "longitude": -79.327828
-      }
+      "station_id": "ttc-stop-9464"
     },
     {
       "id": "9465",
-      "name": "Cosburn Ave at Roosevelt Rd West Side",
-      "location": {
-        "latitude": 43.693426,
-        "longitude": -79.331599
-      }
+      "station_id": "ttc-stop-9465"
     },
     {
       "id": "9466",
-      "name": "Cosburn Ave at Linsmore Cres",
-      "location": {
-        "latitude": 43.69285,
-        "longitude": -79.334238
-      }
+      "station_id": "ttc-stop-9466"
     },
     {
       "id": "9467",
-      "name": "Cosburn Ave at Greenwood Ave",
-      "location": {
-        "latitude": 43.692125,
-        "longitude": -79.337602
-      }
+      "station_id": "ttc-stop-9467"
     },
     {
       "id": "857",
-      "name": "Cosburn Ave at Donlands Ave West Side",
-      "location": {
-        "latitude": 43.690981,
-        "longitude": -79.342035
-      }
+      "station_id": "ttc-stop-857"
     },
     {
       "id": "864",
-      "name": "Cosburn Ave at Todmorden Lane",
-      "location": {
-        "latitude": 43.690184,
-        "longitude": -79.345205
-      }
+      "station_id": "ttc-stop-864"
     },
     {
       "id": "862",
-      "name": "Cosburn Ave at Pape Ave",
-      "location": {
-        "latitude": 43.689514,
-        "longitude": -79.34864
-      }
+      "station_id": "ttc-stop-862"
     },
     {
       "id": "855",
-      "name": "80 Cosburn Ave",
-      "location": {
-        "latitude": 43.689059,
-        "longitude": -79.350949
-      }
+      "station_id": "ttc-stop-855"
     },
     {
       "id": "860",
-      "name": "Cosburn Ave at Logan Ave",
-      "location": {
-        "latitude": 43.68867,
-        "longitude": -79.352986
-      }
+      "station_id": "ttc-stop-860"
     },
     {
       "id": "653",
-      "name": "Broadview Ave at Cosburn Ave South Side",
-      "location": {
-        "latitude": 43.688182,
-        "longitude": -79.355485
-      }
+      "station_id": "ttc-stop-653"
     },
     {
       "id": "656",
-      "name": "Broadview Ave at Hillside Dr",
-      "location": {
-        "latitude": 43.686476,
-        "longitude": -79.356194
-      }
+      "station_id": "ttc-stop-656"
     },
     {
       "id": "659",
-      "name": "Broadview Ave at Pottery Rd South Side",
-      "location": {
-        "latitude": 43.683554,
-        "longitude": -79.357145
-      }
+      "station_id": "ttc-stop-659"
     },
     {
       "id": "651",
-      "name": "Broadview Ave at Chester Hill Rd",
-      "location": {
-        "latitude": 43.681397,
-        "longitude": -79.357724
-      }
+      "station_id": "ttc-stop-651"
     },
     {
       "id": "649",
-      "name": "876 Broadview Ave",
-      "location": {
-        "latitude": 43.679749,
-        "longitude": -79.358155
-      }
+      "station_id": "ttc-stop-649"
     },
     {
       "id": "660",
-      "name": "Broadview Ave at Pretoria Ave",
-      "location": {
-        "latitude": 43.678521,
-        "longitude": -79.358476
-      }
+      "station_id": "ttc-stop-660"
     },
     {
       "id": "14638",
-      "name": "Broadview Station",
-      "location": {
-        "latitude": 43.676691,
-        "longitude": -79.358611
-      }
+      "station_id": "ttc-station-broadview"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-87:vehicle-01",
       "current_station": "9460",
       "next_station": "9461",
-      "value": 0.088,
+      "value": 0.164,
       "direction": "to Broadview Station via East York Acres"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-87:vehicle-02",
       "current_station": "9463",
       "next_station": "9479",
-      "value": 0.845,
+      "value": 0.969,
       "direction": "to Broadview Station via East York Acres"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-87:vehicle-03",
       "current_station": "864",
       "next_station": "862",
-      "value": 0.704,
+      "value": 0.839,
       "direction": "to Broadview Station via East York Acres"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-87:vehicle-04",
       "current_station": "14638",
       "next_station": "660",
       "value": 0.0,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-87:vehicle-05",
       "current_station": "862",
       "next_station": "864",
-      "value": 0.296,
+      "value": 0.161,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-87:vehicle-06",
       "current_station": "9479",
       "next_station": "9463",
-      "value": 0.155,
+      "value": 0.031,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-87:vehicle-07",
       "current_station": "9461",
       "next_station": "9460",
-      "value": 0.912,
+      "value": 0.836,
       "direction": "to Main Street Station"
     }
   ]

@@ -9,434 +9,226 @@
   "stops": [
     {
       "id": "14507",
-      "name": "270 Wilson Ave - No Frills",
-      "location": {
-        "latitude": 43.737946,
-        "longitude": -79.433218
-      }
+      "station_id": "ttc-stop-14507"
     },
     {
       "id": "222",
-      "name": "Bathurst St at Wilson Ave South Side",
-      "location": {
-        "latitude": 43.736782,
-        "longitude": -79.43401
-      }
+      "station_id": "ttc-stop-222"
     },
     {
       "id": "172",
-      "name": "Bathurst St at Marquette Ave",
-      "location": {
-        "latitude": 43.734195,
-        "longitude": -79.433342
-      }
+      "station_id": "ttc-stop-172"
     },
     {
       "id": "6421",
-      "name": "Hotspur Rd at Bathurst St West Side",
-      "location": {
-        "latitude": 43.733132,
-        "longitude": -79.433578
-      }
+      "station_id": "ttc-stop-6421"
     },
     {
       "id": "6422",
-      "name": "Hotspur Rd at Neptune Dr",
-      "location": {
-        "latitude": 43.732503,
-        "longitude": -79.435594
-      }
+      "station_id": "ttc-stop-6422"
     },
     {
       "id": "6618",
-      "name": "Neptune Dr at Rajah St",
-      "location": {
-        "latitude": 43.732085,
-        "longitude": -79.438452
-      }
+      "station_id": "ttc-stop-6617"
     },
     {
       "id": "6611",
-      "name": "150 Neptune Dr",
-      "location": {
-        "latitude": 43.729713,
-        "longitude": -79.441202
-      }
+      "station_id": "ttc-stop-6611"
     },
     {
       "id": "11640",
-      "name": "Wagman Centre",
-      "location": {
-        "latitude": 43.729171,
-        "longitude": -79.439941
-      }
+      "station_id": "ttc-stop-11640"
     },
     {
       "id": "6616",
-      "name": "Opposite 130 Neptune Dr East Side",
-      "location": {
-        "latitude": 43.729902,
-        "longitude": -79.440744
-      }
+      "station_id": "ttc-stop-6616"
     },
     {
       "id": "6617",
-      "name": "Neptune Dr at Rajah St",
-      "location": {
-        "latitude": 43.731733,
-        "longitude": -79.438991
-      }
+      "station_id": "ttc-stop-6617"
     },
     {
       "id": "7435",
-      "name": "Wasdale Cres at Rajah St East Side",
-      "location": {
-        "latitude": 43.730287,
-        "longitude": -79.437748
-      }
+      "station_id": "ttc-stop-7435"
     },
     {
       "id": "7434",
-      "name": "Wasdale Cres at Neptune Dr",
-      "location": {
-        "latitude": 43.731087,
-        "longitude": -79.434667
-      }
+      "station_id": "ttc-stop-7434"
     },
     {
       "id": "6613",
-      "name": "Neptune Dr at Bathurst St",
-      "location": {
-        "latitude": 43.731285,
-        "longitude": -79.4334
-      }
+      "station_id": "ttc-stop-6613"
     },
     {
       "id": "95",
-      "name": "Bathurst St at Baycrest Ave",
-      "location": {
-        "latitude": 43.729709,
-        "longitude": -79.43227
-      }
+      "station_id": "ttc-stop-94"
     },
     {
       "id": "15607",
-      "name": "Baycrest Hospital",
-      "location": {
-        "latitude": 43.729538,
-        "longitude": -79.433224
-      }
+      "station_id": "ttc-stop-15607"
     },
     {
       "id": "11641",
-      "name": "Baycrest Home For Aged",
-      "location": {
-        "latitude": 43.729774,
-        "longitude": -79.434176
-      }
+      "station_id": "ttc-stop-11641"
     },
     {
       "id": "189",
-      "name": "Bathurst St at Ranee Ave",
-      "location": {
-        "latitude": 43.72707,
-        "longitude": -79.431662
-      }
+      "station_id": "ttc-stop-189"
     },
     {
       "id": "185",
-      "name": "Bathurst St at Prince Charles Dr South Side",
-      "location": {
-        "latitude": 43.724518,
-        "longitude": -79.431077
-      }
+      "station_id": "ttc-stop-185"
     },
     {
       "id": "196",
-      "name": "Bathurst St at Saranac Blvd",
-      "location": {
-        "latitude": 43.723161,
-        "longitude": -79.430751
-      }
+      "station_id": "ttc-stop-196"
     },
     {
       "id": "13478",
-      "name": "3174 Bathurst St",
-      "location": {
-        "latitude": 43.721937,
-        "longitude": -79.430488
-      }
+      "station_id": "ttc-stop-13478"
     },
     {
       "id": "112",
-      "name": "Bathurst St at Covington Rd",
-      "location": {
-        "latitude": 43.721136,
-        "longitude": -79.430335
-      }
+      "station_id": "ttc-stop-112"
     },
     {
       "id": "11638",
-      "name": "Lawrence Plaza at Canada Trust",
-      "location": {
-        "latitude": 43.719613,
-        "longitude": -79.432586
-      }
+      "station_id": "ttc-stop-11638"
     },
     {
       "id": "5349",
-      "name": "Lawrence Ave West at Brucewood Cres",
-      "location": {
-        "latitude": 43.71859,
-        "longitude": -79.432804
-      }
+      "station_id": "ttc-stop-5349"
     },
     {
       "id": "5348",
-      "name": "Lawrence Ave West at Brookview Dr",
-      "location": {
-        "latitude": 43.718172,
-        "longitude": -79.434957
-      }
+      "station_id": "ttc-stop-5347"
     },
     {
       "id": "7404",
-      "name": "Varna Dr at Lawrence Ave West North Side",
-      "location": {
-        "latitude": 43.718066,
-        "longitude": -79.437792
-      }
+      "station_id": "ttc-stop-7404"
     },
     {
       "id": "7406",
-      "name": "Varna Dr at Tundra Lane",
-      "location": {
-        "latitude": 43.719278,
-        "longitude": -79.439099
-      }
+      "station_id": "ttc-stop-7406"
     },
     {
       "id": "7403",
-      "name": "Varna Dr at Flemington Rd",
-      "location": {
-        "latitude": 43.720078,
-        "longitude": -79.4406
-      }
+      "station_id": "ttc-stop-7403"
     },
     {
       "id": "6386",
-      "name": "Flemington Rd at Replin Rd",
-      "location": {
-        "latitude": 43.719546,
-        "longitude": -79.442806
-      }
+      "station_id": "ttc-stop-6386"
     },
     {
       "id": "16005",
-      "name": "5 Replin Rd - Lawrence Heights Community Centre",
-      "location": {
-        "latitude": 43.71767,
-        "longitude": -79.442814
-      }
+      "station_id": "ttc-stop-16005"
     },
     {
       "id": "6380",
-      "name": "Flemington Rd at Dynasty Lane",
-      "location": {
-        "latitude": 43.718973,
-        "longitude": -79.446589
-      }
+      "station_id": "ttc-stop-6380"
     },
     {
       "id": "11637",
-      "name": "Lawrence Sq at Northwest Entrance",
-      "location": {
-        "latitude": 43.717187,
-        "longitude": -79.448281
-      }
+      "station_id": "ttc-stop-11637"
     },
     {
       "id": "14731",
-      "name": "Lawrence West Station",
-      "location": {
-        "latitude": 43.715672,
-        "longitude": -79.443696
-      }
+      "station_id": "ttc-station-lawrence-west"
     },
     {
       "id": "5344",
-      "name": "Lawrence Ave West at Bolingbroke Rd",
-      "location": {
-        "latitude": 43.715134,
-        "longitude": -79.449301
-      }
+      "station_id": "ttc-stop-5343"
     },
     {
       "id": "5354",
-      "name": "Lawrence Ave West at Via Bagnato",
-      "location": {
-        "latitude": 43.71448,
-        "longitude": -79.452245
-      }
+      "station_id": "ttc-stop-5354"
     },
     {
       "id": "15603",
-      "name": "3050 Dufferin St - Caboto Terrace",
-      "location": {
-        "latitude": 43.712958,
-        "longitude": -79.455245
-      }
+      "station_id": "ttc-stop-15603"
     },
     {
       "id": "15604",
-      "name": "3010 Dufferin St - Casa Del Zotto",
-      "location": {
-        "latitude": 43.71199,
-        "longitude": -79.454958
-      }
+      "station_id": "ttc-stop-15604"
     },
     {
       "id": "15605",
-      "name": "40 Playfair Ave - Villa Colombo",
-      "location": {
-        "latitude": 43.710529,
-        "longitude": -79.456576
-      }
+      "station_id": "ttc-stop-15605"
     },
     {
       "id": "5334",
-      "name": "Lawrence Ave West at Apex Rd",
-      "location": {
-        "latitude": 43.713417,
-        "longitude": -79.458406
-      }
+      "station_id": "ttc-stop-5334"
     },
     {
       "id": "5364",
-      "name": "Lawrence Ave West at Dufflaw Rd",
-      "location": {
-        "latitude": 43.712892,
-        "longitude": -79.460753
-      }
+      "station_id": "ttc-stop-5363"
     },
     {
       "id": "5404",
-      "name": "Lawrence Ave West at Sage Ave",
-      "location": {
-        "latitude": 43.712379,
-        "longitude": -79.463057
-      }
+      "station_id": "ttc-stop-5403"
     },
     {
       "id": "5351",
-      "name": "Lawrence Ave West at Caledonia Rd West Side",
-      "location": {
-        "latitude": 43.711463,
-        "longitude": -79.467181
-      }
+      "station_id": "ttc-stop-5351"
     },
     {
       "id": "5341",
-      "name": "Lawrence Ave West at Benton Rd",
-      "location": {
-        "latitude": 43.710536,
-        "longitude": -79.471373
-      }
+      "station_id": "ttc-stop-5341"
     },
     {
       "id": "15602",
-      "name": "North Park Plaza - Walmart",
-      "location": {
-        "latitude": 43.709155,
-        "longitude": -79.474315
-      }
+      "station_id": "ttc-stop-15602"
     },
     {
       "id": "5382",
-      "name": "Lawrence Ave West at Keele St",
-      "location": {
-        "latitude": 43.709011,
-        "longitude": -79.477644
-      }
+      "station_id": "ttc-stop-5382"
     },
     {
       "id": "4007",
-      "name": "Keele St at Lawrence Ave West North Side",
-      "location": {
-        "latitude": 43.709426,
-        "longitude": -79.478013
-      }
+      "station_id": "ttc-stop-4007"
     },
     {
       "id": "15584",
-      "name": "Keele St at North Park Dr",
-      "location": {
-        "latitude": 43.711071,
-        "longitude": -79.478465
-      }
+      "station_id": "ttc-stop-4016"
     },
     {
       "id": "4010",
-      "name": "Keele St at Maple Leaf Dr",
-      "location": {
-        "latitude": 43.714682,
-        "longitude": -79.479246
-      }
+      "station_id": "ttc-stop-4010"
     },
     {
       "id": "4025",
-      "name": "Keele St at Rustic Rd",
-      "location": {
-        "latitude": 43.717813,
-        "longitude": -79.479942
-      }
+      "station_id": "ttc-stop-4025"
     },
     {
       "id": "15601",
-      "name": "338 Falstaff Ave - Casa Abruzzo",
-      "location": {
-        "latitude": 43.720607,
-        "longitude": -79.48304
-      }
+      "station_id": "ttc-stop-15601"
     },
     {
       "id": "15589",
-      "name": "Erie St at Rustic Rd",
-      "location": {
-        "latitude": 43.717565,
-        "longitude": -79.481344
-      }
+      "station_id": "ttc-stop-15589"
     },
     {
       "id": "3986",
-      "name": "Keele St at Falstaff Ave North Side",
-      "location": {
-        "latitude": 43.720613,
-        "longitude": -79.480557
-      }
+      "station_id": "ttc-stop-3986"
     },
     {
       "id": "15547",
-      "name": "Humber River Hospital",
-      "location": {
-        "latitude": 43.723566,
-        "longitude": -79.488145
-      }
+      "station_id": "ttc-stop-15547"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-400:vehicle-01",
       "current_station": "11637",
       "next_station": "14731",
-      "value": 0.896,
+      "value": 0.778,
       "direction": "to Humber River Hospital"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-400:vehicle-02",
       "current_station": "14731",
       "next_station": "11637",
-      "value": 0.104,
+      "value": 0.222,
       "direction": "to 270 Wilson Ave - No Frills"
     }
   ]

@@ -9,472 +9,336 @@
   "stops": [
     {
       "id": "13906",
-      "name": "Nightstar Rd at Morningside Ave North Side",
-      "location": {
-        "latitude": 43.823402,
-        "longitude": -79.230475
-      }
+      "station_id": "ttc-stop-13906"
     },
     {
       "id": "14104",
-      "name": "2851 Morningside Ave Walkway to Raponi Cir",
-      "location": {
-        "latitude": 43.826549,
-        "longitude": -79.232874
-      }
+      "station_id": "ttc-stop-14104"
     },
     {
       "id": "13907",
-      "name": "Oasis Blvd at Seasons Dr",
-      "location": {
-        "latitude": 43.829031,
-        "longitude": -79.233701
-      }
+      "station_id": "ttc-stop-13907"
     },
     {
       "id": "14105",
-      "name": "Seasons Dr at Canoe Cres (West)",
-      "location": {
-        "latitude": 43.829267,
-        "longitude": -79.228259
-      }
+      "station_id": "ttc-stop-14105"
     },
     {
       "id": "14266",
-      "name": "Staines Rd at Seasons Dr South Side",
-      "location": {
-        "latitude": 43.830149,
-        "longitude": -79.223612
-      }
+      "station_id": "ttc-stop-14266"
     },
     {
       "id": "14107",
-      "name": "Staines Rd at Warbler Cir",
-      "location": {
-        "latitude": 43.82671,
-        "longitude": -79.221682
-      }
+      "station_id": "ttc-stop-14107"
     },
     {
       "id": "14982",
-      "name": "Staines Rd at Point Rouge Trail",
-      "location": {
-        "latitude": 43.825562,
-        "longitude": -79.220539
-      }
+      "station_id": "ttc-stop-14982"
     },
     {
       "id": "14264",
-      "name": "150 Staines Rd West Side",
-      "location": {
-        "latitude": 43.822964,
-        "longitude": -79.219024
-      }
+      "station_id": "ttc-stop-14264"
     },
     {
       "id": "14086",
-      "name": "Staines Rd at Mantis Rd",
-      "location": {
-        "latitude": 43.821587,
-        "longitude": -79.220303
-      }
+      "station_id": "ttc-stop-14086"
     },
     {
       "id": "14445",
-      "name": "Finch Ave East at Morningside Ave West Side",
-      "location": {
-        "latitude": 43.81918,
-        "longitude": -79.221189
-      }
+      "station_id": "ttc-stop-14445"
     },
     {
       "id": "14443",
-      "name": "5910 Finch Ave East",
-      "location": {
-        "latitude": 43.81708,
-        "longitude": -79.224083
-      }
+      "station_id": "ttc-stop-14443"
     },
     {
       "id": "14550",
-      "name": "Finch Ave East at Neilson Rd",
-      "location": {
-        "latitude": 43.816521,
-        "longitude": -79.227338
-      }
+      "station_id": "ttc-stop-14550"
     },
     {
       "id": "16700",
-      "name": "Finch Ave East at Finchdene Sq",
-      "location": {
-        "latitude": 43.815531,
-        "longitude": -79.231326
-      }
+      "station_id": "ttc-stop-16700"
     },
     {
       "id": "16368",
-      "name": "Finch Ave East at Tapscott Rd West Side",
-      "location": {
-        "latitude": 43.81414,
-        "longitude": -79.23788
-      }
+      "station_id": "ttc-stop-16368"
     },
     {
       "id": "2562",
-      "name": "5600 Finch Ave East",
-      "location": {
-        "latitude": 43.813699,
-        "longitude": -79.240113
-      }
+      "station_id": "ttc-stop-2562"
     },
     {
       "id": "2526",
-      "name": "Finch Ave East at Markham Rd",
-      "location": {
-        "latitude": 43.813199,
-        "longitude": -79.242764
-      }
+      "station_id": "ttc-stop-2526"
     },
     {
       "id": "11345",
-      "name": "5310 Finch Ave East",
-      "location": {
-        "latitude": 43.811532,
-        "longitude": -79.250495
-      }
+      "station_id": "ttc-stop-11345"
     },
     {
       "id": "2560",
-      "name": "Finch Ave East at Tiffield Rd",
-      "location": {
-        "latitude": 43.811034,
-        "longitude": -79.252626
-      }
+      "station_id": "ttc-stop-2560"
     },
     {
       "id": "2533",
-      "name": "Finch Ave East at Middlefield Rd",
-      "location": {
-        "latitude": 43.810081,
-        "longitude": -79.257463
-      }
+      "station_id": "ttc-stop-2533"
     },
     {
       "id": "2545",
-      "name": "Finch Ave East at Sandhurst Cir (East)",
-      "location": {
-        "latitude": 43.809001,
-        "longitude": -79.262558
-      }
+      "station_id": "ttc-stop-2545"
     },
     {
       "id": "14968",
-      "name": "Finch Ave East at McCowan Rd West Side",
-      "location": {
-        "latitude": 43.807918,
-        "longitude": -79.267454
-      }
+      "station_id": "ttc-stop-14968"
     },
     {
       "id": "2498",
-      "name": "Finch Ave East at Brimley Rd",
-      "location": {
-        "latitude": 43.80588,
-        "longitude": -79.277127
-      }
+      "station_id": "ttc-stop-2498"
     },
     {
       "id": "2535",
-      "name": "Finch Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.803931,
-        "longitude": -79.286077
-      }
+      "station_id": "ttc-stop-2535"
     },
     {
       "id": "2515",
-      "name": "Finch Ave East at Kennedy Rd",
-      "location": {
-        "latitude": 43.801487,
-        "longitude": -79.29616
-      }
+      "station_id": "ttc-stop-2515"
     },
     {
       "id": "2491",
-      "name": "Finch Ave East at Birchmount Rd",
-      "location": {
-        "latitude": 43.799172,
-        "longitude": -79.305756
-      }
+      "station_id": "ttc-stop-2491"
     },
     {
       "id": "2570",
-      "name": "Finch Ave East at Warden Ave",
-      "location": {
-        "latitude": 43.79697,
-        "longitude": -79.315476
-      }
+      "station_id": "ttc-stop-2570"
     },
     {
       "id": "2539",
-      "name": "Finch Ave East at Pharmacy Ave",
-      "location": {
-        "latitude": 43.794498,
-        "longitude": -79.325792
-      }
+      "station_id": "ttc-stop-2539"
     },
     {
       "id": "2566",
-      "name": "Finch Ave East at Victoria Park Ave",
-      "location": {
-        "latitude": 43.793308,
-        "longitude": -79.331145
-      }
+      "station_id": "ttc-stop-2566"
     },
     {
       "id": "2549",
-      "name": "Finch Ave East at Au Large Blvd - Seneca Polytechnic",
-      "location": {
-        "latitude": 43.793985,
-        "longitude": -79.349573
-      }
+      "station_id": "ttc-stop-2549"
     },
     {
       "id": "9617",
-      "name": "Finch Ave East at Don Mills Rd West Side",
-      "location": {
-        "latitude": 43.792602,
-        "longitude": -79.355799
-      }
+      "station_id": "ttc-stop-9617"
     },
     {
       "id": "2519",
-      "name": "Finch Ave East at Leslie St - Old Cummer GO Station",
-      "location": {
-        "latitude": 43.790162,
-        "longitude": -79.369075
-      }
+      "station_id": "ttc-stop-2519"
     },
     {
       "id": "9127",
-      "name": "Finch Ave East at Bayview Ave",
-      "location": {
-        "latitude": 43.785219,
-        "longitude": -79.391751
-      }
+      "station_id": "ttc-stop-9127"
     },
     {
       "id": "2575",
-      "name": "Finch Ave East at Willowdale Ave",
-      "location": {
-        "latitude": 43.781737,
-        "longitude": -79.406965
-      }
+      "station_id": "ttc-stop-2575"
     },
     {
       "id": "14692",
-      "name": "Finch Station",
-      "location": {
-        "latitude": 43.78143,
-        "longitude": -79.415193
-      }
+      "station_id": "ttc-station-finch"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "14104",
-      "next_station": "13907",
-      "value": 0.999,
+      "id": "ttc-bus-939:vehicle-01",
+      "current_station": "13907",
+      "next_station": "14105",
+      "value": 0.003,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-939:vehicle-02",
       "current_station": "14107",
       "next_station": "14982",
-      "value": 0.826,
+      "value": 0.862,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-939:vehicle-03",
       "current_station": "14443",
       "next_station": "14550",
-      "value": 0.873,
+      "value": 0.908,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-939:vehicle-04",
       "current_station": "2526",
       "next_station": "11345",
-      "value": 0.061,
+      "value": 0.081,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-939:vehicle-05",
       "current_station": "2533",
       "next_station": "2545",
-      "value": 0.412,
+      "value": 0.451,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-939:vehicle-06",
       "current_station": "14968",
       "next_station": "2498",
-      "value": 0.871,
+      "value": 0.896,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-939:vehicle-07",
       "current_station": "2535",
       "next_station": "2515",
-      "value": 0.598,
+      "value": 0.627,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-939:vehicle-08",
       "current_station": "2491",
       "next_station": "2570",
-      "value": 0.258,
+      "value": 0.292,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-939:vehicle-09",
       "current_station": "2570",
       "next_station": "2539",
-      "value": 0.87,
+      "value": 0.906,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-939:vehicle-10",
       "current_station": "2566",
       "next_station": "2549",
-      "value": 0.542,
+      "value": 0.566,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-939:vehicle-11",
       "current_station": "9617",
       "next_station": "2519",
-      "value": 0.149,
+      "value": 0.185,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-939:vehicle-12",
       "current_station": "2519",
       "next_station": "9127",
-      "value": 0.226,
+      "value": 0.249,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-939:vehicle-13",
       "current_station": "2519",
       "next_station": "9127",
-      "value": 0.944,
+      "value": 0.969,
       "direction": "to Finch Stn"
     },
     {
-      "id": "vehicle-14",
-      "current_station": "9127",
-      "next_station": "2575",
-      "value": 0.983,
-      "direction": "to Finch Stn"
-    },
-    {
-      "id": "vehicle-15",
+      "id": "ttc-bus-939:vehicle-14",
       "current_station": "2575",
-      "next_station": "9127",
-      "value": 0.017,
+      "next_station": "14692",
+      "value": 0.041,
+      "direction": "to Finch Stn"
+    },
+    {
+      "id": "ttc-bus-939:vehicle-15",
+      "current_station": "14692",
+      "next_station": "2575",
+      "value": 0.959,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-939:vehicle-16",
       "current_station": "9127",
       "next_station": "2519",
-      "value": 0.056,
+      "value": 0.031,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-939:vehicle-17",
       "current_station": "9127",
       "next_station": "2519",
-      "value": 0.774,
+      "value": 0.751,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-bus-939:vehicle-18",
       "current_station": "2519",
       "next_station": "9617",
-      "value": 0.851,
+      "value": 0.815,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-bus-939:vehicle-19",
       "current_station": "2549",
       "next_station": "2566",
-      "value": 0.458,
+      "value": 0.434,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-bus-939:vehicle-20",
       "current_station": "2539",
       "next_station": "2570",
-      "value": 0.13,
+      "value": 0.094,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-21",
+      "id": "ttc-bus-939:vehicle-21",
       "current_station": "2570",
       "next_station": "2491",
-      "value": 0.742,
+      "value": 0.708,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-bus-939:vehicle-22",
       "current_station": "2515",
       "next_station": "2535",
-      "value": 0.402,
+      "value": 0.373,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-23",
+      "id": "ttc-bus-939:vehicle-23",
       "current_station": "2498",
       "next_station": "14968",
-      "value": 0.129,
+      "value": 0.104,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-24",
+      "id": "ttc-bus-939:vehicle-24",
       "current_station": "2545",
       "next_station": "2533",
-      "value": 0.588,
+      "value": 0.549,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-25",
+      "id": "ttc-bus-939:vehicle-25",
       "current_station": "11345",
       "next_station": "2526",
-      "value": 0.939,
+      "value": 0.919,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-26",
+      "id": "ttc-bus-939:vehicle-26",
       "current_station": "14550",
       "next_station": "14443",
-      "value": 0.127,
+      "value": 0.092,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-27",
+      "id": "ttc-bus-939:vehicle-27",
       "current_station": "14982",
       "next_station": "14107",
-      "value": 0.174,
+      "value": 0.138,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     },
     {
-      "id": "vehicle-28",
-      "current_station": "13907",
-      "next_station": "14104",
-      "value": 0.001,
+      "id": "ttc-bus-939:vehicle-28",
+      "current_station": "14105",
+      "next_station": "13907",
+      "value": 0.997,
       "direction": "to Nightstar Rd at Morningside Ave North Side"
     }
   ]

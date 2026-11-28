@@ -9,192 +9,112 @@
   "stops": [
     {
       "id": "1677",
-      "name": "Yorkdale Rd at GO Terminal - Yorkdale Station",
-      "location": {
-        "latitude": 43.72589,
-        "longitude": -79.448763
-      }
+      "station_id": "ttc-stop-1677"
     },
     {
       "id": "985",
-      "name": "Dufferin St at Jane Osler Blvd - Yorkdale Shopping Centre",
-      "location": {
-        "latitude": 43.725083,
-        "longitude": -79.456993
-      }
+      "station_id": "ttc-stop-985"
     },
     {
       "id": "613",
-      "name": "Bridgeland Ave at Dufferin St West Side",
-      "location": {
-        "latitude": 43.727162,
-        "longitude": -79.45834
-      }
+      "station_id": "ttc-stop-613"
     },
     {
       "id": "604",
-      "name": "100 Bridgeland Ave",
-      "location": {
-        "latitude": 43.726123,
-        "longitude": -79.461156
-      }
+      "station_id": "ttc-stop-604"
     },
     {
       "id": "606",
-      "name": "150 Bridgeland Ave",
-      "location": {
-        "latitude": 43.725465,
-        "longitude": -79.464062
-      }
+      "station_id": "ttc-stop-606"
     },
     {
       "id": "610",
-      "name": "240 Bridgeland Ave",
-      "location": {
-        "latitude": 43.724511,
-        "longitude": -79.468281
-      }
+      "station_id": "ttc-stop-610"
     },
     {
       "id": "705",
-      "name": "Caledonia Rd at Bridgeland Ave South Side",
-      "location": {
-        "latitude": 43.723356,
-        "longitude": -79.469773
-      }
+      "station_id": "ttc-stop-705"
     },
     {
       "id": "709",
-      "name": "Caledonia Rd at Cartwright Ave",
-      "location": {
-        "latitude": 43.721696,
-        "longitude": -79.469256
-      }
+      "station_id": "ttc-stop-709"
     },
     {
       "id": "702",
-      "name": "Caledonia Rd at Bentworth Ave",
-      "location": {
-        "latitude": 43.719708,
-        "longitude": -79.468754
-      }
+      "station_id": "ttc-stop-702"
     },
     {
       "id": "736",
-      "name": "Caledonia Rd at Orfus Rd South Side",
-      "location": {
-        "latitude": 43.717344,
-        "longitude": -79.468129
-      }
+      "station_id": "ttc-stop-736"
     },
     {
       "id": "732",
-      "name": "Caledonia Rd at Leswyn Rd",
-      "location": {
-        "latitude": 43.7159,
-        "longitude": -79.467783
-      }
+      "station_id": "ttc-stop-732"
     },
     {
       "id": "730",
-      "name": "Caledonia Rd at Lawrence Ave West",
-      "location": {
-        "latitude": 43.711656,
-        "longitude": -79.466725
-      }
+      "station_id": "ttc-stop-730"
     },
     {
       "id": "738",
-      "name": "Caledonia Rd at Playfair Ave",
-      "location": {
-        "latitude": 43.708349,
-        "longitude": -79.465873
-      }
+      "station_id": "ttc-stop-738"
     },
     {
       "id": "720",
-      "name": "Caledonia Rd at Glengrove Ave",
-      "location": {
-        "latitude": 43.706807,
-        "longitude": -79.465457
-      }
+      "station_id": "ttc-stop-720"
     },
     {
       "id": "718",
-      "name": "Caledonia Rd at Glencairn Ave",
-      "location": {
-        "latitude": 43.704857,
-        "longitude": -79.464897
-      }
+      "station_id": "ttc-stop-718"
     },
     {
       "id": "739",
-      "name": "Caledonia Rd at Raitherm Rd South Side",
-      "location": {
-        "latitude": 43.701623,
-        "longitude": -79.46431
-      }
+      "station_id": "ttc-stop-739"
     },
     {
       "id": "711",
-      "name": "Caledonia Rd at Castlefield Ave",
-      "location": {
-        "latitude": 43.698567,
-        "longitude": -79.463624
-      }
+      "station_id": "ttc-stop-711"
     },
     {
       "id": "704",
-      "name": "Caledonia Rd at Bowie Ave",
-      "location": {
-        "latitude": 43.695042,
-        "longitude": -79.462882
-      }
+      "station_id": "ttc-stop-704"
     },
     {
       "id": "716",
-      "name": "Caledonia Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.693187,
-        "longitude": -79.462242
-      }
+      "station_id": "ttc-stop-716"
     },
     {
       "id": "16599",
-      "name": "Caledonia Station",
-      "location": {
-        "latitude": 43.692295,
-        "longitude": -79.465057
-      }
+      "station_id": "ttc-station-caledonia"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-18:vehicle-01",
       "current_station": "604",
       "next_station": "606",
-      "value": 0.922,
+      "value": 0.969,
       "direction": "to Caledonia Station via Bridgeland"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-18:vehicle-02",
       "current_station": "718",
       "next_station": "739",
-      "value": 0.443,
+      "value": 0.537,
       "direction": "to Caledonia Station via Bridgeland"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-18:vehicle-03",
       "current_station": "739",
       "next_station": "718",
-      "value": 0.557,
+      "value": 0.463,
       "direction": "to Yorkdale Rd at GO Terminal - Yorkdale Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-18:vehicle-04",
       "current_station": "606",
       "next_station": "604",
-      "value": 0.078,
+      "value": 0.031,
       "direction": "to Yorkdale Rd at GO Terminal - Yorkdale Station"
     }
   ]

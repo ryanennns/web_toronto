@@ -9,194 +9,134 @@
   "stops": [
     {
       "id": "14976",
-      "name": "Victoria Park Station",
-      "location": {
-        "latitude": 43.694411,
-        "longitude": -79.289249
-      }
+      "station_id": "ttc-station-victoria-park"
     },
     {
       "id": "8505",
-      "name": "Victoria Park Ave at St Clair Ave East",
-      "location": {
-        "latitude": 43.708618,
-        "longitude": -79.295766
-      }
+      "station_id": "ttc-stop-8504"
     },
     {
       "id": "8455",
-      "name": "Victoria Park Ave at Eglinton Sq",
-      "location": {
-        "latitude": 43.722771,
-        "longitude": -79.30171
-      }
+      "station_id": "ttc-stop-8455"
     },
     {
       "id": "6152",
-      "name": "Victoria Park Ave at Eglinton Ave East North Side",
-      "location": {
-        "latitude": 43.725366,
-        "longitude": -79.302758
-      }
+      "station_id": "ttc-stop-6152"
     },
     {
       "id": "8475",
-      "name": "Victoria Park Ave at Lawrence Ave East",
-      "location": {
-        "latitude": 43.741755,
-        "longitude": -79.309523
-      }
+      "station_id": "ttc-stop-8475"
     },
     {
       "id": "14271",
-      "name": "Victoria Park Ave at Rowena Dr",
-      "location": {
-        "latitude": 43.751403,
-        "longitude": -79.312873
-      }
+      "station_id": "ttc-stop-14271"
     },
     {
       "id": "8456",
-      "name": "Victoria Park Ave at Ellesmere Rd North Side",
-      "location": {
-        "latitude": 43.758242,
-        "longitude": -79.315211
-      }
+      "station_id": "ttc-stop-8456"
     },
     {
       "id": "7416",
-      "name": "Victoria Park Ave at Pachino Blvd North Side",
-      "location": {
-        "latitude": 43.76253,
-        "longitude": -79.317161
-      }
+      "station_id": "ttc-stop-7416"
     },
     {
       "id": "8481",
-      "name": "Victoria Park Ave at Meadowacres Dr",
-      "location": {
-        "latitude": 43.771798,
-        "longitude": -79.321251
-      }
+      "station_id": "ttc-stop-8481"
     },
     {
       "id": "8497",
-      "name": "Victoria Park Ave at Sheppard Ave East",
-      "location": {
-        "latitude": 43.775084,
-        "longitude": -79.322721
-      }
+      "station_id": "ttc-stop-8497"
     },
     {
       "id": "8460",
-      "name": "Victoria Park Ave at Finch Ave East",
-      "location": {
-        "latitude": 43.792931,
-        "longitude": -79.33113
-      }
+      "station_id": "ttc-stop-8460"
     },
     {
       "id": "8480",
-      "name": "Victoria Park Ave at McNicoll Ave",
-      "location": {
-        "latitude": 43.803897,
-        "longitude": -79.336067
-      }
+      "station_id": "ttc-stop-8479"
     },
     {
       "id": "8464",
-      "name": "Victoria Park Ave at Gordon Baker Rd",
-      "location": {
-        "latitude": 43.810295,
-        "longitude": -79.338919
-      }
+      "station_id": "ttc-stop-8464"
     },
     {
       "id": "8511",
-      "name": "Victoria Park Ave at Steeles Ave East",
-      "location": {
-        "latitude": 43.815312,
-        "longitude": -79.341009
-      }
+      "station_id": "ttc-stop-8511"
     },
     {
       "id": "7946",
-      "name": "Victoria Park Ave Loop at Steeles Ave East",
-      "location": {
-        "latitude": 43.81662,
-        "longitude": -79.341413
-      }
+      "station_id": "ttc-stop-7946"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-924:vehicle-01",
       "current_station": "14976",
       "next_station": "8505",
-      "value": 0.855,
+      "value": 0.843,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-924:vehicle-02",
       "current_station": "6152",
       "next_station": "8475",
-      "value": 0.346,
+      "value": 0.357,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-924:vehicle-03",
       "current_station": "14271",
       "next_station": "8456",
-      "value": 0.632,
+      "value": 0.652,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-924:vehicle-04",
       "current_station": "8497",
       "next_station": "8460",
-      "value": 0.281,
+      "value": 0.286,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-924:vehicle-05",
       "current_station": "8480",
       "next_station": "8464",
-      "value": 0.075,
+      "value": 0.018,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-924:vehicle-06",
       "current_station": "8464",
       "next_station": "8480",
-      "value": 0.925,
+      "value": 0.982,
       "direction": "to Victoria Park Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-924:vehicle-07",
       "current_station": "8460",
       "next_station": "8497",
-      "value": 0.719,
+      "value": 0.714,
       "direction": "to Victoria Park Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-924:vehicle-08",
       "current_station": "8456",
       "next_station": "14271",
-      "value": 0.368,
+      "value": 0.348,
       "direction": "to Victoria Park Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-924:vehicle-09",
       "current_station": "8475",
       "next_station": "6152",
-      "value": 0.654,
+      "value": 0.643,
       "direction": "to Victoria Park Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-924:vehicle-10",
       "current_station": "8505",
       "next_station": "14976",
-      "value": 0.145,
+      "value": 0.157,
       "direction": "to Victoria Park Station"
     }
   ]

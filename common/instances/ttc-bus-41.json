@@ -9,595 +9,359 @@
   "stops": [
     {
       "id": "15580",
-      "name": "Pioneer Village Station",
-      "location": {
-        "latitude": 43.776839,
-        "longitude": -79.508835
-      }
+      "station_id": "ttc-station-pioneer-village"
     },
     {
       "id": "7766",
-      "name": "230 Ian MacDonald Blvd",
-      "location": {
-        "latitude": 43.775944,
-        "longitude": -79.507154
-      }
+      "station_id": "ttc-stop-7766"
     },
     {
       "id": "7764",
-      "name": "Ian MacDonald Blvd at Founders Rd East Side",
-      "location": {
-        "latitude": 43.777657,
-        "longitude": -79.50285
-      }
+      "station_id": "ttc-stop-7764"
     },
     {
       "id": "11940",
-      "name": "Ian MacDonald Blvd at The Chimneystack Rd",
-      "location": {
-        "latitude": 43.776417,
-        "longitude": -79.500781
-      }
+      "station_id": "ttc-stop-11940"
     },
     {
       "id": "12193",
-      "name": "The Pond Rd at Ian MacDonald Blvd West Side",
-      "location": {
-        "latitude": 43.77063,
-        "longitude": -79.499806
-      }
+      "station_id": "ttc-stop-12193"
     },
     {
       "id": "7992",
-      "name": "Sentinel Rd at The Pond Rd South Side",
-      "location": {
-        "latitude": 43.76938,
-        "longitude": -79.5024
-      }
+      "station_id": "ttc-stop-7992"
     },
     {
       "id": "15130",
-      "name": "Sentinel Rd at Cook Rd",
-      "location": {
-        "latitude": 43.767142,
-        "longitude": -79.501342
-      }
+      "station_id": "ttc-stop-14284"
     },
     {
       "id": "14845",
-      "name": "Murray Ross Pkwy at Sentinel Rd East Side",
-      "location": {
-        "latitude": 43.764927,
-        "longitude": -79.500283
-      }
+      "station_id": "ttc-stop-14845"
     },
     {
       "id": "14861",
-      "name": "Murray Ross Pkwy at Haynes Ave East Side",
-      "location": {
-        "latitude": 43.765533,
-        "longitude": -79.497545
-      }
+      "station_id": "ttc-stop-14861"
     },
     {
       "id": "16238",
-      "name": "Murray Ross Pkwy at Columbia Gate",
-      "location": {
-        "latitude": 43.766223,
-        "longitude": -79.494362
-      }
+      "station_id": "ttc-stop-16238"
     },
     {
       "id": "3995",
-      "name": "Keele St at Four Winds Dr",
-      "location": {
-        "latitude": 43.765884,
-        "longitude": -79.491793
-      }
+      "station_id": "ttc-stop-3995"
     },
     {
       "id": "11321",
-      "name": "Keele St at Finch Ave West - Finch West Station",
-      "location": {
-        "latitude": 43.763952,
-        "longitude": -79.491402
-      }
+      "station_id": "ttc-stop-11321"
     },
     {
       "id": "10755",
-      "name": "Keele St at Toro Rd",
-      "location": {
-        "latitude": 43.75995,
-        "longitude": -79.490202
-      }
+      "station_id": "ttc-stop-4043"
     },
     {
       "id": "9148",
-      "name": "Keele St at Broadoaks Dr",
-      "location": {
-        "latitude": 43.757567,
-        "longitude": -79.48964
-      }
+      "station_id": "ttc-stop-3959"
     },
     {
       "id": "4036",
-      "name": "Keele St at St Regis Cres",
-      "location": {
-        "latitude": 43.754632,
-        "longitude": -79.488881
-      }
+      "station_id": "ttc-stop-4036"
     },
     {
       "id": "3997",
-      "name": "Keele St at Grandravine Dr",
-      "location": {
-        "latitude": 43.752257,
-        "longitude": -79.488314
-      }
+      "station_id": "ttc-stop-3997"
     },
     {
       "id": "7885",
-      "name": "Keele St at Dovehouse Ave South Side",
-      "location": {
-        "latitude": 43.749356,
-        "longitude": -79.487633
-      }
+      "station_id": "ttc-stop-7885"
     },
     {
       "id": "9153",
-      "name": "3400 Keele St",
-      "location": {
-        "latitude": 43.747616,
-        "longitude": -79.487209
-      }
+      "station_id": "ttc-stop-9153"
     },
     {
       "id": "4030",
-      "name": "Keele St at Sheppard Ave West South Side",
-      "location": {
-        "latitude": 43.744425,
-        "longitude": -79.486485
-      }
+      "station_id": "ttc-stop-4030"
     },
     {
       "id": "4052",
-      "name": "Keele St at Wycombe Rd",
-      "location": {
-        "latitude": 43.742981,
-        "longitude": -79.48611
-      }
+      "station_id": "ttc-stop-4051"
     },
     {
       "id": "3976",
-      "name": "Keele St at Diana Dr South Side",
-      "location": {
-        "latitude": 43.740824,
-        "longitude": -79.48559
-      }
+      "station_id": "ttc-stop-3976"
     },
     {
       "id": "16132",
-      "name": "Keele St at Whitburn Cres South Side",
-      "location": {
-        "latitude": 43.736581,
-        "longitude": -79.484577
-      }
+      "station_id": "ttc-stop-16132"
     },
     {
       "id": "3964",
-      "name": "Keele St at Calvington Dr South Side",
-      "location": {
-        "latitude": 43.733145,
-        "longitude": -79.483707
-      }
+      "station_id": "ttc-stop-3964"
     },
     {
       "id": "9801",
-      "name": "Keele St at Tilbury Dr",
-      "location": {
-        "latitude": 43.730459,
-        "longitude": -79.483066
-      }
+      "station_id": "ttc-stop-9801"
     },
     {
       "id": "9880",
-      "name": "Keele St at Victory Dr",
-      "location": {
-        "latitude": 43.728712,
-        "longitude": -79.482637
-      }
+      "station_id": "ttc-stop-9880"
     },
     {
       "id": "4049",
-      "name": "Keele St at Wilson Ave South Side",
-      "location": {
-        "latitude": 43.726047,
-        "longitude": -79.48212
-      }
+      "station_id": "ttc-stop-4049"
     },
     {
       "id": "3983",
-      "name": "Keele St at Sir William Hearst Ave",
-      "location": {
-        "latitude": 43.724529,
-        "longitude": -79.48185
-      }
+      "station_id": "ttc-stop-3983"
     },
     {
       "id": "3987",
-      "name": "Keele St at Falstaff Ave South Side",
-      "location": {
-        "latitude": 43.720257,
-        "longitude": -79.480793
-      }
+      "station_id": "ttc-stop-3987"
     },
     {
       "id": "4026",
-      "name": "Keele St at Rustic Rd",
-      "location": {
-        "latitude": 43.717967,
-        "longitude": -79.480244
-      }
+      "station_id": "ttc-stop-4025"
     },
     {
       "id": "4011",
-      "name": "Keele St at Maple Leaf Dr",
-      "location": {
-        "latitude": 43.714888,
-        "longitude": -79.479565
-      }
+      "station_id": "ttc-stop-4010"
     },
     {
       "id": "4016",
-      "name": "Keele St at North Park Dr",
-      "location": {
-        "latitude": 43.711163,
-        "longitude": -79.478741
-      }
+      "station_id": "ttc-stop-4016"
     },
     {
       "id": "9152",
-      "name": "Keele St at Lawrence Ave West",
-      "location": {
-        "latitude": 43.708825,
-        "longitude": -79.478254
-      }
+      "station_id": "ttc-stop-9152"
     },
     {
       "id": "3972",
-      "name": "Keele St at Colville Rd",
-      "location": {
-        "latitude": 43.706337,
-        "longitude": -79.477644
-      }
+      "station_id": "ttc-stop-3972"
     },
     {
       "id": "3953",
-      "name": "Keele St at Arrowsmith Ave",
-      "location": {
-        "latitude": 43.704338,
-        "longitude": -79.477212
-      }
+      "station_id": "ttc-stop-3953"
     },
     {
       "id": "3993",
-      "name": "Keele St at Flamborough Dr",
-      "location": {
-        "latitude": 43.703006,
-        "longitude": -79.476876
-      }
+      "station_id": "ttc-stop-3993"
     },
     {
       "id": "3999",
-      "name": "Keele St at Gulliver Rd",
-      "location": {
-        "latitude": 43.699667,
-        "longitude": -79.476145
-      }
+      "station_id": "ttc-stop-3999"
     },
     {
       "id": "3998",
-      "name": "Keele St at Greenbrook Dr South Side",
-      "location": {
-        "latitude": 43.696813,
-        "longitude": -79.475456
-      }
+      "station_id": "ttc-stop-3998"
     },
     {
       "id": "3970",
-      "name": "Keele St at Clearview Heights South Side",
-      "location": {
-        "latitude": 43.693687,
-        "longitude": -79.474736
-      }
+      "station_id": "ttc-stop-3970"
     },
     {
       "id": "15994",
-      "name": "Trethewey Dr at Eglinton Ave West",
-      "location": {
-        "latitude": 43.690333,
-        "longitude": -79.475237
-      }
+      "station_id": "ttc-stop-15994"
     },
     {
       "id": "4058",
-      "name": "Keele St at Ypres Rd",
-      "location": {
-        "latitude": 43.687533,
-        "longitude": -79.47402
-      }
+      "station_id": "ttc-stop-4057"
     },
     {
       "id": "3979",
-      "name": "Keele St at Donald Ave",
-      "location": {
-        "latitude": 43.684989,
-        "longitude": -79.47293
-      }
+      "station_id": "ttc-stop-3978"
     },
     {
       "id": "14867",
-      "name": "Keele St at Rogers Rd",
-      "location": {
-        "latitude": 43.682269,
-        "longitude": -79.471749
-      }
+      "station_id": "ttc-stop-14867"
     },
     {
       "id": "11588",
-      "name": "Rogers Rd at Bicknell Ave",
-      "location": {
-        "latitude": 43.682014,
-        "longitude": -79.473592
-      }
+      "station_id": "ttc-stop-11588"
     },
     {
       "id": "14866",
-      "name": "Weston Rd at Avon Cres",
-      "location": {
-        "latitude": 43.68111,
-        "longitude": -79.476373
-      }
+      "station_id": "ttc-stop-14866"
     },
     {
       "id": "8765",
-      "name": "Weston Rd at Seneca Ave",
-      "location": {
-        "latitude": 43.680368,
-        "longitude": -79.475653
-      }
+      "station_id": "ttc-stop-8765"
     },
     {
       "id": "8750",
-      "name": "Weston Rd at Northland Ave",
-      "location": {
-        "latitude": 43.678973,
-        "longitude": -79.474256
-      }
+      "station_id": "ttc-stop-8750"
     },
     {
       "id": "8749",
-      "name": "Weston Rd at McCormack St",
-      "location": {
-        "latitude": 43.677281,
-        "longitude": -79.472119
-      }
+      "station_id": "ttc-stop-8749"
     },
     {
       "id": "11069",
-      "name": "Weston Rd at Gunns Rd South Side",
-      "location": {
-        "latitude": 43.675541,
-        "longitude": -79.470205
-      }
+      "station_id": "ttc-stop-11069"
     },
     {
       "id": "14434",
-      "name": "Weston Rd at Birdstone Cres (North)",
-      "location": {
-        "latitude": 43.674271,
-        "longitude": -79.469585
-      }
+      "station_id": "ttc-stop-14434"
     },
     {
       "id": "15750",
-      "name": "Weston Rd at St Clair Ave West",
-      "location": {
-        "latitude": 43.672671,
-        "longitude": -79.467774
-      }
+      "station_id": "ttc-stop-15750"
     },
     {
       "id": "7902",
-      "name": "Keele St at West Toronto St",
-      "location": {
-        "latitude": 43.670163,
-        "longitude": -79.466669
-      }
+      "station_id": "ttc-stop-7901"
     },
     {
       "id": "7894",
-      "name": "Keele St at Junction Rd",
-      "location": {
-        "latitude": 43.667947,
-        "longitude": -79.46573
-      }
+      "station_id": "ttc-stop-7893"
     },
     {
       "id": "7887",
-      "name": "Keele St at Dundas St West South Side",
-      "location": {
-        "latitude": 43.665088,
-        "longitude": -79.464501
-      }
+      "station_id": "ttc-stop-7887"
     },
     {
       "id": "7883",
-      "name": "Keele St at Annette St",
-      "location": {
-        "latitude": 43.663862,
-        "longitude": -79.464024
-      }
+      "station_id": "ttc-stop-7883"
     },
     {
       "id": "7892",
-      "name": "Keele St at Humberside Ave",
-      "location": {
-        "latitude": 43.661716,
-        "longitude": -79.463068
-      }
+      "station_id": "ttc-stop-7891"
     },
     {
       "id": "7890",
-      "name": "Keele St at Hillsview Ave",
-      "location": {
-        "latitude": 43.660394,
-        "longitude": -79.46249
-      }
+      "station_id": "ttc-stop-7890"
     },
     {
       "id": "7889",
-      "name": "Keele St at Glenlake Ave",
-      "location": {
-        "latitude": 43.658499,
-        "longitude": -79.461695
-      }
+      "station_id": "ttc-stop-7888"
     },
     {
       "id": "15431",
-      "name": "66 Keele St",
-      "location": {
-        "latitude": 43.656422,
-        "longitude": -79.460834
-      }
+      "station_id": "ttc-stop-15431"
     },
     {
       "id": "14705",
-      "name": "Keele Station",
-      "location": {
-        "latitude": 43.655427,
-        "longitude": -79.459586
-      }
+      "station_id": "ttc-station-keele"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-41:vehicle-01",
       "current_station": "11940",
       "next_station": "12193",
-      "value": 0.249,
+      "value": 0.204,
       "direction": "to Keele Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-41:vehicle-02",
       "current_station": "16238",
       "next_station": "3995",
-      "value": 0.584,
+      "value": 0.444,
       "direction": "to Keele Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-41:vehicle-03",
       "current_station": "3997",
       "next_station": "7885",
-      "value": 0.768,
+      "value": 0.679,
       "direction": "to Keele Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-41:vehicle-04",
       "current_station": "16132",
       "next_station": "3964",
-      "value": 0.932,
+      "value": 0.856,
       "direction": "to Keele Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-41:vehicle-05",
       "current_station": "4026",
       "next_station": "4011",
-      "value": 0.411,
+      "value": 0.264,
       "direction": "to Keele Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-41:vehicle-06",
       "current_station": "3993",
       "next_station": "3999",
-      "value": 0.896,
+      "value": 0.823,
       "direction": "to Keele Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-41:vehicle-07",
       "current_station": "3979",
       "next_station": "14867",
-      "value": 0.531,
+      "value": 0.405,
       "direction": "to Keele Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-41:vehicle-08",
       "current_station": "15750",
       "next_station": "7902",
-      "value": 0.55,
+      "value": 0.415,
       "direction": "to Keele Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-41:vehicle-09",
       "current_station": "14705",
       "next_station": "15431",
       "value": 0.0,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-41:vehicle-10",
       "current_station": "7902",
       "next_station": "15750",
-      "value": 0.45,
+      "value": 0.585,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-41:vehicle-11",
       "current_station": "14867",
       "next_station": "3979",
-      "value": 0.469,
+      "value": 0.595,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-41:vehicle-12",
       "current_station": "3999",
       "next_station": "3993",
-      "value": 0.104,
+      "value": 0.177,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-41:vehicle-13",
       "current_station": "4011",
       "next_station": "4026",
-      "value": 0.589,
+      "value": 0.736,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-41:vehicle-14",
       "current_station": "3964",
       "next_station": "16132",
-      "value": 0.068,
+      "value": 0.144,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-41:vehicle-15",
       "current_station": "7885",
       "next_station": "3997",
-      "value": 0.232,
+      "value": 0.321,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-41:vehicle-16",
       "current_station": "3995",
       "next_station": "16238",
-      "value": 0.416,
+      "value": 0.556,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-41:vehicle-17",
       "current_station": "12193",
       "next_station": "11940",
-      "value": 0.751,
+      "value": 0.796,
       "direction": "to Pioneer Village Station"
     }
   ]

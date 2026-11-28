@@ -9,519 +9,267 @@
   "stops": [
     {
       "id": "3543",
-      "name": "Eighth St at Lake Shore Blvd West North Side",
-      "location": {
-        "latitude": 43.60078,
-        "longitude": -79.506431
-      }
+      "station_id": "ttc-stop-3543"
     },
     {
       "id": "11506",
-      "name": "Eighth St at Birmingham St",
-      "location": {
-        "latitude": 43.602795,
-        "longitude": -79.507259
-      }
+      "station_id": "ttc-stop-11506"
     },
     {
       "id": "3769",
-      "name": "Islington Ave at Birmingham St North Side",
-      "location": {
-        "latitude": 43.603813,
-        "longitude": -79.506396
-      }
+      "station_id": "ttc-stop-3769"
     },
     {
       "id": "3821",
-      "name": "Islington Ave at New Toronto St",
-      "location": {
-        "latitude": 43.60655,
-        "longitude": -79.506452
-      }
+      "station_id": "ttc-stop-3821"
     },
     {
       "id": "3804",
-      "name": "Islington Ave at Judson St North Side",
-      "location": {
-        "latitude": 43.614039,
-        "longitude": -79.508392
-      }
+      "station_id": "ttc-stop-3804"
     },
     {
       "id": "13922",
-      "name": "791 Islington Ave",
-      "location": {
-        "latitude": 43.616802,
-        "longitude": -79.510286
-      }
+      "station_id": "ttc-stop-13922"
     },
     {
       "id": "3787",
-      "name": "Islington Ave at Evans Ave",
-      "location": {
-        "latitude": 43.618201,
-        "longitude": -79.510979
-      }
+      "station_id": "ttc-stop-3787"
     },
     {
       "id": "2728",
-      "name": "Islington Ave at The Queensway North Side",
-      "location": {
-        "latitude": 43.624047,
-        "longitude": -79.514742
-      }
+      "station_id": "ttc-stop-2728"
     },
     {
       "id": "2714",
-      "name": "Islington Ave at Athol Ave",
-      "location": {
-        "latitude": 43.626717,
-        "longitude": -79.51594
-      }
+      "station_id": "ttc-stop-2714"
     },
     {
       "id": "2713",
-      "name": "Islington Ave at Ambleside Ave",
-      "location": {
-        "latitude": 43.629214,
-        "longitude": -79.51696
-      }
+      "station_id": "ttc-stop-2713"
     },
     {
       "id": "3849",
-      "name": "Islington Ave at Titan Rd",
-      "location": {
-        "latitude": 43.630726,
-        "longitude": -79.51757
-      }
+      "station_id": "ttc-stop-3849"
     },
     {
       "id": "2726",
-      "name": "Islington Ave at Norseman St",
-      "location": {
-        "latitude": 43.634118,
-        "longitude": -79.51889
-      }
+      "station_id": "ttc-stop-2726"
     },
     {
       "id": "2730",
-      "name": "Islington Ave at Saybrook Ave",
-      "location": {
-        "latitude": 43.636325,
-        "longitude": -79.519856
-      }
+      "station_id": "ttc-stop-2730"
     },
     {
       "id": "2718",
-      "name": "Islington Ave at Bering Ave North Side",
-      "location": {
-        "latitude": 43.639611,
-        "longitude": -79.521176
-      }
+      "station_id": "ttc-stop-2718"
     },
     {
       "id": "2733",
-      "name": "Islington Ave at Van Dusen Blvd",
-      "location": {
-        "latitude": 43.641412,
-        "longitude": -79.521938
-      }
+      "station_id": "ttc-stop-2733"
     },
     {
       "id": "13363",
-      "name": "Islington Ave at Bloor St West",
-      "location": {
-        "latitude": 43.644497,
-        "longitude": -79.523193
-      }
+      "station_id": "ttc-stop-13363"
     },
     {
       "id": "9901",
-      "name": "Islington Ave at Bloor St West North Side",
-      "location": {
-        "latitude": 43.64541,
-        "longitude": -79.523592
-      }
+      "station_id": "ttc-stop-9901"
     },
     {
       "id": "3775",
-      "name": "Islington Ave at Cordova Ave North Side",
-      "location": {
-        "latitude": 43.648767,
-        "longitude": -79.525097
-      }
+      "station_id": "ttc-stop-3775"
     },
     {
       "id": "3780",
-      "name": "Islington Ave at Dundas St West",
-      "location": {
-        "latitude": 43.651252,
-        "longitude": -79.526155
-      }
+      "station_id": "ttc-stop-3780"
     },
     {
       "id": "3773",
-      "name": "Islington Ave at Chestnut Hills Cres",
-      "location": {
-        "latitude": 43.653052,
-        "longitude": -79.527003
-      }
+      "station_id": "ttc-stop-3773"
     },
     {
       "id": "3788",
-      "name": "Islington Ave at Fairway Rd North Side",
-      "location": {
-        "latitude": 43.655037,
-        "longitude": -79.527877
-      }
+      "station_id": "ttc-stop-3788"
     },
     {
       "id": "3793",
-      "name": "Islington Ave at Finchley Rd",
-      "location": {
-        "latitude": 43.656734,
-        "longitude": -79.528602
-      }
+      "station_id": "ttc-stop-3793"
     },
     {
       "id": "3801",
-      "name": "Islington Ave at Hilldowntree Rd",
-      "location": {
-        "latitude": 43.659199,
-        "longitude": -79.529676
-      }
+      "station_id": "ttc-stop-3801"
     },
     {
       "id": "3829",
-      "name": "Islington Ave at Rathburn Rd",
-      "location": {
-        "latitude": 43.662257,
-        "longitude": -79.530948
-      }
+      "station_id": "ttc-stop-3829"
     },
     {
       "id": "1162",
-      "name": "Islington Ave at Anglesey Blvd",
-      "location": {
-        "latitude": 43.66386,
-        "longitude": -79.531702
-      }
+      "station_id": "ttc-stop-1162"
     },
     {
       "id": "3760",
-      "name": "Islington Ave at Aylesbury Rd",
-      "location": {
-        "latitude": 43.666259,
-        "longitude": -79.532744
-      }
+      "station_id": "ttc-stop-3760"
     },
     {
       "id": "3808",
-      "name": "Islington Ave at The Kingsway North Side",
-      "location": {
-        "latitude": 43.668756,
-        "longitude": -79.533874
-      }
+      "station_id": "ttc-stop-3808"
     },
     {
       "id": "3833",
-      "name": "Islington Ave at Ridgevalley Cres North Side",
-      "location": {
-        "latitude": 43.67211,
-        "longitude": -79.535377
-      }
+      "station_id": "ttc-stop-3833"
     },
     {
       "id": "3825",
-      "name": "Islington Ave at Poplar Heights Dr",
-      "location": {
-        "latitude": 43.675562,
-        "longitude": -79.536919
-      }
+      "station_id": "ttc-stop-3825"
     },
     {
       "id": "3782",
-      "name": "Islington Ave at Eglinton Ave West",
-      "location": {
-        "latitude": 43.67969,
-        "longitude": -79.538744
-      }
+      "station_id": "ttc-stop-3782"
     },
     {
       "id": "3845",
-      "name": "Islington Ave at Summitcrest Dr",
-      "location": {
-        "latitude": 43.683125,
-        "longitude": -79.54029
-      }
+      "station_id": "ttc-stop-3845"
     },
     {
       "id": "3776",
-      "name": "Islington Ave at Deerfoot Rd",
-      "location": {
-        "latitude": 43.685138,
-        "longitude": -79.541182
-      }
+      "station_id": "ttc-stop-3776"
     },
     {
       "id": "3854",
-      "name": "Islington Ave at The Westway",
-      "location": {
-        "latitude": 43.688485,
-        "longitude": -79.542629
-      }
+      "station_id": "ttc-stop-3854"
     },
     {
       "id": "3855",
-      "name": "Islington Ave at Winnipeg Rd",
-      "location": {
-        "latitude": 43.692368,
-        "longitude": -79.544377
-      }
+      "station_id": "ttc-stop-3855"
     },
     {
       "id": "3777",
-      "name": "Islington Ave at Dixon Rd",
-      "location": {
-        "latitude": 43.696716,
-        "longitude": -79.546347
-      }
+      "station_id": "ttc-stop-3777"
     },
     {
       "id": "3806",
-      "name": "Islington Ave at Kingsview Blvd",
-      "location": {
-        "latitude": 43.699602,
-        "longitude": -79.547712
-      }
+      "station_id": "ttc-stop-3806"
     },
     {
       "id": "3840",
-      "name": "Islington Ave at St Andrews Blvd",
-      "location": {
-        "latitude": 43.701229,
-        "longitude": -79.548498
-      }
+      "station_id": "ttc-stop-3840"
     },
     {
       "id": "3841",
-      "name": "Islington Ave at St Georges Blvd",
-      "location": {
-        "latitude": 43.703263,
-        "longitude": -79.54944
-      }
+      "station_id": "ttc-stop-3841"
     },
     {
       "id": "3815",
-      "name": "Islington Ave at Monogram Pl",
-      "location": {
-        "latitude": 43.70478,
-        "longitude": -79.550106
-      }
+      "station_id": "ttc-stop-3815"
     },
     {
       "id": "9509",
-      "name": "Islington Ave at Resources Rd North Side",
-      "location": {
-        "latitude": 43.708432,
-        "longitude": -79.551717
-      }
+      "station_id": "ttc-stop-9509"
     },
     {
       "id": "3755",
-      "name": "Islington Ave at Allenby Ave",
-      "location": {
-        "latitude": 43.711273,
-        "longitude": -79.553078
-      }
+      "station_id": "ttc-stop-3755"
     },
     {
       "id": "14120",
-      "name": "Islington Ave at Rexdale Blvd North Side",
-      "location": {
-        "latitude": 43.715356,
-        "longitude": -79.555092
-      }
+      "station_id": "ttc-stop-14120"
     },
     {
       "id": "3767",
-      "name": "Islington Ave at Bergamot Ave",
-      "location": {
-        "latitude": 43.716748,
-        "longitude": -79.555736
-      }
+      "station_id": "ttc-stop-3767"
     },
     {
       "id": "3813",
-      "name": "Islington Ave at Leduc Dr North Side",
-      "location": {
-        "latitude": 43.718689,
-        "longitude": -79.556614
-      }
+      "station_id": "ttc-stop-3813"
     },
     {
       "id": "3797",
-      "name": "Islington Ave at Golfdown Dr",
-      "location": {
-        "latitude": 43.720786,
-        "longitude": -79.557601
-      }
+      "station_id": "ttc-stop-3797"
     },
     {
       "id": "3785",
-      "name": "Islington Ave at Elmhurst Dr",
-      "location": {
-        "latitude": 43.723031,
-        "longitude": -79.558639
-      }
+      "station_id": "ttc-stop-3785"
     },
     {
       "id": "3750",
-      "name": "Islington Ave at Gosfield Gate",
-      "location": {
-        "latitude": 43.725737,
-        "longitude": -79.559925
-      }
+      "station_id": "ttc-stop-3750"
     },
     {
       "id": "3795",
-      "name": "Islington Ave at Fordwich Cres",
-      "location": {
-        "latitude": 43.726961,
-        "longitude": -79.560498
-      }
+      "station_id": "ttc-stop-3795"
     },
     {
       "id": "3762",
-      "name": "Islington Ave at Barker Ave",
-      "location": {
-        "latitude": 43.73177,
-        "longitude": -79.562725
-      }
+      "station_id": "ttc-stop-3762"
     },
     {
       "id": "3836",
-      "name": "Islington Ave at Sandhill Dr North Side",
-      "location": {
-        "latitude": 43.734502,
-        "longitude": -79.563903
-      }
+      "station_id": "ttc-stop-3836"
     },
     {
       "id": "3754",
-      "name": "Islington Ave at Albion Rd",
-      "location": {
-        "latitude": 43.736655,
-        "longitude": -79.56489
-      }
+      "station_id": "ttc-stop-3754"
     },
     {
       "id": "2711",
-      "name": "Islington Ave at Barkwin Dr",
-      "location": {
-        "latitude": 43.738105,
-        "longitude": -79.565505
-      }
+      "station_id": "ttc-stop-2711"
     },
     {
       "id": "2723",
-      "name": "Islington Ave at Kingsmoor Gate North Side",
-      "location": {
-        "latitude": 43.741105,
-        "longitude": -79.56691
-      }
+      "station_id": "ttc-stop-2723"
     },
     {
       "id": "2716",
-      "name": "Islington Ave at Beaumonde Heights Dr North Side",
-      "location": {
-        "latitude": 43.742858,
-        "longitude": -79.567695
-      }
+      "station_id": "ttc-stop-2716"
     },
     {
       "id": "3791",
-      "name": "Islington Ave at Finch Ave West",
-      "location": {
-        "latitude": 43.745841,
-        "longitude": -79.568376
-      }
+      "station_id": "ttc-stop-3791"
     },
     {
       "id": "3847",
-      "name": "2825 Islington Ave",
-      "location": {
-        "latitude": 43.748941,
-        "longitude": -79.567999
-      }
+      "station_id": "ttc-stop-3847"
     },
     {
       "id": "3816",
-      "name": "Islington Ave at Milady Rd",
-      "location": {
-        "latitude": 43.752168,
-        "longitude": -79.568109
-      }
+      "station_id": "ttc-stop-3816"
     },
     {
       "id": "3779",
-      "name": "Islington Ave at Duncanwoods Dr North Side",
-      "location": {
-        "latitude": 43.754994,
-        "longitude": -79.568713
-      }
+      "station_id": "ttc-stop-3779"
     },
     {
       "id": "3851",
-      "name": "Islington Ave at Vanhill Ave",
-      "location": {
-        "latitude": 43.75723,
-        "longitude": -79.569647
-      }
+      "station_id": "ttc-stop-3851"
     },
     {
       "id": "3818",
-      "name": "Islington Ave at Millwick Dr",
-      "location": {
-        "latitude": 43.759961,
-        "longitude": -79.571556
-      }
+      "station_id": "ttc-stop-3818"
     },
     {
       "id": "3848",
-      "name": "Islington Ave at Thorold Gate North Side",
-      "location": {
-        "latitude": 43.762953,
-        "longitude": -79.573647
-      }
+      "station_id": "ttc-stop-3848"
     },
     {
       "id": "9170",
-      "name": "Steeles Ave West Loop at Islington Ave",
-      "location": {
-        "latitude": 43.764093,
-        "longitude": -79.576584
-      }
+      "station_id": "ttc-stop-9170"
     },
     {
       "id": "15789",
-      "name": "Kipling Ave at Steeles Ave West South Side",
-      "location": {
-        "latitude": 43.759079,
-        "longitude": -79.589794
-      }
+      "station_id": "ttc-stop-15789"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-337:vehicle-01",
       "current_station": "13363",
       "next_station": "9901",
       "value": 0.67,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-337:vehicle-02",
       "current_station": "3795",
       "next_station": "3750",
       "value": 0.33,

@@ -9,198 +9,122 @@
   "stops": [
     {
       "id": "14703",
-      "name": "Jane Station",
-      "location": {
-        "latitude": 43.650093,
-        "longitude": -79.483319
-      }
+      "station_id": "ttc-station-jane"
     },
     {
       "id": "1170",
-      "name": "Jane St at Colbeck St North Side",
-      "location": {
-        "latitude": 43.653357,
-        "longitude": -79.486024
-      }
+      "station_id": "ttc-stop-1170"
     },
     {
       "id": "1168",
-      "name": "Jane St at Ardagh St",
-      "location": {
-        "latitude": 43.655651,
-        "longitude": -79.486965
-      }
+      "station_id": "ttc-stop-1168"
     },
     {
       "id": "3863",
-      "name": "Jane St at Annette St",
-      "location": {
-        "latitude": 43.658168,
-        "longitude": -79.487997
-      }
+      "station_id": "ttc-stop-3863"
     },
     {
       "id": "3928",
-      "name": "Jane St at St John's Rd",
-      "location": {
-        "latitude": 43.661881,
-        "longitude": -79.489509
-      }
+      "station_id": "ttc-stop-3928"
     },
     {
       "id": "3913",
-      "name": "Jane St at Page Ave",
-      "location": {
-        "latitude": 43.663971,
-        "longitude": -79.490342
-      }
+      "station_id": "ttc-stop-3913"
     },
     {
       "id": "3882",
-      "name": "Jane St at Dundas St West",
-      "location": {
-        "latitude": 43.665416,
-        "longitude": -79.490919
-      }
+      "station_id": "ttc-stop-3882"
     },
     {
       "id": "3926",
-      "name": "Jane St at St Clair Ave West North Side",
-      "location": {
-        "latitude": 43.667605,
-        "longitude": -79.491813
-      }
+      "station_id": "ttc-stop-3926"
     },
     {
       "id": "3915",
-      "name": "Jane St at Pritchard Ave",
-      "location": {
-        "latitude": 43.669436,
-        "longitude": -79.492679
-      }
+      "station_id": "ttc-stop-3915"
     },
     {
       "id": "3942",
-      "name": "Jane St at Woolner Ave",
-      "location": {
-        "latitude": 43.671522,
-        "longitude": -79.493576
-      }
+      "station_id": "ttc-stop-3942"
     },
     {
       "id": "3901",
-      "name": "Jane St at Haney Ave",
-      "location": {
-        "latitude": 43.673829,
-        "longitude": -79.494545
-      }
+      "station_id": "ttc-stop-3901"
     },
     {
       "id": "15803",
-      "name": "Jane St at Alliance Ave",
-      "location": {
-        "latitude": 43.676582,
-        "longitude": -79.495712
-      }
+      "station_id": "ttc-stop-15803"
     },
     {
       "id": "9145",
-      "name": "Jane St at Outlook Ave",
-      "location": {
-        "latitude": 43.678878,
-        "longitude": -79.496666
-      }
+      "station_id": "ttc-stop-9145"
     },
     {
       "id": "3905",
-      "name": "Jane St at Lambton Ave North Side",
-      "location": {
-        "latitude": 43.681333,
-        "longitude": -79.497643
-      }
+      "station_id": "ttc-stop-3905"
     },
     {
       "id": "2366",
-      "name": "Eglinton Ave West at Jane St East Side",
-      "location": {
-        "latitude": 43.68452,
-        "longitude": -79.498076
-      }
+      "station_id": "ttc-stop-2366"
     },
     {
       "id": "16194",
-      "name": "Opposite 3574 Eglinton Ave West",
-      "location": {
-        "latitude": 43.686259,
-        "longitude": -79.49217
-      }
+      "station_id": "ttc-stop-16194"
     },
     {
       "id": "9383",
-      "name": "Eglinton Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.68671,
-        "longitude": -79.489925
-      }
+      "station_id": "ttc-stop-9383"
     },
     {
       "id": "16746",
-      "name": "Keelesdale Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.687574,
-        "longitude": -79.484512
-      }
+      "station_id": "ttc-stop-16746"
     },
     {
       "id": "16585",
-      "name": "Mount Dennis Station",
-      "location": {
-        "latitude": 43.688511,
-        "longitude": -79.487395
-      }
+      "station_id": "ttc-station-mount-dennis"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-27:vehicle-01",
       "current_station": "1168",
       "next_station": "3863",
-      "value": 0.738,
+      "value": 0.674,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-27:vehicle-02",
       "current_station": "3942",
       "next_station": "3901",
-      "value": 0.676,
+      "value": 0.426,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-27:vehicle-03",
       "current_station": "2366",
       "next_station": "16194",
-      "value": 0.966,
+      "value": 0.741,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-27:vehicle-04",
       "current_station": "16194",
       "next_station": "2366",
-      "value": 0.034,
+      "value": 0.259,
       "direction": "to Jane Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-27:vehicle-05",
       "current_station": "3901",
       "next_station": "3942",
-      "value": 0.324,
+      "value": 0.574,
       "direction": "to Jane Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-27:vehicle-06",
       "current_station": "3863",
       "next_station": "1168",
-      "value": 0.262,
+      "value": 0.326,
       "direction": "to Jane Station"
     }
   ]

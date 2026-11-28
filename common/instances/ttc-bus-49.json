@@ -9,162 +9,90 @@
   "stops": [
     {
       "id": "1269",
-      "name": "Markland Dr (West) at Bloor St West North Side",
-      "location": {
-        "latitude": 43.629667,
-        "longitude": -79.580248
-      }
+      "station_id": "ttc-stop-1269"
     },
     {
       "id": "1271",
-      "name": "Markland Dr at Cherry Post Cres (North)",
-      "location": {
-        "latitude": 43.633138,
-        "longitude": -79.582671
-      }
+      "station_id": "ttc-stop-1271"
     },
     {
       "id": "1274",
-      "name": "Markland Dr at Silverthorne Bush Dr",
-      "location": {
-        "latitude": 43.634687,
-        "longitude": -79.581453
-      }
+      "station_id": "ttc-stop-1274"
     },
     {
       "id": "1272",
-      "name": "Markland Dr at Mill Rd",
-      "location": {
-        "latitude": 43.636216,
-        "longitude": -79.580313
-      }
+      "station_id": "ttc-stop-1272"
     },
     {
       "id": "1348",
-      "name": "Mill Rd at Toledo Rd",
-      "location": {
-        "latitude": 43.634066,
-        "longitude": -79.57709
-      }
+      "station_id": "ttc-stop-1348"
     },
     {
       "id": "550",
-      "name": "Bloor St West at Mill Rd East Side",
-      "location": {
-        "latitude": 43.632171,
-        "longitude": -79.574579
-      }
+      "station_id": "ttc-stop-550"
     },
     {
       "id": "513",
-      "name": "Bloor St West at Forest View Rd East Side",
-      "location": {
-        "latitude": 43.632851,
-        "longitude": -79.572971
-      }
+      "station_id": "ttc-stop-513"
     },
     {
       "id": "546",
-      "name": "Bloor St West at Markland Dr (East) East Side",
-      "location": {
-        "latitude": 43.633599,
-        "longitude": -79.570302
-      }
+      "station_id": "ttc-stop-546"
     },
     {
       "id": "534",
-      "name": "Bloor St West at Koos Rd",
-      "location": {
-        "latitude": 43.634617,
-        "longitude": -79.56607
-      }
+      "station_id": "ttc-stop-534"
     },
     {
       "id": "595",
-      "name": "Bloor St West at The West Mall",
-      "location": {
-        "latitude": 43.635412,
-        "longitude": -79.562688
-      }
+      "station_id": "ttc-stop-595"
     },
     {
       "id": "510",
-      "name": "Bloor St West at The East Mall",
-      "location": {
-        "latitude": 43.636748,
-        "longitude": -79.556812
-      }
+      "station_id": "ttc-stop-510"
     },
     {
       "id": "594",
-      "name": "Bloor St West at Tremont Rd East Side",
-      "location": {
-        "latitude": 43.637886,
-        "longitude": -79.55211
-      }
+      "station_id": "ttc-stop-594"
     },
     {
       "id": "581",
-      "name": "Bloor St West at Shaver Ave South East Side",
-      "location": {
-        "latitude": 43.638962,
-        "longitude": -79.547422
-      }
+      "station_id": "ttc-stop-581"
     },
     {
       "id": "597",
-      "name": "Bloor St West at Wilmar Rd",
-      "location": {
-        "latitude": 43.639615,
-        "longitude": -79.544571
-      }
+      "station_id": "ttc-stop-597"
     },
     {
       "id": "488",
-      "name": "Bloor St West at Acorn Ave",
-      "location": {
-        "latitude": 43.640219,
-        "longitude": -79.541945
-      }
+      "station_id": "ttc-stop-488"
     },
     {
       "id": "1200",
-      "name": "Aukland Rd at Bloor St West South Side",
-      "location": {
-        "latitude": 43.640146,
-        "longitude": -79.540452
-      }
+      "station_id": "ttc-stop-1200"
     },
     {
       "id": "1203",
-      "name": "Aukland Rd at Dundas St West",
-      "location": {
-        "latitude": 43.638579,
-        "longitude": -79.538367
-      }
+      "station_id": "ttc-stop-1203"
     },
     {
       "id": "14724",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.638195,
-        "longitude": -79.534941
-      }
+      "station_id": "ttc-station-kipling"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-49:vehicle-01",
       "current_station": "534",
       "next_station": "595",
-      "value": 0.826,
+      "value": 0.756,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-49:vehicle-02",
       "current_station": "595",
       "next_station": "534",
-      "value": 0.174,
+      "value": 0.244,
       "direction": "to Markland Dr (West) at Bloor St West North Side"
     }
   ]

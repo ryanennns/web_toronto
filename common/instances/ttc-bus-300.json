@@ -9,935 +9,475 @@
   "stops": [
     {
       "id": "16391",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.732014,
-        "longitude": -79.263424
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "3539",
-      "name": "Eglinton Ave East at Kennedy Station",
-      "location": {
-        "latitude": 43.732292,
-        "longitude": -79.267117
-      }
+      "station_id": "ttc-stop-3539"
     },
     {
       "id": "1037",
-      "name": "Eglinton Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.73431,
-        "longitude": -79.258468
-      }
+      "station_id": "ttc-stop-1037"
     },
     {
       "id": "1032",
-      "name": "Eglinton Ave East at Falmouth Ave",
-      "location": {
-        "latitude": 43.735453,
-        "longitude": -79.253308
-      }
+      "station_id": "ttc-stop-1032"
     },
     {
       "id": "15898",
-      "name": "Brimley Rd at Eglinton Ave East South Side",
-      "location": {
-        "latitude": 43.73623,
-        "longitude": -79.247961
-      }
+      "station_id": "ttc-stop-15898"
     },
     {
       "id": "9641",
-      "name": "Brimley Rd at Danforth Rd",
-      "location": {
-        "latitude": 43.735285,
-        "longitude": -79.247571
-      }
+      "station_id": "ttc-stop-9640"
     },
     {
       "id": "4959",
-      "name": "Danforth Rd at Neston Ave West Side",
-      "location": {
-        "latitude": 43.733175,
-        "longitude": -79.248928
-      }
+      "station_id": "ttc-stop-4959"
     },
     {
       "id": "16477",
-      "name": "Danforth Rd at Falmouth Ave",
-      "location": {
-        "latitude": 43.730828,
-        "longitude": -79.250888
-      }
+      "station_id": "ttc-stop-16477"
     },
     {
       "id": "15031",
-      "name": "Danforth Rd at Winter Ave",
-      "location": {
-        "latitude": 43.729586,
-        "longitude": -79.251749
-      }
+      "station_id": "ttc-stop-15031"
     },
     {
       "id": "4951",
-      "name": "Danforth Rd at Wolfe Ave",
-      "location": {
-        "latitude": 43.727577,
-        "longitude": -79.25269
-      }
+      "station_id": "ttc-stop-4951"
     },
     {
       "id": "4957",
-      "name": "Danforth Rd at Midland Ave",
-      "location": {
-        "latitude": 43.725436,
-        "longitude": -79.253783
-      }
+      "station_id": "ttc-stop-4957"
     },
     {
       "id": "4956",
-      "name": "Danforth Rd at Magnolia Ave",
-      "location": {
-        "latitude": 43.722968,
-        "longitude": -79.255585
-      }
+      "station_id": "ttc-stop-4956"
     },
     {
       "id": "4954",
-      "name": "Danforth Rd at Linden Ave",
-      "location": {
-        "latitude": 43.721087,
-        "longitude": -79.257054
-      }
+      "station_id": "ttc-stop-4954"
     },
     {
       "id": "4948",
-      "name": "Danforth Rd at Hart Ave",
-      "location": {
-        "latitude": 43.718938,
-        "longitude": -79.25874
-      }
+      "station_id": "ttc-stop-4948"
     },
     {
       "id": "4965",
-      "name": "Danforth Rd at St Clair Ave East",
-      "location": {
-        "latitude": 43.717008,
-        "longitude": -79.25993
-      }
+      "station_id": "ttc-stop-4965"
     },
     {
       "id": "1848",
-      "name": "Danforth Rd at Hubert Ave",
-      "location": {
-        "latitude": 43.713943,
-        "longitude": -79.261551
-      }
+      "station_id": "ttc-stop-1848"
     },
     {
       "id": "1854",
-      "name": "Danforth Rd at Marsh Rd",
-      "location": {
-        "latitude": 43.71181,
-        "longitude": -79.26286
-      }
+      "station_id": "ttc-stop-1854"
     },
     {
       "id": "15062",
-      "name": "Danforth Rd at North Woodrow Blvd",
-      "location": {
-        "latitude": 43.710406,
-        "longitude": -79.26451
-      }
+      "station_id": "ttc-stop-15062"
     },
     {
       "id": "1844",
-      "name": "Danforth Rd at Birchmount Rd West Side",
-      "location": {
-        "latitude": 43.706662,
-        "longitude": -79.268473
-      }
+      "station_id": "ttc-stop-1844"
     },
     {
       "id": "16794",
-      "name": "Danforth Rd at Pilkington Dr",
-      "location": {
-        "latitude": 43.704584,
-        "longitude": -79.269724
-      }
+      "station_id": "ttc-stop-16794"
     },
     {
       "id": "16795",
-      "name": "Danforth Rd at Seminoff St",
-      "location": {
-        "latitude": 43.702918,
-        "longitude": -79.270835
-      }
+      "station_id": "ttc-stop-16795"
     },
     {
       "id": "1853",
-      "name": "Danforth Rd at Mack Ave",
-      "location": {
-        "latitude": 43.700261,
-        "longitude": -79.272824
-      }
+      "station_id": "ttc-stop-1853"
     },
     {
       "id": "1856",
-      "name": "Danforth Rd at Medford Ave",
-      "location": {
-        "latitude": 43.69913,
-        "longitude": -79.273592
-      }
+      "station_id": "ttc-stop-1856"
     },
     {
       "id": "9905",
-      "name": "Warden Ave at Danforth Rd South Side",
-      "location": {
-        "latitude": 43.696469,
-        "longitude": -79.274634
-      }
+      "station_id": "ttc-stop-9905"
     },
     {
       "id": "8554",
-      "name": "Warden Ave at Danforth Ave",
-      "location": {
-        "latitude": 43.694553,
-        "longitude": -79.273869
-      }
+      "station_id": "ttc-stop-8553"
     },
     {
       "id": "1842",
-      "name": "3450 Danforth Ave",
-      "location": {
-        "latitude": 43.694178,
-        "longitude": -79.275031
-      }
+      "station_id": "ttc-stop-1842"
     },
     {
       "id": "1833",
-      "name": "Danforth Ave at Leyton Ave West Side",
-      "location": {
-        "latitude": 43.693513,
-        "longitude": -79.278367
-      }
+      "station_id": "ttc-stop-1833"
     },
     {
       "id": "16741",
-      "name": "Danforth Ave at Byng Ave",
-      "location": {
-        "latitude": 43.693174,
-        "longitude": -79.279907
-      }
+      "station_id": "ttc-stop-872"
     },
     {
       "id": "1836",
-      "name": "Danforth Ave at Pharmacy Ave",
-      "location": {
-        "latitude": 43.692436,
-        "longitude": -79.283201
-      }
+      "station_id": "ttc-stop-1836"
     },
     {
       "id": "1839",
-      "name": "Danforth Ave at Victoria Park Ave",
-      "location": {
-        "latitude": 43.691385,
-        "longitude": -79.28801
-      }
+      "station_id": "ttc-stop-1839"
     },
     {
       "id": "1837",
-      "name": "Danforth Ave at Sibley Ave",
-      "location": {
-        "latitude": 43.690361,
-        "longitude": -79.292442
-      }
+      "station_id": "ttc-stop-910"
     },
     {
       "id": "15926",
-      "name": "Danforth Ave at Dawes Rd",
-      "location": {
-        "latitude": 43.689305,
-        "longitude": -79.297164
-      }
+      "station_id": "ttc-stop-15925"
     },
     {
       "id": "13464",
-      "name": "2666 Danforth Ave",
-      "location": {
-        "latitude": 43.6888,
-        "longitude": -79.299321
-      }
+      "station_id": "ttc-stop-13464"
     },
     {
       "id": "9955",
-      "name": "Danforth Ave at Main St",
-      "location": {
-        "latitude": 43.688277,
-        "longitude": -79.301688
-      }
+      "station_id": "ttc-stop-9955"
     },
     {
       "id": "913",
-      "name": "Danforth Ave at Westlake Ave",
-      "location": {
-        "latitude": 43.687592,
-        "longitude": -79.304867
-      }
+      "station_id": "ttc-stop-913"
     },
     {
       "id": "891",
-      "name": "Danforth Ave at Gledhill Ave",
-      "location": {
-        "latitude": 43.686769,
-        "longitude": -79.308455
-      }
+      "station_id": "ttc-stop-891"
     },
     {
       "id": "915",
-      "name": "Danforth Ave at Woodbine Ave",
-      "location": {
-        "latitude": 43.685785,
-        "longitude": -79.312657
-      }
+      "station_id": "ttc-stop-915"
     },
     {
       "id": "917",
-      "name": "Danforth Ave at Woodmount Ave",
-      "location": {
-        "latitude": 43.685247,
-        "longitude": -79.315142
-      }
+      "station_id": "ttc-stop-917"
     },
     {
       "id": "890",
-      "name": "Danforth Ave at Glebemount Ave",
-      "location": {
-        "latitude": 43.684726,
-        "longitude": -79.317555
-      }
+      "station_id": "ttc-stop-890"
     },
     {
       "id": "916",
-      "name": "Danforth Ave at Woodington Ave",
-      "location": {
-        "latitude": 43.684044,
-        "longitude": -79.320702
-      }
+      "station_id": "ttc-stop-916"
     },
     {
       "id": "920",
-      "name": "Danforth Ave at Coxwell Ave",
-      "location": {
-        "latitude": 43.683471,
-        "longitude": -79.323473
-      }
+      "station_id": "ttc-stop-920"
     },
     {
       "id": "903",
-      "name": "Danforth Ave at Monarch Park Ave",
-      "location": {
-        "latitude": 43.682686,
-        "longitude": -79.327079
-      }
+      "station_id": "ttc-stop-903"
     },
     {
       "id": "899",
-      "name": "Danforth Ave at Linnsmore Cres",
-      "location": {
-        "latitude": 43.682126,
-        "longitude": -79.329679
-      }
+      "station_id": "ttc-stop-899"
     },
     {
       "id": "893",
-      "name": "Danforth Ave at Greenwood Ave",
-      "location": {
-        "latitude": 43.681564,
-        "longitude": -79.332253
-      }
+      "station_id": "ttc-stop-893"
     },
     {
       "id": "874",
-      "name": "Danforth Ave at Caithness Ave",
-      "location": {
-        "latitude": 43.681063,
-        "longitude": -79.334596
-      }
+      "station_id": "ttc-stop-874"
     },
     {
       "id": "884",
-      "name": "Danforth Ave at Donlands Ave",
-      "location": {
-        "latitude": 43.680534,
-        "longitude": -79.337072
-      }
+      "station_id": "ttc-stop-884"
     },
     {
       "id": "896",
-      "name": "Danforth Ave at Jones Ave",
-      "location": {
-        "latitude": 43.679958,
-        "longitude": -79.339988
-      }
+      "station_id": "ttc-stop-896"
     },
     {
       "id": "918",
-      "name": "Danforth Ave at Woodycrest Ave",
-      "location": {
-        "latitude": 43.679623,
-        "longitude": -79.341698
-      }
+      "station_id": "ttc-stop-918"
     },
     {
       "id": "905",
-      "name": "Danforth Ave at Pape Ave",
-      "location": {
-        "latitude": 43.679046,
-        "longitude": -79.344736
-      }
+      "station_id": "ttc-stop-905"
     },
     {
       "id": "877",
-      "name": "Danforth Ave at Carlaw Ave",
-      "location": {
-        "latitude": 43.678557,
-        "longitude": -79.347166
-      }
+      "station_id": "ttc-stop-877"
     },
     {
       "id": "881",
-      "name": "Danforth Ave at Chester Ave",
-      "location": {
-        "latitude": 43.677652,
-        "longitude": -79.351832
-      }
+      "station_id": "ttc-stop-881"
     },
     {
       "id": "908",
-      "name": "Danforth Ave at Playter Blvd",
-      "location": {
-        "latitude": 43.67703,
-        "longitude": -79.354978
-      }
+      "station_id": "ttc-stop-908"
     },
     {
       "id": "871",
-      "name": "Danforth Ave at Broadview Ave",
-      "location": {
-        "latitude": 43.676352,
-        "longitude": -79.35854
-      }
+      "station_id": "ttc-stop-871"
     },
     {
       "id": "476",
-      "name": "Bloor St East at Castle Frank Rd",
-      "location": {
-        "latitude": 43.674024,
-        "longitude": -79.368037
-      }
+      "station_id": "ttc-stop-476"
     },
     {
       "id": "483",
-      "name": "Bloor St East at Parliament St",
-      "location": {
-        "latitude": 43.672194,
-        "longitude": -79.370653
-      }
+      "station_id": "ttc-stop-483"
     },
     {
       "id": "485",
-      "name": "Bloor St East at Sherbourne St",
-      "location": {
-        "latitude": 43.672463,
-        "longitude": -79.376704
-      }
+      "station_id": "ttc-stop-485"
     },
     {
       "id": "480",
-      "name": "Bloor St East at Jarvis St",
-      "location": {
-        "latitude": 43.671706,
-        "longitude": -79.380383
-      }
+      "station_id": "ttc-stop-480"
     },
     {
       "id": "479",
-      "name": "Bloor St East at Church St",
-      "location": {
-        "latitude": 43.671146,
-        "longitude": -79.382992
-      }
+      "station_id": "ttc-stop-479"
     },
     {
       "id": "486",
-      "name": "Bloor St East at Yonge St",
-      "location": {
-        "latitude": 43.67034,
-        "longitude": -79.38664
-      }
+      "station_id": "ttc-stop-486"
     },
     {
       "id": "16002",
-      "name": "Bloor St West at Bay St West Side",
-      "location": {
-        "latitude": 43.669648,
-        "longitude": -79.390032
-      }
+      "station_id": "ttc-stop-16002"
     },
     {
       "id": "490",
-      "name": "Bloor St West at Avenue Rd",
-      "location": {
-        "latitude": 43.66884,
-        "longitude": -79.393879
-      }
+      "station_id": "ttc-stop-490"
     },
     {
       "id": "15527",
-      "name": "Bloor St West at Bedford Rd West Side - St. George Station",
-      "location": {
-        "latitude": 43.668013,
-        "longitude": -79.397785
-      }
+      "station_id": "ttc-stop-15527"
     },
     {
       "id": "586",
-      "name": "Bloor St West at Spadina Rd",
-      "location": {
-        "latitude": 43.666758,
-        "longitude": -79.403654
-      }
+      "station_id": "ttc-stop-586"
     },
     {
       "id": "499",
-      "name": "Bloor St West at Brunswick Ave",
-      "location": {
-        "latitude": 43.665998,
-        "longitude": -79.40732
-      }
+      "station_id": "ttc-stop-499"
     },
     {
       "id": "492",
-      "name": "Bloor St West at Bathurst St",
-      "location": {
-        "latitude": 43.665214,
-        "longitude": -79.411078
-      }
+      "station_id": "ttc-stop-492"
     },
     {
       "id": "564",
-      "name": "Bloor St West at Palmerston Ave",
-      "location": {
-        "latitude": 43.66468,
-        "longitude": -79.413525
-      }
+      "station_id": "ttc-stop-564"
     },
     {
       "id": "539",
-      "name": "Bloor St West at Manning Ave",
-      "location": {
-        "latitude": 43.66416,
-        "longitude": -79.415911
-      }
+      "station_id": "ttc-stop-539"
     },
     {
       "id": "500",
-      "name": "Bloor St West at Christie St",
-      "location": {
-        "latitude": 43.663559,
-        "longitude": -79.418706
-      }
+      "station_id": "ttc-stop-500"
     },
     {
       "id": "584",
-      "name": "Bloor St West at Shaw St",
-      "location": {
-        "latitude": 43.662583,
-        "longitude": -79.423134
-      }
+      "station_id": "ttc-stop-584"
     },
     {
       "id": "562",
-      "name": "Bloor St West at Ossington Ave",
-      "location": {
-        "latitude": 43.662066,
-        "longitude": -79.425497
-      }
+      "station_id": "ttc-stop-562"
     },
     {
       "id": "504",
-      "name": "Bloor St West at Dovercourt Rd",
-      "location": {
-        "latitude": 43.661237,
-        "longitude": -79.429285
-      }
+      "station_id": "ttc-stop-504"
     },
     {
       "id": "521",
-      "name": "Bloor St West at Havelock St",
-      "location": {
-        "latitude": 43.66057,
-        "longitude": -79.432314
-      }
+      "station_id": "ttc-stop-521"
     },
     {
       "id": "473",
-      "name": "Bloor St West at Dufferin St",
-      "location": {
-        "latitude": 43.659959,
-        "longitude": -79.43512
-      }
+      "station_id": "ttc-stop-473"
     },
     {
       "id": "15322",
-      "name": "Bloor St West at Brock Ave",
-      "location": {
-        "latitude": 43.65917,
-        "longitude": -79.439035
-      }
+      "station_id": "ttc-stop-15322"
     },
     {
       "id": "536",
-      "name": "Bloor St West at Lansdowne Ave",
-      "location": {
-        "latitude": 43.658441,
-        "longitude": -79.442571
-      }
+      "station_id": "ttc-stop-536"
     },
     {
       "id": "592",
-      "name": "Bloor St West at Symington Ave",
-      "location": {
-        "latitude": 43.657389,
-        "longitude": -79.447578
-      }
+      "station_id": "ttc-stop-592"
     },
     {
       "id": "507",
-      "name": "Bloor St West at Dundas St West - Bloor GO Station",
-      "location": {
-        "latitude": 43.656441,
-        "longitude": -79.452231
-      }
+      "station_id": "ttc-stop-507"
     },
     {
       "id": "474",
-      "name": "Bloor St West at Indian Rd",
-      "location": {
-        "latitude": 43.65548,
-        "longitude": -79.456725
-      }
+      "station_id": "ttc-stop-474"
     },
     {
       "id": "530",
-      "name": "Bloor St West at Keele St",
-      "location": {
-        "latitude": 43.654837,
-        "longitude": -79.45974
-      }
+      "station_id": "ttc-stop-530"
     },
     {
       "id": "522",
-      "name": "Bloor St West at High Park Ave",
-      "location": {
-        "latitude": 43.653658,
-        "longitude": -79.465101
-      }
+      "station_id": "ttc-stop-522"
     },
     {
       "id": "514",
-      "name": "Bloor St West at Clendenan Ave",
-      "location": {
-        "latitude": 43.652613,
-        "longitude": -79.469857
-      }
+      "station_id": "ttc-stop-514"
     },
     {
       "id": "475",
-      "name": "Bloor St West at Runnymede Rd",
-      "location": {
-        "latitude": 43.651237,
-        "longitude": -79.476129
-      }
+      "station_id": "ttc-stop-475"
     },
     {
       "id": "599",
-      "name": "Bloor St West at Windermere Ave",
-      "location": {
-        "latitude": 43.650327,
-        "longitude": -79.48028
-      }
+      "station_id": "ttc-stop-599"
     },
     {
       "id": "529",
-      "name": "Bloor St West at Jane St",
-      "location": {
-        "latitude": 43.649446,
-        "longitude": -79.484271
-      }
+      "station_id": "ttc-stop-529"
     },
     {
       "id": "577",
-      "name": "Bloor St West at Riverview Gardens",
-      "location": {
-        "latitude": 43.648688,
-        "longitude": -79.485483
-      }
+      "station_id": "ttc-stop-577"
     },
     {
       "id": "16386",
-      "name": "Bloor St West at Brule Terrace",
-      "location": {
-        "latitude": 43.647842,
-        "longitude": -79.489342
-      }
+      "station_id": "ttc-stop-16386"
     },
     {
       "id": "523",
-      "name": "Bloor St West at Old Mill Trail",
-      "location": {
-        "latitude": 43.649585,
-        "longitude": -79.495066
-      }
+      "station_id": "ttc-stop-523"
     },
     {
       "id": "16408",
-      "name": "Bloor St West at The Kingsway West Side",
-      "location": {
-        "latitude": 43.650065,
-        "longitude": -79.499803
-      }
+      "station_id": "ttc-stop-16408"
     },
     {
       "id": "16407",
-      "name": "Bloor St West at Prince Edward Dr",
-      "location": {
-        "latitude": 43.648823,
-        "longitude": -79.505278
-      }
+      "station_id": "ttc-stop-16407"
     },
     {
       "id": "16406",
-      "name": "Bloor St West at Royal York Rd",
-      "location": {
-        "latitude": 43.647491,
-        "longitude": -79.511164
-      }
+      "station_id": "ttc-stop-16406"
     },
     {
       "id": "15892",
-      "name": "Bloor St West at Montgomery Rd West Side",
-      "location": {
-        "latitude": 43.646671,
-        "longitude": -79.51522
-      }
+      "station_id": "ttc-stop-15892"
     },
     {
       "id": "487",
-      "name": "Bloor St West at Aberfoyle Cres",
-      "location": {
-        "latitude": 43.64582,
-        "longitude": -79.51879
-      }
+      "station_id": "ttc-stop-487"
     },
     {
       "id": "11999",
-      "name": "Bloor St West at Islington Ave",
-      "location": {
-        "latitude": 43.644845,
-        "longitude": -79.52317
-      }
+      "station_id": "ttc-stop-11999"
     },
     {
       "id": "526",
-      "name": "Bloor St West at Islington Ave West Side",
-      "location": {
-        "latitude": 43.64451,
-        "longitude": -79.524265
-      }
+      "station_id": "ttc-stop-526"
     },
     {
       "id": "590",
-      "name": "3700 Bloor St West at Resurrection Rd",
-      "location": {
-        "latitude": 43.643174,
-        "longitude": -79.530639
-      }
+      "station_id": "ttc-stop-590"
     },
     {
       "id": "16016",
-      "name": "Dundas St West at Kipling Ave",
-      "location": {
-        "latitude": 43.640699,
-        "longitude": -79.534526
-      }
+      "station_id": "ttc-stop-16016"
     },
     {
       "id": "5128",
-      "name": "Aukland Rd at Dundas St West North Side",
-      "location": {
-        "latitude": 43.638772,
-        "longitude": -79.538547
-      }
+      "station_id": "ttc-stop-5128"
     },
     {
       "id": "16482",
-      "name": "Bloor St West at Acorn Ave",
-      "location": {
-        "latitude": 43.640547,
-        "longitude": -79.541534
-      }
+      "station_id": "ttc-stop-488"
     },
     {
       "id": "548",
-      "name": "Bloor St West at Martin Grove Rd",
-      "location": {
-        "latitude": 43.639772,
-        "longitude": -79.54493
-      }
+      "station_id": "ttc-stop-548"
     },
     {
       "id": "582",
-      "name": "Bloor St West at Shaver Ave North",
-      "location": {
-        "latitude": 43.63918,
-        "longitude": -79.547528
-      }
+      "station_id": "ttc-stop-582"
     },
     {
       "id": "537",
-      "name": "Bloor St West at Laurel Ave",
-      "location": {
-        "latitude": 43.638305,
-        "longitude": -79.551291
-      }
+      "station_id": "ttc-stop-537"
     },
     {
       "id": "511",
-      "name": "Bloor St West at The East Mall",
-      "location": {
-        "latitude": 43.637103,
-        "longitude": -79.556527
-      }
+      "station_id": "ttc-stop-510"
     },
     {
       "id": "596",
-      "name": "Bloor St West at The West Mall",
-      "location": {
-        "latitude": 43.635815,
-        "longitude": -79.562124
-      }
+      "station_id": "ttc-stop-596"
     },
     {
       "id": "8669",
-      "name": "The West Mall at Bloor St West North Side",
-      "location": {
-        "latitude": 43.636021,
-        "longitude": -79.562345
-      }
+      "station_id": "ttc-stop-8669"
     },
     {
       "id": "8666",
-      "name": "339 The West Mall",
-      "location": {
-        "latitude": 43.637935,
-        "longitude": -79.564062
-      }
+      "station_id": "ttc-stop-8666"
     },
     {
       "id": "8674",
-      "name": "The West Mall at Eva Rd",
-      "location": {
-        "latitude": 43.639177,
-        "longitude": -79.564597
-      }
+      "station_id": "ttc-stop-8674"
     },
     {
       "id": "9992",
-      "name": "361 The West Mall",
-      "location": {
-        "latitude": 43.640811,
-        "longitude": -79.565235
-      }
+      "station_id": "ttc-stop-9992"
     },
     {
       "id": "8672",
-      "name": "The West Mall at Civic Centre Crt",
-      "location": {
-        "latitude": 43.642068,
-        "longitude": -79.56573
-      }
+      "station_id": "ttc-stop-8672"
     },
     {
       "id": "8681",
-      "name": "399 The West Mall - Etobicoke Civic Centre",
-      "location": {
-        "latitude": 43.643275,
-        "longitude": -79.566528
-      }
+      "station_id": "ttc-stop-8681"
     },
     {
       "id": "8670",
-      "name": "The West Mall at Burnhamthorpe Rd",
-      "location": {
-        "latitude": 43.644355,
-        "longitude": -79.566955
-      }
+      "station_id": "ttc-stop-8670"
     },
     {
       "id": "2203",
-      "name": "The East Mall at Burnhamthorpe Rd South Side",
-      "location": {
-        "latitude": 43.645908,
-        "longitude": -79.56
-      }
+      "station_id": "ttc-stop-2203"
     },
     {
       "id": "16480",
-      "name": "The East Mall at Cantle Path",
-      "location": {
-        "latitude": 43.644163,
-        "longitude": -79.55887
-      }
+      "station_id": "ttc-stop-16480"
     },
     {
       "id": "2200",
-      "name": "366 The East Mall",
-      "location": {
-        "latitude": 43.643546,
-        "longitude": -79.558701
-      }
+      "station_id": "ttc-stop-2200"
     },
     {
       "id": "2221",
-      "name": "The East Mall at Valhalla Inn Rd",
-      "location": {
-        "latitude": 43.641605,
-        "longitude": -79.557891
-      }
+      "station_id": "ttc-stop-2221"
     },
     {
       "id": "15950",
-      "name": "The East Mall at Gibbs Rd",
-      "location": {
-        "latitude": 43.638519,
-        "longitude": -79.557361
-      }
+      "station_id": "ttc-stop-15950"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-300:vehicle-01",
       "current_station": "1836",
       "next_station": "1839",
       "value": 0.67,
       "direction": "to West Mall"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-300:vehicle-02",
       "current_station": "523",
       "next_station": "16386",
       "value": 0.33,

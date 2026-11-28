@@ -9,366 +9,206 @@
   "stops": [
     {
       "id": "14737",
-      "name": "Main Street Station",
-      "location": {
-        "latitude": 43.689096,
-        "longitude": -79.301708
-      }
+      "station_id": "ttc-station-main-street"
     },
     {
       "id": "15924",
-      "name": "2615 Danforth Ave",
-      "location": {
-        "latitude": 43.688554,
-        "longitude": -79.299681
-      }
+      "station_id": "ttc-stop-15924"
     },
     {
       "id": "15925",
-      "name": "Danforth Ave at Dawes Rd",
-      "location": {
-        "latitude": 43.689287,
-        "longitude": -79.296466
-      }
+      "station_id": "ttc-stop-15925"
     },
     {
       "id": "910",
-      "name": "Danforth Ave at Sibley Ave",
-      "location": {
-        "latitude": 43.690091,
-        "longitude": -79.292815
-      }
+      "station_id": "ttc-stop-910"
     },
     {
       "id": "911",
-      "name": "Danforth Ave at Victoria Park Ave",
-      "location": {
-        "latitude": 43.691046,
-        "longitude": -79.288739
-      }
+      "station_id": "ttc-stop-911"
     },
     {
       "id": "16740",
-      "name": "Danforth Ave at Pharmacy Ave East Side",
-      "location": {
-        "latitude": 43.692352,
-        "longitude": -79.282897
-      }
+      "station_id": "ttc-stop-16740"
     },
     {
       "id": "872",
-      "name": "Danforth Ave at Byng Ave",
-      "location": {
-        "latitude": 43.692932,
-        "longitude": -79.280266
-      }
+      "station_id": "ttc-stop-872"
     },
     {
       "id": "897",
-      "name": "Danforth Ave at Leyton Ave",
-      "location": {
-        "latitude": 43.693398,
-        "longitude": -79.278057
-      }
+      "station_id": "ttc-stop-897"
     },
     {
       "id": "919",
-      "name": "3555 Danforth Ave",
-      "location": {
-        "latitude": 43.69403,
-        "longitude": -79.274904
-      }
+      "station_id": "ttc-stop-919"
     },
     {
       "id": "923",
-      "name": "Danforth Ave at Warden Ave",
-      "location": {
-        "latitude": 43.694206,
-        "longitude": -79.273978
-      }
+      "station_id": "ttc-stop-923"
     },
     {
       "id": "921",
-      "name": "Danforth Ave at Eastwood Ave East Side",
-      "location": {
-        "latitude": 43.695211,
-        "longitude": -79.268979
-      }
+      "station_id": "ttc-stop-921"
     },
     {
       "id": "1450",
-      "name": "Parkette Pl at Birchmount Rd",
-      "location": {
-        "latitude": 43.696348,
-        "longitude": -79.263987
-      }
+      "station_id": "ttc-stop-1450"
     },
     {
       "id": "7547",
-      "name": "Birchmount Rd at Danforth Ave",
-      "location": {
-        "latitude": 43.696844,
-        "longitude": -79.263822
-      }
+      "station_id": "ttc-stop-1739"
     },
     {
       "id": "440",
-      "name": "Birchmount Rd at Pinegrove Ave",
-      "location": {
-        "latitude": 43.698101,
-        "longitude": -79.264342
-      }
+      "station_id": "ttc-stop-440"
     },
     {
       "id": "16867",
-      "name": "Aylesworth Ave at Highview Ave",
-      "location": {
-        "latitude": 43.700054,
-        "longitude": -79.264025
-      }
+      "station_id": "ttc-stop-16867"
     },
     {
       "id": "1147",
-      "name": "Highview Ave at South Edgely Ave",
-      "location": {
-        "latitude": 43.700554,
-        "longitude": -79.262195
-      }
+      "station_id": "ttc-stop-1147"
     },
     {
       "id": "1144",
-      "name": "Highview Ave at Anneke Rd",
-      "location": {
-        "latitude": 43.701075,
-        "longitude": -79.260018
-      }
+      "station_id": "ttc-stop-1144"
     },
     {
       "id": "16691",
-      "name": "Highview Ave at Pinegrove Ave",
-      "location": {
-        "latitude": 43.701822,
-        "longitude": -79.25722
-      }
+      "station_id": "ttc-stop-16691"
     },
     {
       "id": "1208",
-      "name": "Kennedy Rd at Malta St North Side",
-      "location": {
-        "latitude": 43.704334,
-        "longitude": -79.256392
-      }
+      "station_id": "ttc-stop-1208"
     },
     {
       "id": "1207",
-      "name": "Kennedy Rd at Craiglee Dr",
-      "location": {
-        "latitude": 43.705502,
-        "longitude": -79.256904
-      }
+      "station_id": "ttc-stop-1207"
     },
     {
       "id": "1209",
-      "name": "Kennedy Rd at Mewburn Ave",
-      "location": {
-        "latitude": 43.707574,
-        "longitude": -79.257757
-      }
+      "station_id": "ttc-stop-1209"
     },
     {
       "id": "1210",
-      "name": "Kennedy Rd at Park St",
-      "location": {
-        "latitude": 43.70938,
-        "longitude": -79.258513
-      }
+      "station_id": "ttc-stop-1210"
     },
     {
       "id": "1448",
-      "name": "Park St at Claremore Ave",
-      "location": {
-        "latitude": 43.710071,
-        "longitude": -79.256611
-      }
+      "station_id": "ttc-stop-1448"
     },
     {
       "id": "1449",
-      "name": "Park St at Natal Ave",
-      "location": {
-        "latitude": 43.710853,
-        "longitude": -79.253393
-      }
+      "station_id": "ttc-stop-1449"
     },
     {
       "id": "1443",
-      "name": "Park St at Atlee Ave",
-      "location": {
-        "latitude": 43.711332,
-        "longitude": -79.250949
-      }
+      "station_id": "ttc-stop-1443"
     },
     {
       "id": "10434",
-      "name": "Park St at Midland Ave",
-      "location": {
-        "latitude": 43.711833,
-        "longitude": -79.248658
-      }
+      "station_id": "ttc-stop-10434"
     },
     {
       "id": "1328",
-      "name": "419 Midland Ave North Side",
-      "location": {
-        "latitude": 43.712292,
-        "longitude": -79.248584
-      }
+      "station_id": "ttc-stop-1328"
     },
     {
       "id": "1323",
-      "name": "Midland Ave at Aylesworth Ave North Side",
-      "location": {
-        "latitude": 43.714067,
-        "longitude": -79.249318
-      }
+      "station_id": "ttc-stop-1323"
     },
     {
       "id": "1326",
-      "name": "Midland Ave at Hagley Rd",
-      "location": {
-        "latitude": 43.715707,
-        "longitude": -79.249999
-      }
+      "station_id": "ttc-stop-1326"
     },
     {
       "id": "1329",
-      "name": "Midland Ave at St Clair Ave East",
-      "location": {
-        "latitude": 43.718432,
-        "longitude": -79.251018
-      }
+      "station_id": "ttc-stop-1329"
     },
     {
       "id": "1330",
-      "name": "Midland Ave at St Clair Ave East North Side",
-      "location": {
-        "latitude": 43.719303,
-        "longitude": -79.251364
-      }
+      "station_id": "ttc-stop-1330"
     },
     {
       "id": "1325",
-      "name": "Midland Ave at Danforth Rd",
-      "location": {
-        "latitude": 43.724738,
-        "longitude": -79.253779
-      }
+      "station_id": "ttc-stop-1325"
     },
     {
       "id": "1332",
-      "name": "Midland Ave at Wolfe Ave",
-      "location": {
-        "latitude": 43.727054,
-        "longitude": -79.254847
-      }
+      "station_id": "ttc-stop-1332"
     },
     {
       "id": "1331",
-      "name": "Midland Ave at Verdun Ave",
-      "location": {
-        "latitude": 43.728826,
-        "longitude": -79.255599
-      }
+      "station_id": "ttc-stop-1331"
     },
     {
       "id": "1327",
-      "name": "Midland Ave at Lorraine Ave",
-      "location": {
-        "latitude": 43.730662,
-        "longitude": -79.256386
-      }
+      "station_id": "ttc-stop-1327"
     },
     {
       "id": "1324",
-      "name": "Midland Ave at Brussels Rd",
-      "location": {
-        "latitude": 43.732556,
-        "longitude": -79.257169
-      }
+      "station_id": "ttc-stop-1324"
     },
     {
       "id": "1036",
-      "name": "Eglinton Ave East at Midland Ave West Side",
-      "location": {
-        "latitude": 43.734493,
-        "longitude": -79.258911
-      }
+      "station_id": "ttc-stop-1036"
     },
     {
       "id": "1038",
-      "name": "North Service Rd at Eglinton Ave East",
-      "location": {
-        "latitude": 43.733029,
-        "longitude": -79.265477
-      }
+      "station_id": "ttc-stop-1038"
     },
     {
       "id": "16453",
-      "name": "Kennedy Station Drop-off Platform",
-      "location": {
-        "latitude": 43.732229,
-        "longitude": -79.263511
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16391",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.732014,
-        "longitude": -79.263424
-      }
+      "station_id": "ttc-station-kennedy"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-20:vehicle-01",
       "current_station": "911",
       "next_station": "16740",
-      "value": 0.927,
+      "value": 0.812,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "1207",
-      "next_station": "1209",
-      "value": 0.24,
+      "id": "ttc-bus-20:vehicle-02",
+      "current_station": "1208",
+      "next_station": "1207",
+      "value": 0.924,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-20:vehicle-03",
       "current_station": "1332",
       "next_station": "1331",
-      "value": 0.499,
+      "value": 0.086,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-20:vehicle-04",
       "current_station": "1331",
       "next_station": "1332",
-      "value": 0.501,
+      "value": 0.914,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "1209",
-      "next_station": "1207",
-      "value": 0.76,
+      "id": "ttc-bus-20:vehicle-05",
+      "current_station": "1207",
+      "next_station": "1208",
+      "value": 0.076,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-20:vehicle-06",
       "current_station": "16740",
       "next_station": "911",
-      "value": 0.073,
+      "value": 0.188,
       "direction": "to Main Street Station"
     }
   ]

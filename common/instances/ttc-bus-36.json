@@ -9,279 +9,187 @@
   "stops": [
     {
       "id": "2612",
-      "name": "Finch Ave West at Keele St",
-      "location": {
-        "latitude": 43.763298,
-        "longitude": -79.49133
-      }
+      "station_id": "ttc-stop-2612"
     },
     {
       "id": "15632",
-      "name": "Finch Ave West at Tangiers Rd East Side",
-      "location": {
-        "latitude": 43.764122,
-        "longitude": -79.487775
-      }
+      "station_id": "ttc-stop-15632"
     },
     {
       "id": "2580",
-      "name": "Finch Ave West at Alexdon Rd East Side",
-      "location": {
-        "latitude": 43.764657,
-        "longitude": -79.485147
-      }
+      "station_id": "ttc-stop-2580"
     },
     {
       "id": "9129",
-      "name": "1183 Finch Ave West",
-      "location": {
-        "latitude": 43.765108,
-        "longitude": -79.483034
-      }
+      "station_id": "ttc-stop-9129"
     },
     {
       "id": "2590",
-      "name": "Finch Ave West at Chesswood Dr",
-      "location": {
-        "latitude": 43.766456,
-        "longitude": -79.477022
-      }
+      "station_id": "ttc-stop-2590"
     },
     {
       "id": "3579",
-      "name": "1111 Finch Ave West",
-      "location": {
-        "latitude": 43.767047,
-        "longitude": -79.474414
-      }
+      "station_id": "ttc-stop-3579"
     },
     {
       "id": "2589",
-      "name": "Finch Ave West at Champagne Dr",
-      "location": {
-        "latitude": 43.767646,
-        "longitude": -79.471686
-      }
+      "station_id": "ttc-stop-2589"
     },
     {
       "id": "3587",
-      "name": "Finch Ave West at Dufferin St",
-      "location": {
-        "latitude": 43.768624,
-        "longitude": -79.467298
-      }
+      "station_id": "ttc-stop-3587"
     },
     {
       "id": "9506",
-      "name": "715 Finch Ave West",
-      "location": {
-        "latitude": 43.769727,
-        "longitude": -79.462373
-      }
+      "station_id": "ttc-stop-9506"
     },
     {
       "id": "3622",
-      "name": "Finch Ave West at Wilmington Ave",
-      "location": {
-        "latitude": 43.770054,
-        "longitude": -79.460827
-      }
+      "station_id": "ttc-stop-3622"
     },
     {
       "id": "3614",
-      "name": "685 Finch Ave West",
-      "location": {
-        "latitude": 43.770935,
-        "longitude": -79.456814
-      }
+      "station_id": "ttc-stop-3614"
     },
     {
       "id": "3608",
-      "name": "625 Finch Ave West",
-      "location": {
-        "latitude": 43.771463,
-        "longitude": -79.454512
-      }
+      "station_id": "ttc-stop-3608"
     },
     {
       "id": "3593",
-      "name": "Finch Ave West at Goldfinch Crt East Side",
-      "location": {
-        "latitude": 43.772257,
-        "longitude": -79.450489
-      }
+      "station_id": "ttc-stop-3593"
     },
     {
       "id": "3620",
-      "name": "Finch Ave West at Virgilwood Dr - North York General Finch Branson Site",
-      "location": {
-        "latitude": 43.772698,
-        "longitude": -79.448324
-      }
+      "station_id": "ttc-stop-3620"
     },
     {
       "id": "16061",
-      "name": "Finch Ave West at Bathurst St",
-      "location": {
-        "latitude": 43.773842,
-        "longitude": -79.442282
-      }
+      "station_id": "ttc-stop-16061"
     },
     {
       "id": "15784",
-      "name": "Finch Ave West at Ancona St East Side",
-      "location": {
-        "latitude": 43.77466,
-        "longitude": -79.438062
-      }
+      "station_id": "ttc-stop-15784"
     },
     {
       "id": "3585",
-      "name": "Finch Ave West at Clarkhill St",
-      "location": {
-        "latitude": 43.775305,
-        "longitude": -79.435171
-      }
+      "station_id": "ttc-stop-3585"
     },
     {
       "id": "3613",
-      "name": "Finch Ave West at Senlac Rd",
-      "location": {
-        "latitude": 43.776326,
-        "longitude": -79.430344
-      }
+      "station_id": "ttc-stop-3613"
     },
     {
       "id": "3589",
-      "name": "Finch Ave West at Edithvale Dr",
-      "location": {
-        "latitude": 43.777055,
-        "longitude": -79.427166
-      }
+      "station_id": "ttc-stop-3589"
     },
     {
       "id": "15312",
-      "name": "Finch Ave West at Talbot Rd",
-      "location": {
-        "latitude": 43.777993,
-        "longitude": -79.42309
-      }
+      "station_id": "ttc-stop-15312"
     },
     {
       "id": "14389",
-      "name": "Finch Ave West at Beecroft Rd",
-      "location": {
-        "latitude": 43.77894,
-        "longitude": -79.41862
-      }
+      "station_id": "ttc-stop-14389"
     },
     {
       "id": "9132",
-      "name": "Finch Ave West at Yonge St - Finch Station",
-      "location": {
-        "latitude": 43.779444,
-        "longitude": -79.416584
-      }
+      "station_id": "ttc-stop-9132"
     },
     {
       "id": "14686",
-      "name": "Finch Station",
-      "location": {
-        "latitude": 43.78029,
-        "longitude": -79.414537
-      }
+      "station_id": "ttc-station-finch"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-36:vehicle-01",
       "current_station": "15632",
       "next_station": "2580",
-      "value": 0.897,
+      "value": 0.906,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-36:vehicle-02",
       "current_station": "3579",
       "next_station": "2589",
-      "value": 0.299,
+      "value": 0.326,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-36:vehicle-03",
       "current_station": "9506",
       "next_station": "3622",
-      "value": 0.385,
+      "value": 0.465,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-36:vehicle-04",
       "current_station": "3593",
       "next_station": "3620",
-      "value": 0.265,
+      "value": 0.345,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-36:vehicle-05",
       "current_station": "15784",
       "next_station": "3585",
-      "value": 0.033,
+      "value": 0.109,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-36:vehicle-06",
       "current_station": "3589",
       "next_station": "15312",
-      "value": 0.252,
+      "value": 0.318,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-36:vehicle-07",
       "current_station": "14686",
       "next_station": "9132",
       "value": 0.0,
       "direction": "to Finch Ave West at Keele St"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-36:vehicle-08",
       "current_station": "15312",
       "next_station": "3589",
-      "value": 0.748,
+      "value": 0.682,
       "direction": "to Finch Ave West at Keele St"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-36:vehicle-09",
       "current_station": "3585",
       "next_station": "15784",
-      "value": 0.967,
+      "value": 0.891,
       "direction": "to Finch Ave West at Keele St"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-36:vehicle-10",
       "current_station": "3620",
       "next_station": "3593",
-      "value": 0.735,
+      "value": 0.655,
       "direction": "to Finch Ave West at Keele St"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-36:vehicle-11",
       "current_station": "3622",
       "next_station": "9506",
-      "value": 0.615,
+      "value": 0.535,
       "direction": "to Finch Ave West at Keele St"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-36:vehicle-12",
       "current_station": "2589",
       "next_station": "3579",
-      "value": 0.701,
+      "value": 0.674,
       "direction": "to Finch Ave West at Keele St"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-36:vehicle-13",
       "current_station": "2580",
       "next_station": "15632",
-      "value": 0.103,
+      "value": 0.094,
       "direction": "to Finch Ave West at Keele St"
     }
   ]

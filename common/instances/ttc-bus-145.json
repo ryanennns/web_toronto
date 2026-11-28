@@ -9,407 +9,223 @@
   "stops": [
     {
       "id": "14717",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.637354,
-        "longitude": -79.535939
-      }
+      "station_id": "ttc-station-kipling"
     },
     {
       "id": "4291",
-      "name": "Kipling Ave at Bloor St West North Side",
-      "location": {
-        "latitude": 43.642305,
-        "longitude": -79.535426
-      }
+      "station_id": "ttc-stop-4291"
     },
     {
       "id": "4382",
-      "name": "Kipling Ave at Tyre Ave",
-      "location": {
-        "latitude": 43.64501,
-        "longitude": -79.536573
-      }
+      "station_id": "ttc-stop-4382"
     },
     {
       "id": "4338",
-      "name": "Kipling Ave at Mattice Rd",
-      "location": {
-        "latitude": 43.646894,
-        "longitude": -79.537407
-      }
+      "station_id": "ttc-stop-4338"
     },
     {
       "id": "4314",
-      "name": "Kipling Ave at Goswell Rd",
-      "location": {
-        "latitude": 43.649052,
-        "longitude": -79.538342
-      }
+      "station_id": "ttc-stop-4314"
     },
     {
       "id": "4294",
-      "name": "Kipling Ave at Burnhamthorpe Rd",
-      "location": {
-        "latitude": 43.650777,
-        "longitude": -79.539101
-      }
+      "station_id": "ttc-stop-4294"
     },
     {
       "id": "4391",
-      "name": "Kipling Ave at Wingrove Hill",
-      "location": {
-        "latitude": 43.654293,
-        "longitude": -79.540646
-      }
+      "station_id": "ttc-stop-4391"
     },
     {
       "id": "4298",
-      "name": "Kipling Ave at Bywood Dr",
-      "location": {
-        "latitude": 43.656484,
-        "longitude": -79.541568
-      }
+      "station_id": "ttc-stop-4298"
     },
     {
       "id": "4364",
-      "name": "Kipling Ave at Rathburn Rd",
-      "location": {
-        "latitude": 43.659757,
-        "longitude": -79.542992
-      }
+      "station_id": "ttc-stop-4364"
     },
     {
       "id": "4283",
-      "name": "Kipling Ave at Beaverbrook Ave",
-      "location": {
-        "latitude": 43.662184,
-        "longitude": -79.544053
-      }
+      "station_id": "ttc-stop-4283"
     },
     {
       "id": "4345",
-      "name": "Kipling Ave at North Heights Rd North Side",
-      "location": {
-        "latitude": 43.66527,
-        "longitude": -79.545439
-      }
+      "station_id": "ttc-stop-4345"
     },
     {
       "id": "4357",
-      "name": "Kipling Ave at Prince George Dr",
-      "location": {
-        "latitude": 43.667539,
-        "longitude": -79.546431
-      }
+      "station_id": "ttc-stop-4357"
     },
     {
       "id": "4358",
-      "name": "Kipling Ave at Princess Margaret Blvd",
-      "location": {
-        "latitude": 43.669943,
-        "longitude": -79.547522
-      }
+      "station_id": "ttc-stop-4358"
     },
     {
       "id": "4335",
-      "name": "Kipling Ave at The Kingsway",
-      "location": {
-        "latitude": 43.673497,
-        "longitude": -79.549095
-      }
+      "station_id": "ttc-stop-4335"
     },
     {
       "id": "4304",
-      "name": "Kipling Ave at Eglinton Ave West",
-      "location": {
-        "latitude": 43.677048,
-        "longitude": -79.550647
-      }
+      "station_id": "ttc-stop-4304"
     },
     {
       "id": "4389",
-      "name": "Kipling Ave at Widdicombe Hill Blvd",
-      "location": {
-        "latitude": 43.678865,
-        "longitude": -79.551493
-      }
+      "station_id": "ttc-stop-4389"
     },
     {
       "id": "4328",
-      "name": "Kipling Ave at Hunting Ridge",
-      "location": {
-        "latitude": 43.681304,
-        "longitude": -79.552563
-      }
+      "station_id": "ttc-stop-4328"
     },
     {
       "id": "4316",
-      "name": "Kipling Ave at Gracey Blvd",
-      "location": {
-        "latitude": 43.683576,
-        "longitude": -79.553582
-      }
+      "station_id": "ttc-stop-4316"
     },
     {
       "id": "4387",
-      "name": "Kipling Ave at The Westway",
-      "location": {
-        "latitude": 43.685484,
-        "longitude": -79.554422
-      }
+      "station_id": "ttc-stop-4387"
     },
     {
       "id": "4324",
-      "name": "Kipling Ave at Holywell Dr",
-      "location": {
-        "latitude": 43.688235,
-        "longitude": -79.555712
-      }
+      "station_id": "ttc-stop-4324"
     },
     {
       "id": "4349",
-      "name": "Kipling Ave at Nugent Rd",
-      "location": {
-        "latitude": 43.690331,
-        "longitude": -79.556664
-      }
+      "station_id": "ttc-stop-4349"
     },
     {
       "id": "15236",
-      "name": "Kipling Ave at Northcrest Rd",
-      "location": {
-        "latitude": 43.691981,
-        "longitude": -79.557451
-      }
+      "station_id": "ttc-stop-15236"
     },
     {
       "id": "4303",
-      "name": "Kipling Ave at Dixon Rd North Side",
-      "location": {
-        "latitude": 43.694765,
-        "longitude": -79.558658
-      }
+      "station_id": "ttc-stop-4303"
     },
     {
       "id": "4333",
-      "name": "Kipling Ave at Kingsview Blvd",
-      "location": {
-        "latitude": 43.696843,
-        "longitude": -79.559597
-      }
+      "station_id": "ttc-stop-4333"
     },
     {
       "id": "4376",
-      "name": "Kipling Ave at St Andrews Blvd",
-      "location": {
-        "latitude": 43.698444,
-        "longitude": -79.560339
-      }
+      "station_id": "ttc-stop-4376"
     },
     {
       "id": "4318",
-      "name": "Kipling Ave at Greensboro Dr",
-      "location": {
-        "latitude": 43.702381,
-        "longitude": -79.562056
-      }
+      "station_id": "ttc-stop-4318"
     },
     {
       "id": "3335",
-      "name": "Belfield Rd at Kipling Ave West Side - Etobicoke North GO Station",
-      "location": {
-        "latitude": 43.704813,
-        "longitude": -79.564062
-      }
+      "station_id": "ttc-stop-3335"
     },
     {
       "id": "3342",
-      "name": "Belfield Rd at Shaft Rd West Side",
-      "location": {
-        "latitude": 43.704066,
-        "longitude": -79.566635
-      }
+      "station_id": "ttc-stop-3342"
     },
     {
       "id": "3322",
-      "name": "60 Belfield Rd",
-      "location": {
-        "latitude": 43.703524,
-        "longitude": -79.569311
-      }
+      "station_id": "ttc-stop-3322"
     },
     {
       "id": "3340",
-      "name": "Belfield Rd at McCulloch Ave West Side",
-      "location": {
-        "latitude": 43.702639,
-        "longitude": -79.573099
-      }
+      "station_id": "ttc-stop-3340"
     },
     {
       "id": "3338",
-      "name": "Belfield Rd at Martin Grove Rd",
-      "location": {
-        "latitude": 43.702132,
-        "longitude": -79.575453
-      }
+      "station_id": "ttc-stop-3338"
     },
     {
       "id": "3328",
-      "name": "Belfield Rd at C.N. East Spur",
-      "location": {
-        "latitude": 43.701466,
-        "longitude": -79.577974
-      }
+      "station_id": "ttc-stop-3328"
     },
     {
       "id": "3334",
-      "name": "Belfield Rd at Iron St",
-      "location": {
-        "latitude": 43.700797,
-        "longitude": -79.580983
-      }
+      "station_id": "ttc-stop-3334"
     },
     {
       "id": "3329",
-      "name": "Belfield Rd at C.N. West Spur",
-      "location": {
-        "latitude": 43.700268,
-        "longitude": -79.583103
-      }
+      "station_id": "ttc-stop-3329"
     },
     {
       "id": "3331",
-      "name": "Belfield Rd at City View Dr",
-      "location": {
-        "latitude": 43.699693,
-        "longitude": -79.58563
-      }
+      "station_id": "ttc-stop-3331"
     },
     {
       "id": "3325",
-      "name": "Belfield Rd at Brockport Dr West Side",
-      "location": {
-        "latitude": 43.698945,
-        "longitude": -79.588836
-      }
+      "station_id": "ttc-stop-3325"
     },
     {
       "id": "7527",
-      "name": "Belfield Rd at Attwell Dr",
-      "location": {
-        "latitude": 43.698236,
-        "longitude": -79.591811
-      }
+      "station_id": "ttc-stop-7527"
     },
     {
       "id": "3300",
-      "name": "Attwell Dr at Belfield Rd North Side",
-      "location": {
-        "latitude": 43.698444,
-        "longitude": -79.593272
-      }
+      "station_id": "ttc-stop-3300"
     },
     {
       "id": "3297",
-      "name": "Attwell Dr at Disco Rd",
-      "location": {
-        "latitude": 43.701039,
-        "longitude": -79.594894
-      }
+      "station_id": "ttc-stop-3297"
     },
     {
       "id": "3482",
-      "name": "Opposite 111 Disco Rd",
-      "location": {
-        "latitude": 43.700349,
-        "longitude": -79.599302
-      }
+      "station_id": "ttc-stop-3482"
     },
     {
       "id": "3480",
-      "name": "Disco Rd at Carlingview Dr",
-      "location": {
-        "latitude": 43.699929,
-        "longitude": -79.601176
-      }
+      "station_id": "ttc-stop-3480"
     },
     {
       "id": "3477",
-      "name": "150 Disco Rd",
-      "location": {
-        "latitude": 43.701024,
-        "longitude": -79.608085
-      }
+      "station_id": "ttc-stop-3477"
     },
     {
       "id": "16902",
-      "name": "Northwest Dr at American Dr",
-      "location": {
-        "latitude": 43.698729,
-        "longitude": -79.611923
-      }
+      "station_id": "ttc-stop-16902"
     },
     {
       "id": "16903",
-      "name": "American Dr at Northam Dr",
-      "location": {
-        "latitude": 43.695156,
-        "longitude": -79.615274
-      }
+      "station_id": "ttc-stop-16903"
     },
     {
       "id": "16904",
-      "name": "Viscount Rd at American Dr",
-      "location": {
-        "latitude": 43.691304,
-        "longitude": -79.618823
-      }
+      "station_id": "ttc-stop-16904"
     },
     {
       "id": "16892",
-      "name": "Toronto Pearson Airport - Viscount Station",
-      "location": {
-        "latitude": 43.689338,
-        "longitude": -79.615752
-      }
+      "station_id": "ttc-stop-16760"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-145:vehicle-01",
       "current_station": "4364",
       "next_station": "4283",
-      "value": 0.39,
+      "value": 0.402,
       "direction": "to Pearson Airport (Viscount Station)"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-145:vehicle-02",
       "current_station": "3335",
       "next_station": "3342",
-      "value": 0.925,
+      "value": 0.934,
       "direction": "to Pearson Airport (Viscount Station)"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-145:vehicle-03",
       "current_station": "16892",
       "next_station": "16904",
       "value": 0.0,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-145:vehicle-04",
       "current_station": "3342",
       "next_station": "3335",
-      "value": 0.075,
+      "value": 0.066,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-145:vehicle-05",
       "current_station": "4283",
       "next_station": "4364",
-      "value": 0.61,
+      "value": 0.598,
       "direction": "to Kipling Station"
     }
   ]

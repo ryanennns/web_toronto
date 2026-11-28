@@ -9,78 +9,62 @@
   "stops": [
     {
       "id": "14719",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.637582,
-        "longitude": -79.535677
-      }
+      "station_id": "ttc-station-kipling"
     },
     {
       "id": "2149",
-      "name": "Dundas St West at East Mall Cres",
-      "location": {
-        "latitude": 43.630726,
-        "longitude": -79.549041
-      }
+      "station_id": "ttc-stop-2149"
     },
     {
       "id": "15144",
-      "name": "Jetliner Rd at Airport Rd South Side",
-      "location": {
-        "latitude": 43.685321,
-        "longitude": -79.607296
-      }
+      "station_id": "ttc-stop-15144"
     },
     {
       "id": "14092",
-      "name": "Pearson Airport Terminal 1 - Ground Level Column R4",
-      "location": {
-        "latitude": 43.681739,
-        "longitude": -79.611041
-      }
+      "station_id": "ttc-stop-14092"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-900:vehicle-01",
       "current_station": "2149",
       "next_station": "15144",
-      "value": 0.034,
+      "value": 0.037,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-900:vehicle-02",
       "current_station": "2149",
       "next_station": "15144",
-      "value": 0.447,
+      "value": 0.448,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-900:vehicle-03",
       "current_station": "2149",
       "next_station": "15144",
-      "value": 0.859,
+      "value": 0.86,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-900:vehicle-04",
       "current_station": "15144",
       "next_station": "2149",
-      "value": 0.141,
+      "value": 0.14,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-900:vehicle-05",
       "current_station": "15144",
       "next_station": "2149",
-      "value": 0.553,
+      "value": 0.552,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-900:vehicle-06",
       "current_station": "15144",
       "next_station": "2149",
-      "value": 0.966,
+      "value": 0.963,
       "direction": "to Kipling Station"
     }
   ]

@@ -9,270 +9,186 @@
   "stops": [
     {
       "id": "14725",
-      "name": "Lawrence Station",
-      "location": {
-        "latitude": 43.725556,
-        "longitude": -79.402351
-      }
+      "station_id": "ttc-station-lawrence"
     },
     {
       "id": "5336",
-      "name": "Lawrence Ave West at Avenue Rd",
-      "location": {
-        "latitude": 43.722424,
-        "longitude": -79.41525
-      }
+      "station_id": "ttc-stop-5335"
     },
     {
       "id": "5339",
-      "name": "Lawrence Ave West at Bathurst St",
-      "location": {
-        "latitude": 43.719461,
-        "longitude": -79.429301
-      }
+      "station_id": "ttc-stop-5339"
     },
     {
       "id": "14733",
-      "name": "Lawrence West Station",
-      "location": {
-        "latitude": 43.715586,
-        "longitude": -79.444126
-      }
+      "station_id": "ttc-station-lawrence-west"
     },
     {
       "id": "5361",
-      "name": "Lawrence Ave West at Dufferin St",
-      "location": {
-        "latitude": 43.714223,
-        "longitude": -79.454377
-      }
+      "station_id": "ttc-stop-5360"
     },
     {
       "id": "5351",
-      "name": "Lawrence Ave West at Caledonia Rd West Side",
-      "location": {
-        "latitude": 43.711463,
-        "longitude": -79.467181
-      }
+      "station_id": "ttc-stop-5351"
     },
     {
       "id": "5341",
-      "name": "Lawrence Ave West at Benton Rd",
-      "location": {
-        "latitude": 43.710536,
-        "longitude": -79.471373
-      }
+      "station_id": "ttc-stop-5341"
     },
     {
       "id": "5382",
-      "name": "Lawrence Ave West at Keele St",
-      "location": {
-        "latitude": 43.709011,
-        "longitude": -79.477644
-      }
+      "station_id": "ttc-stop-5382"
     },
     {
       "id": "5357",
-      "name": "Lawrence Ave West at Culford Rd",
-      "location": {
-        "latitude": 43.706494,
-        "longitude": -79.487529
-      }
+      "station_id": "ttc-stop-5357"
     },
     {
       "id": "5379",
-      "name": "Lawrence Ave West at Jane St",
-      "location": {
-        "latitude": 43.70302,
-        "longitude": -79.503444
-      }
+      "station_id": "ttc-stop-5379"
     },
     {
       "id": "5396",
-      "name": "Lawrence Ave West at Pine St",
-      "location": {
-        "latitude": 43.702096,
-        "longitude": -79.508129
-      }
+      "station_id": "ttc-stop-5395"
     },
     {
       "id": "5413",
-      "name": "Lawrence Ave West at Weston Rd West Side",
-      "location": {
-        "latitude": 43.700019,
-        "longitude": -79.517036
-      }
+      "station_id": "ttc-stop-5413"
     },
     {
       "id": "5406",
-      "name": "Lawrence Ave West at Scarlett Rd",
-      "location": {
-        "latitude": 43.698314,
-        "longitude": -79.523078
-      }
+      "station_id": "ttc-stop-5405"
     },
     {
       "id": "5004",
-      "name": "Dixon Rd at St Phillips Rd",
-      "location": {
-        "latitude": 43.699997,
-        "longitude": -79.533962
-      }
+      "station_id": "ttc-stop-5004"
     },
     {
       "id": "4988",
-      "name": "Dixon Rd at Islington Ave",
-      "location": {
-        "latitude": 43.697362,
-        "longitude": -79.54593
-      }
+      "station_id": "ttc-stop-4988"
     },
     {
       "id": "4991",
-      "name": "Dixon Rd at Kipling Ave",
-      "location": {
-        "latitude": 43.694487,
-        "longitude": -79.558316
-      }
+      "station_id": "ttc-stop-4991"
     },
     {
       "id": "4993",
-      "name": "Dixon Rd at Martin Grove Rd",
-      "location": {
-        "latitude": 43.691791,
-        "longitude": -79.570592
-      }
+      "station_id": "ttc-stop-4993"
     },
     {
       "id": "4972",
-      "name": "Dixon Rd at Attwell Dr",
-      "location": {
-        "latitude": 43.688146,
-        "longitude": -79.586563
-      }
+      "station_id": "ttc-stop-4972"
     },
     {
       "id": "4976",
-      "name": "Dixon Rd at Carlingview Dr",
-      "location": {
-        "latitude": 43.686894,
-        "longitude": -79.595256
-      }
+      "station_id": "ttc-stop-4975"
     },
     {
       "id": "15144",
-      "name": "Jetliner Rd at Airport Rd South Side",
-      "location": {
-        "latitude": 43.685321,
-        "longitude": -79.607296
-      }
+      "station_id": "ttc-stop-15144"
     },
     {
       "id": "14092",
-      "name": "Pearson Airport Terminal 1 - Ground Level Column R4",
-      "location": {
-        "latitude": 43.681739,
-        "longitude": -79.611041
-      }
+      "station_id": "ttc-stop-14092"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-952:vehicle-01",
       "current_station": "5336",
       "next_station": "5339",
-      "value": 0.145,
+      "value": 0.083,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-952:vehicle-02",
       "current_station": "14733",
       "next_station": "5361",
-      "value": 0.305,
+      "value": 0.247,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-952:vehicle-03",
       "current_station": "5341",
       "next_station": "5382",
-      "value": 0.976,
+      "value": 0.904,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-952:vehicle-04",
       "current_station": "5379",
       "next_station": "5396",
-      "value": 0.862,
+      "value": 0.743,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-952:vehicle-05",
       "current_station": "5004",
       "next_station": "4988",
-      "value": 0.304,
+      "value": 0.274,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-952:vehicle-06",
       "current_station": "4991",
       "next_station": "4993",
-      "value": 0.758,
+      "value": 0.741,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-952:vehicle-07",
       "current_station": "4976",
       "next_station": "15144",
-      "value": 0.223,
+      "value": 0.18,
       "direction": "to Pearson Airport"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-952:vehicle-08",
       "current_station": "15144",
       "next_station": "4976",
-      "value": 0.777,
+      "value": 0.82,
       "direction": "to Lawrence Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-952:vehicle-09",
       "current_station": "4993",
       "next_station": "4991",
-      "value": 0.242,
+      "value": 0.259,
       "direction": "to Lawrence Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-952:vehicle-10",
       "current_station": "4988",
       "next_station": "5004",
-      "value": 0.696,
+      "value": 0.726,
       "direction": "to Lawrence Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-952:vehicle-11",
       "current_station": "5396",
       "next_station": "5379",
-      "value": 0.138,
+      "value": 0.257,
       "direction": "to Lawrence Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-952:vehicle-12",
       "current_station": "5382",
       "next_station": "5341",
-      "value": 0.024,
+      "value": 0.096,
       "direction": "to Lawrence Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-952:vehicle-13",
       "current_station": "5361",
       "next_station": "14733",
-      "value": 0.695,
+      "value": 0.753,
       "direction": "to Lawrence Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-952:vehicle-14",
       "current_station": "5339",
       "next_station": "5336",
-      "value": 0.855,
+      "value": 0.917,
       "direction": "to Lawrence Station"
     }
   ]

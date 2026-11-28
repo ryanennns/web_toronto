@@ -9,454 +9,278 @@
   "stops": [
     {
       "id": "11251",
-      "name": "Midland Ave at Steeles Ave East South Side",
-      "location": {
-        "latitude": 43.825426,
-        "longitude": -79.297157
-      }
+      "station_id": "ttc-stop-11251"
     },
     {
       "id": "10530",
-      "name": "4150 Midland Ave",
-      "location": {
-        "latitude": 43.823372,
-        "longitude": -79.29622
-      }
+      "station_id": "ttc-stop-10530"
     },
     {
       "id": "5732",
-      "name": "Midland Ave at Passmore Ave",
-      "location": {
-        "latitude": 43.820918,
-        "longitude": -79.295178
-      }
+      "station_id": "ttc-stop-5732"
     },
     {
       "id": "11252",
-      "name": "Passmore Ave at Silver Star Blvd",
-      "location": {
-        "latitude": 43.820112,
-        "longitude": -79.297805
-      }
+      "station_id": "ttc-stop-11252"
     },
     {
       "id": "11253",
-      "name": "Opposite 65 Passmore Ave",
-      "location": {
-        "latitude": 43.819548,
-        "longitude": -79.300258
-      }
+      "station_id": "ttc-stop-11253"
     },
     {
       "id": "11254",
-      "name": "Passmore Ave at Kennedy Rd",
-      "location": {
-        "latitude": 43.818764,
-        "longitude": -79.303701
-      }
+      "station_id": "ttc-stop-11254"
     },
     {
       "id": "12197",
-      "name": "Kennedy Rd at Purcell Sq South Side",
-      "location": {
-        "latitude": 43.817073,
-        "longitude": -79.304258
-      }
+      "station_id": "ttc-stop-12197"
     },
     {
       "id": "11558",
-      "name": "Kennedy Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.812989,
-        "longitude": -79.30244
-      }
+      "station_id": "ttc-stop-11558"
     },
     {
       "id": "4060",
-      "name": "Kennedy Rd at McNicoll Ave South Side",
-      "location": {
-        "latitude": 43.811559,
-        "longitude": -79.301785
-      }
+      "station_id": "ttc-stop-4060"
     },
     {
       "id": "10601",
-      "name": "Kennedy Rd at Perthshire St",
-      "location": {
-        "latitude": 43.809073,
-        "longitude": -79.300661
-      }
+      "station_id": "ttc-stop-10600"
     },
     {
       "id": "4065",
-      "name": "3008 Kennedy Rd",
-      "location": {
-        "latitude": 43.807615,
-        "longitude": -79.299985
-      }
+      "station_id": "ttc-stop-4065"
     },
     {
       "id": "4078",
-      "name": "Kennedy Rd at Dancy Ave",
-      "location": {
-        "latitude": 43.805403,
-        "longitude": -79.298996
-      }
+      "station_id": "ttc-stop-4078"
     },
     {
       "id": "4131",
-      "name": "Kennedy Rd at Trojan Gate",
-      "location": {
-        "latitude": 43.804063,
-        "longitude": -79.298391
-      }
+      "station_id": "ttc-stop-4130"
     },
     {
       "id": "4082",
-      "name": "Kennedy Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.801374,
-        "longitude": -79.296959
-      }
+      "station_id": "ttc-stop-4082"
     },
     {
       "id": "4099",
-      "name": "Kennedy Rd at Lovering Rd",
-      "location": {
-        "latitude": 43.799183,
-        "longitude": -79.295366
-      }
+      "station_id": "ttc-stop-4099"
     },
     {
       "id": "4105",
-      "name": "Kennedy Rd at Norcap Ave",
-      "location": {
-        "latitude": 43.797278,
-        "longitude": -79.294518
-      }
+      "station_id": "ttc-stop-4104"
     },
     {
       "id": "4091",
-      "name": "Kennedy Rd at Huntingwood Dr",
-      "location": {
-        "latitude": 43.795259,
-        "longitude": -79.293699
-      }
+      "station_id": "ttc-stop-4090"
     },
     {
       "id": "4097",
-      "name": "Kennedy Rd at Linwood Ave South Side",
-      "location": {
-        "latitude": 43.793178,
-        "longitude": -79.29276
-      }
+      "station_id": "ttc-stop-4097"
     },
     {
       "id": "13342",
-      "name": "Kennedy Rd at Havendale Rd",
-      "location": {
-        "latitude": 43.791187,
-        "longitude": -79.29188
-      }
+      "station_id": "ttc-stop-4089"
     },
     {
       "id": "16418",
-      "name": "Opposite 2423 Kennedy Rd",
-      "location": {
-        "latitude": 43.787714,
-        "longitude": -79.2904
-      }
+      "station_id": "ttc-stop-16418"
     },
     {
       "id": "4112",
-      "name": "Kennedy Rd at Bonis Ave South Side",
-      "location": {
-        "latitude": 43.785211,
-        "longitude": -79.289393
-      }
+      "station_id": "ttc-stop-4112"
     },
     {
       "id": "4122",
-      "name": "Kennedy Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.783429,
-        "longitude": -79.288528
-      }
+      "station_id": "ttc-stop-4121"
     },
     {
       "id": "4092",
-      "name": "Kennedy Rd at Jade St",
-      "location": {
-        "latitude": 43.781686,
-        "longitude": -79.28759
-      }
+      "station_id": "ttc-stop-4092"
     },
     {
       "id": "4110",
-      "name": "Kennedy Rd at Pently Cres South Side",
-      "location": {
-        "latitude": 43.779544,
-        "longitude": -79.286703
-      }
+      "station_id": "ttc-stop-4110"
     },
     {
       "id": "4128",
-      "name": "Kennedy Rd at Village Green Sq",
-      "location": {
-        "latitude": 43.777387,
-        "longitude": -79.28586
-      }
+      "station_id": "ttc-stop-4128"
     },
     {
       "id": "4062",
-      "name": "Kennedy Rd at Antrim Cres South Side",
-      "location": {
-        "latitude": 43.771331,
-        "longitude": -79.283286
-      }
+      "station_id": "ttc-stop-4062"
     },
     {
       "id": "4087",
-      "name": "Kennedy Rd at Glamorgan Ave South Side",
-      "location": {
-        "latitude": 43.768713,
-        "longitude": -79.282189
-      }
+      "station_id": "ttc-stop-4087"
     },
     {
       "id": "4080",
-      "name": "Kennedy Rd at Ellesmere Rd",
-      "location": {
-        "latitude": 43.765995,
-        "longitude": -79.281298
-      }
+      "station_id": "ttc-stop-4080"
     },
     {
       "id": "4072",
-      "name": "Kennedy Rd at Brigstock Rd South Side",
-      "location": {
-        "latitude": 43.760979,
-        "longitude": -79.279507
-      }
+      "station_id": "ttc-stop-4072"
     },
     {
       "id": "4103",
-      "name": "Kennedy Rd at Munham Gate",
-      "location": {
-        "latitude": 43.759482,
-        "longitude": -79.278888
-      }
+      "station_id": "ttc-stop-4102"
     },
     {
       "id": "4124",
-      "name": "Kennedy Rd at Shropshire Dr South Side",
-      "location": {
-        "latitude": 43.757087,
-        "longitude": -79.277979
-      }
+      "station_id": "ttc-stop-4124"
     },
     {
       "id": "4086",
-      "name": "Kennedy Rd at Forbes Rd South Side",
-      "location": {
-        "latitude": 43.755088,
-        "longitude": -79.27719
-      }
+      "station_id": "ttc-stop-4086"
     },
     {
       "id": "4132",
-      "name": "Kennedy Rd at Wickware Gate",
-      "location": {
-        "latitude": 43.753344,
-        "longitude": -79.276476
-      }
+      "station_id": "ttc-stop-4132"
     },
     {
       "id": "4076",
-      "name": "Kennedy Rd at Cornwallis Dr South Side",
-      "location": {
-        "latitude": 43.751587,
-        "longitude": -79.275821
-      }
+      "station_id": "ttc-stop-4076"
     },
     {
       "id": "4096",
-      "name": "Kennedy Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.749694,
-        "longitude": -79.27518
-      }
+      "station_id": "ttc-stop-4095"
     },
     {
       "id": "4084",
-      "name": "Kennedy Rd at Flora Dr",
-      "location": {
-        "latitude": 43.748488,
-        "longitude": -79.274791
-      }
+      "station_id": "ttc-stop-4083"
     },
     {
       "id": "4116",
-      "name": "Kennedy Rd at Radnor Ave",
-      "location": {
-        "latitude": 43.746029,
-        "longitude": -79.27381
-      }
+      "station_id": "ttc-stop-4115"
     },
     {
       "id": "4118",
-      "name": "Kennedy Rd at Ranstone Gardens",
-      "location": {
-        "latitude": 43.742208,
-        "longitude": -79.272214
-      }
+      "station_id": "ttc-stop-4117"
     },
     {
       "id": "4069",
-      "name": "900 Kennedy Rd",
-      "location": {
-        "latitude": 43.739959,
-        "longitude": -79.27129
-      }
+      "station_id": "ttc-stop-4069"
     },
     {
       "id": "13696",
-      "name": "Kennedy Rd at Bertrand Ave",
-      "location": {
-        "latitude": 43.737678,
-        "longitude": -79.270323
-      }
+      "station_id": "ttc-stop-13696"
     },
     {
       "id": "4093",
-      "name": "Kennedy Rd at Landseer Rd South Side",
-      "location": {
-        "latitude": 43.734685,
-        "longitude": -79.269149
-      }
+      "station_id": "ttc-stop-4093"
     },
     {
       "id": "3539",
-      "name": "Eglinton Ave East at Kennedy Station",
-      "location": {
-        "latitude": 43.732292,
-        "longitude": -79.267117
-      }
+      "station_id": "ttc-stop-3539"
     },
     {
       "id": "16453",
-      "name": "Kennedy Station Drop-off Platform",
-      "location": {
-        "latitude": 43.732229,
-        "longitude": -79.263511
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16393",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.731995,
-        "longitude": -79.262851
-      }
+      "station_id": "ttc-station-kennedy"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-43:vehicle-01",
       "current_station": "11252",
       "next_station": "11253",
-      "value": 0.391,
+      "value": 0.341,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-43:vehicle-02",
       "current_station": "10601",
       "next_station": "4065",
-      "value": 0.746,
+      "value": 0.416,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-43:vehicle-03",
       "current_station": "4091",
       "next_station": "4097",
-      "value": 0.661,
+      "value": 0.327,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-43:vehicle-04",
       "current_station": "4092",
       "next_station": "4110",
-      "value": 0.984,
+      "value": 0.646,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "4080",
-      "next_station": "4072",
-      "value": 0.172,
+      "id": "ttc-bus-43:vehicle-05",
+      "current_station": "4087",
+      "next_station": "4080",
+      "value": 0.981,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-06",
-      "current_station": "4076",
-      "next_station": "4096",
-      "value": 0.502,
+      "id": "ttc-bus-43:vehicle-06",
+      "current_station": "4132",
+      "next_station": "4076",
+      "value": 0.903,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-43:vehicle-07",
       "current_station": "13696",
       "next_station": "4093",
-      "value": 0.495,
+      "value": 0.06,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-43:vehicle-08",
       "current_station": "4093",
       "next_station": "13696",
-      "value": 0.505,
+      "value": 0.94,
       "direction": "to Midland Ave at Steeles Ave East South Side"
     },
     {
-      "id": "vehicle-09",
-      "current_station": "4096",
-      "next_station": "4076",
-      "value": 0.498,
+      "id": "ttc-bus-43:vehicle-09",
+      "current_station": "4076",
+      "next_station": "4132",
+      "value": 0.097,
       "direction": "to Midland Ave at Steeles Ave East South Side"
     },
     {
-      "id": "vehicle-10",
-      "current_station": "4072",
-      "next_station": "4080",
-      "value": 0.828,
+      "id": "ttc-bus-43:vehicle-10",
+      "current_station": "4080",
+      "next_station": "4087",
+      "value": 0.019,
       "direction": "to Midland Ave at Steeles Ave East South Side"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-43:vehicle-11",
       "current_station": "4110",
       "next_station": "4092",
-      "value": 0.016,
+      "value": 0.354,
       "direction": "to Midland Ave at Steeles Ave East South Side"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-43:vehicle-12",
       "current_station": "4097",
       "next_station": "4091",
-      "value": 0.339,
+      "value": 0.673,
       "direction": "to Midland Ave at Steeles Ave East South Side"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-43:vehicle-13",
       "current_station": "4065",
       "next_station": "10601",
-      "value": 0.254,
+      "value": 0.584,
       "direction": "to Midland Ave at Steeles Ave East South Side"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-43:vehicle-14",
       "current_station": "11253",
       "next_station": "11252",
-      "value": 0.609,
+      "value": 0.659,
       "direction": "to Midland Ave at Steeles Ave East South Side"
     }
   ]

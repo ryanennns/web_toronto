@@ -9,317 +9,185 @@
   "stops": [
     {
       "id": "14755",
-      "name": "Runnymede Station",
-      "location": {
-        "latitude": 43.651732,
-        "longitude": -79.475954
-      }
+      "station_id": "ttc-station-runnymede"
     },
     {
       "id": "7053",
-      "name": "Runnymede Rd at Colbeck St North Side",
-      "location": {
-        "latitude": 43.655055,
-        "longitude": -79.477786
-      }
+      "station_id": "ttc-stop-7053"
     },
     {
       "id": "7060",
-      "name": "Runnymede Rd at Glenwood Ave North Side",
-      "location": {
-        "latitude": 43.657137,
-        "longitude": -79.47866
-      }
+      "station_id": "ttc-stop-7060"
     },
     {
       "id": "7073",
-      "name": "Runnymede Rd at Webb Ave",
-      "location": {
-        "latitude": 43.658554,
-        "longitude": -79.479255
-      }
+      "station_id": "ttc-stop-7073"
     },
     {
       "id": "7047",
-      "name": "Runnymede Rd at Annette St",
-      "location": {
-        "latitude": 43.659951,
-        "longitude": -79.47988
-      }
+      "station_id": "ttc-stop-7047"
     },
     {
       "id": "7064",
-      "name": "Runnymede Rd at Maher Ave",
-      "location": {
-        "latitude": 43.662105,
-        "longitude": -79.480571
-      }
+      "station_id": "ttc-stop-7064"
     },
     {
       "id": "7070",
-      "name": "Runnymede Rd at St John's Rd",
-      "location": {
-        "latitude": 43.663697,
-        "longitude": -79.48124
-      }
+      "station_id": "ttc-stop-7070"
     },
     {
       "id": "7057",
-      "name": "Runnymede Rd at Dundas St West",
-      "location": {
-        "latitude": 43.665365,
-        "longitude": -79.481933
-      }
+      "station_id": "ttc-stop-7057"
     },
     {
       "id": "7058",
-      "name": "Runnymede Rd at Dundas St West North Side",
-      "location": {
-        "latitude": 43.666091,
-        "longitude": -79.482223
-      }
+      "station_id": "ttc-stop-7058"
     },
     {
       "id": "7068",
-      "name": "Runnymede Rd at St Clair Ave West",
-      "location": {
-        "latitude": 43.668822,
-        "longitude": -79.483369
-      }
+      "station_id": "ttc-stop-7068"
     },
     {
       "id": "7062",
-      "name": "Runnymede Rd at Henrietta St",
-      "location": {
-        "latitude": 43.670564,
-        "longitude": -79.484123
-      }
+      "station_id": "ttc-stop-7062"
     },
     {
       "id": "6417",
-      "name": "Henrietta St at Castleton Ave",
-      "location": {
-        "latitude": 43.670324,
-        "longitude": -79.486237
-      }
+      "station_id": "ttc-stop-6417"
     },
     {
       "id": "6957",
-      "name": "Rockcliffe Blvd at Corbett Ave North Side",
-      "location": {
-        "latitude": 43.671785,
-        "longitude": -79.487065
-      }
+      "station_id": "ttc-stop-6957"
     },
     {
       "id": "6963",
-      "name": "Opposite 400 Rockcliffe Blvd - Rockcliffe Middle School",
-      "location": {
-        "latitude": 43.674739,
-        "longitude": -79.488356
-      }
+      "station_id": "ttc-stop-6963"
     },
     {
       "id": "6953",
-      "name": "Rockcliffe Blvd at Alliance Ave",
-      "location": {
-        "latitude": 43.676751,
-        "longitude": -79.489207
-      }
+      "station_id": "ttc-stop-6953"
     },
     {
       "id": "6956",
-      "name": "Rockcliffe Blvd at Caesar Ave North Side",
-      "location": {
-        "latitude": 43.679361,
-        "longitude": -79.490326
-      }
+      "station_id": "ttc-stop-6956"
     },
     {
       "id": "6959",
-      "name": "Rockcliffe Blvd at Homer Ave North Side",
-      "location": {
-        "latitude": 43.680467,
-        "longitude": -79.490789
-      }
+      "station_id": "ttc-stop-6959"
     },
     {
       "id": "6961",
-      "name": "Rockcliffe Blvd at Lambton Ave",
-      "location": {
-        "latitude": 43.682267,
-        "longitude": -79.491548
-      }
+      "station_id": "ttc-stop-6961"
     },
     {
       "id": "6504",
-      "name": "Lambton Ave at Guestville Ave",
-      "location": {
-        "latitude": 43.682894,
-        "longitude": -79.489445
-      }
+      "station_id": "ttc-stop-6504"
     },
     {
       "id": "13441",
-      "name": "Lambton Ave at Cashman Cres (East)",
-      "location": {
-        "latitude": 43.683418,
-        "longitude": -79.487139
-      }
+      "station_id": "ttc-stop-13441"
     },
     {
       "id": "13442",
-      "name": "Lambton Ave at Weston Rd",
-      "location": {
-        "latitude": 43.683946,
-        "longitude": -79.484819
-      }
+      "station_id": "ttc-stop-13442"
     },
     {
       "id": "8716",
-      "name": "Weston Rd at Dennis Ave",
-      "location": {
-        "latitude": 43.684932,
-        "longitude": -79.485196
-      }
+      "station_id": "ttc-stop-8716"
     },
     {
       "id": "8780",
-      "name": "Weston Rd at York Ave North Side",
-      "location": {
-        "latitude": 43.685981,
-        "longitude": -79.487374
-      }
+      "station_id": "ttc-stop-8780"
     },
     {
       "id": "8718",
-      "name": "Weston Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.686788,
-        "longitude": -79.488987
-      }
+      "station_id": "ttc-stop-8718"
     },
     {
       "id": "16746",
-      "name": "Keelesdale Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.687574,
-        "longitude": -79.484512
-      }
+      "station_id": "ttc-stop-16746"
     },
     {
       "id": "16592",
-      "name": "Mount Dennis Station",
-      "location": {
-        "latitude": 43.688881,
-        "longitude": -79.488681
-      }
+      "station_id": "ttc-station-mount-dennis"
     },
     {
       "id": "16329",
-      "name": "Eglinton Ave West at Photography Dr",
-      "location": {
-        "latitude": 43.687716,
-        "longitude": -79.486044
-      }
+      "station_id": "ttc-stop-16329"
     },
     {
       "id": "2419",
-      "name": "Eglinton Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.687153,
-        "longitude": -79.489369
-      }
+      "station_id": "ttc-stop-2419"
     },
     {
       "id": "8755",
-      "name": "Weston Rd at Oxford Dr",
-      "location": {
-        "latitude": 43.687906,
-        "longitude": -79.491792
-      }
+      "station_id": "ttc-stop-8755"
     },
     {
       "id": "8759",
-      "name": "Weston Rd at Ray Ave",
-      "location": {
-        "latitude": 43.688657,
-        "longitude": -79.493997
-      }
+      "station_id": "ttc-stop-8759"
     },
     {
       "id": "9323",
-      "name": "Ray Ave at Bartonville Ave East",
-      "location": {
-        "latitude": 43.689654,
-        "longitude": -79.493461
-      }
+      "station_id": "ttc-stop-9323"
     },
     {
       "id": "16834",
-      "name": "109 Industry St",
-      "location": {
-        "latitude": 43.693393,
-        "longitude": -79.492805
-      }
+      "station_id": "ttc-stop-16834"
     },
     {
       "id": "14533",
-      "name": "Mount Dennis Garage",
-      "location": {
-        "latitude": 43.693489,
-        "longitude": -79.495446
-      }
+      "station_id": "ttc-stop-14533"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-71:vehicle-01",
       "current_station": "7047",
       "next_station": "7064",
-      "value": 0.269,
+      "value": 0.071,
       "direction": "to Industry St via Mount Dennis Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-71:vehicle-02",
       "current_station": "6963",
       "next_station": "6953",
-      "value": 0.908,
+      "value": 0.115,
       "direction": "to Industry St via Mount Dennis Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-71:vehicle-03",
       "current_station": "8718",
       "next_station": "16746",
-      "value": 0.945,
+      "value": 0.073,
       "direction": "to Industry St via Mount Dennis Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-71:vehicle-04",
       "current_station": "14533",
       "next_station": "16834",
       "value": 0.0,
       "direction": "to Runnymede Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-71:vehicle-05",
       "current_station": "16746",
       "next_station": "8718",
-      "value": 0.055,
+      "value": 0.927,
       "direction": "to Runnymede Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-71:vehicle-06",
       "current_station": "6953",
       "next_station": "6963",
-      "value": 0.092,
+      "value": 0.885,
       "direction": "to Runnymede Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-71:vehicle-07",
       "current_station": "7064",
       "next_station": "7047",
-      "value": 0.731,
+      "value": 0.929,
       "direction": "to Runnymede Station"
     }
   ]

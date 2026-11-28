@@ -9,359 +9,199 @@
   "stops": [
     {
       "id": "14701",
-      "name": "Jane Station",
-      "location": {
-        "latitude": 43.649968,
-        "longitude": -79.483848
-      }
+      "station_id": "ttc-station-jane"
     },
     {
       "id": "1170",
-      "name": "Jane St at Colbeck St North Side",
-      "location": {
-        "latitude": 43.653357,
-        "longitude": -79.486024
-      }
+      "station_id": "ttc-stop-1170"
     },
     {
       "id": "1168",
-      "name": "Jane St at Ardagh St",
-      "location": {
-        "latitude": 43.655651,
-        "longitude": -79.486965
-      }
+      "station_id": "ttc-stop-1168"
     },
     {
       "id": "34",
-      "name": "Annette St at Jane St East Side",
-      "location": {
-        "latitude": 43.658296,
-        "longitude": -79.487694
-      }
+      "station_id": "ttc-stop-34"
     },
     {
       "id": "42",
-      "name": "Annette St at Willard Ave",
-      "location": {
-        "latitude": 43.658765,
-        "longitude": -79.485561
-      }
+      "station_id": "ttc-stop-42"
     },
     {
       "id": "24",
-      "name": "Annette St at Durie St",
-      "location": {
-        "latitude": 43.65934,
-        "longitude": -79.482958
-      }
+      "station_id": "ttc-stop-24"
     },
     {
       "id": "40",
-      "name": "Annette St at Runnymede Rd",
-      "location": {
-        "latitude": 43.659969,
-        "longitude": -79.480162
-      }
+      "station_id": "ttc-stop-40"
     },
     {
       "id": "28",
-      "name": "Annette St at Gilmour Ave",
-      "location": {
-        "latitude": 43.660479,
-        "longitude": -79.477746
-      }
+      "station_id": "ttc-stop-28"
     },
     {
       "id": "26",
-      "name": "Annette St at Evelyn Ave East Side",
-      "location": {
-        "latitude": 43.661127,
-        "longitude": -79.474788
-      }
+      "station_id": "ttc-stop-26"
     },
     {
       "id": "21",
-      "name": "Annette St at Clendenan Ave",
-      "location": {
-        "latitude": 43.662086,
-        "longitude": -79.472496
-      }
+      "station_id": "ttc-stop-21"
     },
     {
       "id": "30",
-      "name": "Annette St at High Park Ave",
-      "location": {
-        "latitude": 43.662799,
-        "longitude": -79.46939
-      }
+      "station_id": "ttc-stop-30"
     },
     {
       "id": "39",
-      "name": "Annette St at Medland St",
-      "location": {
-        "latitude": 43.663412,
-        "longitude": -79.466527
-      }
+      "station_id": "ttc-stop-39"
     },
     {
       "id": "37",
-      "name": "Annette St at Keele St",
-      "location": {
-        "latitude": 43.663604,
-        "longitude": -79.463979
-      }
+      "station_id": "ttc-stop-37"
     },
     {
       "id": "32",
-      "name": "Annette St at Indian Road Cres",
-      "location": {
-        "latitude": 43.663678,
-        "longitude": -79.46129
-      }
+      "station_id": "ttc-stop-32"
     },
     {
       "id": "23",
-      "name": "Annette St at Dundas St West",
-      "location": {
-        "latitude": 43.664325,
-        "longitude": -79.458835
-      }
+      "station_id": "ttc-stop-23"
     },
     {
       "id": "1007",
-      "name": "Dupont St at Edwin Ave East Side",
-      "location": {
-        "latitude": 43.664842,
-        "longitude": -79.455161
-      }
+      "station_id": "ttc-stop-1007"
     },
     {
       "id": "1023",
-      "name": "Dupont St at Perth Ave",
-      "location": {
-        "latitude": 43.66531,
-        "longitude": -79.45294
-      }
+      "station_id": "ttc-stop-1023"
     },
     {
       "id": "1029",
-      "name": "Dupont St at Symington Ave",
-      "location": {
-        "latitude": 43.665626,
-        "longitude": -79.451366
-      }
+      "station_id": "ttc-stop-1029"
     },
     {
       "id": "1015",
-      "name": "Dupont St at Lansdowne Ave",
-      "location": {
-        "latitude": 43.666581,
-        "longitude": -79.446666
-      }
+      "station_id": "ttc-stop-1015"
     },
     {
       "id": "1008",
-      "name": "Dupont St at Emerson Ave",
-      "location": {
-        "latitude": 43.667119,
-        "longitude": -79.444266
-      }
+      "station_id": "ttc-stop-1008"
     },
     {
       "id": "1018",
-      "name": "1245 Dupont St",
-      "location": {
-        "latitude": 43.668187,
-        "longitude": -79.441213
-      }
+      "station_id": "ttc-stop-1018"
     },
     {
       "id": "1004",
-      "name": "Dupont St at Dufferin St",
-      "location": {
-        "latitude": 43.668358,
-        "longitude": -79.439136
-      }
+      "station_id": "ttc-stop-1004"
     },
     {
       "id": "994",
-      "name": "Dupont St at Bartlett Ave",
-      "location": {
-        "latitude": 43.668801,
-        "longitude": -79.436702
-      }
+      "station_id": "ttc-stop-994"
     },
     {
       "id": "1002",
-      "name": "Dupont St at Dovercourt Rd",
-      "location": {
-        "latitude": 43.669591,
-        "longitude": -79.432851
-      }
+      "station_id": "ttc-stop-1002"
     },
     {
       "id": "1021",
-      "name": "Dupont St at Ossington Ave",
-      "location": {
-        "latitude": 43.6701,
-        "longitude": -79.429377
-      }
+      "station_id": "ttc-stop-1021"
     },
     {
       "id": "1025",
-      "name": "Dupont St at Shaw St",
-      "location": {
-        "latitude": 43.670463,
-        "longitude": -79.426696
-      }
+      "station_id": "ttc-stop-1025"
     },
     {
       "id": "1000",
-      "name": "Dupont St at Christie St",
-      "location": {
-        "latitude": 43.671515,
-        "longitude": -79.421673
-      }
+      "station_id": "ttc-stop-1000"
     },
     {
       "id": "1017",
-      "name": "Dupont St at Manning Ave East Side",
-      "location": {
-        "latitude": 43.672099,
-        "longitude": -79.418732
-      }
+      "station_id": "ttc-stop-1017"
     },
     {
       "id": "1022",
-      "name": "Dupont St at Palmerston Ave",
-      "location": {
-        "latitude": 43.672509,
-        "longitude": -79.416844
-      }
+      "station_id": "ttc-stop-1022"
     },
     {
       "id": "996",
-      "name": "Dupont St at Bathurst St",
-      "location": {
-        "latitude": 43.673032,
-        "longitude": -79.414476
-      }
+      "station_id": "ttc-stop-996"
     },
     {
       "id": "1011",
-      "name": "Dupont St at Howland Ave",
-      "location": {
-        "latitude": 43.673573,
-        "longitude": -79.411904
-      }
+      "station_id": "ttc-stop-1011"
     },
     {
       "id": "1014",
-      "name": "Dupont St at Kendal Ave",
-      "location": {
-        "latitude": 43.674062,
-        "longitude": -79.409554
-      }
+      "station_id": "ttc-stop-1014"
     },
     {
       "id": "1027",
-      "name": "Dupont St at Spadina Rd East Side - Dupont Station",
-      "location": {
-        "latitude": 43.674795,
-        "longitude": -79.406768
-      }
+      "station_id": "ttc-stop-1027"
     },
     {
       "id": "1012",
-      "name": "Dupont St at Huron St",
-      "location": {
-        "latitude": 43.675228,
-        "longitude": -79.404837
-      }
+      "station_id": "ttc-stop-1012"
     },
     {
       "id": "11881",
-      "name": "Dupont St at Davenport Rd",
-      "location": {
-        "latitude": 43.675676,
-        "longitude": -79.402686
-      }
+      "station_id": "ttc-stop-11881"
     },
     {
       "id": "998",
-      "name": "Dupont St at Bedford Rd",
-      "location": {
-        "latitude": 43.676176,
-        "longitude": -79.400835
-      }
+      "station_id": "ttc-stop-998"
     },
     {
       "id": "334",
-      "name": "Bedford Rd at Davenport Rd",
-      "location": {
-        "latitude": 43.674533,
-        "longitude": -79.399915
-      }
+      "station_id": "ttc-stop-334"
     },
     {
       "id": "333",
-      "name": "Bedford Rd at Bernard Ave South Side",
-      "location": {
-        "latitude": 43.673121,
-        "longitude": -79.399388
-      }
+      "station_id": "ttc-stop-333"
     },
     {
       "id": "336",
-      "name": "Bedford Rd at Lowther Ave",
-      "location": {
-        "latitude": 43.670422,
-        "longitude": -79.398356
-      }
+      "station_id": "ttc-stop-336"
     },
     {
       "id": "14784",
-      "name": "St George Station",
-      "location": {
-        "latitude": 43.668655,
-        "longitude": -79.398053
-      }
+      "station_id": "ttc-station-st-george"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-26:vehicle-01",
       "current_station": "28",
       "next_station": "26",
-      "value": 0.042,
+      "value": 0.06,
       "direction": "to St George Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-26:vehicle-02",
       "current_station": "994",
       "next_station": "1002",
-      "value": 0.666,
+      "value": 0.719,
       "direction": "to St George Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-26:vehicle-03",
       "current_station": "14784",
       "next_station": "336",
       "value": 0.0,
       "direction": "to Jane Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-26:vehicle-04",
       "current_station": "1002",
       "next_station": "994",
-      "value": 0.334,
+      "value": 0.281,
       "direction": "to Jane Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-26:vehicle-05",
       "current_station": "26",
       "next_station": "28",
-      "value": 0.958,
+      "value": 0.94,
       "direction": "to Jane Station"
     }
   ]

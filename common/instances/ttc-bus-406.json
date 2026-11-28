@@ -9,186 +9,102 @@
   "stops": [
     {
       "id": "16714",
-      "name": "130 Westlake Rd - Guildwood Station",
-      "location": {
-        "latitude": 43.75477,
-        "longitude": -79.19763
-      }
+      "station_id": "ttc-stop-16714"
     },
     {
       "id": "16713",
-      "name": "123 Guildwood Pkwy - Guildwood Village Shopping Centre",
-      "location": {
-        "latitude": 43.746736,
-        "longitude": -79.200899
-      }
+      "station_id": "ttc-stop-16713"
     },
     {
       "id": "11372",
-      "name": "Guildwood Pkwy at Kingston Rd",
-      "location": {
-        "latitude": 43.74921,
-        "longitude": -79.204867
-      }
+      "station_id": "ttc-stop-11372"
     },
     {
       "id": "16715",
-      "name": "452 Scarborough Golf Club Rd - Masaryktown Homes",
-      "location": {
-        "latitude": 43.755096,
-        "longitude": -79.214548
-      }
+      "station_id": "ttc-stop-16715"
     },
     {
       "id": "16712",
-      "name": "450B Scarborough Golf Club Rd - Masaryktown Residences",
-      "location": {
-        "latitude": 43.754762,
-        "longitude": -79.217431
-      }
+      "station_id": "ttc-stop-16712"
     },
     {
       "id": "16711",
-      "name": "225 Confederation Dr - Cedar Ridge Creative Centre",
-      "location": {
-        "latitude": 43.757605,
-        "longitude": -79.206911
-      }
+      "station_id": "ttc-stop-16711"
     },
     {
       "id": "11093",
-      "name": "Scarborough Golf Club Rd at Lawrence Ave East North Side",
-      "location": {
-        "latitude": 43.762492,
-        "longitude": -79.215713
-      }
+      "station_id": "ttc-stop-11093"
     },
     {
       "id": "16710",
-      "name": "3750 Lawrence Ave East - Giant Tiger",
-      "location": {
-        "latitude": 43.762542,
-        "longitude": -79.215121
-      }
+      "station_id": "ttc-stop-16710"
     },
     {
       "id": "11094",
-      "name": "Scarborough Golf Club Rd at Chandler Dr",
-      "location": {
-        "latitude": 43.764833,
-        "longitude": -79.21653
-      }
+      "station_id": "ttc-stop-11094"
     },
     {
       "id": "11095",
-      "name": "Scarborough Golf Club Rd at Mossbank Dr",
-      "location": {
-        "latitude": 43.76743,
-        "longitude": -79.217576
-      }
+      "station_id": "ttc-stop-11095"
     },
     {
       "id": "16799",
-      "name": "Brimorton Dr at Jeffton Cres",
-      "location": {
-        "latitude": 43.770341,
-        "longitude": -79.219999
-      }
+      "station_id": "ttc-stop-16799"
     },
     {
       "id": "16801",
-      "name": "Brimorton Dr at Gaitwin Pl West Side",
-      "location": {
-        "latitude": 43.773715,
-        "longitude": -79.22382
-      }
+      "station_id": "ttc-stop-16801"
     },
     {
       "id": "16165",
-      "name": "Brimorton Dr at Markham Rd",
-      "location": {
-        "latitude": 43.773615,
-        "longitude": -79.230455
-      }
+      "station_id": "ttc-stop-16165"
     },
     {
       "id": "16803",
-      "name": "Brimorton Dr at Amberjack Blvd",
-      "location": {
-        "latitude": 43.770789,
-        "longitude": -79.235711
-      }
+      "station_id": "ttc-stop-16803"
     },
     {
       "id": "16169",
-      "name": "Brimorton Dr at Bellamy Rd N",
-      "location": {
-        "latitude": 43.767583,
-        "longitude": -79.238973
-      }
+      "station_id": "ttc-stop-16169"
     },
     {
       "id": "16175",
-      "name": "Brimorton Dr at McCowan Rd",
-      "location": {
-        "latitude": 43.765558,
-        "longitude": -79.248504
-      }
+      "station_id": "ttc-stop-16175"
     },
     {
       "id": "5671",
-      "name": "McCowan Rd at Huronia Gate",
-      "location": {
-        "latitude": 43.768414,
-        "longitude": -79.249994
-      }
+      "station_id": "ttc-stop-5671"
     },
     {
       "id": "16709",
-      "name": "1255 McCowan Rd - Freshco",
-      "location": {
-        "latitude": 43.773847,
-        "longitude": -79.251303
-      }
+      "station_id": "ttc-stop-16709"
     },
     {
       "id": "15723",
-      "name": "156 Borough Dr - Scarborough Civic Centre and Library",
-      "location": {
-        "latitude": 43.772889,
-        "longitude": -79.256472
-      }
+      "station_id": "ttc-stop-15723"
     },
     {
       "id": "16708",
-      "name": "Walmart Scarborough Town Centre",
-      "location": {
-        "latitude": 43.77757,
-        "longitude": -79.258592
-      }
+      "station_id": "ttc-stop-16708"
     },
     {
       "id": "14769",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774322,
-        "longitude": -79.257944
-      }
+      "station_id": "ttc-stop-14758"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-406:vehicle-01",
       "current_station": "11095",
       "next_station": "16799",
-      "value": 0.571,
+      "value": 0.577,
       "direction": "to Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-406:vehicle-02",
       "current_station": "16799",
       "next_station": "11095",
-      "value": 0.429,
+      "value": 0.423,
       "direction": "to 130 Westlake Rd - Guildwood Station"
     }
   ]

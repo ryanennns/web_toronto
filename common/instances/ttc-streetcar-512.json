@@ -9,318 +9,210 @@
   "stops": [
     {
       "id": "15305",
-      "name": "St Clair Station",
-      "location": {
-        "latitude": 43.688011,
-        "longitude": -79.391368
-      }
+      "station_id": "ttc-station-st-clair"
     },
     {
       "id": "14345",
-      "name": "St Clair Ave West at Yonge St West Side",
-      "location": {
-        "latitude": 43.688014,
-        "longitude": -79.394607
-      }
+      "station_id": "ttc-stop-14345"
     },
     {
       "id": "8159",
-      "name": "St Clair Ave West at Deer Park Cres West Side",
-      "location": {
-        "latitude": 43.687185,
-        "longitude": -79.398655
-      }
+      "station_id": "ttc-stop-8159"
     },
     {
       "id": "8150",
-      "name": "St Clair Ave West at Avenue Rd West Side",
-      "location": {
-        "latitude": 43.686535,
-        "longitude": -79.402103
-      }
+      "station_id": "ttc-stop-8150"
     },
     {
       "id": "8163",
-      "name": "St Clair Ave West at Dunvegan Rd West Side",
-      "location": {
-        "latitude": 43.685864,
-        "longitude": -79.40547
-      }
+      "station_id": "ttc-stop-8163"
     },
     {
       "id": "8182",
-      "name": "St Clair Ave West at Russell Hill Rd West Side",
-      "location": {
-        "latitude": 43.685262,
-        "longitude": -79.408389
-      }
+      "station_id": "ttc-stop-8182"
     },
     {
       "id": "14355",
-      "name": "St Clair Ave West at Spadina Rd West Side",
-      "location": {
-        "latitude": 43.684535,
-        "longitude": -79.4117
-      }
+      "station_id": "ttc-stop-14355"
     },
     {
       "id": "4632",
-      "name": "St Clair Ave West at Tweedsmuir Ave West Side",
-      "location": {
-        "latitude": 43.684089,
-        "longitude": -79.41371
-      }
+      "station_id": "ttc-stop-4632"
     },
     {
       "id": "14780",
-      "name": "St Clair West Station",
-      "location": {
-        "latitude": 43.684447,
-        "longitude": -79.415555
-      }
+      "station_id": "ttc-station-st-clair-west"
     },
     {
       "id": "14337",
-      "name": "St Clair Ave West at Bathurst St West Side",
-      "location": {
-        "latitude": 43.683061,
-        "longitude": -79.418852
-      }
+      "station_id": "ttc-stop-14337"
     },
     {
       "id": "14334",
-      "name": "St Clair Ave West at Vaughan Rd West Side",
-      "location": {
-        "latitude": 43.682656,
-        "longitude": -79.420844
-      }
+      "station_id": "ttc-stop-14334"
     },
     {
       "id": "14871",
-      "name": "St Clair Ave West at Wychwood Ave West Side",
-      "location": {
-        "latitude": 43.68208,
-        "longitude": -79.424035
-      }
+      "station_id": "ttc-stop-14871"
     },
     {
       "id": "14873",
-      "name": "St Clair Ave West at Christie St West Side",
-      "location": {
-        "latitude": 43.681621,
-        "longitude": -79.426289
-      }
+      "station_id": "ttc-stop-14873"
     },
     {
       "id": "14875",
-      "name": "St Clair Ave West at Arlington Ave West Side",
-      "location": {
-        "latitude": 43.680962,
-        "longitude": -79.429411
-      }
+      "station_id": "ttc-stop-14875"
     },
     {
       "id": "14878",
-      "name": "St Clair Ave West at Winona Dr West Side",
-      "location": {
-        "latitude": 43.680191,
-        "longitude": -79.433048
-      }
+      "station_id": "ttc-stop-14878"
     },
     {
       "id": "14880",
-      "name": "St Clair Ave West at Oakwood Ave",
-      "location": {
-        "latitude": 43.679668,
-        "longitude": -79.43546
-      }
+      "station_id": "ttc-stop-14880"
     },
     {
       "id": "14882",
-      "name": "St Clair Ave West at Glenholme Ave West Side",
-      "location": {
-        "latitude": 43.678811,
-        "longitude": -79.439285
-      }
+      "station_id": "ttc-stop-14882"
     },
     {
       "id": "14884",
-      "name": "St Clair Ave West at Northcliffe Blvd West Side",
-      "location": {
-        "latitude": 43.678342,
-        "longitude": -79.441377
-      }
+      "station_id": "ttc-stop-14884"
     },
     {
       "id": "14886",
-      "name": "St Clair Ave West at Dufferin St West Side",
-      "location": {
-        "latitude": 43.677855,
-        "longitude": -79.443635
-      }
+      "station_id": "ttc-stop-14886"
     },
     {
       "id": "14888",
-      "name": "St Clair Ave West at Earlscourt Ave",
-      "location": {
-        "latitude": 43.677042,
-        "longitude": -79.447244
-      }
+      "station_id": "ttc-stop-14888"
     },
     {
       "id": "13173",
-      "name": "St Clair Ave West at Lansdowne Ave West Side",
-      "location": {
-        "latitude": 43.676186,
-        "longitude": -79.451121
-      }
+      "station_id": "ttc-stop-13173"
     },
     {
       "id": "14932",
-      "name": "St Clair Ave West at Caledonia Rd West Side",
-      "location": {
-        "latitude": 43.675275,
-        "longitude": -79.455281
-      }
+      "station_id": "ttc-stop-14932"
     },
     {
       "id": "14934",
-      "name": "St Clair Ave West at Laughton Ave West Side",
-      "location": {
-        "latitude": 43.674639,
-        "longitude": -79.458176
-      }
+      "station_id": "ttc-stop-14934"
     },
     {
       "id": "14936",
-      "name": "St Clair Ave West at Silverthorn Ave West Side",
-      "location": {
-        "latitude": 43.674107,
-        "longitude": -79.460547
-      }
+      "station_id": "ttc-stop-14936"
     },
     {
       "id": "14938",
-      "name": "St Clair Ave West at Old Weston Rd West Side",
-      "location": {
-        "latitude": 43.673427,
-        "longitude": -79.463578
-      }
+      "station_id": "ttc-stop-14938"
     },
     {
       "id": "14940",
-      "name": "St Clair Ave West at Weston Rd/ Keele St West Side",
-      "location": {
-        "latitude": 43.672435,
-        "longitude": -79.468189
-      }
+      "station_id": "ttc-stop-14940"
     },
     {
       "id": "14958",
-      "name": "Gunns Loop at St Clair Ave West",
-      "location": {
-        "latitude": 43.671912,
-        "longitude": -79.471837
-      }
+      "station_id": "ttc-stop-6534"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "14345",
-      "next_station": "8159",
-      "value": 0.657,
+      "id": "ttc-streetcar-512:vehicle-01",
+      "current_station": "8159",
+      "next_station": "8150",
+      "value": 0.084,
       "direction": "to Keele"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-streetcar-512:vehicle-02",
       "current_station": "8182",
       "next_station": "14355",
-      "value": 0.136,
+      "value": 0.544,
       "direction": "to Keele"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "14337",
-      "next_station": "14334",
-      "value": 0.574,
+      "id": "ttc-streetcar-512:vehicle-03",
+      "current_station": "14334",
+      "next_station": "14871",
+      "value": 0.119,
       "direction": "to Keele"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-streetcar-512:vehicle-04",
       "current_station": "14875",
       "next_station": "14878",
-      "value": 0.591,
+      "value": 0.84,
       "direction": "to Keele"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-streetcar-512:vehicle-05",
       "current_station": "14884",
       "next_station": "14886",
-      "value": 0.739,
+      "value": 0.999,
       "direction": "to Keele"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-streetcar-512:vehicle-06",
       "current_station": "13173",
       "next_station": "14932",
-      "value": 0.818,
+      "value": 0.883,
       "direction": "to Keele"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-streetcar-512:vehicle-07",
       "current_station": "14938",
       "next_station": "14940",
-      "value": 0.526,
+      "value": 0.516,
       "direction": "to Keele"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-streetcar-512:vehicle-08",
       "current_station": "14940",
       "next_station": "14938",
-      "value": 0.474,
+      "value": 0.484,
       "direction": "to St Clair Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-streetcar-512:vehicle-09",
       "current_station": "14932",
       "next_station": "13173",
-      "value": 0.182,
+      "value": 0.117,
       "direction": "to St Clair Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-streetcar-512:vehicle-10",
       "current_station": "14886",
       "next_station": "14884",
-      "value": 0.261,
+      "value": 0.0,
       "direction": "to St Clair Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-streetcar-512:vehicle-11",
       "current_station": "14878",
       "next_station": "14875",
-      "value": 0.409,
+      "value": 0.16,
       "direction": "to St Clair Station"
     },
     {
-      "id": "vehicle-12",
-      "current_station": "14334",
-      "next_station": "14337",
-      "value": 0.426,
+      "id": "ttc-streetcar-512:vehicle-12",
+      "current_station": "14871",
+      "next_station": "14334",
+      "value": 0.881,
       "direction": "to St Clair Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-streetcar-512:vehicle-13",
       "current_station": "14355",
       "next_station": "8182",
-      "value": 0.864,
+      "value": 0.456,
       "direction": "to St Clair Station"
     },
     {
-      "id": "vehicle-14",
-      "current_station": "8159",
-      "next_station": "14345",
-      "value": 0.343,
+      "id": "ttc-streetcar-512:vehicle-14",
+      "current_station": "8150",
+      "next_station": "8159",
+      "value": 0.916,
       "direction": "to St Clair Station"
     }
   ]

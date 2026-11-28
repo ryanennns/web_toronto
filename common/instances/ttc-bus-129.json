@@ -9,587 +9,355 @@
   "stops": [
     {
       "id": "16381",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.731718,
-        "longitude": -79.263836
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16912",
-      "name": "Tara Mooregate",
-      "location": {
-        "latitude": 43.742683,
-        "longitude": -79.267034
-      }
+      "station_id": "ttc-stop-16912"
     },
     {
       "id": "16914",
-      "name": "Lawrence East",
-      "location": {
-        "latitude": 43.74964,
-        "longitude": -79.269965
-      }
+      "station_id": "ttc-stop-16914"
     },
     {
       "id": "16916",
-      "name": "Ellesmere",
-      "location": {
-        "latitude": 43.766819,
-        "longitude": -79.27646
-      }
+      "station_id": "ttc-stop-16916"
     },
     {
       "id": "16374",
-      "name": "Ellesmere Rd at Midland Ave East Side",
-      "location": {
-        "latitude": 43.767989,
-        "longitude": -79.270397
-      }
+      "station_id": "ttc-stop-16374"
     },
     {
       "id": "1613",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773482,
-        "longitude": -79.261427
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "14764",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774583,
-        "longitude": -79.257626
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "16529",
-      "name": "McCowan Rd at 300 Consilium Pl",
-      "location": {
-        "latitude": 43.778273,
-        "longitude": -79.253618
-      }
+      "station_id": "ttc-stop-16529"
     },
     {
       "id": "12078",
-      "name": "McCowan Rd at Highway 401",
-      "location": {
-        "latitude": 43.782557,
-        "longitude": -79.255208
-      }
+      "station_id": "ttc-stop-12078"
     },
     {
       "id": "1308",
-      "name": "McCowan Rd at Milner Ave North Side",
-      "location": {
-        "latitude": 43.785961,
-        "longitude": -79.256495
-      }
+      "station_id": "ttc-stop-1308"
     },
     {
       "id": "1300",
-      "name": "McCowan Rd at Invergordon Ave",
-      "location": {
-        "latitude": 43.787318,
-        "longitude": -79.257047
-      }
+      "station_id": "ttc-stop-1300"
     },
     {
       "id": "1317",
-      "name": "McCowan Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.789465,
-        "longitude": -79.258561
-      }
+      "station_id": "ttc-stop-1317"
     },
     {
       "id": "1310",
-      "name": "McCowan Rd at Nugget Ave",
-      "location": {
-        "latitude": 43.791895,
-        "longitude": -79.259599
-      }
+      "station_id": "ttc-stop-1310"
     },
     {
       "id": "1289",
-      "name": "McCowan Rd at Commander Blvd North Side",
-      "location": {
-        "latitude": 43.796506,
-        "longitude": -79.261528
-      }
+      "station_id": "ttc-stop-1289"
     },
     {
       "id": "1307",
-      "name": "McCowan Rd at Middlefield Rd",
-      "location": {
-        "latitude": 43.798532,
-        "longitude": -79.262287
-      }
+      "station_id": "ttc-stop-1307"
     },
     {
       "id": "1301",
-      "name": "McCowan Rd at Kenhatch Blvd",
-      "location": {
-        "latitude": 43.801324,
-        "longitude": -79.263574
-      }
+      "station_id": "ttc-stop-1301"
     },
     {
       "id": "1315",
-      "name": "McCowan Rd at Sandhurst Cir (South)",
-      "location": {
-        "latitude": 43.804979,
-        "longitude": -79.265073
-      }
+      "station_id": "ttc-stop-1315"
     },
     {
       "id": "1296",
-      "name": "McCowan Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.807878,
-        "longitude": -79.266239
-      }
+      "station_id": "ttc-stop-1296"
     },
     {
       "id": "2872",
-      "name": "McCowan Rd at Finch Ave East North Side",
-      "location": {
-        "latitude": 43.808611,
-        "longitude": -79.266562
-      }
+      "station_id": "ttc-stop-2872"
     },
     {
       "id": "2873",
-      "name": "McCowan Rd at Sandhurst Cir (North)",
-      "location": {
-        "latitude": 43.811497,
-        "longitude": -79.268991
-      }
+      "station_id": "ttc-stop-2873"
     },
     {
       "id": "13097",
-      "name": "McCowan Rd at Big Red Ave",
-      "location": {
-        "latitude": 43.813955,
-        "longitude": -79.270101
-      }
+      "station_id": "ttc-stop-13097"
     },
     {
       "id": "9359",
-      "name": "McCowan Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.817821,
-        "longitude": -79.271764
-      }
+      "station_id": "ttc-stop-9359"
     },
     {
       "id": "9799",
-      "name": "McCowan Rd at Walkway to Historic Ter",
-      "location": {
-        "latitude": 43.820193,
-        "longitude": -79.272839
-      }
+      "station_id": "ttc-stop-9799"
     },
     {
       "id": "9805",
-      "name": "McCowan Rd at Alton Towers Cir (South)",
-      "location": {
-        "latitude": 43.822377,
-        "longitude": -79.273762
-      }
+      "station_id": "ttc-stop-9805"
     },
     {
       "id": "10653",
-      "name": "McCowan Rd at Opposite Milliken Wells Shopping Centre",
-      "location": {
-        "latitude": 43.825007,
-        "longitude": -79.274966
-      }
+      "station_id": "ttc-stop-10653"
     },
     {
       "id": "9806",
-      "name": "McCowan Rd at Alton Towers Cir (North)",
-      "location": {
-        "latitude": 43.826687,
-        "longitude": -79.275711
-      }
+      "station_id": "ttc-stop-9806"
     },
     {
       "id": "9818",
-      "name": "4325 McCowan Rd - Milliken Park Rec Centre",
-      "location": {
-        "latitude": 43.828928,
-        "longitude": -79.275068
-      }
+      "station_id": "ttc-stop-9818"
     },
     {
       "id": "10576",
-      "name": "McCowan Rd at Steeles Ave East",
-      "location": {
-        "latitude": 43.830834,
-        "longitude": -79.274962
-      }
+      "station_id": "ttc-stop-10576"
     },
     {
       "id": "9807",
-      "name": "McCowan Rd at Steeles Ave East North Side",
-      "location": {
-        "latitude": 43.83177,
-        "longitude": -79.2752
-      }
+      "station_id": "ttc-stop-9807"
     },
     {
       "id": "9993",
-      "name": "McCowan Rd at Elson St",
-      "location": {
-        "latitude": 43.834965,
-        "longitude": -79.27602
-      }
+      "station_id": "ttc-stop-9993"
     },
     {
       "id": "11800",
-      "name": "McCowan Rd at Coleraine Ave",
-      "location": {
-        "latitude": 43.838225,
-        "longitude": -79.276865
-      }
+      "station_id": "ttc-stop-11800"
     },
     {
       "id": "9994",
-      "name": "McCowan Rd at Denison St",
-      "location": {
-        "latitude": 43.841358,
-        "longitude": -79.277698
-      }
+      "station_id": "ttc-stop-9994"
     },
     {
       "id": "11801",
-      "name": "McCowan Rd at Highglen Ave",
-      "location": {
-        "latitude": 43.845666,
-        "longitude": -79.278819
-      }
+      "station_id": "ttc-stop-11801"
     },
     {
       "id": "9995",
-      "name": "McCowan Rd at 14th Ave",
-      "location": {
-        "latitude": 43.849009,
-        "longitude": -79.279491
-      }
+      "station_id": "ttc-stop-9995"
     },
     {
       "id": "13480",
-      "name": "McCowan Rd at 14th Ave North Side",
-      "location": {
-        "latitude": 43.850231,
-        "longitude": -79.279674
-      }
+      "station_id": "ttc-stop-13480"
     },
     {
       "id": "9996",
-      "name": "McCowan Rd at South Unionville Ave",
-      "location": {
-        "latitude": 43.860711,
-        "longitude": -79.282728
-      }
+      "station_id": "ttc-stop-9996"
     },
     {
       "id": "14238",
-      "name": "McCowan Rd at Southdale Dr",
-      "location": {
-        "latitude": 43.865443,
-        "longitude": -79.283954
-      }
+      "station_id": "ttc-stop-14238"
     },
     {
       "id": "9997",
-      "name": "McCowan Rd at Highway 7",
-      "location": {
-        "latitude": 43.866966,
-        "longitude": -79.284291
-      }
+      "station_id": "ttc-stop-9997"
     },
     {
       "id": "9998",
-      "name": "McCowan Rd at Heritage Rd",
-      "location": {
-        "latitude": 43.869608,
-        "longitude": -79.284966
-      }
+      "station_id": "ttc-stop-9998"
     },
     {
       "id": "9999",
-      "name": "McCowan Rd at Bullock Dr - Centennial GO Station",
-      "location": {
-        "latitude": 43.872507,
-        "longitude": -79.285637
-      }
+      "station_id": "ttc-stop-9999"
     },
     {
       "id": "15448",
-      "name": "8600 McCowan Rd",
-      "location": {
-        "latitude": 43.874177,
-        "longitude": -79.286079
-      }
+      "station_id": "ttc-stop-15448"
     },
     {
       "id": "10435",
-      "name": "McCowan Rd at Raymerville Dr (South)",
-      "location": {
-        "latitude": 43.876809,
-        "longitude": -79.286683
-      }
+      "station_id": "ttc-stop-10435"
     },
     {
       "id": "10001",
-      "name": "McCowan Rd at Raymerville Dr (North)",
-      "location": {
-        "latitude": 43.881381,
-        "longitude": -79.28777
-      }
+      "station_id": "ttc-stop-10001"
     },
     {
       "id": "10002",
-      "name": "McCowan Rd at 16th Ave",
-      "location": {
-        "latitude": 43.885025,
-        "longitude": -79.288702
-      }
+      "station_id": "ttc-stop-10002"
     },
     {
       "id": "13520",
-      "name": "McCowan Rd at West Bay Drive",
-      "location": {
-        "latitude": 43.88733,
-        "longitude": -79.289261
-      }
+      "station_id": "ttc-stop-13520"
     },
     {
       "id": "14158",
-      "name": "McCowan Rd at James Parrott Ave",
-      "location": {
-        "latitude": 43.890421,
-        "longitude": -79.289968
-      }
+      "station_id": "ttc-stop-14158"
     },
     {
       "id": "13521",
-      "name": "McCowan Rd at Bur Oak Ave",
-      "location": {
-        "latitude": 43.89452,
-        "longitude": -79.29095
-      }
+      "station_id": "ttc-stop-13521"
     },
     {
       "id": "13877",
-      "name": "McCowan Rd at Castlemore Ave",
-      "location": {
-        "latitude": 43.898403,
-        "longitude": -79.29187
-      }
+      "station_id": "ttc-stop-13877"
     },
     {
       "id": "15591",
-      "name": "McCowan Rd at Percy Reesor St",
-      "location": {
-        "latitude": 43.901152,
-        "longitude": -79.292549
-      }
+      "station_id": "ttc-stop-15591"
     },
     {
       "id": "15596",
-      "name": "Major Mackenzie Dr East at McCowan Rd West Side",
-      "location": {
-        "latitude": 43.903427,
-        "longitude": -79.294134
-      }
+      "station_id": "ttc-stop-15596"
     },
     {
       "id": "15187",
-      "name": "Major Mackenzie Dr East at Stonebridge Dr",
-      "location": {
-        "latitude": 43.902225,
-        "longitude": -79.299231
-      }
+      "station_id": "ttc-stop-15187"
     },
     {
       "id": "13717",
-      "name": "Ridgecrest Rd at Major Mackenzie Dr East South Side",
-      "location": {
-        "latitude": 43.900348,
-        "longitude": -79.304527
-      }
+      "station_id": "ttc-stop-13717"
     },
     {
       "id": "13626",
-      "name": "Ridgecrest Rd at Wiltshire Dr",
-      "location": {
-        "latitude": 43.89876,
-        "longitude": -79.303632
-      }
+      "station_id": "ttc-stop-13626"
     },
     {
       "id": "13523",
-      "name": "Castlemore Ave at Ridgecrest Rd West Side",
-      "location": {
-        "latitude": 43.897223,
-        "longitude": -79.303475
-      }
+      "station_id": "ttc-stop-13523"
     },
     {
       "id": "13524",
-      "name": "Castlemore Ave at The Bridle Walk",
-      "location": {
-        "latitude": 43.896173,
-        "longitude": -79.308065
-      }
+      "station_id": "ttc-stop-13524"
     },
     {
       "id": "13627",
-      "name": "The Bridle Walk at Drawbridge Dr",
-      "location": {
-        "latitude": 43.897354,
-        "longitude": -79.308697
-      }
+      "station_id": "ttc-stop-13627"
     },
     {
       "id": "13526",
-      "name": "The Bridle Walk at Major Mackenzie Dr East",
-      "location": {
-        "latitude": 43.899444,
-        "longitude": -79.309415
-      }
+      "station_id": "ttc-stop-13526"
     },
     {
       "id": "13527",
-      "name": "Major Mackenzie Dr East at Ridgecrest Rd",
-      "location": {
-        "latitude": 43.900657,
-        "longitude": -79.304807
-      }
+      "station_id": "ttc-stop-13527"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-129:vehicle-01",
       "current_station": "16912",
       "next_station": "16914",
-      "value": 0.142,
+      "value": 0.214,
       "direction": "to Major Mackenzie via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-129:vehicle-02",
       "current_station": "16916",
       "next_station": "16374",
-      "value": 0.095,
+      "value": 0.199,
       "direction": "to Major Mackenzie via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "16529",
-      "next_station": "12078",
-      "value": 0.956,
+      "id": "ttc-bus-129:vehicle-03",
+      "current_station": "12078",
+      "next_station": "1308",
+      "value": 0.034,
       "direction": "to Major Mackenzie via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-129:vehicle-04",
       "current_station": "1315",
       "next_station": "1296",
-      "value": 0.238,
+      "value": 0.325,
       "direction": "to Major Mackenzie via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "9806",
-      "next_station": "9818",
-      "value": 0.912,
+      "id": "ttc-bus-129:vehicle-05",
+      "current_station": "9818",
+      "next_station": "10576",
+      "value": 0.005,
       "direction": "to Major Mackenzie via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-129:vehicle-06",
       "current_station": "13480",
       "next_station": "9996",
-      "value": 0.249,
+      "value": 0.264,
       "direction": "to Major Mackenzie via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-129:vehicle-07",
       "current_station": "10435",
       "next_station": "10001",
-      "value": 0.02,
+      "value": 0.043,
       "direction": "to Major Mackenzie via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-129:vehicle-08",
       "current_station": "13877",
       "next_station": "15591",
-      "value": 0.951,
+      "value": 0.97,
       "direction": "to Major Mackenzie via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-129:vehicle-09",
       "current_station": "13527",
       "next_station": "13526",
       "value": 0.0,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-129:vehicle-10",
       "current_station": "15591",
       "next_station": "13877",
-      "value": 0.049,
+      "value": 0.03,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-129:vehicle-11",
       "current_station": "10001",
       "next_station": "10435",
-      "value": 0.98,
+      "value": 0.957,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-129:vehicle-12",
       "current_station": "9996",
       "next_station": "13480",
-      "value": 0.751,
+      "value": 0.736,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-13",
-      "current_station": "9818",
-      "next_station": "9806",
-      "value": 0.088,
+      "id": "ttc-bus-129:vehicle-13",
+      "current_station": "10576",
+      "next_station": "9818",
+      "value": 0.995,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-129:vehicle-14",
       "current_station": "1296",
       "next_station": "1315",
-      "value": 0.762,
+      "value": 0.675,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-15",
-      "current_station": "12078",
-      "next_station": "16529",
-      "value": 0.044,
+      "id": "ttc-bus-129:vehicle-15",
+      "current_station": "1308",
+      "next_station": "12078",
+      "value": 0.966,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-129:vehicle-16",
       "current_station": "16374",
       "next_station": "16916",
-      "value": 0.905,
+      "value": 0.801,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-129:vehicle-17",
       "current_station": "16914",
       "next_station": "16912",
-      "value": 0.858,
+      "value": 0.786,
       "direction": "to Kennedy Station - Platform B"
     }
   ]

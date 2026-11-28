@@ -9,55 +9,35 @@
   "stops": [
     {
       "id": "14025359239",
-      "name": "High Park Station",
-      "location": {
-        "latitude": 43.6541233,
-        "longitude": -79.4658179
-      }
+      "station_id": "ttc-station-high-park"
     },
     {
       "id": "9114994854",
-      "name": "Bloor Street West",
-      "location": {
-        "latitude": 43.6530761,
-        "longitude": -79.4652778
-      }
+      "station_id": "ttc-stop-9114994854"
     },
     {
       "id": "9114994853",
-      "name": "The Swimming Pool",
-      "location": {
-        "latitude": 43.6507227,
-        "longitude": -79.4670437
-      }
+      "station_id": "ttc-stop-9114994853"
     },
     {
       "id": "9114994852",
-      "name": "The Baseball Field",
-      "location": {
-        "latitude": 43.6481136,
-        "longitude": -79.4677722
-      }
+      "station_id": "ttc-stop-9114994852"
     },
     {
       "id": "9114994851",
-      "name": "Colborne Lodge Drive",
-      "location": {
-        "latitude": 43.6454929,
-        "longitude": -79.4647956
-      }
+      "station_id": "ttc-stop-9114994851"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-203:vehicle-01",
       "current_station": "9114994854",
       "next_station": "9114994853",
       "value": 0.17,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-203:vehicle-02",
       "current_station": "9114994851",
       "next_station": "9114994852",
       "value": 0.83,

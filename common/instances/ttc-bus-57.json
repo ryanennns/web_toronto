@@ -9,419 +9,243 @@
   "stops": [
     {
       "id": "10478",
-      "name": "Steeles Ave East at Milliken GO Station",
-      "location": {
-        "latitude": 43.824582,
-        "longitude": -79.302567
-      }
+      "station_id": "ttc-stop-10478"
     },
     {
       "id": "9781",
-      "name": "Steeles Ave East at Silver Star Blvd",
-      "location": {
-        "latitude": 43.825065,
-        "longitude": -79.300444
-      }
+      "station_id": "ttc-stop-9781"
     },
     {
       "id": "11251",
-      "name": "Midland Ave at Steeles Ave East South Side",
-      "location": {
-        "latitude": 43.825426,
-        "longitude": -79.297157
-      }
+      "station_id": "ttc-stop-11251"
     },
     {
       "id": "10530",
-      "name": "4150 Midland Ave",
-      "location": {
-        "latitude": 43.823372,
-        "longitude": -79.29622
-      }
+      "station_id": "ttc-stop-10530"
     },
     {
       "id": "5732",
-      "name": "Midland Ave at Passmore Ave",
-      "location": {
-        "latitude": 43.820918,
-        "longitude": -79.295178
-      }
+      "station_id": "ttc-stop-5732"
     },
     {
       "id": "5681",
-      "name": "Midland Ave at Artillery St",
-      "location": {
-        "latitude": 43.818293,
-        "longitude": -79.294015
-      }
+      "station_id": "ttc-stop-5681"
     },
     {
       "id": "14398",
-      "name": "3750 Midland Ave",
-      "location": {
-        "latitude": 43.816183,
-        "longitude": -79.293069
-      }
+      "station_id": "ttc-stop-14398"
     },
     {
       "id": "5721",
-      "name": "Midland Ave at McNicoll Ave",
-      "location": {
-        "latitude": 43.814719,
-        "longitude": -79.292391
-      }
+      "station_id": "ttc-stop-5721"
     },
     {
       "id": "16287",
-      "name": "Midland Ave at Finch Corridor Trail South Side",
-      "location": {
-        "latitude": 43.812339,
-        "longitude": -79.291329
-      }
+      "station_id": "ttc-stop-16287"
     },
     {
       "id": "5710",
-      "name": "Midland Ave at Kilcullen Castle Gate South Side",
-      "location": {
-        "latitude": 43.80947,
-        "longitude": -79.290016
-      }
+      "station_id": "ttc-stop-5710"
     },
     {
       "id": "5743",
-      "name": "Midland Ave at Silver Star Blvd",
-      "location": {
-        "latitude": 43.807163,
-        "longitude": -79.288962
-      }
+      "station_id": "ttc-stop-5743"
     },
     {
       "id": "5703",
-      "name": "Midland Ave at Finch Ave East",
-      "location": {
-        "latitude": 43.803907,
-        "longitude": -79.286564
-      }
+      "station_id": "ttc-stop-5703"
     },
     {
       "id": "5722",
-      "name": "2950 Midland Ave",
-      "location": {
-        "latitude": 43.802262,
-        "longitude": -79.285792
-      }
+      "station_id": "ttc-stop-5722"
     },
     {
       "id": "5687",
-      "name": "Midland Ave at Baylawn Dr",
-      "location": {
-        "latitude": 43.800337,
-        "longitude": -79.284978
-      }
+      "station_id": "ttc-stop-5687"
     },
     {
       "id": "5709",
-      "name": "Midland Ave at Huntingwood Dr",
-      "location": {
-        "latitude": 43.797197,
-        "longitude": -79.283686
-      }
+      "station_id": "ttc-stop-5709"
     },
     {
       "id": "5701",
-      "name": "Midland Ave at Emmeline Cres South Side",
-      "location": {
-        "latitude": 43.796001,
-        "longitude": -79.283134
-      }
+      "station_id": "ttc-stop-5701"
     },
     {
       "id": "5707",
-      "name": "Midland Ave at Havendale Rd",
-      "location": {
-        "latitude": 43.793401,
-        "longitude": -79.282047
-      }
+      "station_id": "ttc-stop-5707"
     },
     {
       "id": "5728",
-      "name": "Midland Ave at Montgomery Ave",
-      "location": {
-        "latitude": 43.790915,
-        "longitude": -79.280968
-      }
+      "station_id": "ttc-stop-5728"
     },
     {
       "id": "5715",
-      "name": "Midland Ave at Lockie Ave South Side",
-      "location": {
-        "latitude": 43.788673,
-        "longitude": -79.280081
-      }
+      "station_id": "ttc-stop-5715"
     },
     {
       "id": "5739",
-      "name": "Midland Ave at Rural Ave",
-      "location": {
-        "latitude": 43.787285,
-        "longitude": -79.279459
-      }
+      "station_id": "ttc-stop-5739"
     },
     {
       "id": "5741",
-      "name": "Midland Ave at Sheppard Ave East",
-      "location": {
-        "latitude": 43.785521,
-        "longitude": -79.278841
-      }
+      "station_id": "ttc-stop-5741"
     },
     {
       "id": "16726",
-      "name": "Midland Ave at Pitfield Rd",
-      "location": {
-        "latitude": 43.780668,
-        "longitude": -79.276265
-      }
+      "station_id": "ttc-stop-16726"
     },
     {
       "id": "5700",
-      "name": "Midland Ave at Emblem Crt",
-      "location": {
-        "latitude": 43.779052,
-        "longitude": -79.275656
-      }
+      "station_id": "ttc-stop-5700"
     },
     {
       "id": "5683",
-      "name": "2220 Midland Ave",
-      "location": {
-        "latitude": 43.775048,
-        "longitude": -79.274027
-      }
+      "station_id": "ttc-stop-5683"
     },
     {
       "id": "5734",
-      "name": "Midland Ave at Progress Ave",
-      "location": {
-        "latitude": 43.773157,
-        "longitude": -79.273219
-      }
+      "station_id": "ttc-stop-5734"
     },
     {
       "id": "5692",
-      "name": "Midland Ave at Midland Station",
-      "location": {
-        "latitude": 43.770434,
-        "longitude": -79.272115
-      }
+      "station_id": "ttc-stop-5692"
     },
     {
       "id": "5699",
-      "name": "Midland Ave at Ellesmere Rd",
-      "location": {
-        "latitude": 43.768139,
-        "longitude": -79.271312
-      }
+      "station_id": "ttc-stop-5699"
     },
     {
       "id": "5723",
-      "name": "Midland Ave at Midwest Rd (North)",
-      "location": {
-        "latitude": 43.766055,
-        "longitude": -79.270722
-      }
+      "station_id": "ttc-stop-5723"
     },
     {
       "id": "5686",
-      "name": "1860 Midland Ave",
-      "location": {
-        "latitude": 43.764015,
-        "longitude": -79.269954
-      }
+      "station_id": "ttc-stop-5686"
     },
     {
       "id": "5725",
-      "name": "Midland Ave at Millbridge Gate South Side",
-      "location": {
-        "latitude": 43.762342,
-        "longitude": -79.269279
-      }
+      "station_id": "ttc-stop-5725"
     },
     {
       "id": "5682",
-      "name": "1710 Midland Ave",
-      "location": {
-        "latitude": 43.760144,
-        "longitude": -79.268423
-      }
+      "station_id": "ttc-stop-5682"
     },
     {
       "id": "5695",
-      "name": "Midland Ave at Dorcot Ave",
-      "location": {
-        "latitude": 43.758095,
-        "longitude": -79.267625
-      }
+      "station_id": "ttc-stop-5695"
     },
     {
       "id": "5729",
-      "name": "Midland Ave at Norbury Cres South Side",
-      "location": {
-        "latitude": 43.755787,
-        "longitude": -79.266742
-      }
+      "station_id": "ttc-stop-5729"
     },
     {
       "id": "5724",
-      "name": "Midland Ave at Midwest Rd (South)",
-      "location": {
-        "latitude": 43.754112,
-        "longitude": -79.266076
-      }
+      "station_id": "ttc-stop-5724"
     },
     {
       "id": "5713",
-      "name": "Midland Ave at Lawrence Ave East",
-      "location": {
-        "latitude": 43.751707,
-        "longitude": -79.265301
-      }
+      "station_id": "ttc-stop-5713"
     },
     {
       "id": "5735",
-      "name": "Midland Ave at Prudential Dr",
-      "location": {
-        "latitude": 43.749747,
-        "longitude": -79.264703
-      }
+      "station_id": "ttc-stop-5735"
     },
     {
       "id": "5737",
-      "name": "Midland Ave at Romulus Dr",
-      "location": {
-        "latitude": 43.746772,
-        "longitude": -79.263388
-      }
+      "station_id": "ttc-stop-5737"
     },
     {
       "id": "15991",
-      "name": "Midland Ave at Stansbury Cres",
-      "location": {
-        "latitude": 43.742293,
-        "longitude": -79.261487
-      }
+      "station_id": "ttc-stop-15991"
     },
     {
       "id": "5749",
-      "name": "Midland Ave at Wainfleet Rd",
-      "location": {
-        "latitude": 43.739022,
-        "longitude": -79.260133
-      }
+      "station_id": "ttc-stop-5749"
     },
     {
       "id": "5718",
-      "name": "Midland Ave at Lord Roberts Dr (South) South Side",
-      "location": {
-        "latitude": 43.735772,
-        "longitude": -79.258784
-      }
+      "station_id": "ttc-stop-5718"
     },
     {
       "id": "1036",
-      "name": "Eglinton Ave East at Midland Ave West Side",
-      "location": {
-        "latitude": 43.734493,
-        "longitude": -79.258911
-      }
+      "station_id": "ttc-stop-1036"
     },
     {
       "id": "1038",
-      "name": "North Service Rd at Eglinton Ave East",
-      "location": {
-        "latitude": 43.733029,
-        "longitude": -79.265477
-      }
+      "station_id": "ttc-stop-1038"
     },
     {
       "id": "16453",
-      "name": "Kennedy Station Drop-off Platform",
-      "location": {
-        "latitude": 43.732229,
-        "longitude": -79.263511
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16392",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.732067,
-        "longitude": -79.263249
-      }
+      "station_id": "ttc-station-kennedy"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-57:vehicle-01",
       "current_station": "5681",
       "next_station": "14398",
-      "value": 0.134,
+      "value": 0.091,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "5701",
-      "next_station": "5707",
-      "value": 0.069,
+      "id": "ttc-bus-57:vehicle-02",
+      "current_station": "5709",
+      "next_station": "5701",
+      "value": 0.919,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-57:vehicle-03",
       "current_station": "5683",
       "next_station": "5734",
-      "value": 0.902,
+      "value": 0.659,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-57:vehicle-04",
       "current_station": "5713",
       "next_station": "5735",
-      "value": 0.585,
+      "value": 0.249,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "16392",
-      "next_station": "16453",
+      "id": "ttc-bus-57:vehicle-05",
+      "current_station": "16453",
+      "next_station": "1038",
       "value": 0.0,
       "direction": "to Steeles Ave East at Milliken GO Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-57:vehicle-06",
       "current_station": "5735",
       "next_station": "5713",
-      "value": 0.415,
+      "value": 0.751,
       "direction": "to Steeles Ave East at Milliken GO Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-57:vehicle-07",
       "current_station": "5734",
       "next_station": "5683",
-      "value": 0.098,
+      "value": 0.341,
       "direction": "to Steeles Ave East at Milliken GO Station"
     },
     {
-      "id": "vehicle-08",
-      "current_station": "5707",
-      "next_station": "5701",
-      "value": 0.931,
+      "id": "ttc-bus-57:vehicle-08",
+      "current_station": "5701",
+      "next_station": "5709",
+      "value": 0.081,
       "direction": "to Steeles Ave East at Milliken GO Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-57:vehicle-09",
       "current_station": "14398",
       "next_station": "5681",
-      "value": 0.866,
+      "value": 0.909,
       "direction": "to Steeles Ave East at Milliken GO Station"
     }
   ]

@@ -9,417 +9,221 @@
   "stops": [
     {
       "id": "14760",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.77417,
-        "longitude": -79.258565
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "16529",
-      "name": "McCowan Rd at 300 Consilium Pl",
-      "location": {
-        "latitude": 43.778273,
-        "longitude": -79.253618
-      }
+      "station_id": "ttc-stop-16529"
     },
     {
       "id": "12078",
-      "name": "McCowan Rd at Highway 401",
-      "location": {
-        "latitude": 43.782557,
-        "longitude": -79.255208
-      }
+      "station_id": "ttc-stop-12078"
     },
     {
       "id": "1308",
-      "name": "McCowan Rd at Milner Ave North Side",
-      "location": {
-        "latitude": 43.785961,
-        "longitude": -79.256495
-      }
+      "station_id": "ttc-stop-1308"
     },
     {
       "id": "1300",
-      "name": "McCowan Rd at Invergordon Ave",
-      "location": {
-        "latitude": 43.787318,
-        "longitude": -79.257047
-      }
+      "station_id": "ttc-stop-1300"
     },
     {
       "id": "1317",
-      "name": "McCowan Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.789465,
-        "longitude": -79.258561
-      }
+      "station_id": "ttc-stop-1317"
     },
     {
       "id": "1310",
-      "name": "McCowan Rd at Nugget Ave",
-      "location": {
-        "latitude": 43.791895,
-        "longitude": -79.259599
-      }
+      "station_id": "ttc-stop-1310"
     },
     {
       "id": "6310",
-      "name": "Commander Blvd at McCowan Rd West Side",
-      "location": {
-        "latitude": 43.796002,
-        "longitude": -79.262448
-      }
+      "station_id": "ttc-stop-6310"
     },
     {
       "id": "6312",
-      "name": "Commander Blvd at North Wind Pl West Side",
-      "location": {
-        "latitude": 43.794994,
-        "longitude": -79.26481
-      }
+      "station_id": "ttc-stop-6312"
     },
     {
       "id": "6306",
-      "name": "90 Commander Blvd",
-      "location": {
-        "latitude": 43.793732,
-        "longitude": -79.2663
-      }
+      "station_id": "ttc-stop-6306"
     },
     {
       "id": "6307",
-      "name": "140 Commander Blvd",
-      "location": {
-        "latitude": 43.794904,
-        "longitude": -79.268618
-      }
+      "station_id": "ttc-stop-6307"
     },
     {
       "id": "6308",
-      "name": "Commander Blvd at Huntingwood Dr",
-      "location": {
-        "latitude": 43.797498,
-        "longitude": -79.269666
-      }
+      "station_id": "ttc-stop-6308"
     },
     {
       "id": "6440",
-      "name": "Huntingwood Dr at Dibgate Blvd",
-      "location": {
-        "latitude": 43.79835,
-        "longitude": -79.27023
-      }
+      "station_id": "ttc-stop-6440"
     },
     {
       "id": "6433",
-      "name": "Huntingwood Dr at Brimley Rd",
-      "location": {
-        "latitude": 43.798545,
-        "longitude": -79.273112
-      }
+      "station_id": "ttc-stop-6432"
     },
     {
       "id": "6448",
-      "name": "1200 Huntingwood Dr",
-      "location": {
-        "latitude": 43.798207,
-        "longitude": -79.277466
-      }
+      "station_id": "ttc-stop-6448"
     },
     {
       "id": "6436",
-      "name": "Huntingwood Dr at Crockamhill Dr West Side",
-      "location": {
-        "latitude": 43.797383,
-        "longitude": -79.282142
-      }
+      "station_id": "ttc-stop-6436"
     },
     {
       "id": "6457",
-      "name": "Huntingwood Dr at Midland Ave West Side",
-      "location": {
-        "latitude": 43.796985,
-        "longitude": -79.284069
-      }
+      "station_id": "ttc-stop-6457"
     },
     {
       "id": "6454",
-      "name": "Huntingwood Dr at Kittery Blvd",
-      "location": {
-        "latitude": 43.796674,
-        "longitude": -79.286192
-      }
+      "station_id": "ttc-stop-6454"
     },
     {
       "id": "6426",
-      "name": "Huntingwood Dr at Belgreen Ave West Side",
-      "location": {
-        "latitude": 43.7955,
-        "longitude": -79.290967
-      }
+      "station_id": "ttc-stop-6426"
     },
     {
       "id": "6451",
-      "name": "Huntingwood Dr at Kennedy Rd",
-      "location": {
-        "latitude": 43.795264,
-        "longitude": -79.293024
-      }
+      "station_id": "ttc-stop-6451"
     },
     {
       "id": "6434",
-      "name": "Huntingwood Dr at Colinayre Cres",
-      "location": {
-        "latitude": 43.794789,
-        "longitude": -79.295192
-      }
+      "station_id": "ttc-stop-6434"
     },
     {
       "id": "16635",
-      "name": "Huntingwood Dr at Harfleur Rd West Side",
-      "location": {
-        "latitude": 43.791082,
-        "longitude": -79.299726
-      }
+      "station_id": "ttc-stop-16635"
     },
     {
       "id": "6427",
-      "name": "Huntingwood Dr at Birchmount Rd",
-      "location": {
-        "latitude": 43.790567,
-        "longitude": -79.302039
-      }
+      "station_id": "ttc-stop-6427"
     },
     {
       "id": "6445",
-      "name": "Huntingwood Dr at Garrybrook Dr",
-      "location": {
-        "latitude": 43.789178,
-        "longitude": -79.30715
-      }
+      "station_id": "ttc-stop-6445"
     },
     {
       "id": "16634",
-      "name": "Huntingwood Dr at Kimberdale Cres West Side",
-      "location": {
-        "latitude": 43.787536,
-        "longitude": -79.307963
-      }
+      "station_id": "ttc-stop-16634"
     },
     {
       "id": "6466",
-      "name": "Huntingwood Dr at Warden Ave",
-      "location": {
-        "latitude": 43.785629,
-        "longitude": -79.310658
-      }
+      "station_id": "ttc-stop-6466"
     },
     {
       "id": "13917",
-      "name": "Huntingwood Rd at Ridgecrest Dr",
-      "location": {
-        "latitude": 43.784609,
-        "longitude": -79.315073
-      }
+      "station_id": "ttc-stop-13917"
     },
     {
       "id": "6469",
-      "name": "Huntingwood Dr at Kilkenny Dr",
-      "location": {
-        "latitude": 43.783675,
-        "longitude": -79.317206
-      }
+      "station_id": "ttc-stop-6469"
     },
     {
       "id": "6462",
-      "name": "Huntingwood Dr at Pharmacy Ave",
-      "location": {
-        "latitude": 43.781814,
-        "longitude": -79.319901
-      }
+      "station_id": "ttc-stop-6462"
     },
     {
       "id": "15147",
-      "name": "Huntingwood Dr at Fairglen Ave West Side",
-      "location": {
-        "latitude": 43.780963,
-        "longitude": -79.323183
-      }
+      "station_id": "ttc-stop-15147"
     },
     {
       "id": "6464",
-      "name": "Huntingwood Dr at Victoria Park Ave",
-      "location": {
-        "latitude": 43.780531,
-        "longitude": -79.324892
-      }
+      "station_id": "ttc-stop-6464"
     },
     {
       "id": "8426",
-      "name": "2793 Victoria Park Ave",
-      "location": {
-        "latitude": 43.78242,
-        "longitude": -79.326261
-      }
+      "station_id": "ttc-stop-8426"
     },
     {
       "id": "8428",
-      "name": "Victoria Park Ave at Altair Ave North Side",
-      "location": {
-        "latitude": 43.78448,
-        "longitude": -79.327193
-      }
+      "station_id": "ttc-stop-8428"
     },
     {
       "id": "14532",
-      "name": "Pleasant View Dr at Clipper Rd",
-      "location": {
-        "latitude": 43.785511,
-        "longitude": -79.329049
-      }
+      "station_id": "ttc-stop-14532"
     },
     {
       "id": "6764",
-      "name": "140 Pleasant View Dr",
-      "location": {
-        "latitude": 43.785195,
-        "longitude": -79.330497
-      }
+      "station_id": "ttc-stop-6764"
     },
     {
       "id": "6766",
-      "name": "Pleasant View Dr at Brian Dr",
-      "location": {
-        "latitude": 43.784614,
-        "longitude": -79.333107
-      }
+      "station_id": "ttc-stop-6766"
     },
     {
       "id": "6265",
-      "name": "Brian Ave at Margaret Ave",
-      "location": {
-        "latitude": 43.78653,
-        "longitude": -79.334248
-      }
+      "station_id": "ttc-stop-6265"
     },
     {
       "id": "6266",
-      "name": "Brian Ave at Van Horne Ave",
-      "location": {
-        "latitude": 43.787739,
-        "longitude": -79.334818
-      }
+      "station_id": "ttc-stop-6266"
     },
     {
       "id": "7394",
-      "name": "Van Horne Ave at Lucifer Dr",
-      "location": {
-        "latitude": 43.787545,
-        "longitude": -79.337482
-      }
+      "station_id": "ttc-stop-7393"
     },
     {
       "id": "7386",
-      "name": "Van Horne Ave at Edmonton Dr",
-      "location": {
-        "latitude": 43.787002,
-        "longitude": -79.339917
-      }
+      "station_id": "ttc-stop-7386"
     },
     {
       "id": "7392",
-      "name": "Van Horne Ave at Kingslake Rd",
-      "location": {
-        "latitude": 43.786603,
-        "longitude": -79.345148
-      }
+      "station_id": "ttc-stop-7391"
     },
     {
       "id": "7389",
-      "name": "Van Horne Ave at Houston Cres (West) West Side",
-      "location": {
-        "latitude": 43.787804,
-        "longitude": -79.347779
-      }
+      "station_id": "ttc-stop-7389"
     },
     {
       "id": "7388",
-      "name": "Van Horne Ave at Hobart Dr",
-      "location": {
-        "latitude": 43.788065,
-        "longitude": -79.349482
-      }
+      "station_id": "ttc-stop-7387"
     },
     {
       "id": "16485",
-      "name": "Don Mills Rd at Van Horne Ave South Side",
-      "location": {
-        "latitude": 43.786746,
-        "longitude": -79.353082
-      }
+      "station_id": "ttc-stop-16485"
     },
     {
       "id": "16758",
-      "name": "Don Mills Rd at Walkway to O'Shea Crescent",
-      "location": {
-        "latitude": 43.785204,
-        "longitude": -79.353606
-      }
+      "station_id": "ttc-stop-16758"
     },
     {
       "id": "1939",
-      "name": "Don Mills Rd at Goodview Rd",
-      "location": {
-        "latitude": 43.783994,
-        "longitude": -79.35303
-      }
+      "station_id": "ttc-stop-1939"
     },
     {
       "id": "13422",
-      "name": "2980 Don Mills Rd",
-      "location": {
-        "latitude": 43.78231,
-        "longitude": -79.352329
-      }
+      "station_id": "ttc-stop-13422"
     },
     {
       "id": "1928",
-      "name": "Don Mills Rd at Esterbrooke Ave",
-      "location": {
-        "latitude": 43.779239,
-        "longitude": -79.348996
-      }
+      "station_id": "ttc-stop-1928"
     },
     {
       "id": "14632",
-      "name": "Don Mills Station",
-      "location": {
-        "latitude": 43.775898,
-        "longitude": -79.346949
-      }
+      "station_id": "ttc-station-don-mills"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-169:vehicle-01",
       "current_station": "6448",
       "next_station": "6436",
-      "value": 0.071,
+      "value": 0.197,
       "direction": "to Don Mills Station via Van Horne"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-169:vehicle-02",
       "current_station": "14632",
       "next_station": "1928",
       "value": 0.0,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-169:vehicle-03",
       "current_station": "6436",
       "next_station": "6448",
-      "value": 0.929,
+      "value": 0.803,
       "direction": "to Scarborough Centre Station"
     }
   ]

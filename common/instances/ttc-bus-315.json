@@ -9,383 +9,199 @@
   "stops": [
     {
       "id": "14753",
-      "name": "Royal York Station",
-      "location": {
-        "latitude": 43.6481,
-        "longitude": -79.51129
-      }
+      "station_id": "ttc-station-royal-york"
     },
     {
       "id": "6975",
-      "name": "Royal York Rd at Bloor St West South Side",
-      "location": {
-        "latitude": 43.646969,
-        "longitude": -79.511292
-      }
+      "station_id": "ttc-stop-6975"
     },
     {
       "id": "7036",
-      "name": "Royal York Rd at Van Dusen Blvd",
-      "location": {
-        "latitude": 43.64425,
-        "longitude": -79.510141
-      }
+      "station_id": "ttc-stop-7036"
     },
     {
       "id": "7032",
-      "name": "Royal York Rd at Thompson Ave",
-      "location": {
-        "latitude": 43.641883,
-        "longitude": -79.509219
-      }
+      "station_id": "ttc-stop-7032"
     },
     {
       "id": "7007",
-      "name": "800 Royal York Rd",
-      "location": {
-        "latitude": 43.63922,
-        "longitude": -79.508702
-      }
+      "station_id": "ttc-stop-7007"
     },
     {
       "id": "7017",
-      "name": "Royal York Rd at Norseman St",
-      "location": {
-        "latitude": 43.637251,
-        "longitude": -79.507323
-      }
+      "station_id": "ttc-stop-7017"
     },
     {
       "id": "6984",
-      "name": "Royal York Rd at Coney Rd",
-      "location": {
-        "latitude": 43.634093,
-        "longitude": -79.505949
-      }
+      "station_id": "ttc-stop-6984"
     },
     {
       "id": "7020",
-      "name": "Royal York Rd at Castlebar Rd South Side",
-      "location": {
-        "latitude": 43.632338,
-        "longitude": -79.505182
-      }
+      "station_id": "ttc-stop-7020"
     },
     {
       "id": "7043",
-      "name": "Royal York Rd at York View Dr",
-      "location": {
-        "latitude": 43.630923,
-        "longitude": -79.5046
-      }
+      "station_id": "ttc-stop-7043"
     },
     {
       "id": "6995",
-      "name": "Royal York Rd at Frankwood Rd",
-      "location": {
-        "latitude": 43.628942,
-        "longitude": -79.503779
-      }
+      "station_id": "ttc-stop-6995"
     },
     {
       "id": "7023",
-      "name": "Royal York Rd at The Queensway",
-      "location": {
-        "latitude": 43.626498,
-        "longitude": -79.50282
-      }
+      "station_id": "ttc-stop-7023"
     },
     {
       "id": "7028",
-      "name": "Royal York Rd at Sinclair St South Side",
-      "location": {
-        "latitude": 43.624154,
-        "longitude": -79.501817
-      }
+      "station_id": "ttc-stop-7028"
     },
     {
       "id": "7008",
-      "name": "Royal York Rd at Evans Ave South Side",
-      "location": {
-        "latitude": 43.621585,
-        "longitude": -79.500782
-      }
+      "station_id": "ttc-stop-7008"
     },
     {
       "id": "9395",
-      "name": "Evans Ave at Cremorne Ave",
-      "location": {
-        "latitude": 43.620848,
-        "longitude": -79.501364
-      }
+      "station_id": "ttc-stop-9395"
     },
     {
       "id": "9396",
-      "name": "Evans Ave at Carnarvon Ave",
-      "location": {
-        "latitude": 43.620403,
-        "longitude": -79.503359
-      }
+      "station_id": "ttc-stop-9396"
     },
     {
       "id": "9397",
-      "name": "Evans Ave at Garroch Pl",
-      "location": {
-        "latitude": 43.619698,
-        "longitude": -79.506615
-      }
+      "station_id": "ttc-stop-9397"
     },
     {
       "id": "9398",
-      "name": "Evans Ave at Ourland Ave",
-      "location": {
-        "latitude": 43.619134,
-        "longitude": -79.50928
-      }
+      "station_id": "ttc-stop-9398"
     },
     {
       "id": "9399",
-      "name": "Evans Ave at Islington Ave",
-      "location": {
-        "latitude": 43.618566,
-        "longitude": -79.511139
-      }
+      "station_id": "ttc-stop-9399"
     },
     {
       "id": "2446",
-      "name": "Evans Ave at Islington Ave West Side",
-      "location": {
-        "latitude": 43.618229,
-        "longitude": -79.51288
-      }
+      "station_id": "ttc-stop-2446"
     },
     {
       "id": "2438",
-      "name": "Evans Ave at Eastwick Rd West Side",
-      "location": {
-        "latitude": 43.617783,
-        "longitude": -79.51559
-      }
+      "station_id": "ttc-stop-2438"
     },
     {
       "id": "2445",
-      "name": "Evans Ave at Horner Ave",
-      "location": {
-        "latitude": 43.617136,
-        "longitude": -79.518641
-      }
+      "station_id": "ttc-stop-2445"
     },
     {
       "id": "2430",
-      "name": "Evans Ave at Arnold St West Side",
-      "location": {
-        "latitude": 43.616633,
-        "longitude": -79.520893
-      }
+      "station_id": "ttc-stop-2430"
     },
     {
       "id": "2449",
-      "name": "Evans Ave at Kipling Ave",
-      "location": {
-        "latitude": 43.616042,
-        "longitude": -79.524347
-      }
+      "station_id": "ttc-stop-2449"
     },
     {
       "id": "2458",
-      "name": "400 Evans Ave",
-      "location": {
-        "latitude": 43.615379,
-        "longitude": -79.528493
-      }
+      "station_id": "ttc-stop-2458"
     },
     {
       "id": "16739",
-      "name": "450 Evans Ave",
-      "location": {
-        "latitude": 43.614589,
-        "longitude": -79.531953
-      }
+      "station_id": "ttc-stop-16739"
     },
     {
       "id": "2456",
-      "name": "Evans Ave at Treeview Dr",
-      "location": {
-        "latitude": 43.61365,
-        "longitude": -79.536222
-      }
+      "station_id": "ttc-stop-2456"
     },
     {
       "id": "2451",
-      "name": "Evans Ave at North Carson St",
-      "location": {
-        "latitude": 43.613104,
-        "longitude": -79.538677
-      }
+      "station_id": "ttc-stop-2451"
     },
     {
       "id": "14496",
-      "name": "Evans Ave at Gamma St West Side",
-      "location": {
-        "latitude": 43.612666,
-        "longitude": -79.540612
-      }
+      "station_id": "ttc-stop-14496"
     },
     {
       "id": "2437",
-      "name": "Evans Ave at The East Mall",
-      "location": {
-        "latitude": 43.612047,
-        "longitude": -79.543583
-      }
+      "station_id": "ttc-stop-2437"
     },
     {
       "id": "2452",
-      "name": "Evans Ave at Sheldon Ave West Side",
-      "location": {
-        "latitude": 43.61153,
-        "longitude": -79.545796
-      }
+      "station_id": "ttc-stop-2452"
     },
     {
       "id": "2435",
-      "name": "Evans Ave at Brown's Line",
-      "location": {
-        "latitude": 43.610792,
-        "longitude": -79.549007
-      }
+      "station_id": "ttc-stop-2434"
     },
     {
       "id": "2429",
-      "name": "620 Evans Ave",
-      "location": {
-        "latitude": 43.610447,
-        "longitude": -79.550449
-      }
+      "station_id": "ttc-stop-2429"
     },
     {
       "id": "2441",
-      "name": "Evans Ave at Gair Dr",
-      "location": {
-        "latitude": 43.610092,
-        "longitude": -79.551991
-      }
+      "station_id": "ttc-stop-2440"
     },
     {
       "id": "2454",
-      "name": "Evans Ave at Sherway Gate West Side",
-      "location": {
-        "latitude": 43.609022,
-        "longitude": -79.556933
-      }
+      "station_id": "ttc-stop-2454"
     },
     {
       "id": "3169",
-      "name": "The West Mall at Sherway Dr - Trillium Health Centre (South Stop)",
-      "location": {
-        "latitude": 43.609417,
-        "longitude": -79.559813
-      }
+      "station_id": "ttc-stop-3169"
     },
     {
       "id": "11587",
-      "name": "Sherway Gardens Rd at Sherway Gate (Mall)",
-      "location": {
-        "latitude": 43.609847,
-        "longitude": -79.557773
-      }
+      "station_id": "ttc-stop-3117"
     },
     {
       "id": "2440",
-      "name": "Evans Ave at Gair Dr",
-      "location": {
-        "latitude": 43.609809,
-        "longitude": -79.552434
-      }
+      "station_id": "ttc-stop-2440"
     },
     {
       "id": "2434",
-      "name": "Evans Ave at Brown's Line",
-      "location": {
-        "latitude": 43.61044,
-        "longitude": -79.549451
-      }
+      "station_id": "ttc-stop-2434"
     },
     {
       "id": "6268",
-      "name": "Brown's Line at Coules Crt (North) South Side",
-      "location": {
-        "latitude": 43.608085,
-        "longitude": -79.548111
-      }
+      "station_id": "ttc-stop-6268"
     },
     {
       "id": "6273",
-      "name": "Brown's Line at Valermo Dr",
-      "location": {
-        "latitude": 43.606236,
-        "longitude": -79.547324
-      }
+      "station_id": "ttc-stop-6272"
     },
     {
       "id": "6269",
-      "name": "Brown's Line at Finsbury Cres",
-      "location": {
-        "latitude": 43.604007,
-        "longitude": -79.546361
-      }
+      "station_id": "ttc-stop-6269"
     },
     {
       "id": "6270",
-      "name": "Brown's Line at Horner Ave",
-      "location": {
-        "latitude": 43.601827,
-        "longitude": -79.54543
-      }
+      "station_id": "ttc-stop-3383"
     },
     {
       "id": "3382",
-      "name": "Brown's Line at Horner Ave South Side",
-      "location": {
-        "latitude": 43.601337,
-        "longitude": -79.545187
-      }
+      "station_id": "ttc-stop-3382"
     },
     {
       "id": "3388",
-      "name": "Brown's Line at Woodbury Rd",
-      "location": {
-        "latitude": 43.59937,
-        "longitude": -79.54429
-      }
+      "station_id": "ttc-stop-3388"
     },
     {
       "id": "3385",
-      "name": "Brown's Line at Jellicoe Ave South Side",
-      "location": {
-        "latitude": 43.596288,
-        "longitude": -79.542878
-      }
+      "station_id": "ttc-stop-3385"
     },
     {
       "id": "4435",
-      "name": "Long Branch Loop - Long Branch GO Station",
-      "location": {
-        "latitude": 43.592111,
-        "longitude": -79.5437
-      }
+      "station_id": "ttc-stop-4435"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-315:vehicle-01",
       "current_station": "7028",
       "next_station": "7008",
       "value": 0.42,
       "direction": "to Long Branch via Sherway"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-315:vehicle-02",
       "current_station": "3169",
       "next_station": "2454",
       "value": 0.08,

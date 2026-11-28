@@ -9,176 +9,104 @@
   "stops": [
     {
       "id": "16033",
-      "name": "Jack Layton Way at St Matthews Rd",
-      "location": {
-        "latitude": 43.665695,
-        "longitude": -79.354843
-      }
+      "station_id": "ttc-stop-16033"
     },
     {
       "id": "16034",
-      "name": "St Matthews Rd at Gerrard St East",
-      "location": {
-        "latitude": 43.66496,
-        "longitude": -79.355329
-      }
+      "station_id": "ttc-stop-16034"
     },
     {
       "id": "16031",
-      "name": "Gerrard St East at River St",
-      "location": {
-        "latitude": 43.663948,
-        "longitude": -79.358666
-      }
+      "station_id": "ttc-stop-1105"
     },
     {
       "id": "16029",
-      "name": "River St at Dundas St East South Side",
-      "location": {
-        "latitude": 43.660838,
-        "longitude": -79.358107
-      }
+      "station_id": "ttc-stop-16029"
     },
     {
       "id": "16027",
-      "name": "River St at King St East",
-      "location": {
-        "latitude": 43.656931,
-        "longitude": -79.356315
-      }
+      "station_id": "ttc-stop-16027"
     },
     {
       "id": "16025",
-      "name": "Bayview Ave at Front St East",
-      "location": {
-        "latitude": 43.653731,
-        "longitude": -79.353851
-      }
+      "station_id": "ttc-stop-16025"
     },
     {
       "id": "15246",
-      "name": "Mill St at Cherry St West Side",
-      "location": {
-        "latitude": 43.65127,
-        "longitude": -79.357883
-      }
+      "station_id": "ttc-stop-15246"
     },
     {
       "id": "6604",
-      "name": "Mill St at Trinity St",
-      "location": {
-        "latitude": 43.650855,
-        "longitude": -79.359623
-      }
+      "station_id": "ttc-stop-6604"
     },
     {
       "id": "6603",
-      "name": "Mill St at Parliament St",
-      "location": {
-        "latitude": 43.650318,
-        "longitude": -79.36191
-      }
+      "station_id": "ttc-stop-6603"
     },
     {
       "id": "11164",
-      "name": "Berkeley St at Front St East South Side",
-      "location": {
-        "latitude": 43.650874,
-        "longitude": -79.36392
-      }
+      "station_id": "ttc-stop-11164"
     },
     {
       "id": "11166",
-      "name": "The Esplanade at Princess St",
-      "location": {
-        "latitude": 43.649601,
-        "longitude": -79.365268
-      }
+      "station_id": "ttc-stop-11166"
     },
     {
       "id": "11167",
-      "name": "The Esplanade at Lower Sherbourne St",
-      "location": {
-        "latitude": 43.649115,
-        "longitude": -79.367145
-      }
+      "station_id": "ttc-stop-11167"
     },
     {
       "id": "11169",
-      "name": "The Esplanade at Lower Jarvis St",
-      "location": {
-        "latitude": 43.648293,
-        "longitude": -79.370746
-      }
+      "station_id": "ttc-stop-11169"
     },
     {
       "id": "15583",
-      "name": "The Esplanade at Church St West Side",
-      "location": {
-        "latitude": 43.647131,
-        "longitude": -79.37365
-      }
+      "station_id": "ttc-stop-15583"
     },
     {
       "id": "12425",
-      "name": "The Esplanade at Yonge St",
-      "location": {
-        "latitude": 43.645867,
-        "longitude": -79.37637
-      }
+      "station_id": "ttc-stop-12425"
     },
     {
       "id": "13455",
-      "name": "Yonge St at Front St East",
-      "location": {
-        "latitude": 43.646768,
-        "longitude": -79.376766
-      }
+      "station_id": "ttc-stop-13455"
     },
     {
       "id": "246",
-      "name": "Bay St at Front St West South Side - Union Station",
-      "location": {
-        "latitude": 43.645484,
-        "longitude": -79.378997
-      }
+      "station_id": "ttc-stop-246"
     },
     {
       "id": "16754",
-      "name": "1 Front St West - Union Station",
-      "location": {
-        "latitude": 43.646205,
-        "longitude": -79.377816
-      }
+      "station_id": "ttc-stop-16754"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-121:vehicle-01",
       "current_station": "16029",
       "next_station": "16027",
-      "value": 0.678,
+      "value": 0.636,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-121:vehicle-02",
       "current_station": "11167",
       "next_station": "11169",
-      "value": 0.82,
+      "value": 0.799,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-121:vehicle-03",
       "current_station": "11169",
       "next_station": "11167",
-      "value": 0.18,
+      "value": 0.201,
       "direction": "to Jack Layton Way at St Matthews Rd"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-121:vehicle-04",
       "current_station": "16027",
       "next_station": "16029",
-      "value": 0.322,
+      "value": 0.364,
       "direction": "to Jack Layton Way at St Matthews Rd"
     }
   ]

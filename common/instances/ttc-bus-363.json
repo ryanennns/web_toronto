@@ -9,295 +9,155 @@
   "stops": [
     {
       "id": "9895",
-      "name": "Eglinton Ave West at Everden Rd - Cedarvale Station",
-      "location": {
-        "latitude": 43.698853,
-        "longitude": -79.435955
-      }
+      "station_id": "ttc-stop-9895"
     },
     {
       "id": "2380",
-      "name": "Eglinton Ave West at Marlee Ave",
-      "location": {
-        "latitude": 43.698127,
-        "longitude": -79.439204
-      }
+      "station_id": "ttc-stop-2379"
     },
     {
       "id": "5904",
-      "name": "Oakwood Ave at Eglinton Ave West South Side",
-      "location": {
-        "latitude": 43.696926,
-        "longitude": -79.442725
-      }
+      "station_id": "ttc-stop-5904"
     },
     {
       "id": "5897",
-      "name": "Oakwood Ave at Clovelly Ave",
-      "location": {
-        "latitude": 43.695054,
-        "longitude": -79.441966
-      }
+      "station_id": "ttc-stop-5896"
     },
     {
       "id": "5905",
-      "name": "Oakwood Ave at Vaughan Rd",
-      "location": {
-        "latitude": 43.692326,
-        "longitude": -79.440768
-      }
+      "station_id": "ttc-stop-5905"
     },
     {
       "id": "5910",
-      "name": "Oakwood Ave at Jesmond Ave",
-      "location": {
-        "latitude": 43.689834,
-        "longitude": -79.439719
-      }
+      "station_id": "ttc-stop-5910"
     },
     {
       "id": "5912",
-      "name": "Oakwood Ave at Rogers Rd",
-      "location": {
-        "latitude": 43.687221,
-        "longitude": -79.438826
-      }
+      "station_id": "ttc-stop-5912"
     },
     {
       "id": "5900",
-      "name": "Oakwood Ave at Earlsdale Ave",
-      "location": {
-        "latitude": 43.685104,
-        "longitude": -79.438004
-      }
+      "station_id": "ttc-stop-5899"
     },
     {
       "id": "15985",
-      "name": "Oakwood Ave at Conway Ave",
-      "location": {
-        "latitude": 43.682738,
-        "longitude": -79.437077
-      }
+      "station_id": "ttc-stop-15985"
     },
     {
       "id": "5916",
-      "name": "Oakwood Ave at St Clair Ave West",
-      "location": {
-        "latitude": 43.679864,
-        "longitude": -79.435844
-      }
+      "station_id": "ttc-stop-5915"
     },
     {
       "id": "5913",
-      "name": "Oakwood Ave at Rosemount Ave",
-      "location": {
-        "latitude": 43.678178,
-        "longitude": -79.435399
-      }
+      "station_id": "ttc-stop-5913"
     },
     {
       "id": "5908",
-      "name": "Oakwood Ave at Highview Cres",
-      "location": {
-        "latitude": 43.676397,
-        "longitude": -79.43463
-      }
+      "station_id": "ttc-stop-5908"
     },
     {
       "id": "5898",
-      "name": "Oakwood Ave at Davenport Rd",
-      "location": {
-        "latitude": 43.674783,
-        "longitude": -79.433978
-      }
+      "station_id": "ttc-stop-5898"
     },
     {
       "id": "5958",
-      "name": "Ossington Ave at Davenport Rd South Side",
-      "location": {
-        "latitude": 43.674344,
-        "longitude": -79.430882
-      }
+      "station_id": "ttc-stop-5958"
     },
     {
       "id": "5968",
-      "name": "Ossington Ave at Salvador Allende Crt South Side",
-      "location": {
-        "latitude": 43.671906,
-        "longitude": -79.429892
-      }
+      "station_id": "ttc-stop-5968"
     },
     {
       "id": "13895",
-      "name": "Ossington Ave at Dupont St",
-      "location": {
-        "latitude": 43.670395,
-        "longitude": -79.429239
-      }
+      "station_id": "ttc-stop-13895"
     },
     {
       "id": "5970",
-      "name": "Ossington Ave at Hallam St",
-      "location": {
-        "latitude": 43.668114,
-        "longitude": -79.428289
-      }
+      "station_id": "ttc-stop-5970"
     },
     {
       "id": "5977",
-      "name": "Ossington Ave at Pendrith St",
-      "location": {
-        "latitude": 43.665987,
-        "longitude": -79.427402
-      }
+      "station_id": "ttc-stop-5977"
     },
     {
       "id": "5975",
-      "name": "Ossington Ave at Leeds St South Side",
-      "location": {
-        "latitude": 43.663872,
-        "longitude": -79.426518
-      }
+      "station_id": "ttc-stop-5975"
     },
     {
       "id": "9857",
-      "name": "Ossington Ave at Bloor St West",
-      "location": {
-        "latitude": 43.662062,
-        "longitude": -79.425772
-      }
+      "station_id": "ttc-stop-9857"
     },
     {
       "id": "5974",
-      "name": "Ossington Ave at Hepbourne St",
-      "location": {
-        "latitude": 43.659829,
-        "longitude": -79.424863
-      }
+      "station_id": "ttc-stop-5974"
     },
     {
       "id": "5971",
-      "name": "Ossington Ave at Harbord St South Side",
-      "location": {
-        "latitude": 43.658263,
-        "longitude": -79.424266
-      }
+      "station_id": "ttc-stop-5971"
     },
     {
       "id": "5960",
-      "name": "Ossington Ave at Dewson St South Side",
-      "location": {
-        "latitude": 43.656601,
-        "longitude": -79.423646
-      }
+      "station_id": "ttc-stop-5960"
     },
     {
       "id": "5957",
-      "name": "Ossington Ave at College St",
-      "location": {
-        "latitude": 43.654463,
-        "longitude": -79.422802
-      }
+      "station_id": "ttc-stop-5957"
     },
     {
       "id": "5955",
-      "name": "Ossington Ave at Churchill Ave",
-      "location": {
-        "latitude": 43.652123,
-        "longitude": -79.421898
-      }
+      "station_id": "ttc-stop-5955"
     },
     {
       "id": "5962",
-      "name": "Ossington Ave at Dundas St West",
-      "location": {
-        "latitude": 43.649438,
-        "longitude": -79.420865
-      }
+      "station_id": "ttc-stop-5962"
     },
     {
       "id": "5952",
-      "name": "Ossington Ave at Argyle St",
-      "location": {
-        "latitude": 43.646988,
-        "longitude": -79.419915
-      }
+      "station_id": "ttc-stop-5952"
     },
     {
       "id": "5979",
-      "name": "Ossington Ave at Queen St West",
-      "location": {
-        "latitude": 43.644501,
-        "longitude": -79.419048
-      }
+      "station_id": "ttc-stop-5979"
     },
     {
       "id": "6051",
-      "name": "Queen St West at Shaw St",
-      "location": {
-        "latitude": 43.644499,
-        "longitude": -79.416852
-      }
+      "station_id": "ttc-stop-6051"
     },
     {
       "id": "13624",
-      "name": "King St West at Shaw St East Side",
-      "location": {
-        "latitude": 43.641451,
-        "longitude": -79.414528
-      }
+      "station_id": "ttc-stop-13624"
     },
     {
       "id": "13625",
-      "name": "Strachan Ave at Canniff St",
-      "location": {
-        "latitude": 43.641543,
-        "longitude": -79.411854
-      }
+      "station_id": "ttc-stop-13625"
     },
     {
       "id": "14536",
-      "name": "Strachan Ave at East Liberty St",
-      "location": {
-        "latitude": 43.639439,
-        "longitude": -79.411078
-      }
+      "station_id": "ttc-stop-14536"
     },
     {
       "id": "11992",
-      "name": "Strachan Ave at Fleet St",
-      "location": {
-        "latitude": 43.636507,
-        "longitude": -79.409869
-      }
+      "station_id": "ttc-stop-11992"
     },
     {
       "id": "15190",
-      "name": "Exhibition Loop",
-      "location": {
-        "latitude": 43.635874,
-        "longitude": -79.417054
-      }
+      "station_id": "ttc-stop-15190"
     },
     {
       "id": "12584",
-      "name": "Exhibition Loop",
-      "location": {
-        "latitude": 43.636331,
-        "longitude": -79.415373
-      }
+      "station_id": "ttc-stop-12584"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-363:vehicle-01",
       "current_station": "15985",
       "next_station": "5916",
       "value": 0.67,
       "direction": "to Exhibition"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-363:vehicle-02",
       "current_station": "5952",
       "next_station": "5962",
       "value": 0.33,

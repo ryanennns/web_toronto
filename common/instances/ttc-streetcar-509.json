@@ -9,150 +9,98 @@
   "stops": [
     {
       "id": "10935",
-      "name": "Union Station",
-      "location": {
-        "latitude": 43.645652,
-        "longitude": -79.37921
-      }
+      "station_id": "ttc-station-union"
     },
     {
       "id": "10946",
-      "name": "Queens Quay/Ferry Docks Station",
-      "location": {
-        "latitude": 43.641422,
-        "longitude": -79.377093
-      }
+      "station_id": "ttc-stop-10946"
     },
     {
       "id": "15333",
-      "name": "Queens Quay West at Harbourfront Centre",
-      "location": {
-        "latitude": 43.639782,
-        "longitude": -79.381319
-      }
+      "station_id": "ttc-stop-15333"
     },
     {
       "id": "6864",
-      "name": "Queens Quay West at Rees St West Side",
-      "location": {
-        "latitude": 43.63876,
-        "longitude": -79.387157
-      }
+      "station_id": "ttc-stop-6864"
     },
     {
       "id": "13370",
-      "name": "Queens Quay West at Lower Spadina Ave West Side",
-      "location": {
-        "latitude": 43.637528,
-        "longitude": -79.392624
-      }
+      "station_id": "ttc-stop-13370"
     },
     {
       "id": "13367",
-      "name": "Queens Quay West at Dan Leckie Way West Side",
-      "location": {
-        "latitude": 43.636492,
-        "longitude": -79.397299
-      }
+      "station_id": "ttc-stop-13367"
     },
     {
       "id": "13368",
-      "name": "Bathurst St at Queens Quay West North Side Billy Bishop Airport",
-      "location": {
-        "latitude": 43.636011,
-        "longitude": -79.398844
-      }
+      "station_id": "ttc-stop-13368"
     },
     {
       "id": "13362",
-      "name": "Fleet St at Bathurst St West Side",
-      "location": {
-        "latitude": 43.63642,
-        "longitude": -79.400545
-      }
+      "station_id": "ttc-stop-13362"
     },
     {
       "id": "14511",
-      "name": "Fleet St at Bastion St West Side",
-      "location": {
-        "latitude": 43.635968,
-        "longitude": -79.404148
-      }
+      "station_id": "ttc-stop-14511"
     },
     {
       "id": "14509",
-      "name": "Fleet St at Fort York Blvd West Side",
-      "location": {
-        "latitude": 43.636422,
-        "longitude": -79.407397
-      }
+      "station_id": "ttc-stop-14509"
     },
     {
       "id": "1063",
-      "name": "Manitoba Dr at Strachan Ave West Side",
-      "location": {
-        "latitude": 43.6363,
-        "longitude": -79.410411
-      }
+      "station_id": "ttc-stop-1063"
     },
     {
       "id": "15190",
-      "name": "Exhibition Loop",
-      "location": {
-        "latitude": 43.635874,
-        "longitude": -79.417054
-      }
+      "station_id": "ttc-stop-15190"
     },
     {
       "id": "13366",
-      "name": "Exhibition Loop at Manitoba Dr",
-      "location": {
-        "latitude": 43.636511,
-        "longitude": -79.41471
-      }
+      "station_id": "ttc-stop-13366"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-streetcar-509:vehicle-01",
       "current_station": "10946",
       "next_station": "15333",
-      "value": 0.451,
+      "value": 0.388,
       "direction": "to Exhibition"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-streetcar-509:vehicle-02",
       "current_station": "13370",
       "next_station": "13367",
-      "value": 0.489,
+      "value": 0.452,
       "direction": "to Exhibition"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-streetcar-509:vehicle-03",
       "current_station": "1063",
       "next_station": "15190",
-      "value": 0.119,
+      "value": 0.11,
       "direction": "to Exhibition"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-streetcar-509:vehicle-04",
       "current_station": "15190",
       "next_station": "1063",
-      "value": 0.881,
+      "value": 0.89,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-streetcar-509:vehicle-05",
       "current_station": "13367",
       "next_station": "13370",
-      "value": 0.511,
+      "value": 0.548,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-streetcar-509:vehicle-06",
       "current_station": "15333",
       "next_station": "10946",
-      "value": 0.549,
+      "value": 0.612,
       "direction": "to Union Station"
     }
   ]

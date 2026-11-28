@@ -9,128 +9,80 @@
   "stops": [
     {
       "id": "14652",
-      "name": "Sheppard West Station",
-      "location": {
-        "latitude": 43.749529,
-        "longitude": -79.462548
-      }
+      "station_id": "ttc-station-sheppard-west"
     },
     {
       "id": "14834",
-      "name": "William R Allen Rd at Rimrock Rd",
-      "location": {
-        "latitude": 43.757572,
-        "longitude": -79.464756
-      }
+      "station_id": "ttc-stop-14834"
     },
     {
       "id": "1645",
-      "name": "William R Allen Rd at Overbrook Pl",
-      "location": {
-        "latitude": 43.760867,
-        "longitude": -79.464927
-      }
+      "station_id": "ttc-stop-1645"
     },
     {
       "id": "983",
-      "name": "Dufferin St at Stanstead Dr",
-      "location": {
-        "latitude": 43.763075,
-        "longitude": -79.465455
-      }
+      "station_id": "ttc-stop-983"
     },
     {
       "id": "11341",
-      "name": "Opposite 4400 Dufferin St",
-      "location": {
-        "latitude": 43.765369,
-        "longitude": -79.465972
-      }
+      "station_id": "ttc-stop-11341"
     },
     {
       "id": "14836",
-      "name": "Dufferin St at Finch Ave West North Side",
-      "location": {
-        "latitude": 43.769623,
-        "longitude": -79.466863
-      }
+      "station_id": "ttc-stop-14836"
     },
     {
       "id": "7654",
-      "name": "Dufferin St at Martin Ross Ave",
-      "location": {
-        "latitude": 43.775081,
-        "longitude": -79.468294
-      }
+      "station_id": "ttc-stop-7654"
     },
     {
       "id": "7660",
-      "name": "Dufferin St at Supertest Rd",
-      "location": {
-        "latitude": 43.777829,
-        "longitude": -79.468955
-      }
+      "station_id": "ttc-stop-7660"
     },
     {
       "id": "7648",
-      "name": "Dufferin St at Dolomite Dr",
-      "location": {
-        "latitude": 43.780694,
-        "longitude": -79.46963
-      }
+      "station_id": "ttc-stop-7648"
     },
     {
       "id": "15358",
-      "name": "Gerry Fitzgerald Dr at Dufferin St West Side",
-      "location": {
-        "latitude": 43.783901,
-        "longitude": -79.470677
-      }
+      "station_id": "ttc-stop-15358"
     },
     {
       "id": "14531",
-      "name": "Gerry Fitzgerald Dr at Steeles Ave West",
-      "location": {
-        "latitude": 43.785962,
-        "longitude": -79.474526
-      }
+      "station_id": "ttc-stop-14531"
     },
     {
       "id": "7658",
-      "name": "Dufferin St at Steeles Ave West South Side",
-      "location": {
-        "latitude": 43.786712,
-        "longitude": -79.470251
-      }
+      "station_id": "ttc-stop-7658"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-105:vehicle-01",
       "current_station": "14834",
       "next_station": "1645",
-      "value": 0.663,
+      "value": 0.598,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-105:vehicle-02",
       "current_station": "7660",
       "next_station": "7648",
-      "value": 0.843,
+      "value": 0.819,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-105:vehicle-03",
       "current_station": "7648",
       "next_station": "7660",
-      "value": 0.157,
+      "value": 0.181,
       "direction": "to Sheppard West Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-105:vehicle-04",
       "current_station": "1645",
       "next_station": "14834",
-      "value": 0.337,
+      "value": 0.402,
       "direction": "to Sheppard West Station"
     }
   ]

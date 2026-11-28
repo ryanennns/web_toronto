@@ -9,270 +9,158 @@
   "stops": [
     {
       "id": "14643",
-      "name": "Coxwell Station",
-      "location": {
-        "latitude": 43.684079,
-        "longitude": -79.322919
-      }
+      "station_id": "ttc-station-coxwell"
     },
     {
       "id": "4903",
-      "name": "Coxwell Ave at Glebeholme Blvd",
-      "location": {
-        "latitude": 43.685691,
-        "longitude": -79.324472
-      }
+      "station_id": "ttc-stop-4903"
     },
     {
       "id": "4914",
-      "name": "Coxwell Ave at Springdale Blvd",
-      "location": {
-        "latitude": 43.687212,
-        "longitude": -79.32509
-      }
+      "station_id": "ttc-stop-4914"
     },
     {
       "id": "4912",
-      "name": "Coxwell Ave at Sammon Ave",
-      "location": {
-        "latitude": 43.68867,
-        "longitude": -79.325674
-      }
+      "station_id": "ttc-stop-4912"
     },
     {
       "id": "4907",
-      "name": "Coxwell Ave at Mortimer Ave - Michael Garron Hospital",
-      "location": {
-        "latitude": 43.690393,
-        "longitude": -79.326395
-      }
+      "station_id": "ttc-stop-4907"
     },
     {
       "id": "4900",
-      "name": "Coxwell Ave at Barker Ave North Side",
-      "location": {
-        "latitude": 43.692127,
-        "longitude": -79.327069
-      }
+      "station_id": "ttc-stop-4900"
     },
     {
       "id": "4902",
-      "name": "Coxwell Ave at Cosburn Ave",
-      "location": {
-        "latitude": 43.694002,
-        "longitude": -79.327834
-      }
+      "station_id": "ttc-stop-4902"
     },
     {
       "id": "4910",
-      "name": "Coxwell Ave at Plains Rd",
-      "location": {
-        "latitude": 43.695696,
-        "longitude": -79.328534
-      }
+      "station_id": "ttc-stop-4910"
     },
     {
       "id": "4899",
-      "name": "Coxwell Ave at O'Connor Dr",
-      "location": {
-        "latitude": 43.697645,
-        "longitude": -79.329298
-      }
+      "station_id": "ttc-stop-4899"
     },
     {
       "id": "5931",
-      "name": "O'Connor Dr at Hutton Ave",
-      "location": {
-        "latitude": 43.698063,
-        "longitude": -79.327554
-      }
+      "station_id": "ttc-stop-5931"
     },
     {
       "id": "5921",
-      "name": "O'Connor Dr at Binswood Ave East Side",
-      "location": {
-        "latitude": 43.698573,
-        "longitude": -79.325163
-      }
+      "station_id": "ttc-stop-5921"
     },
     {
       "id": "5928",
-      "name": "O'Connor Dr at Glebemount Ave East Side",
-      "location": {
-        "latitude": 43.69902,
-        "longitude": -79.323174
-      }
+      "station_id": "ttc-stop-5928"
     },
     {
       "id": "5944",
-      "name": "O'Connor Dr at Woodmount Ave",
-      "location": {
-        "latitude": 43.699373,
-        "longitude": -79.321548
-      }
+      "station_id": "ttc-stop-5944"
     },
     {
       "id": "5942",
-      "name": "O'Connor Dr at Woodbine Ave",
-      "location": {
-        "latitude": 43.699767,
-        "longitude": -79.319601
-      }
+      "station_id": "ttc-stop-5942"
     },
     {
       "id": "5930",
-      "name": "O'Connor Dr at Glenwood Cres",
-      "location": {
-        "latitude": 43.702345,
-        "longitude": -79.315985
-      }
+      "station_id": "ttc-stop-5930"
     },
     {
       "id": "5934",
-      "name": "O'Connor Dr at St Clair Ave East North Side",
-      "location": {
-        "latitude": 43.705873,
-        "longitude": -79.312314
-      }
+      "station_id": "ttc-stop-5934"
     },
     {
       "id": "7997",
-      "name": "O'Connor Dr at Gardens Cres",
-      "location": {
-        "latitude": 43.708139,
-        "longitude": -79.310704
-      }
+      "station_id": "ttc-stop-7997"
     },
     {
       "id": "5925",
-      "name": "O'Connor Dr at Dohme Ave",
-      "location": {
-        "latitude": 43.710376,
-        "longitude": -79.308937
-      }
+      "station_id": "ttc-stop-5925"
     },
     {
       "id": "16683",
-      "name": "O'Connor Dr at Yardley Ave",
-      "location": {
-        "latitude": 43.712308,
-        "longitude": -79.307441
-      }
+      "station_id": "ttc-stop-16683"
     },
     {
       "id": "5919",
-      "name": "O'Connor Dr at Amsterdam Ave",
-      "location": {
-        "latitude": 43.714143,
-        "longitude": -79.305963
-      }
+      "station_id": "ttc-stop-5919"
     },
     {
       "id": "5940",
-      "name": "O'Connor Dr at Wakunda Pl",
-      "location": {
-        "latitude": 43.715734,
-        "longitude": -79.304903
-      }
+      "station_id": "ttc-stop-5940"
     },
     {
       "id": "5936",
-      "name": "O'Connor Dr at Sunrise Ave",
-      "location": {
-        "latitude": 43.718806,
-        "longitude": -79.30439
-      }
+      "station_id": "ttc-stop-5936"
     },
     {
       "id": "11828",
-      "name": "1801 O'Connor Dr",
-      "location": {
-        "latitude": 43.720331,
-        "longitude": -79.304155
-      }
+      "station_id": "ttc-stop-11828"
     },
     {
       "id": "6153",
-      "name": "Victoria Park Ave at Eglinton Ave East",
-      "location": {
-        "latitude": 43.724095,
-        "longitude": -79.302236
-      }
+      "station_id": "ttc-stop-6153"
     },
     {
       "id": "6152",
-      "name": "Victoria Park Ave at Eglinton Ave East North Side",
-      "location": {
-        "latitude": 43.725366,
-        "longitude": -79.302758
-      }
+      "station_id": "ttc-stop-6152"
     },
     {
       "id": "4920",
-      "name": "Craigton Dr at Victoria Park Ave East Side",
-      "location": {
-        "latitude": 43.726926,
-        "longitude": -79.302403
-      }
+      "station_id": "ttc-stop-4920"
     },
     {
       "id": "4919",
-      "name": "Craigton Dr at Rannock St East Side",
-      "location": {
-        "latitude": 43.727718,
-        "longitude": -79.300106
-      }
+      "station_id": "ttc-stop-4919"
     },
     {
       "id": "4918",
-      "name": "Craigton Dr at Pharmacy Ave",
-      "location": {
-        "latitude": 43.727075,
-        "longitude": -79.298426
-      }
+      "station_id": "ttc-stop-4918"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-70:vehicle-01",
       "current_station": "4900",
       "next_station": "4902",
-      "value": 0.324,
+      "value": 0.501,
       "direction": "to Eglinton"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-70:vehicle-02",
       "current_station": "5930",
       "next_station": "5934",
-      "value": 0.565,
+      "value": 0.612,
       "direction": "to Eglinton"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-70:vehicle-03",
       "current_station": "11828",
       "next_station": "6153",
-      "value": 0.207,
+      "value": 0.224,
       "direction": "to Eglinton"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-70:vehicle-04",
       "current_station": "6153",
       "next_station": "11828",
-      "value": 0.793,
+      "value": 0.776,
       "direction": "to Coxwell Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-70:vehicle-05",
       "current_station": "5934",
       "next_station": "5930",
-      "value": 0.435,
+      "value": 0.388,
       "direction": "to Coxwell Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-70:vehicle-06",
       "current_station": "4902",
       "next_station": "4900",
-      "value": 0.676,
+      "value": 0.499,
       "direction": "to Coxwell Station"
     }
   ]

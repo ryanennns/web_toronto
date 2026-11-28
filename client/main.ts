@@ -1,4 +1,4 @@
-import type { TransitLine } from "../common/types.ts";
+import type { LineSnapshot } from "../common/types.ts";
 
 const requestsPerSecond = 20;
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
@@ -28,7 +28,8 @@ function table(headers: string[], rows: string[][]): HTMLTableElement {
   return t;
 }
 
-function render(line: TransitLine) {
+function render({ line, stations }: LineSnapshot) {
+  const stationsById = new Map(stations.map((station) => [station.id, station]));
   const title = el("h1");
   const swatch = el("span");
   swatch.className = "swatch";
@@ -53,14 +54,18 @@ function render(line: TransitLine) {
     details,
     el("h2", `Stops (${line.stops.length})`),
     table(
-      ["#", "ID", "Name", "Latitude", "Longitude"],
-      line.stops.map((stop, i) => [
-        String(i + 1),
-        stop.id,
-        stop.name,
-        String(stop.location.latitude),
-        String(stop.location.longitude),
-      ]),
+      ["#", "Stop ID", "Station ID", "Name", "Latitude", "Longitude"],
+      line.stops.map((stop, i) => {
+        const station = stationsById.get(stop.station_id);
+        return [
+          String(i + 1),
+          stop.id,
+          stop.station_id,
+          station?.name ?? "(unknown station)",
+          String(station?.location.latitude ?? ""),
+          String(station?.location.longitude ?? ""),
+        ];
+      }),
     ),
     el("h2", `Vehicles (${line.vehicles.length})`),
     table(
@@ -90,7 +95,7 @@ function connect() {
     const raw = String(event.data);
     if (raw === lastRaw) return;
     lastRaw = raw;
-    render(JSON.parse(raw) as TransitLine);
+    render(JSON.parse(raw) as LineSnapshot);
   });
 
   socket.addEventListener("close", () => {

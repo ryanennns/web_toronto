@@ -9,113 +9,69 @@
   "stops": [
     {
       "id": "14146",
-      "name": "Woodbine Beach Loop at Lake Shore Blvd East",
-      "location": {
-        "latitude": 43.663365,
-        "longitude": -79.309034
-      }
+      "station_id": "ttc-stop-14146"
     },
     {
       "id": "14273",
-      "name": "1816 Lake Shore Blvd East",
-      "location": {
-        "latitude": 43.664228,
-        "longitude": -79.306339
-      }
+      "station_id": "ttc-stop-14273"
     },
     {
       "id": "8921",
-      "name": "Woodbine Ave at Kewbeach Ave",
-      "location": {
-        "latitude": 43.665506,
-        "longitude": -79.304809
-      }
+      "station_id": "ttc-stop-8921"
     },
     {
       "id": "8930",
-      "name": "Woodbine Ave at Queen St East North Side",
-      "location": {
-        "latitude": 43.669361,
-        "longitude": -79.305922
-      }
+      "station_id": "ttc-stop-8930"
     },
     {
       "id": "8926",
-      "name": "Woodbine Ave at Norway Ave",
-      "location": {
-        "latitude": 43.67214,
-        "longitude": -79.307059
-      }
+      "station_id": "ttc-stop-8926"
     },
     {
       "id": "8922",
-      "name": "Woodbine Ave at Kingston Rd",
-      "location": {
-        "latitude": 43.673794,
-        "longitude": -79.307742
-      }
+      "station_id": "ttc-stop-8922"
     },
     {
       "id": "8912",
-      "name": "Woodbine Ave at Corley Ave",
-      "location": {
-        "latitude": 43.676368,
-        "longitude": -79.30881
-      }
+      "station_id": "ttc-stop-8912"
     },
     {
       "id": "8910",
-      "name": "Woodbine Ave at Cassels Ave",
-      "location": {
-        "latitude": 43.678748,
-        "longitude": -79.309809
-      }
+      "station_id": "ttc-stop-8910"
     },
     {
       "id": "8918",
-      "name": "Woodbine Ave at Gerrard St East",
-      "location": {
-        "latitude": 43.680685,
-        "longitude": -79.310607
-      }
+      "station_id": "ttc-stop-8918"
     },
     {
       "id": "15612",
-      "name": "Woodbine Ave at Merrill Ave",
-      "location": {
-        "latitude": 43.683321,
-        "longitude": -79.311673
-      }
+      "station_id": "ttc-stop-15612"
     },
     {
       "id": "14805",
-      "name": "Woodbine Station",
-      "location": {
-        "latitude": 43.686458,
-        "longitude": -79.312232
-      }
+      "station_id": "ttc-station-woodbine"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-92:vehicle-01",
       "current_station": "8930",
       "next_station": "8926",
-      "value": 0.254,
+      "value": 0.288,
       "direction": "to Woodbine Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-92:vehicle-02",
       "current_station": "14805",
       "next_station": "15612",
       "value": 0.0,
       "direction": "to Woodbine Beach Loop at Lake Shore Blvd East"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-92:vehicle-03",
       "current_station": "8926",
       "next_station": "8930",
-      "value": 0.746,
+      "value": 0.712,
       "direction": "to Woodbine Beach Loop at Lake Shore Blvd East"
     }
   ]

@@ -9,246 +9,146 @@
   "stops": [
     {
       "id": "14642",
-      "name": "Castle Frank Station",
-      "location": {
-        "latitude": 43.673628,
-        "longitude": -79.36885
-      }
+      "station_id": "ttc-station-castle-frank"
     },
     {
       "id": "6638",
-      "name": "Parliament St at Howard St South Side",
-      "location": {
-        "latitude": 43.671114,
-        "longitude": -79.37085
-      }
+      "station_id": "ttc-stop-6638"
     },
     {
       "id": "6649",
-      "name": "Parliament St at St James Ave South Side",
-      "location": {
-        "latitude": 43.66965,
-        "longitude": -79.370267
-      }
+      "station_id": "ttc-stop-6649"
     },
     {
       "id": "8632",
-      "name": "Wellesley St East at Parliament St West Side",
-      "location": {
-        "latitude": 43.668122,
-        "longitude": -79.370103
-      }
+      "station_id": "ttc-stop-8632"
     },
     {
       "id": "8631",
-      "name": "Wellesley St East at Ontario St",
-      "location": {
-        "latitude": 43.667701,
-        "longitude": -79.372048
-      }
+      "station_id": "ttc-stop-8631"
     },
     {
       "id": "8637",
-      "name": "Wellesley St East at Sherbourne St",
-      "location": {
-        "latitude": 43.667166,
-        "longitude": -79.374485
-      }
+      "station_id": "ttc-stop-8637"
     },
     {
       "id": "8629",
-      "name": "Wellesley St East at Jarvis St",
-      "location": {
-        "latitude": 43.666368,
-        "longitude": -79.378188
-      }
+      "station_id": "ttc-stop-8629"
     },
     {
       "id": "8627",
-      "name": "Wellesley St East at Church St",
-      "location": {
-        "latitude": 43.665787,
-        "longitude": -79.380783
-      }
+      "station_id": "ttc-stop-8627"
     },
     {
       "id": "14797",
-      "name": "Wellesley Station",
-      "location": {
-        "latitude": 43.665358,
-        "longitude": -79.383941
-      }
+      "station_id": "ttc-station-wellesley"
     },
     {
       "id": "14798",
-      "name": "Wellesley Station",
-      "location": {
-        "latitude": 43.665306,
-        "longitude": -79.383605
-      }
+      "station_id": "ttc-station-wellesley"
     },
     {
       "id": "8640",
-      "name": "Wellesley St East at Yonge St",
-      "location": {
-        "latitude": 43.665025,
-        "longitude": -79.384478
-      }
+      "station_id": "ttc-stop-8640"
     },
     {
       "id": "8624",
-      "name": "Wellesley St West at Bay St",
-      "location": {
-        "latitude": 43.664477,
-        "longitude": -79.386908
-      }
+      "station_id": "ttc-stop-8624"
     },
     {
       "id": "8634",
-      "name": "Wellesley St West at Queen's Park Cres East",
-      "location": {
-        "latitude": 43.663712,
-        "longitude": -79.390476
-      }
+      "station_id": "ttc-stop-8634"
     },
     {
       "id": "8038",
-      "name": "Queen's Park Cres West at Hoskin Ave",
-      "location": {
-        "latitude": 43.665601,
-        "longitude": -79.393747
-      }
+      "station_id": "ttc-stop-8038"
     },
     {
       "id": "7850",
-      "name": "Hoskin Ave at Tower Rd - Trinity College",
-      "location": {
-        "latitude": 43.664784,
-        "longitude": -79.395638
-      }
+      "station_id": "ttc-stop-7850"
     },
     {
       "id": "7849",
-      "name": "Hoskin Ave at St George St",
-      "location": {
-        "latitude": 43.664221,
-        "longitude": -79.398202
-      }
+      "station_id": "ttc-stop-7849"
     },
     {
       "id": "7818",
-      "name": "Harbord St at Spadina Ave",
-      "location": {
-        "latitude": 43.663187,
-        "longitude": -79.401875
-      }
+      "station_id": "ttc-stop-7818"
     },
     {
       "id": "7805",
-      "name": "Harbord St at Brunswick Ave",
-      "location": {
-        "latitude": 43.662347,
-        "longitude": -79.405879
-      }
+      "station_id": "ttc-stop-7805"
     },
     {
       "id": "7802",
-      "name": "Harbord St at Bathurst St",
-      "location": {
-        "latitude": 43.661613,
-        "longitude": -79.409541
-      }
+      "station_id": "ttc-stop-7802"
     },
     {
       "id": "16792",
-      "name": "Harbord St at Palmerston Blvd",
-      "location": {
-        "latitude": 43.661149,
-        "longitude": -79.412006
-      }
+      "station_id": "ttc-stop-16792"
     },
     {
       "id": "16793",
-      "name": "Harbord St at Clinton St",
-      "location": {
-        "latitude": 43.660404,
-        "longitude": -79.415704
-      }
+      "station_id": "ttc-stop-16793"
     },
     {
       "id": "16828",
-      "name": "Harbord St at Montrose Ave",
-      "location": {
-        "latitude": 43.659641,
-        "longitude": -79.419451
-      }
+      "station_id": "ttc-stop-16828"
     },
     {
       "id": "7814",
-      "name": "Harbord St at Ossington Ave",
-      "location": {
-        "latitude": 43.65868,
-        "longitude": -79.42399
-      }
+      "station_id": "ttc-stop-7814"
     },
     {
       "id": "5973",
-      "name": "Ossington Ave at Hepbourne St North Side",
-      "location": {
-        "latitude": 43.660046,
-        "longitude": -79.424765
-      }
+      "station_id": "ttc-stop-5973"
     },
     {
       "id": "14745",
-      "name": "Ossington Station",
-      "location": {
-        "latitude": 43.662338,
-        "longitude": -79.426607
-      }
+      "station_id": "ttc-station-ossington"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-94:vehicle-01",
       "current_station": "8631",
       "next_station": "8637",
-      "value": 0.673,
+      "value": 0.82,
       "direction": "to Ossington Station"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "8038",
-      "next_station": "7850",
-      "value": 0.716,
+      "id": "ttc-bus-94:vehicle-02",
+      "current_station": "7850",
+      "next_station": "7849",
+      "value": 0.072,
       "direction": "to Ossington Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-94:vehicle-03",
       "current_station": "16793",
       "next_station": "16828",
-      "value": 0.604,
+      "value": 0.762,
       "direction": "to Ossington Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-94:vehicle-04",
       "current_station": "16828",
       "next_station": "16793",
-      "value": 0.396,
+      "value": 0.238,
       "direction": "to Castle Frank Station"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "7850",
-      "next_station": "8038",
-      "value": 0.284,
+      "id": "ttc-bus-94:vehicle-05",
+      "current_station": "7849",
+      "next_station": "7850",
+      "value": 0.928,
       "direction": "to Castle Frank Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-94:vehicle-06",
       "current_station": "8637",
       "next_station": "8631",
-      "value": 0.327,
+      "value": 0.18,
       "direction": "to Castle Frank Station"
     }
   ]

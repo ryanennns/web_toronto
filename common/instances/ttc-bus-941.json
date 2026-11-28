@@ -9,196 +9,128 @@
   "stops": [
     {
       "id": "14705",
-      "name": "Keele Station",
-      "location": {
-        "latitude": 43.655427,
-        "longitude": -79.459586
-      }
+      "station_id": "ttc-station-keele"
     },
     {
       "id": "7886",
-      "name": "Keele St at Dundas St West",
-      "location": {
-        "latitude": 43.665275,
-        "longitude": -79.464376
-      }
+      "station_id": "ttc-stop-7886"
     },
     {
       "id": "7899",
-      "name": "Keele St at St Clair Ave West",
-      "location": {
-        "latitude": 43.672009,
-        "longitude": -79.467228
-      }
+      "station_id": "ttc-stop-7899"
     },
     {
       "id": "4509",
-      "name": "Old Weston Rd at St Clair Ave West North Side",
-      "location": {
-        "latitude": 43.673945,
-        "longitude": -79.463061
-      }
+      "station_id": "ttc-stop-4509"
     },
     {
       "id": "4024",
-      "name": "Keele St at Rogers Rd North Side",
-      "location": {
-        "latitude": 43.682632,
-        "longitude": -79.471717
-      }
+      "station_id": "ttc-stop-4024"
     },
     {
       "id": "3978",
-      "name": "Keele St at Donald Ave",
-      "location": {
-        "latitude": 43.684824,
-        "longitude": -79.472665
-      }
+      "station_id": "ttc-stop-3978"
     },
     {
       "id": "15998",
-      "name": "Keele St at Eglinton Ave West",
-      "location": {
-        "latitude": 43.689975,
-        "longitude": -79.474862
-      }
+      "station_id": "ttc-stop-15998"
     },
     {
       "id": "16581",
-      "name": "Keelesdale Station",
-      "location": {
-        "latitude": 43.691096,
-        "longitude": -79.474734
-      }
+      "station_id": "ttc-station-keelesdale"
     },
     {
       "id": "4002",
-      "name": "Keele St at Ingram Dr",
-      "location": {
-        "latitude": 43.699279,
-        "longitude": -79.475771
-      }
+      "station_id": "ttc-stop-4002"
     },
     {
       "id": "4007",
-      "name": "Keele St at Lawrence Ave West North Side",
-      "location": {
-        "latitude": 43.709426,
-        "longitude": -79.478013
-      }
+      "station_id": "ttc-stop-4007"
     },
     {
       "id": "3986",
-      "name": "Keele St at Falstaff Ave North Side",
-      "location": {
-        "latitude": 43.720613,
-        "longitude": -79.480557
-      }
+      "station_id": "ttc-stop-3986"
     },
     {
       "id": "9154",
-      "name": "Keele St at Wilson Ave North Side",
-      "location": {
-        "latitude": 43.72718,
-        "longitude": -79.481969
-      }
+      "station_id": "ttc-stop-9154"
     },
     {
       "id": "4047",
-      "name": "Keele St at Downsview Park Blvd",
-      "location": {
-        "latitude": 43.736856,
-        "longitude": -79.48436
-      }
+      "station_id": "ttc-stop-4047"
     },
     {
       "id": "7897",
-      "name": "Keele St at Sheppard Ave West North Side",
-      "location": {
-        "latitude": 43.745187,
-        "longitude": -79.486295
-      }
+      "station_id": "ttc-stop-7897"
     },
     {
       "id": "13924",
-      "name": "Keele St at St Regis Cres North Side",
-      "location": {
-        "latitude": 43.754893,
-        "longitude": -79.488713
-      }
+      "station_id": "ttc-stop-13924"
     },
     {
       "id": "9149",
-      "name": "Keele St at Finch Ave West North Side",
-      "location": {
-        "latitude": 43.764093,
-        "longitude": -79.490996
-      }
+      "station_id": "ttc-stop-9149"
     },
     {
       "id": "15653",
-      "name": "Keele St at Four Winds Dr - Finch West Station",
-      "location": {
-        "latitude": 43.765411,
-        "longitude": -79.491477
-      }
+      "station_id": "ttc-stop-15653"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-941:vehicle-01",
       "current_station": "7886",
       "next_station": "7899",
-      "value": 0.575,
+      "value": 0.588,
       "direction": "to Finch West Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-941:vehicle-02",
       "current_station": "16581",
       "next_station": "4002",
-      "value": 0.351,
+      "value": 0.394,
       "direction": "to Finch West Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-941:vehicle-03",
       "current_station": "3986",
       "next_station": "9154",
-      "value": 0.305,
+      "value": 0.312,
       "direction": "to Finch West Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-941:vehicle-04",
       "current_station": "7897",
       "next_station": "13924",
-      "value": 0.617,
+      "value": 0.618,
       "direction": "to Finch West Station via Keelesdale Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-941:vehicle-05",
       "current_station": "13924",
       "next_station": "7897",
-      "value": 0.383,
+      "value": 0.382,
       "direction": "to Keele Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-941:vehicle-06",
       "current_station": "9154",
       "next_station": "3986",
-      "value": 0.695,
+      "value": 0.688,
       "direction": "to Keele Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-941:vehicle-07",
       "current_station": "4002",
       "next_station": "16581",
-      "value": 0.649,
+      "value": 0.606,
       "direction": "to Keele Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-941:vehicle-08",
       "current_station": "7899",
       "next_station": "7886",
-      "value": 0.425,
+      "value": 0.412,
       "direction": "to Keele Station"
     }
   ]

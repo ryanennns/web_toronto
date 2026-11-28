@@ -9,321 +9,173 @@
   "stops": [
     {
       "id": "14760",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.77417,
-        "longitude": -79.258565
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "16529",
-      "name": "McCowan Rd at 300 Consilium Pl",
-      "location": {
-        "latitude": 43.778273,
-        "longitude": -79.253618
-      }
+      "station_id": "ttc-stop-16529"
     },
     {
       "id": "12078",
-      "name": "McCowan Rd at Highway 401",
-      "location": {
-        "latitude": 43.782557,
-        "longitude": -79.255208
-      }
+      "station_id": "ttc-stop-12078"
     },
     {
       "id": "1361",
-      "name": "Milner Ave at McCowan Rd East Side",
-      "location": {
-        "latitude": 43.785461,
-        "longitude": -79.255629
-      }
+      "station_id": "ttc-stop-1361"
     },
     {
       "id": "1369",
-      "name": "Opposite 44 Milner Ave",
-      "location": {
-        "latitude": 43.784944,
-        "longitude": -79.253717
-      }
+      "station_id": "ttc-stop-1369"
     },
     {
       "id": "1357",
-      "name": "75 Milner Ave",
-      "location": {
-        "latitude": 43.784021,
-        "longitude": -79.25133
-      }
+      "station_id": "ttc-stop-1357"
     },
     {
       "id": "1366",
-      "name": "115 Milner Ave",
-      "location": {
-        "latitude": 43.784655,
-        "longitude": -79.248371
-      }
+      "station_id": "ttc-stop-1366"
     },
     {
       "id": "1367",
-      "name": "125 Milner Ave",
-      "location": {
-        "latitude": 43.785255,
-        "longitude": -79.246078
-      }
+      "station_id": "ttc-stop-1367"
     },
     {
       "id": "1358",
-      "name": "Milner Ave at Executive Crt",
-      "location": {
-        "latitude": 43.786435,
-        "longitude": -79.242431
-      }
+      "station_id": "ttc-stop-1358"
     },
     {
       "id": "16656",
-      "name": "Milner Ave at Scunthorpe Rd",
-      "location": {
-        "latitude": 43.78873,
-        "longitude": -79.24019
-      }
+      "station_id": "ttc-stop-16656"
     },
     {
       "id": "1360",
-      "name": "Milner Ave at Markham Rd",
-      "location": {
-        "latitude": 43.789447,
-        "longitude": -79.237386
-      }
+      "station_id": "ttc-stop-1360"
     },
     {
       "id": "1368",
-      "name": "Milner Ave at Progress Ave East Side",
-      "location": {
-        "latitude": 43.790343,
-        "longitude": -79.233051
-      }
+      "station_id": "ttc-stop-1368"
     },
     {
       "id": "15857",
-      "name": "Milner Ave at Novopharm Crt",
-      "location": {
-        "latitude": 43.791263,
-        "longitude": -79.229095
-      }
+      "station_id": "ttc-stop-15857"
     },
     {
       "id": "1355",
-      "name": "601 Milner Ave",
-      "location": {
-        "latitude": 43.793966,
-        "longitude": -79.223153
-      }
+      "station_id": "ttc-stop-1355"
     },
     {
       "id": "9548",
-      "name": "Milner Ave at Burrows Hall Blvd",
-      "location": {
-        "latitude": 43.794705,
-        "longitude": -79.219718
-      }
+      "station_id": "ttc-stop-9548"
     },
     {
       "id": "9549",
-      "name": "Milner Ave at Neilson Rd East Side",
-      "location": {
-        "latitude": 43.795563,
-        "longitude": -79.215845
-      }
+      "station_id": "ttc-stop-9549"
     },
     {
       "id": "14079",
-      "name": "709 Milner Ave",
-      "location": {
-        "latitude": 43.796035,
-        "longitude": -79.213776
-      }
+      "station_id": "ttc-stop-14079"
     },
     {
       "id": "11795",
-      "name": "715 Milner Ave",
-      "location": {
-        "latitude": 43.796035,
-        "longitude": -79.210028
-      }
+      "station_id": "ttc-stop-11795"
     },
     {
       "id": "9550",
-      "name": "715 Milner Ave",
-      "location": {
-        "latitude": 43.796774,
-        "longitude": -79.206658
-      }
+      "station_id": "ttc-stop-9550"
     },
     {
       "id": "12065",
-      "name": "Milner Ave at Cinemart Dr",
-      "location": {
-        "latitude": 43.7976,
-        "longitude": -79.204422
-      }
+      "station_id": "ttc-stop-12065"
     },
     {
       "id": "9723",
-      "name": "Murison Blvd at Milner Ave North Side",
-      "location": {
-        "latitude": 43.799295,
-        "longitude": -79.202522
-      }
+      "station_id": "ttc-stop-9723"
     },
     {
       "id": "9551",
-      "name": "150 Murison Blvd",
-      "location": {
-        "latitude": 43.800154,
-        "longitude": -79.204657
-      }
+      "station_id": "ttc-stop-9551"
     },
     {
       "id": "9552",
-      "name": "Murison Blvd at Breckon Gate",
-      "location": {
-        "latitude": 43.799756,
-        "longitude": -79.206259
-      }
+      "station_id": "ttc-stop-9552"
     },
     {
       "id": "9553",
-      "name": "Breckon Gate at Sheppard Ave East",
-      "location": {
-        "latitude": 43.800287,
-        "longitude": -79.20671
-      }
+      "station_id": "ttc-stop-9553"
     },
     {
       "id": "9837",
-      "name": "Brenyon Way at Foregate Ave",
-      "location": {
-        "latitude": 43.801663,
-        "longitude": -79.207257
-      }
+      "station_id": "ttc-stop-9837"
     },
     {
       "id": "9838",
-      "name": "Brenyon Way at Walkway to John Tabor Trail",
-      "location": {
-        "latitude": 43.803534,
-        "longitude": -79.208118
-      }
+      "station_id": "ttc-stop-9838"
     },
     {
       "id": "9839",
-      "name": "Brenyon Way at John Tabor Trail",
-      "location": {
-        "latitude": 43.805533,
-        "longitude": -79.211291
-      }
+      "station_id": "ttc-stop-9839"
     },
     {
       "id": "9840",
-      "name": "Brenyon Way at Pioneer Pathway",
-      "location": {
-        "latitude": 43.806469,
-        "longitude": -79.213787
-      }
+      "station_id": "ttc-stop-9840"
     },
     {
       "id": "9841",
-      "name": "Brenyon Way at Sewells Rd",
-      "location": {
-        "latitude": 43.807648,
-        "longitude": -79.21538
-      }
+      "station_id": "ttc-stop-9841"
     },
     {
       "id": "9842",
-      "name": "Sewells Rd at Alford Cres",
-      "location": {
-        "latitude": 43.809182,
-        "longitude": -79.213953
-      }
+      "station_id": "ttc-stop-9842"
     },
     {
       "id": "9589",
-      "name": "McLevin Ave at Sewells Rd West Side",
-      "location": {
-        "latitude": 43.81057,
-        "longitude": -79.214683
-      }
+      "station_id": "ttc-stop-9589"
     },
     {
       "id": "9590",
-      "name": "McLevin Ave at Pennyhill Dr",
-      "location": {
-        "latitude": 43.810574,
-        "longitude": -79.217599
-      }
+      "station_id": "ttc-stop-9590"
     },
     {
       "id": "9591",
-      "name": "McLevin Ave at Hupfield Trail",
-      "location": {
-        "latitude": 43.810477,
-        "longitude": -79.219816
-      }
+      "station_id": "ttc-stop-9591"
     },
     {
       "id": "11623",
-      "name": "Hupfield Trail at Horseshoe Cres (North)",
-      "location": {
-        "latitude": 43.812461,
-        "longitude": -79.220537
-      }
+      "station_id": "ttc-stop-11623"
     },
     {
       "id": "11624",
-      "name": "Hupfield Trail at Lady Bower Cres (South) North Side",
-      "location": {
-        "latitude": 43.81494,
-        "longitude": -79.218782
-      }
+      "station_id": "ttc-stop-11624"
     },
     {
       "id": "11625",
-      "name": "Hupfield Trail at Overlord Cres (East) East Side",
-      "location": {
-        "latitude": 43.816082,
-        "longitude": -79.216834
-      }
+      "station_id": "ttc-stop-11625"
     },
     {
       "id": "11626",
-      "name": "Sewells Rd at Hupfield Trail West Side",
-      "location": {
-        "latitude": 43.814431,
-        "longitude": -79.213541
-      }
+      "station_id": "ttc-stop-11626"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-132:vehicle-01",
       "current_station": "1360",
       "next_station": "1368",
-      "value": 0.189,
+      "value": 0.239,
       "direction": "to McLevin & Hupfield"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-132:vehicle-02",
       "current_station": "11626",
       "next_station": "11625",
       "value": 0.0,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-132:vehicle-03",
       "current_station": "1368",
       "next_station": "1360",
-      "value": 0.811,
+      "value": 0.761,
       "direction": "to Scarborough Centre Station"
     }
   ]

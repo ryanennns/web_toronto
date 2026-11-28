@@ -9,423 +9,231 @@
   "stops": [
     {
       "id": "14804",
-      "name": "Woodbine Station",
-      "location": {
-        "latitude": 43.68644,
-        "longitude": -79.312471
-      }
+      "station_id": "ttc-station-woodbine"
     },
     {
       "id": "3200",
-      "name": "Woodbine Ave at Milverton Blvd",
-      "location": {
-        "latitude": 43.688716,
-        "longitude": -79.313974
-      }
+      "station_id": "ttc-stop-3200"
     },
     {
       "id": "3203",
-      "name": "Woodbine Ave at Sammon Ave",
-      "location": {
-        "latitude": 43.69101,
-        "longitude": -79.314957
-      }
+      "station_id": "ttc-stop-3203"
     },
     {
       "id": "3199",
-      "name": "Woodbine Ave at Lumsden Ave",
-      "location": {
-        "latitude": 43.692652,
-        "longitude": -79.31567
-      }
+      "station_id": "ttc-stop-3199"
     },
     {
       "id": "3196",
-      "name": "Woodbine Ave at Barker Ave",
-      "location": {
-        "latitude": 43.694244,
-        "longitude": -79.316363
-      }
+      "station_id": "ttc-stop-3196"
     },
     {
       "id": "3198",
-      "name": "Woodbine Ave at Cosburn Ave",
-      "location": {
-        "latitude": 43.696303,
-        "longitude": -79.31725
-      }
+      "station_id": "ttc-stop-3198"
     },
     {
       "id": "8908",
-      "name": "Woodbine Ave at Bracebridge Ave North Side",
-      "location": {
-        "latitude": 43.69795,
-        "longitude": -79.317958
-      }
+      "station_id": "ttc-stop-8908"
     },
     {
       "id": "8907",
-      "name": "Woodbine Ave at O'Connor Dr",
-      "location": {
-        "latitude": 43.699991,
-        "longitude": -79.318853
-      }
+      "station_id": "ttc-stop-8907"
     },
     {
       "id": "5930",
-      "name": "O'Connor Dr at Glenwood Cres",
-      "location": {
-        "latitude": 43.702345,
-        "longitude": -79.315985
-      }
+      "station_id": "ttc-stop-5930"
     },
     {
       "id": "5934",
-      "name": "O'Connor Dr at St Clair Ave East North Side",
-      "location": {
-        "latitude": 43.705873,
-        "longitude": -79.312314
-      }
+      "station_id": "ttc-stop-5934"
     },
     {
       "id": "7634",
-      "name": "Curity Ave at O'Connor Dr North Side",
-      "location": {
-        "latitude": 43.708178,
-        "longitude": -79.311502
-      }
+      "station_id": "ttc-stop-7634"
     },
     {
       "id": "7632",
-      "name": "Curity Ave at Cranfield Rd",
-      "location": {
-        "latitude": 43.709237,
-        "longitude": -79.31405
-      }
+      "station_id": "ttc-stop-7632"
     },
     {
       "id": "7633",
-      "name": "Curity Ave at Hollinger Rd",
-      "location": {
-        "latitude": 43.710161,
-        "longitude": -79.316249
-      }
+      "station_id": "ttc-stop-7633"
     },
     {
       "id": "7829",
-      "name": "Hollinger Rd at Waterman Ave",
-      "location": {
-        "latitude": 43.711326,
-        "longitude": -79.315414
-      }
+      "station_id": "ttc-stop-7829"
     },
     {
       "id": "16239",
-      "name": "Hollinger Rd at Dohme Ave",
-      "location": {
-        "latitude": 43.712661,
-        "longitude": -79.314332
-      }
+      "station_id": "ttc-stop-16239"
     },
     {
       "id": "15822",
-      "name": "Bermondsey Rd at Northline Rd",
-      "location": {
-        "latitude": 43.715254,
-        "longitude": -79.31247
-      }
+      "station_id": "ttc-stop-15822"
     },
     {
       "id": "7540",
-      "name": "Bermondsey Rd at Sunrise Ave",
-      "location": {
-        "latitude": 43.716858,
-        "longitude": -79.31316
-      }
+      "station_id": "ttc-stop-7540"
     },
     {
       "id": "7529",
-      "name": "125 Bermondsey Rd",
-      "location": {
-        "latitude": 43.718201,
-        "longitude": -79.313727
-      }
+      "station_id": "ttc-stop-7529"
     },
     {
       "id": "7530",
-      "name": "Bermondsey Rd at Bartley Dr",
-      "location": {
-        "latitude": 43.719609,
-        "longitude": -79.314316
-      }
+      "station_id": "ttc-stop-7530"
     },
     {
       "id": "7537",
-      "name": "195 Bermondsey Rd",
-      "location": {
-        "latitude": 43.723838,
-        "longitude": -79.314381
-      }
+      "station_id": "ttc-stop-7537"
     },
     {
       "id": "7534",
-      "name": "Bermondsey Rd at Eglinton Ave East",
-      "location": {
-        "latitude": 43.725511,
-        "longitude": -79.313538
-      }
+      "station_id": "ttc-stop-7534"
     },
     {
       "id": "8104",
-      "name": "Sloane Ave at Eglinton Ave East North Side",
-      "location": {
-        "latitude": 43.726471,
-        "longitude": -79.313187
-      }
+      "station_id": "ttc-stop-8104"
     },
     {
       "id": "8111",
-      "name": "Sloane Ave at Tinder Cres",
-      "location": {
-        "latitude": 43.727794,
-        "longitude": -79.310738
-      }
+      "station_id": "ttc-stop-8111"
     },
     {
       "id": "8106",
-      "name": "Sloane Ave at Elvaston Dr North Side",
-      "location": {
-        "latitude": 43.730221,
-        "longitude": -79.309635
-      }
+      "station_id": "ttc-stop-8106"
     },
     {
       "id": "8113",
-      "name": "Sloane Ave at Wigmore Dr",
-      "location": {
-        "latitude": 43.73229,
-        "longitude": -79.310221
-      }
+      "station_id": "ttc-stop-8113"
     },
     {
       "id": "8108",
-      "name": "Sloane Ave at Kenewen Crt",
-      "location": {
-        "latitude": 43.734144,
-        "longitude": -79.311312
-      }
+      "station_id": "ttc-stop-8108"
     },
     {
       "id": "8338",
-      "name": "Sweeney Dr at Sloane Ave West Side",
-      "location": {
-        "latitude": 43.735703,
-        "longitude": -79.312716
-      }
+      "station_id": "ttc-stop-8338"
     },
     {
       "id": "8335",
-      "name": "Sweeney Dr at Gretna Ave West Side",
-      "location": {
-        "latitude": 43.73542,
-        "longitude": -79.315687
-      }
+      "station_id": "ttc-stop-8335"
     },
     {
       "id": "8336",
-      "name": "Sweeney Dr at Wyndcliff Cres",
-      "location": {
-        "latitude": 43.735496,
-        "longitude": -79.317251
-      }
+      "station_id": "ttc-stop-8336"
     },
     {
       "id": "8341",
-      "name": "Teak Ave at Carnforth Rd",
-      "location": {
-        "latitude": 43.737394,
-        "longitude": -79.317564
-      }
+      "station_id": "ttc-stop-8341"
     },
     {
       "id": "7595",
-      "name": "Opposite 38 Carnforth Rd",
-      "location": {
-        "latitude": 43.739168,
-        "longitude": -79.315925
-      }
+      "station_id": "ttc-stop-7595"
     },
     {
       "id": "7594",
-      "name": "Carnforth Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.74095,
-        "longitude": -79.314144
-      }
+      "station_id": "ttc-stop-7594"
     },
     {
       "id": "5256",
-      "name": "Lawrence Ave East at Curlew Dr West Side",
-      "location": {
-        "latitude": 43.741297,
-        "longitude": -79.3196
-      }
+      "station_id": "ttc-stop-5256"
     },
     {
       "id": "5324",
-      "name": "Lawrence Ave East at Underhill Dr",
-      "location": {
-        "latitude": 43.740918,
-        "longitude": -79.324491
-      }
+      "station_id": "ttc-stop-5324"
     },
     {
       "id": "8055",
-      "name": "Railside Rd (West) at Lawrence Ave East",
-      "location": {
-        "latitude": 43.740558,
-        "longitude": -79.324491
-      }
+      "station_id": "ttc-stop-8055"
     },
     {
       "id": "13436",
-      "name": "Underhill Dr at Roanoke Rd North Side",
-      "location": {
-        "latitude": 43.742154,
-        "longitude": -79.325202
-      }
+      "station_id": "ttc-stop-13436"
     },
     {
       "id": "8377",
-      "name": "Underhill Dr at Broadlands Blvd",
-      "location": {
-        "latitude": 43.744031,
-        "longitude": -79.326011
-      }
+      "station_id": "ttc-stop-8377"
     },
     {
       "id": "8384",
-      "name": "Underhill Dr at Doonaree Dr",
-      "location": {
-        "latitude": 43.745335,
-        "longitude": -79.325826
-      }
+      "station_id": "ttc-stop-8384"
     },
     {
       "id": "8375",
-      "name": "Underhill Dr at Beveridge Dr North Side",
-      "location": {
-        "latitude": 43.748107,
-        "longitude": -79.326209
-      }
+      "station_id": "ttc-stop-8375"
     },
     {
       "id": "8388",
-      "name": "Underhill Dr at Shawfield Cres (South)",
-      "location": {
-        "latitude": 43.750167,
-        "longitude": -79.326233
-      }
+      "station_id": "ttc-stop-8388"
     },
     {
       "id": "8381",
-      "name": "Underhill Dr at Cassandra Blvd (North)",
-      "location": {
-        "latitude": 43.752467,
-        "longitude": -79.326211
-      }
+      "station_id": "ttc-stop-8381"
     },
     {
       "id": "8379",
-      "name": "Underhill Dr at Brookbanks Dr",
-      "location": {
-        "latitude": 43.753391,
-        "longitude": -79.327649
-      }
+      "station_id": "ttc-stop-8379"
     },
     {
       "id": "7567",
-      "name": "Brookbanks Dr at Valley Woods Rd",
-      "location": {
-        "latitude": 43.752304,
-        "longitude": -79.331617
-      }
+      "station_id": "ttc-stop-7566"
     },
     {
       "id": "8367",
-      "name": "Three Valleys Dr at Laurentide Dr",
-      "location": {
-        "latitude": 43.751485,
-        "longitude": -79.336354
-      }
+      "station_id": "ttc-stop-8367"
     },
     {
       "id": "7913",
-      "name": "Laurentide Dr at Larabee Cres",
-      "location": {
-        "latitude": 43.752395,
-        "longitude": -79.336977
-      }
+      "station_id": "ttc-stop-7913"
     },
     {
       "id": "7916",
-      "name": "Laurentide Dr at Tetbury Cres",
-      "location": {
-        "latitude": 43.753215,
-        "longitude": -79.338987
-      }
+      "station_id": "ttc-stop-7916"
     },
     {
       "id": "7915",
-      "name": "Laurentide Dr at Silverdale Cres",
-      "location": {
-        "latitude": 43.755278,
-        "longitude": -79.340341
-      }
+      "station_id": "ttc-stop-7915"
     },
     {
       "id": "8103",
-      "name": "Silverdale Cres at York Mills Rd",
-      "location": {
-        "latitude": 43.756875,
-        "longitude": -79.341192
-      }
+      "station_id": "ttc-stop-8103"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-91:vehicle-01",
       "current_station": "5930",
       "next_station": "5934",
-      "value": 0.594,
+      "value": 0.623,
       "direction": "to York Mills"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-91:vehicle-02",
       "current_station": "8336",
       "next_station": "8341",
-      "value": 0.351,
+      "value": 0.387,
       "direction": "to York Mills"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-91:vehicle-03",
       "current_station": "8103",
       "next_station": "7915",
       "value": 0.0,
       "direction": "to Woodbine Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-91:vehicle-04",
       "current_station": "8341",
       "next_station": "8336",
-      "value": 0.649,
+      "value": 0.613,
       "direction": "to Woodbine Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-91:vehicle-05",
       "current_station": "5934",
       "next_station": "5930",
-      "value": 0.406,
+      "value": 0.377,
       "direction": "to Woodbine Station"
     }
   ]

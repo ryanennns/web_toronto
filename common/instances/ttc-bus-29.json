@@ -9,530 +9,330 @@
   "stops": [
     {
       "id": "14799",
-      "name": "Wilson Station",
-      "location": {
-        "latitude": 43.734475,
-        "longitude": -79.45092
-      }
+      "station_id": "ttc-station-wilson"
     },
     {
       "id": "2107",
-      "name": "Dufferin St at Wilson Ave South Side",
-      "location": {
-        "latitude": 43.731126,
-        "longitude": -79.458778
-      }
+      "station_id": "ttc-stop-2107"
     },
     {
       "id": "2105",
-      "name": "Dufferin St at Whitley Ave",
-      "location": {
-        "latitude": 43.729347,
-        "longitude": -79.458372
-      }
+      "station_id": "ttc-stop-2105"
     },
     {
       "id": "2024",
-      "name": "Dufferin St at Bridgeland Ave South Side",
-      "location": {
-        "latitude": 43.726345,
-        "longitude": -79.457682
-      }
+      "station_id": "ttc-stop-2024"
     },
     {
       "id": "2064",
-      "name": "Dufferin St at Jane Osler Blvd - Yorkdale Shopping Centre",
-      "location": {
-        "latitude": 43.724737,
-        "longitude": -79.457304
-      }
+      "station_id": "ttc-stop-985"
     },
     {
       "id": "2019",
-      "name": "Dufferin St at Bentworth Ave",
-      "location": {
-        "latitude": 43.721949,
-        "longitude": -79.456556
-      }
+      "station_id": "ttc-stop-2019"
     },
     {
       "id": "2076",
-      "name": "Dufferin St at Orfus Rd",
-      "location": {
-        "latitude": 43.720555,
-        "longitude": -79.456276
-      }
+      "station_id": "ttc-stop-2076"
     },
     {
       "id": "2087",
-      "name": "Dufferin St at Samor Rd South Side",
-      "location": {
-        "latitude": 43.71788,
-        "longitude": -79.455672
-      }
+      "station_id": "ttc-stop-2087"
     },
     {
       "id": "2016",
-      "name": "Dufferin St at Apex Rd South Side",
-      "location": {
-        "latitude": 43.716313,
-        "longitude": -79.455342
-      }
+      "station_id": "ttc-stop-2016"
     },
     {
       "id": "2070",
-      "name": "Dufferin St at Lawrence Ave West",
-      "location": {
-        "latitude": 43.714241,
-        "longitude": -79.454916
-      }
+      "station_id": "ttc-stop-2070"
     },
     {
       "id": "2078",
-      "name": "Dufferin St at Playfair Ave",
-      "location": {
-        "latitude": 43.710983,
-        "longitude": -79.454179
-      }
+      "station_id": "ttc-stop-2078"
     },
     {
       "id": "2056",
-      "name": "Dufferin St at Glengrove Ave",
-      "location": {
-        "latitude": 43.709102,
-        "longitude": -79.453783
-      }
+      "station_id": "ttc-stop-2056"
     },
     {
       "id": "2054",
-      "name": "Dufferin St at Glencairn Ave",
-      "location": {
-        "latitude": 43.707138,
-        "longitude": -79.453371
-      }
+      "station_id": "ttc-stop-2053"
     },
     {
       "id": "15471",
-      "name": "Dufferin St at Wingold Ave",
-      "location": {
-        "latitude": 43.703932,
-        "longitude": -79.452566
-      }
+      "station_id": "ttc-stop-15471"
     },
     {
       "id": "2023",
-      "name": "Dufferin St at Briar Hill Ave",
-      "location": {
-        "latitude": 43.702508,
-        "longitude": -79.452277
-      }
+      "station_id": "ttc-stop-2023"
     },
     {
       "id": "2026",
-      "name": "Dufferin St at Castlefield Ave",
-      "location": {
-        "latitude": 43.700952,
-        "longitude": -79.451951
-      }
+      "station_id": "ttc-stop-2025"
     },
     {
       "id": "2021",
-      "name": "Dufferin St at Bowie Ave",
-      "location": {
-        "latitude": 43.698016,
-        "longitude": -79.451269
-      }
+      "station_id": "ttc-stop-2021"
     },
     {
       "id": "2046",
-      "name": "Dufferin St at Eglinton Ave West",
-      "location": {
-        "latitude": 43.695717,
-        "longitude": -79.450479
-      }
+      "station_id": "ttc-stop-2046"
     },
     {
       "id": "2086",
-      "name": "Dufferin St at Rowan Ave",
-      "location": {
-        "latitude": 43.692263,
-        "longitude": -79.448915
-      }
+      "station_id": "ttc-stop-2086"
     },
     {
       "id": "2079",
-      "name": "Dufferin St at Preston Rd South Side",
-      "location": {
-        "latitude": 43.690529,
-        "longitude": -79.448215
-      }
+      "station_id": "ttc-stop-2079"
     },
     {
       "id": "2060",
-      "name": "Dufferin St at Holmesdale Rd",
-      "location": {
-        "latitude": 43.688777,
-        "longitude": -79.44751
-      }
+      "station_id": "ttc-stop-2060"
     },
     {
       "id": "2049",
-      "name": "Dufferin St at Eversfield Rd South Side",
-      "location": {
-        "latitude": 43.687023,
-        "longitude": -79.446808
-      }
+      "station_id": "ttc-stop-2049"
     },
     {
       "id": "2083",
-      "name": "Dufferin St at Rogers Rd",
-      "location": {
-        "latitude": 43.685674,
-        "longitude": -79.446257
-      }
+      "station_id": "ttc-stop-2082"
     },
     {
       "id": "2061",
-      "name": "Dufferin St at Hope St",
-      "location": {
-        "latitude": 43.682439,
-        "longitude": -79.444935
-      }
+      "station_id": "ttc-stop-2061"
     },
     {
       "id": "2017",
-      "name": "Dufferin St at Ascot Ave",
-      "location": {
-        "latitude": 43.680238,
-        "longitude": -79.444056
-      }
+      "station_id": "ttc-stop-2017"
     },
     {
       "id": "2094",
-      "name": "Dufferin St at St Clair Ave West",
-      "location": {
-        "latitude": 43.678395,
-        "longitude": -79.443316
-      }
+      "station_id": "ttc-stop-2094"
     },
     {
       "id": "2085",
-      "name": "Dufferin St at Auburn Ave",
-      "location": {
-        "latitude": 43.675622,
-        "longitude": -79.442182
-      }
+      "station_id": "ttc-stop-2085"
     },
     {
       "id": "2039",
-      "name": "Dufferin St at Davenport Rd",
-      "location": {
-        "latitude": 43.673079,
-        "longitude": -79.441106
-      }
+      "station_id": "ttc-stop-2039"
     },
     {
       "id": "16470",
-      "name": "Dufferin St at Brandon Ave",
-      "location": {
-        "latitude": 43.67053,
-        "longitude": -79.440005
-      }
+      "station_id": "ttc-stop-16470"
     },
     {
       "id": "2044",
-      "name": "Dufferin St at Dupont St South Side",
-      "location": {
-        "latitude": 43.668082,
-        "longitude": -79.43895
-      }
+      "station_id": "ttc-stop-2044"
     },
     {
       "id": "2068",
-      "name": "Dufferin St at Lappin Ave South Side",
-      "location": {
-        "latitude": 43.666082,
-        "longitude": -79.438076
-      }
+      "station_id": "ttc-stop-2068"
     },
     {
       "id": "2089",
-      "name": "Dufferin St at Shanly St",
-      "location": {
-        "latitude": 43.663251,
-        "longitude": -79.436864
-      }
+      "station_id": "ttc-stop-2089"
     },
     {
       "id": "2013",
-      "name": "Dufferin St at Bloor St West - Dufferin Station",
-      "location": {
-        "latitude": 43.659958,
-        "longitude": -79.435506
-      }
+      "station_id": "ttc-stop-2013"
     },
     {
       "id": "9341",
-      "name": "Dufferin St at Dufferin Park Ave",
-      "location": {
-        "latitude": 43.657218,
-        "longitude": -79.43441
-      }
+      "station_id": "ttc-stop-2040"
     },
     {
       "id": "2099",
-      "name": "Dufferin St at Sylvan Ave",
-      "location": {
-        "latitude": 43.654788,
-        "longitude": -79.433476
-      }
+      "station_id": "ttc-stop-2099"
     },
     {
       "id": "2034",
-      "name": "Dufferin St at College St",
-      "location": {
-        "latitude": 43.652658,
-        "longitude": -79.432662
-      }
+      "station_id": "ttc-stop-2034"
     },
     {
       "id": "2041",
-      "name": "Dufferin St at Dundas St West",
-      "location": {
-        "latitude": 43.649807,
-        "longitude": -79.431591
-      }
+      "station_id": "ttc-stop-2041"
     },
     {
       "id": "2058",
-      "name": "Dufferin St at Gordon St",
-      "location": {
-        "latitude": 43.646893,
-        "longitude": -79.43048
-      }
+      "station_id": "ttc-stop-2058"
     },
     {
       "id": "2015",
-      "name": "Dufferin St at Alma Ave",
-      "location": {
-        "latitude": 43.644682,
-        "longitude": -79.429661
-      }
+      "station_id": "ttc-stop-2015"
     },
     {
       "id": "15030",
-      "name": "Dufferin St at Queen St West",
-      "location": {
-        "latitude": 43.64236,
-        "longitude": -79.428744
-      }
+      "station_id": "ttc-stop-2081"
     },
     {
       "id": "2074",
-      "name": "Dufferin St at Melbourne Ave",
-      "location": {
-        "latitude": 43.640638,
-        "longitude": -79.428104
-      }
+      "station_id": "ttc-stop-2074"
     },
     {
       "id": "2067",
-      "name": "Dufferin St at King St West",
-      "location": {
-        "latitude": 43.63907,
-        "longitude": -79.427505
-      }
+      "station_id": "ttc-stop-2066"
     },
     {
       "id": "2072",
-      "name": "Dufferin St at Liberty St",
-      "location": {
-        "latitude": 43.637414,
-        "longitude": -79.426893
-      }
+      "station_id": "ttc-stop-2072"
     },
     {
       "id": "2092",
-      "name": "Dufferin St at Springhurst Ave",
-      "location": {
-        "latitude": 43.635014,
-        "longitude": -79.425934
-      }
+      "station_id": "ttc-stop-2092"
     },
     {
       "id": "2032",
-      "name": "Dufferin Gate Loop",
-      "location": {
-        "latitude": 43.634401,
-        "longitude": -79.425872
-      }
+      "station_id": "ttc-stop-2032"
     },
     {
       "id": "14469",
-      "name": "Saskatchewan Rd at Dufferin St East Side",
-      "location": {
-        "latitude": 43.632643,
-        "longitude": -79.424278
-      }
+      "station_id": "ttc-stop-14469"
     },
     {
       "id": "9919",
-      "name": "Princes Blvd at Ontario Dr",
-      "location": {
-        "latitude": 43.6326,
-        "longitude": -79.4199
-      }
+      "station_id": "ttc-stop-9919"
     },
     {
       "id": "14309",
-      "name": "Nunavut Rd - Horse Palace",
-      "location": {
-        "latitude": 43.634699,
-        "longitude": -79.416659
-      }
+      "station_id": "ttc-stop-14309"
     },
     {
       "id": "16285",
-      "name": "Nova Scotia Ave at Manitoba Dr - Exhibition GO Station",
-      "location": {
-        "latitude": 43.635203,
-        "longitude": -79.41849
-      }
+      "station_id": "ttc-stop-16285"
     },
     {
       "id": "14363",
-      "name": "Princes' Gates Loop at Canada Blvd - CNE East Entrance",
-      "location": {
-        "latitude": 43.635575,
-        "longitude": -79.409889
-      }
+      "station_id": "ttc-stop-14363"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "2107",
-      "next_station": "2105",
-      "value": 0.117,
+      "id": "ttc-bus-29:vehicle-01",
+      "current_station": "14799",
+      "next_station": "2107",
+      "value": 0.967,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "2087",
-      "next_station": "2016",
-      "value": 0.241,
+      "id": "ttc-bus-29:vehicle-02",
+      "current_station": "2076",
+      "next_station": "2087",
+      "value": 0.987,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-29:vehicle-03",
       "current_station": "2054",
       "next_station": "15471",
-      "value": 0.957,
+      "value": 0.831,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-29:vehicle-04",
       "current_station": "2086",
       "next_station": "2079",
-      "value": 0.815,
+      "value": 0.638,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-29:vehicle-05",
       "current_station": "2094",
       "next_station": "2085",
-      "value": 0.218,
+      "value": 0.128,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-29:vehicle-06",
       "current_station": "2068",
       "next_station": "2089",
-      "value": 0.457,
+      "value": 0.39,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-29:vehicle-07",
       "current_station": "2034",
       "next_station": "2041",
-      "value": 0.33,
+      "value": 0.283,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-29:vehicle-08",
       "current_station": "2067",
       "next_station": "2072",
-      "value": 0.286,
+      "value": 0.046,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-29:vehicle-09",
       "current_station": "14309",
       "next_station": "16285",
-      "value": 0.6,
+      "value": 0.577,
       "direction": "to Exhibition (Princes' Gates)"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-29:vehicle-10",
       "current_station": "16285",
       "next_station": "14309",
-      "value": 0.4,
+      "value": 0.423,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-29:vehicle-11",
       "current_station": "2072",
       "next_station": "2067",
-      "value": 0.714,
+      "value": 0.954,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-29:vehicle-12",
       "current_station": "2041",
       "next_station": "2034",
-      "value": 0.67,
+      "value": 0.717,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-29:vehicle-13",
       "current_station": "2089",
       "next_station": "2068",
-      "value": 0.543,
+      "value": 0.61,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-29:vehicle-14",
       "current_station": "2085",
       "next_station": "2094",
-      "value": 0.782,
+      "value": 0.872,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-29:vehicle-15",
       "current_station": "2079",
       "next_station": "2086",
-      "value": 0.185,
+      "value": 0.362,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-29:vehicle-16",
       "current_station": "15471",
       "next_station": "2054",
-      "value": 0.043,
+      "value": 0.169,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-17",
-      "current_station": "2016",
-      "next_station": "2087",
-      "value": 0.759,
+      "id": "ttc-bus-29:vehicle-17",
+      "current_station": "2087",
+      "next_station": "2076",
+      "value": 0.013,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-18",
-      "current_station": "2105",
-      "next_station": "2107",
-      "value": 0.883,
+      "id": "ttc-bus-29:vehicle-18",
+      "current_station": "2107",
+      "next_station": "14799",
+      "value": 0.033,
       "direction": "to Wilson Station"
     }
   ]

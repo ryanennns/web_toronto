@@ -9,178 +9,98 @@
   "stops": [
     {
       "id": "11053",
-      "name": "Lundy Ave at Warren Cres",
-      "location": {
-        "latitude": 43.662607,
-        "longitude": -79.502697
-      }
+      "station_id": "ttc-stop-11053"
     },
     {
       "id": "11054",
-      "name": "Crosby Ave at Varsity Rd",
-      "location": {
-        "latitude": 43.662023,
-        "longitude": -79.499594
-      }
+      "station_id": "ttc-stop-11054"
     },
     {
       "id": "11055",
-      "name": "Varsity Rd at Bralorne Cres",
-      "location": {
-        "latitude": 43.661247,
-        "longitude": -79.498199
-      }
+      "station_id": "ttc-stop-11055"
     },
     {
       "id": "11056",
-      "name": "Van Stassen Blvd at Skylark Rd",
-      "location": {
-        "latitude": 43.66195,
-        "longitude": -79.496244
-      }
+      "station_id": "ttc-stop-11056"
     },
     {
       "id": "11057",
-      "name": "Gooch Ave at Magwood Crt",
-      "location": {
-        "latitude": 43.662062,
-        "longitude": -79.494627
-      }
+      "station_id": "ttc-stop-11057"
     },
     {
       "id": "11058",
-      "name": "Underwood Ave at Varsity Rd",
-      "location": {
-        "latitude": 43.659921,
-        "longitude": -79.495183
-      }
+      "station_id": "ttc-stop-11058"
     },
     {
       "id": "15854",
-      "name": "Varsity Rd at Grandpark Crt North Side",
-      "location": {
-        "latitude": 43.661584,
-        "longitude": -79.498468
-      }
+      "station_id": "ttc-stop-15854"
     },
     {
       "id": "9961",
-      "name": "Varsity Rd at Doran Ave",
-      "location": {
-        "latitude": 43.661987,
-        "longitude": -79.499144
-      }
+      "station_id": "ttc-stop-9961"
     },
     {
       "id": "9962",
-      "name": "Crosby Ave at Warren Cres",
-      "location": {
-        "latitude": 43.661701,
-        "longitude": -79.500094
-      }
+      "station_id": "ttc-stop-9962"
     },
     {
       "id": "9963",
-      "name": "Lundy Ave at Warren Cres North Side",
-      "location": {
-        "latitude": 43.662723,
-        "longitude": -79.502614
-      }
+      "station_id": "ttc-stop-9963"
     },
     {
       "id": "9964",
-      "name": "Old Dundas St at Humber Hill Ave",
-      "location": {
-        "latitude": 43.6645,
-        "longitude": -79.501487
-      }
+      "station_id": "ttc-stop-9964"
     },
     {
       "id": "5027",
-      "name": "Dundas St West at Scarlett Rd",
-      "location": {
-        "latitude": 43.665376,
-        "longitude": -79.499338
-      }
+      "station_id": "ttc-stop-3522"
     },
     {
       "id": "15987",
-      "name": "3671 Dundas St West",
-      "location": {
-        "latitude": 43.665669,
-        "longitude": -79.496954
-      }
+      "station_id": "ttc-stop-15987"
     },
     {
       "id": "5018",
-      "name": "Dundas St West at Jane St",
-      "location": {
-        "latitude": 43.665598,
-        "longitude": -79.491412
-      }
+      "station_id": "ttc-stop-3505"
     },
     {
       "id": "3869",
-      "name": "Jane St at Bradley Ave",
-      "location": {
-        "latitude": 43.663379,
-        "longitude": -79.490315
-      }
+      "station_id": "ttc-stop-3869"
     },
     {
       "id": "3929",
-      "name": "Jane St at St John's Rd",
-      "location": {
-        "latitude": 43.662041,
-        "longitude": -79.489769
-      }
+      "station_id": "ttc-stop-3928"
     },
     {
       "id": "13623",
-      "name": "Jane St at Annette St South Side",
-      "location": {
-        "latitude": 43.657966,
-        "longitude": -79.488096
-      }
+      "station_id": "ttc-stop-13623"
     },
     {
       "id": "14547",
-      "name": "Jane St at Ardagh St",
-      "location": {
-        "latitude": 43.655868,
-        "longitude": -79.487237
-      }
+      "station_id": "ttc-stop-1168"
     },
     {
       "id": "1171",
-      "name": "Jane St at Colbeck St",
-      "location": {
-        "latitude": 43.653347,
-        "longitude": -79.486211
-      }
+      "station_id": "ttc-stop-1171"
     },
     {
       "id": "14700",
-      "name": "Jane Station",
-      "location": {
-        "latitude": 43.649911,
-        "longitude": -79.484072
-      }
+      "station_id": "ttc-station-jane"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-55:vehicle-01",
       "current_station": "15987",
       "next_station": "5018",
-      "value": 0.027,
+      "value": 0.066,
       "direction": "to Jane Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-55:vehicle-02",
       "current_station": "5018",
       "next_station": "15987",
-      "value": 0.973,
+      "value": 0.934,
       "direction": "to Lundy Ave at Warren Cres"
     }
   ]

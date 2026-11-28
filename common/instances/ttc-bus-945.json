@@ -9,282 +9,178 @@
   "stops": [
     {
       "id": "14718",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.637465,
-        "longitude": -79.53581
-      }
+      "station_id": "ttc-station-kipling"
     },
     {
       "id": "4294",
-      "name": "Kipling Ave at Burnhamthorpe Rd",
-      "location": {
-        "latitude": 43.650777,
-        "longitude": -79.539101
-      }
+      "station_id": "ttc-stop-4294"
     },
     {
       "id": "4364",
-      "name": "Kipling Ave at Rathburn Rd",
-      "location": {
-        "latitude": 43.659757,
-        "longitude": -79.542992
-      }
+      "station_id": "ttc-stop-4364"
     },
     {
       "id": "4304",
-      "name": "Kipling Ave at Eglinton Ave West",
-      "location": {
-        "latitude": 43.677048,
-        "longitude": -79.550647
-      }
+      "station_id": "ttc-stop-4304"
     },
     {
       "id": "4387",
-      "name": "Kipling Ave at The Westway",
-      "location": {
-        "latitude": 43.685484,
-        "longitude": -79.554422
-      }
+      "station_id": "ttc-stop-4387"
     },
     {
       "id": "4303",
-      "name": "Kipling Ave at Dixon Rd North Side",
-      "location": {
-        "latitude": 43.694765,
-        "longitude": -79.558658
-      }
+      "station_id": "ttc-stop-4303"
     },
     {
       "id": "4285",
-      "name": "Kipling Ave at Belfield Rd - Etobicoke North GO Station",
-      "location": {
-        "latitude": 43.704725,
-        "longitude": -79.56316
-      }
+      "station_id": "ttc-stop-4285"
     },
     {
       "id": "4287",
-      "name": "Kipling Ave at Bethridge Rd",
-      "location": {
-        "latitude": 43.708973,
-        "longitude": -79.565222
-      }
+      "station_id": "ttc-stop-4287"
     },
     {
       "id": "4370",
-      "name": "Kipling Ave at Rexdale Blvd",
-      "location": {
-        "latitude": 43.711534,
-        "longitude": -79.566413
-      }
+      "station_id": "ttc-stop-4370"
     },
     {
       "id": "4368",
-      "name": "Kipling Ave at Redwater Dr",
-      "location": {
-        "latitude": 43.715401,
-        "longitude": -79.568295
-      }
+      "station_id": "ttc-stop-4368"
     },
     {
       "id": "15747",
-      "name": "Kipling Ave at Taber Rd",
-      "location": {
-        "latitude": 43.719316,
-        "longitude": -79.570212
-      }
+      "station_id": "ttc-stop-15747"
     },
     {
       "id": "4373",
-      "name": "Kipling Ave at Snaresbrook Dr",
-      "location": {
-        "latitude": 43.721647,
-        "longitude": -79.571298
-      }
+      "station_id": "ttc-stop-4373"
     },
     {
       "id": "4312",
-      "name": "Kipling Ave at Genthorn Ave North Side",
-      "location": {
-        "latitude": 43.723684,
-        "longitude": -79.57228
-      }
+      "station_id": "ttc-stop-4312"
     },
     {
       "id": "4322",
-      "name": "Kipling Ave at Hinton Rd",
-      "location": {
-        "latitude": 43.725707,
-        "longitude": -79.573246
-      }
+      "station_id": "ttc-stop-4322"
     },
     {
       "id": "4293",
-      "name": "Kipling Ave at Brookmere Rd",
-      "location": {
-        "latitude": 43.72804,
-        "longitude": -79.574378
-      }
+      "station_id": "ttc-stop-4293"
     },
     {
       "id": "15749",
-      "name": "Kipling Ave at Henley Cres",
-      "location": {
-        "latitude": 43.730431,
-        "longitude": -79.57561
-      }
+      "station_id": "ttc-stop-4321"
     },
     {
       "id": "4329",
-      "name": "Kipling Ave at John Garland Blvd North Side",
-      "location": {
-        "latitude": 43.735777,
-        "longitude": -79.578231
-      }
+      "station_id": "ttc-stop-4329"
     },
     {
       "id": "4276",
-      "name": "Kipling Ave at Albion Rd",
-      "location": {
-        "latitude": 43.739168,
-        "longitude": -79.579932
-      }
+      "station_id": "ttc-stop-4276"
     },
     {
       "id": "4355",
-      "name": "Kipling Ave at Penlea Ave",
-      "location": {
-        "latitude": 43.740301,
-        "longitude": -79.58042
-      }
+      "station_id": "ttc-stop-4355"
     },
     {
       "id": "11043",
-      "name": "Kipling Ave at Finch Ave West",
-      "location": {
-        "latitude": 43.743074,
-        "longitude": -79.581786
-      }
+      "station_id": "ttc-stop-11043"
     },
     {
       "id": "4309",
-      "name": "Kipling Ave at Farr Ave North Side",
-      "location": {
-        "latitude": 43.744337,
-        "longitude": -79.582407
-      }
+      "station_id": "ttc-stop-4309"
     },
     {
       "id": "4354",
-      "name": "Kipling Ave at Panorama Crt",
-      "location": {
-        "latitude": 43.746663,
-        "longitude": -79.583501
-      }
+      "station_id": "ttc-stop-4354"
     },
     {
       "id": "16248",
-      "name": "Kipling Ave at Rowntree Rd North Side",
-      "location": {
-        "latitude": 43.751231,
-        "longitude": -79.585822
-      }
+      "station_id": "ttc-stop-16248"
     },
     {
       "id": "4281",
-      "name": "Kipling Ave at Beaconhill Rd",
-      "location": {
-        "latitude": 43.753495,
-        "longitude": -79.586852
-      }
+      "station_id": "ttc-stop-4281"
     },
     {
       "id": "4331",
-      "name": "Kipling Ave at Kidron Valley Dr",
-      "location": {
-        "latitude": 43.756076,
-        "longitude": -79.588057
-      }
+      "station_id": "ttc-stop-4331"
     },
     {
       "id": "9878",
-      "name": "Kipling Ave at Steeles Ave West",
-      "location": {
-        "latitude": 43.759381,
-        "longitude": -79.58961
-      }
+      "station_id": "ttc-stop-9878"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-945:vehicle-01",
       "current_station": "14718",
       "next_station": "4294",
-      "value": 0.947,
+      "value": 0.944,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-945:vehicle-02",
       "current_station": "4364",
       "next_station": "4304",
-      "value": 0.854,
+      "value": 0.852,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-945:vehicle-03",
       "current_station": "4303",
       "next_station": "4285",
-      "value": 0.413,
+      "value": 0.411,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-945:vehicle-04",
       "current_station": "4373",
       "next_station": "4312",
-      "value": 0.721,
+      "value": 0.717,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-945:vehicle-05",
       "current_station": "4354",
       "next_station": "16248",
-      "value": 0.134,
+      "value": 0.132,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-945:vehicle-06",
       "current_station": "16248",
       "next_station": "4354",
-      "value": 0.866,
+      "value": 0.868,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-945:vehicle-07",
       "current_station": "4312",
       "next_station": "4373",
-      "value": 0.279,
+      "value": 0.283,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-945:vehicle-08",
       "current_station": "4285",
       "next_station": "4303",
-      "value": 0.587,
+      "value": 0.589,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-945:vehicle-09",
       "current_station": "4304",
       "next_station": "4364",
-      "value": 0.146,
+      "value": 0.148,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-945:vehicle-10",
       "current_station": "4294",
       "next_station": "14718",
-      "value": 0.053,
+      "value": 0.056,
       "direction": "to Kipling Station"
     }
   ]

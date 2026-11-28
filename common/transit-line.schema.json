@@ -2,10 +2,20 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:ttc:transit-line",
   "title": "TransitLine",
-  "description": "The complete state of one transit line: its ordered stops and the vehicles currently on it. A vehicle (a whole train, LRV, streetcar or bus) reports its position as a fraction of the segment from current_station to next_station. The same shape covers subway, light rail, streetcar and bus routes.",
+  "description": "The complete state of one transit line: its ordered stops (references to unique stations in stations.json, see transit-station.schema.json) and the vehicles currently on it. A vehicle (a whole train, LRV, streetcar or bus) reports its position as a fraction of the segment from current_station to next_station. The same shape covers subway, light rail, streetcar and bus routes.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "name", "short_name", "mode", "color", "max_active_vehicles", "max_active_period", "stops", "vehicles"],
+  "required": [
+    "id",
+    "name",
+    "short_name",
+    "mode",
+    "color",
+    "max_active_vehicles",
+    "max_active_period",
+    "stops",
+    "vehicles"
+  ],
   "properties": {
     "id": {
       "type": "string",
@@ -24,7 +34,12 @@
     },
     "mode": {
       "type": "string",
-      "enum": ["subway", "streetcar", "light_rail", "bus"],
+      "enum": [
+        "subway",
+        "streetcar",
+        "light_rail",
+        "bus"
+      ],
       "description": "Service mode for this line."
     },
     "color": {
@@ -33,73 +48,80 @@
       "description": "Route colour as a six-digit hex string."
     },
     "max_active_vehicles": {
-      "type": ["number", "null"],
+      "type": [
+        "number",
+        "null"
+      ],
       "minimum": 0,
       "description": "Official maximum weekday peak-period service vehicles. Subway/LRT: trains. Streetcar/bus: vehicles. Null when the TTC Service Summary has no weekday peak service."
     },
     "max_active_period": {
-      "type": ["string", "null"],
-      "enum": ["am", "pm", null],
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "am",
+        "pm",
+        null
+      ],
       "description": "Peak period (am or pm) in which max_active_vehicles occurs; null when there is no peak count."
     },
     "stops": {
       "type": "array",
       "minItems": 2,
       "description": "All stops in route order. Forward-moving vehicles travel toward higher indices.",
-      "items": { "$ref": "#/$defs/stop" }
+      "items": {
+        "$ref": "#/$defs/stop"
+      }
     },
     "vehicles": {
       "type": "array",
       "description": "The vehicles currently on the line. One entry per moving unit: a whole train for subway/LRT (not individual subway cars), or one streetcar or bus. When the line has an official peak count this holds ceil(max_active_vehicles) entries (the full peak fleet, spread evenly around the round trip); otherwise it keeps the line's sample vehicles. Live snapshots from the viewer reflect its vehicle slider and may hold fewer.",
-      "items": { "$ref": "#/$defs/vehicle" }
+      "items": {
+        "$ref": "#/$defs/vehicle"
+      }
     }
   },
   "$defs": {
     "stop": {
+      "title": "TransitStop",
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "name", "location"],
+      "required": [
+        "id",
+        "station_id"
+      ],
+      "description": "One stop on the line: a position in the route that references a unique station in stations.json. Names and locations live on the station.",
       "properties": {
         "id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
-          "description": "Stable, URL-safe station/stop id referenced by vehicles."
+          "description": "Line-local stop id, unique within the line (a route can call at the same station twice). Vehicles refer to it."
         },
-        "name": {
+        "station_id": {
           "type": "string",
-          "minLength": 1,
-          "description": "Human-readable station or stop name."
-        },
-        "location": { "$ref": "#/$defs/location" }
-      }
-    },
-    "location": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["latitude", "longitude"],
-      "properties": {
-        "latitude": {
-          "type": "number",
-          "minimum": -90,
-          "maximum": 90
-        },
-        "longitude": {
-          "type": "number",
-          "minimum": -180,
-          "maximum": 180
+          "pattern": "^ttc-(?:station|stop)-[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "The TransitStation this stop calls at, e.g. ttc-station-eglinton (shared by Line 1 and Line 5). validate_line.py checks that it exists."
         }
       }
     },
     "vehicle": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "current_station", "next_station", "value", "direction"],
+      "required": [
+        "id",
+        "current_station",
+        "next_station",
+        "value",
+        "direction"
+      ],
       "$comment": "current_station and next_station must both be ids from stops[] and must be adjacent in route order. value is the fraction travelled from current_station to next_station; 0.0 means stopped at current_station. The value never reaches 1.0.",
       "properties": {
         "id": {
           "type": "string",
-          "pattern": "^vehicle-[0-9]{2}$",
-          "description": "Stable vehicle id, e.g. vehicle-07."
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*:vehicle-[0-9]{2,}$",
+          "description": "Globally unique vehicle id: '<line id>:vehicle-NN', e.g. ttc-line-1:vehicle-07. The prefix must be this line's id (checked by validate_line.py, which also checks uniqueness across all lines)."
         },
         "current_station": {
           "type": "string",

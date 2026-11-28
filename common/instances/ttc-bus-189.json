@@ -9,226 +9,122 @@
   "stops": [
     {
       "id": "15992",
-      "name": "2672 St Clair Ave West",
-      "location": {
-        "latitude": 43.666512,
-        "longitude": -79.49723
-      }
+      "station_id": "ttc-stop-15992"
     },
     {
       "id": "13311",
-      "name": "Scarlett Rd at Bernice Cres",
-      "location": {
-        "latitude": 43.666777,
-        "longitude": -79.499347
-      }
+      "station_id": "ttc-stop-13311"
     },
     {
       "id": "13312",
-      "name": "Scarlett Rd at Eileen Ave",
-      "location": {
-        "latitude": 43.667889,
-        "longitude": -79.500203
-      }
+      "station_id": "ttc-stop-13312"
     },
     {
       "id": "6397",
-      "name": "Foxwell St at Scarlett Rd East Side",
-      "location": {
-        "latitude": 43.669452,
-        "longitude": -79.501108
-      }
+      "station_id": "ttc-stop-6397"
     },
     {
       "id": "6391",
-      "name": "Foxwell St at Bruton Rd East Side",
-      "location": {
-        "latitude": 43.670048,
-        "longitude": -79.498441
-      }
+      "station_id": "ttc-stop-6391"
     },
     {
       "id": "6393",
-      "name": "Foxwell St at Duern St",
-      "location": {
-        "latitude": 43.670893,
-        "longitude": -79.495862
-      }
+      "station_id": "ttc-stop-6393"
     },
     {
       "id": "6396",
-      "name": "Foxwell St at Jane St",
-      "location": {
-        "latitude": 43.671507,
-        "longitude": -79.493975
-      }
+      "station_id": "ttc-stop-6396"
     },
     {
       "id": "3916",
-      "name": "Jane St at Pritchard Ave",
-      "location": {
-        "latitude": 43.669731,
-        "longitude": -79.493013
-      }
+      "station_id": "ttc-stop-3915"
     },
     {
       "id": "15421",
-      "name": "St Clair Ave West at Jane St East Side",
-      "location": {
-        "latitude": 43.667174,
-        "longitude": -79.491124
-      }
+      "station_id": "ttc-stop-15421"
     },
     {
       "id": "14895",
-      "name": "St Clair Ave West at Mariposa Ave East Side",
-      "location": {
-        "latitude": 43.667591,
-        "longitude": -79.489328
-      }
+      "station_id": "ttc-stop-14895"
     },
     {
       "id": "13320",
-      "name": "St Clair Ave West at Mould Ave",
-      "location": {
-        "latitude": 43.668068,
-        "longitude": -79.487241
-      }
+      "station_id": "ttc-stop-13320"
     },
     {
       "id": "13343",
-      "name": "St Clair Ave West at Runnymede Rd",
-      "location": {
-        "latitude": 43.668843,
-        "longitude": -79.483773
-      }
+      "station_id": "ttc-stop-13343"
     },
     {
       "id": "7359",
-      "name": "St Clair Ave West at Britannia Ave",
-      "location": {
-        "latitude": 43.669394,
-        "longitude": -79.481314
-      }
+      "station_id": "ttc-stop-7359"
     },
     {
       "id": "7361",
-      "name": "St Clair Ave West at Cobalt Ave",
-      "location": {
-        "latitude": 43.670097,
-        "longitude": -79.478134
-      }
+      "station_id": "ttc-stop-7361"
     },
     {
       "id": "15061",
-      "name": "St Clair Ave West at Mondovi Gate",
-      "location": {
-        "latitude": 43.670715,
-        "longitude": -79.475324
-      }
+      "station_id": "ttc-stop-15061"
     },
     {
       "id": "13341",
-      "name": "St Clair Ave West at Old Stock Yards Rd",
-      "location": {
-        "latitude": 43.671612,
-        "longitude": -79.471239
-      }
+      "station_id": "ttc-stop-13341"
     },
     {
       "id": "16253",
-      "name": "Old Stock Yards Rd at West Toronto St",
-      "location": {
-        "latitude": 43.669401,
-        "longitude": -79.470176
-      }
+      "station_id": "ttc-stop-16253"
     },
     {
       "id": "15825",
-      "name": "West Toronto St at Keele St",
-      "location": {
-        "latitude": 43.669867,
-        "longitude": -79.467004
-      }
+      "station_id": "ttc-stop-15825"
     },
     {
       "id": "7894",
-      "name": "Keele St at Junction Rd",
-      "location": {
-        "latitude": 43.667947,
-        "longitude": -79.46573
-      }
+      "station_id": "ttc-stop-7893"
     },
     {
       "id": "7887",
-      "name": "Keele St at Dundas St West South Side",
-      "location": {
-        "latitude": 43.665088,
-        "longitude": -79.464501
-      }
+      "station_id": "ttc-stop-7887"
     },
     {
       "id": "7883",
-      "name": "Keele St at Annette St",
-      "location": {
-        "latitude": 43.663862,
-        "longitude": -79.464024
-      }
+      "station_id": "ttc-stop-7883"
     },
     {
       "id": "7892",
-      "name": "Keele St at Humberside Ave",
-      "location": {
-        "latitude": 43.661716,
-        "longitude": -79.463068
-      }
+      "station_id": "ttc-stop-7891"
     },
     {
       "id": "7890",
-      "name": "Keele St at Hillsview Ave",
-      "location": {
-        "latitude": 43.660394,
-        "longitude": -79.46249
-      }
+      "station_id": "ttc-stop-7890"
     },
     {
       "id": "7889",
-      "name": "Keele St at Glenlake Ave",
-      "location": {
-        "latitude": 43.658499,
-        "longitude": -79.461695
-      }
+      "station_id": "ttc-stop-7888"
     },
     {
       "id": "11780",
-      "name": "Keele St at Bloor St West - Keele Station",
-      "location": {
-        "latitude": 43.654873,
-        "longitude": -79.460164
-      }
+      "station_id": "ttc-stop-11780"
     },
     {
       "id": "14696",
-      "name": "High Park Station",
-      "location": {
-        "latitude": 43.654074,
-        "longitude": -79.465887
-      }
+      "station_id": "ttc-station-high-park"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-189:vehicle-01",
       "current_station": "15061",
       "next_station": "13341",
-      "value": 0.152,
+      "value": 0.498,
       "direction": "to High Park Station via Keele Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-189:vehicle-02",
       "current_station": "13341",
       "next_station": "15061",
-      "value": 0.848,
+      "value": 0.502,
       "direction": "to 2672 St Clair Ave West"
     }
   ]

@@ -9,508 +9,284 @@
   "stops": [
     {
       "id": "14717",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.637354,
-        "longitude": -79.535939
-      }
+      "station_id": "ttc-station-kipling"
     },
     {
       "id": "16241",
-      "name": "St. Albans Rd at West Service Rd",
-      "location": {
-        "latitude": 43.639095,
-        "longitude": -79.534199
-      }
+      "station_id": "ttc-stop-16241"
     },
     {
       "id": "4291",
-      "name": "Kipling Ave at Bloor St West North Side",
-      "location": {
-        "latitude": 43.642305,
-        "longitude": -79.535426
-      }
+      "station_id": "ttc-stop-4291"
     },
     {
       "id": "4382",
-      "name": "Kipling Ave at Tyre Ave",
-      "location": {
-        "latitude": 43.64501,
-        "longitude": -79.536573
-      }
+      "station_id": "ttc-stop-4382"
     },
     {
       "id": "4338",
-      "name": "Kipling Ave at Mattice Rd",
-      "location": {
-        "latitude": 43.646894,
-        "longitude": -79.537407
-      }
+      "station_id": "ttc-stop-4338"
     },
     {
       "id": "4314",
-      "name": "Kipling Ave at Goswell Rd",
-      "location": {
-        "latitude": 43.649052,
-        "longitude": -79.538342
-      }
+      "station_id": "ttc-stop-4314"
     },
     {
       "id": "4294",
-      "name": "Kipling Ave at Burnhamthorpe Rd",
-      "location": {
-        "latitude": 43.650777,
-        "longitude": -79.539101
-      }
+      "station_id": "ttc-stop-4294"
     },
     {
       "id": "4391",
-      "name": "Kipling Ave at Wingrove Hill",
-      "location": {
-        "latitude": 43.654293,
-        "longitude": -79.540646
-      }
+      "station_id": "ttc-stop-4391"
     },
     {
       "id": "4298",
-      "name": "Kipling Ave at Bywood Dr",
-      "location": {
-        "latitude": 43.656484,
-        "longitude": -79.541568
-      }
+      "station_id": "ttc-stop-4298"
     },
     {
       "id": "6010",
-      "name": "Rathburn Rd at Kipling Ave West Side",
-      "location": {
-        "latitude": 43.659829,
-        "longitude": -79.54369
-      }
+      "station_id": "ttc-stop-6010"
     },
     {
       "id": "6011",
-      "name": "Rathburn Rd at Lloyd Manor Rd",
-      "location": {
-        "latitude": 43.659201,
-        "longitude": -79.546369
-      }
+      "station_id": "ttc-stop-6011"
     },
     {
       "id": "5494",
-      "name": "Lloyd Manor Rd at Beaverbrook Ave",
-      "location": {
-        "latitude": 43.661511,
-        "longitude": -79.54748
-      }
+      "station_id": "ttc-stop-5494"
     },
     {
       "id": "5498",
-      "name": "Lloyd Manor Rd at North Heights Rd",
-      "location": {
-        "latitude": 43.663699,
-        "longitude": -79.549292
-      }
+      "station_id": "ttc-stop-5498"
     },
     {
       "id": "5496",
-      "name": "Lloyd Manor Rd at Firwood Cres North Side",
-      "location": {
-        "latitude": 43.665826,
-        "longitude": -79.550934
-      }
+      "station_id": "ttc-stop-5496"
     },
     {
       "id": "5500",
-      "name": "Lloyd Manor Rd at Princess Margaret Blvd",
-      "location": {
-        "latitude": 43.667433,
-        "longitude": -79.5521
-      }
+      "station_id": "ttc-stop-5500"
     },
     {
       "id": "6001",
-      "name": "Princess Margaret Blvd at Cramond Crt",
-      "location": {
-        "latitude": 43.666276,
-        "longitude": -79.556785
-      }
+      "station_id": "ttc-stop-6001"
     },
     {
       "id": "6004",
-      "name": "Princess Margaret Blvd at Martin Grove Rd",
-      "location": {
-        "latitude": 43.66642,
-        "longitude": -79.559225
-      }
+      "station_id": "ttc-stop-6004"
     },
     {
       "id": "14849",
-      "name": "Martin Grove Rd at Dewitt Rd",
-      "location": {
-        "latitude": 43.669023,
-        "longitude": -79.560608
-      }
+      "station_id": "ttc-stop-14849"
     },
     {
       "id": "5657",
-      "name": "Martin Grove Rd at Winterton Dr",
-      "location": {
-        "latitude": 43.672311,
-        "longitude": -79.56199
-      }
+      "station_id": "ttc-stop-5657"
     },
     {
       "id": "5612",
-      "name": "Martin Grove Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.674217,
-        "longitude": -79.562842
-      }
+      "station_id": "ttc-stop-5612"
     },
     {
       "id": "5610",
-      "name": "Martin Grove Rd at Eglinton Ave West North Side",
-      "location": {
-        "latitude": 43.674908,
-        "longitude": -79.563145
-      }
+      "station_id": "ttc-stop-5610"
     },
     {
       "id": "2865",
-      "name": "Martin Grove Rd at Richgrove Dr North Side",
-      "location": {
-        "latitude": 43.677322,
-        "longitude": -79.564238
-      }
+      "station_id": "ttc-stop-2865"
     },
     {
       "id": "2866",
-      "name": "Martin Grove Rd at Sedgeley Dr",
-      "location": {
-        "latitude": 43.679286,
-        "longitude": -79.565154
-      }
+      "station_id": "ttc-stop-2866"
     },
     {
       "id": "5625",
-      "name": "Martin Grove Rd at Longbourne Dr North Side",
-      "location": {
-        "latitude": 43.681122,
-        "longitude": -79.565975
-      }
+      "station_id": "ttc-stop-5625"
     },
     {
       "id": "5656",
-      "name": "Martin Grove Rd at The Westway",
-      "location": {
-        "latitude": 43.683182,
-        "longitude": -79.566907
-      }
+      "station_id": "ttc-stop-5656"
     },
     {
       "id": "5649",
-      "name": "Martin Grove Rd at Tollington Rd",
-      "location": {
-        "latitude": 43.686563,
-        "longitude": -79.568443
-      }
+      "station_id": "ttc-stop-5649"
     },
     {
       "id": "5653",
-      "name": "Martin Grove Rd at Waterbury Dr",
-      "location": {
-        "latitude": 43.687701,
-        "longitude": -79.568932
-      }
+      "station_id": "ttc-stop-5653"
     },
     {
       "id": "5607",
-      "name": "Martin Grove Rd at Dixon Rd North Side",
-      "location": {
-        "latitude": 43.691959,
-        "longitude": -79.570844
-      }
+      "station_id": "ttc-stop-5607"
     },
     {
       "id": "5641",
-      "name": "Martin Grove Rd at Ronson Dr",
-      "location": {
-        "latitude": 43.693647,
-        "longitude": -79.571648
-      }
+      "station_id": "ttc-stop-5641"
     },
     {
       "id": "5596",
-      "name": "951 Martin Grove Rd",
-      "location": {
-        "latitude": 43.695115,
-        "longitude": -79.572353
-      }
+      "station_id": "ttc-stop-5596"
     },
     {
       "id": "5614",
-      "name": "Martin Grove Rd at Enterprise Rd",
-      "location": {
-        "latitude": 43.6964,
-        "longitude": -79.572898
-      }
+      "station_id": "ttc-stop-5614"
     },
     {
       "id": "5592",
-      "name": "1051 Martin Grove Rd @ Highway 409",
-      "location": {
-        "latitude": 43.700427,
-        "longitude": -79.574786
-      }
+      "station_id": "ttc-stop-5592"
     },
     {
       "id": "5597",
-      "name": "Martin Grove Rd at Belfield Rd",
-      "location": {
-        "latitude": 43.701702,
-        "longitude": -79.575302
-      }
+      "station_id": "ttc-stop-5597"
     },
     {
       "id": "5652",
-      "name": "Martin Grove Rd at Vulcan St",
-      "location": {
-        "latitude": 43.704926,
-        "longitude": -79.576812
-      }
+      "station_id": "ttc-stop-5652"
     },
     {
       "id": "5599",
-      "name": "Martin Grove Rd at Bethridge Rd North Side",
-      "location": {
-        "latitude": 43.707846,
-        "longitude": -79.57813
-      }
+      "station_id": "ttc-stop-5599"
     },
     {
       "id": "5593",
-      "name": "1245 Martin Grove Rd",
-      "location": {
-        "latitude": 43.710995,
-        "longitude": -79.579604
-      }
+      "station_id": "ttc-stop-5593"
     },
     {
       "id": "5639",
-      "name": "Martin Grove Rd at Rexdale Blvd",
-      "location": {
-        "latitude": 43.713597,
-        "longitude": -79.580768
-      }
+      "station_id": "ttc-stop-5639"
     },
     {
       "id": "5633",
-      "name": "Martin Grove Rd at Racine Rd",
-      "location": {
-        "latitude": 43.716605,
-        "longitude": -79.582177
-      }
+      "station_id": "ttc-stop-5633"
     },
     {
       "id": "5622",
-      "name": "Martin Grove Rd at Jeffcoat Dr",
-      "location": {
-        "latitude": 43.718704,
-        "longitude": -79.583171
-      }
+      "station_id": "ttc-stop-5622"
     },
     {
       "id": "5631",
-      "name": "Martin Grove Rd at Porterfield Rd",
-      "location": {
-        "latitude": 43.722128,
-        "longitude": -79.584782
-      }
+      "station_id": "ttc-stop-5631"
     },
     {
       "id": "5655",
-      "name": "Martin Grove Rd at Westhumber Blvd",
-      "location": {
-        "latitude": 43.72593,
-        "longitude": -79.586467
-      }
+      "station_id": "ttc-stop-5655"
     },
     {
       "id": "5628",
-      "name": "Martin Grove Rd at Milkwood Ave North Side",
-      "location": {
-        "latitude": 43.730679,
-        "longitude": -79.5886
-      }
+      "station_id": "ttc-stop-5628"
     },
     {
       "id": "5620",
-      "name": "Martin Grove Rd at John Garland Blvd",
-      "location": {
-        "latitude": 43.731919,
-        "longitude": -79.589166
-      }
+      "station_id": "ttc-stop-5620"
     },
     {
       "id": "5635",
-      "name": "Martin Grove Rd at Rampart Rd",
-      "location": {
-        "latitude": 43.733945,
-        "longitude": -79.590127
-      }
+      "station_id": "ttc-stop-5635"
     },
     {
       "id": "5616",
-      "name": "Martin Grove Rd at Finch Ave West",
-      "location": {
-        "latitude": 43.736669,
-        "longitude": -79.5914
-      }
+      "station_id": "ttc-stop-5616"
     },
     {
       "id": "15883",
-      "name": "Martin Grove Rd at Betteridge Lane North Side",
-      "location": {
-        "latitude": 43.73921,
-        "longitude": -79.592753
-      }
+      "station_id": "ttc-stop-15883"
     },
     {
       "id": "5590",
-      "name": "Martin Grove Rd at Albion Rd",
-      "location": {
-        "latitude": 43.741497,
-        "longitude": -79.593786
-      }
+      "station_id": "ttc-stop-5590"
     },
     {
       "id": "5617",
-      "name": "Martin Grove Rd at Garfella Dr",
-      "location": {
-        "latitude": 43.744233,
-        "longitude": -79.595156
-      }
+      "station_id": "ttc-stop-5617"
     },
     {
       "id": "5602",
-      "name": "1915 Martin Grove Rd",
-      "location": {
-        "latitude": 43.746303,
-        "longitude": -79.596177
-      }
+      "station_id": "ttc-stop-5602"
     },
     {
       "id": "5648",
-      "name": "Martin Grove Rd at Smithfield Park",
-      "location": {
-        "latitude": 43.748484,
-        "longitude": -79.597251
-      }
+      "station_id": "ttc-stop-5648"
     },
     {
       "id": "5646",
-      "name": "Martin Grove Rd at Silverstone Dr",
-      "location": {
-        "latitude": 43.75081,
-        "longitude": -79.598364
-      }
+      "station_id": "ttc-stop-5646"
     },
     {
       "id": "9258",
-      "name": "Martin Grove Rd at Royalcrest Rd",
-      "location": {
-        "latitude": 43.752246,
-        "longitude": -79.599103
-      }
+      "station_id": "ttc-stop-9258"
     },
     {
       "id": "9259",
-      "name": "Martin Grove Rd at Gihon Spring Dr",
-      "location": {
-        "latitude": 43.753916,
-        "longitude": -79.599856
-      }
+      "station_id": "ttc-stop-9259"
     },
     {
       "id": "9726",
-      "name": "Martin Grove Rd at Brunello Gate",
-      "location": {
-        "latitude": 43.755992,
-        "longitude": -79.601499
-      }
+      "station_id": "ttc-stop-9726"
     },
     {
       "id": "9835",
-      "name": "Steeles Ave West at Martin Grove Rd West Side",
-      "location": {
-        "latitude": 43.757726,
-        "longitude": -79.604437
-      }
+      "station_id": "ttc-stop-9835"
     },
     {
       "id": "9824",
-      "name": "Steeles Ave West Loop at Martin Grove Rd",
-      "location": {
-        "latitude": 43.756665,
-        "longitude": -79.607838
-      }
+      "station_id": "ttc-stop-9824"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-46:vehicle-01",
       "current_station": "4294",
       "next_station": "4391",
-      "value": 0.877,
+      "value": 0.889,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-46:vehicle-02",
       "current_station": "2865",
       "next_station": "2866",
-      "value": 0.309,
+      "value": 0.324,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-46:vehicle-03",
       "current_station": "5593",
       "next_station": "5639",
-      "value": 0.136,
+      "value": 0.143,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-46:vehicle-04",
       "current_station": "5617",
       "next_station": "5602",
-      "value": 0.215,
+      "value": 0.218,
       "direction": "to Steeles"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-46:vehicle-05",
       "current_station": "5602",
       "next_station": "5617",
-      "value": 0.785,
+      "value": 0.782,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-46:vehicle-06",
       "current_station": "5639",
       "next_station": "5593",
-      "value": 0.864,
+      "value": 0.857,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-46:vehicle-07",
       "current_station": "2866",
       "next_station": "2865",
-      "value": 0.691,
+      "value": 0.676,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-46:vehicle-08",
       "current_station": "4391",
       "next_station": "4294",
-      "value": 0.123,
+      "value": 0.111,
       "direction": "to Kipling Station"
     }
   ]

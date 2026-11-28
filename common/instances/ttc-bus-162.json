@@ -9,336 +9,184 @@
   "stops": [
     {
       "id": "14727",
-      "name": "Lawrence Station",
-      "location": {
-        "latitude": 43.725127,
-        "longitude": -79.402224
-      }
+      "station_id": "ttc-station-lawrence"
     },
     {
       "id": "1235",
-      "name": "Lawrence Ave East at Yonge St East Side",
-      "location": {
-        "latitude": 43.725036,
-        "longitude": -79.401814
-      }
+      "station_id": "ttc-stop-1235"
     },
     {
       "id": "1233",
-      "name": "Lawrence Ave East at Weybourne Cres East Side",
-      "location": {
-        "latitude": 43.725694,
-        "longitude": -79.399003
-      }
+      "station_id": "ttc-stop-1233"
     },
     {
       "id": "2819",
-      "name": "Lawrence Ave East at Mt Pleasant Rd",
-      "location": {
-        "latitude": 43.726022,
-        "longitude": -79.397414
-      }
+      "station_id": "ttc-stop-2819"
     },
     {
       "id": "1222",
-      "name": "Lawrence Ave East at Dinnick Cres East Side",
-      "location": {
-        "latitude": 43.726421,
-        "longitude": -79.39552
-      }
+      "station_id": "ttc-stop-1222"
     },
     {
       "id": "1227",
-      "name": "Lawrence Ave East at Ronan Ave",
-      "location": {
-        "latitude": 43.72674,
-        "longitude": -79.394017
-      }
+      "station_id": "ttc-stop-1227"
     },
     {
       "id": "1231",
-      "name": "Lawrence Ave East at Wanless Cres (West)",
-      "location": {
-        "latitude": 43.727149,
-        "longitude": -79.392116
-      }
+      "station_id": "ttc-stop-1231"
     },
     {
       "id": "1230",
-      "name": "Lawrence Ave East at Wanless Cres (East)",
-      "location": {
-        "latitude": 43.727662,
-        "longitude": -79.389692
-      }
+      "station_id": "ttc-stop-1230"
     },
     {
       "id": "9157",
-      "name": "Lawrence Ave East at Mildenhall Rd",
-      "location": {
-        "latitude": 43.72831,
-        "longitude": -79.38669
-      }
+      "station_id": "ttc-stop-9157"
     },
     {
       "id": "1220",
-      "name": "Lawrence Ave East at Bayview Ave",
-      "location": {
-        "latitude": 43.727666,
-        "longitude": -79.383231
-      }
+      "station_id": "ttc-stop-1220"
     },
     {
       "id": "298",
-      "name": "2395 Bayview Ave - Bob Rumball Centre For The Deaf",
-      "location": {
-        "latitude": 43.733948,
-        "longitude": -79.381269
-      }
+      "station_id": "ttc-stop-298"
     },
     {
       "id": "3022",
-      "name": "Post Rd at Bayview Ave East Side",
-      "location": {
-        "latitude": 43.736369,
-        "longitude": -79.381338
-      }
+      "station_id": "ttc-stop-3022"
     },
     {
       "id": "9185",
-      "name": "Park Lane Cir at Post Rd South Side",
-      "location": {
-        "latitude": 43.736687,
-        "longitude": -79.378055
-      }
+      "station_id": "ttc-stop-9185"
     },
     {
       "id": "3013",
-      "name": "16 Park Lane Cir",
-      "location": {
-        "latitude": 43.734911,
-        "longitude": -79.3759
-      }
+      "station_id": "ttc-stop-3013"
     },
     {
       "id": "3015",
-      "name": "Park Lane Cir at Lawrence Ave East",
-      "location": {
-        "latitude": 43.732022,
-        "longitude": -79.372322
-      }
+      "station_id": "ttc-stop-3015"
     },
     {
       "id": "3019",
-      "name": "60 Park Lane Cir",
-      "location": {
-        "latitude": 43.729371,
-        "longitude": -79.367137
-      }
+      "station_id": "ttc-stop-3019"
     },
     {
       "id": "2652",
-      "name": "Glenorchy Rd at Saintfield Ave South Side",
-      "location": {
-        "latitude": 43.728122,
-        "longitude": -79.36502
-      }
+      "station_id": "ttc-stop-2652"
     },
     {
       "id": "2649",
-      "name": "Glenorchy Rd at Royal Oak Dr South Side",
-      "location": {
-        "latitude": 43.727035,
-        "longitude": -79.364629
-      }
+      "station_id": "ttc-stop-2649"
     },
     {
       "id": "2654",
-      "name": "Glenorchy Rd at Suncrest Dr",
-      "location": {
-        "latitude": 43.725757,
-        "longitude": -79.364038
-      }
+      "station_id": "ttc-stop-2654"
     },
     {
       "id": "1751",
-      "name": "The Bridle Path at Suncrest Dr North Side",
-      "location": {
-        "latitude": 43.726749,
-        "longitude": -79.360192
-      }
+      "station_id": "ttc-stop-1751"
     },
     {
       "id": "1749",
-      "name": "The Bridle Path at Saintfield Ave",
-      "location": {
-        "latitude": 43.729123,
-        "longitude": -79.360337
-      }
+      "station_id": "ttc-stop-1749"
     },
     {
       "id": "1747",
-      "name": "The Bridle Path at Park Lane Cir",
-      "location": {
-        "latitude": 43.730749,
-        "longitude": -79.361238
-      }
+      "station_id": "ttc-stop-1747"
     },
     {
       "id": "1746",
-      "name": "The Bridle Path at Lawrence Ave East",
-      "location": {
-        "latitude": 43.733152,
-        "longitude": -79.364427
-      }
+      "station_id": "ttc-stop-1746"
     },
     {
       "id": "2812",
-      "name": "Lawrence Ave East at Blaine Dr East Side",
-      "location": {
-        "latitude": 43.734605,
-        "longitude": -79.358928
-      }
+      "station_id": "ttc-stop-2812"
     },
     {
       "id": "2816",
-      "name": "Lawrence Ave East at Leslie St",
-      "location": {
-        "latitude": 43.734392,
-        "longitude": -79.356175
-      }
+      "station_id": "ttc-stop-2816"
     },
     {
       "id": "5323",
-      "name": "Lawrence Ave East at Tremont Cres (West)",
-      "location": {
-        "latitude": 43.734868,
-        "longitude": -79.353681
-      }
+      "station_id": "ttc-stop-5323"
     },
     {
       "id": "16353",
-      "name": "Lawrence Ave East at Tremont Cres (East) East Side",
-      "location": {
-        "latitude": 43.73577,
-        "longitude": -79.34961
-      }
+      "station_id": "ttc-stop-16353"
     },
     {
       "id": "5261",
-      "name": "Lawrence Ave East at The Donway West",
-      "location": {
-        "latitude": 43.736327,
-        "longitude": -79.34671
-      }
+      "station_id": "ttc-stop-5261"
     },
     {
       "id": "14433",
-      "name": "The Donway West at Sanderling Pl South Side",
-      "location": {
-        "latitude": 43.734264,
-        "longitude": -79.348147
-      }
+      "station_id": "ttc-stop-14433"
     },
     {
       "id": "16147",
-      "name": "The Donway West at Overland Dr",
-      "location": {
-        "latitude": 43.733054,
-        "longitude": -79.346931
-      }
+      "station_id": "ttc-stop-16147"
     },
     {
       "id": "16148",
-      "name": "Overland Dr at Papebirch Dr East",
-      "location": {
-        "latitude": 43.732526,
-        "longitude": -79.348265
-      }
+      "station_id": "ttc-stop-16148"
     },
     {
       "id": "16183",
-      "name": "Barber Greene Rd at Overland Dr",
-      "location": {
-        "latitude": 43.730913,
-        "longitude": -79.350995
-      }
+      "station_id": "ttc-stop-16183"
     },
     {
       "id": "16184",
-      "name": "Barber Greene Rd at Opposite Broadpath Rd",
-      "location": {
-        "latitude": 43.729541,
-        "longitude": -79.348927
-      }
+      "station_id": "ttc-stop-16184"
     },
     {
       "id": "16185",
-      "name": "Barber Greene Rd at Southill Dr",
-      "location": {
-        "latitude": 43.728644,
-        "longitude": -79.34626
-      }
+      "station_id": "ttc-stop-16185"
     },
     {
       "id": "16186",
-      "name": "Barber Greene Rd at Don Mills Rd",
-      "location": {
-        "latitude": 43.727549,
-        "longitude": -79.341014
-      }
+      "station_id": "ttc-stop-16186"
     },
     {
       "id": "4720",
-      "name": "Wynford Dr at Don Mills Rd East Side",
-      "location": {
-        "latitude": 43.723099,
-        "longitude": -79.338338
-      }
+      "station_id": "ttc-stop-4720"
     },
     {
       "id": "4725",
-      "name": "Wynford Dr at Gervais Dr",
-      "location": {
-        "latitude": 43.723387,
-        "longitude": -79.336594
-      }
+      "station_id": "ttc-stop-4725"
     },
     {
       "id": "16733",
-      "name": "Don Valley Station",
-      "location": {
-        "latitude": 43.721218,
-        "longitude": -79.337832
-      }
+      "station_id": "ttc-station-don-valley"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-162:vehicle-01",
       "current_station": "298",
       "next_station": "3022",
-      "value": 0.584,
+      "value": 0.411,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "5261",
-      "next_station": "14433",
-      "value": 0.818,
-      "direction": "to Don Valley Station"
-    },
-    {
-      "id": "vehicle-03",
+      "id": "ttc-bus-162:vehicle-02",
       "current_station": "14433",
-      "next_station": "5261",
-      "value": 0.182,
+      "next_station": "16147",
+      "value": 0.314,
+      "direction": "to Don Valley Station"
+    },
+    {
+      "id": "ttc-bus-162:vehicle-03",
+      "current_station": "16147",
+      "next_station": "14433",
+      "value": 0.686,
       "direction": "to Lawrence Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-162:vehicle-04",
       "current_station": "3022",
       "next_station": "298",
-      "value": 0.416,
+      "value": 0.589,
       "direction": "to Lawrence Station"
     }
   ]

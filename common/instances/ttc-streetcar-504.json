@@ -9,730 +9,514 @@
   "stops": [
     {
       "id": "14665",
-      "name": "Dundas West Station",
-      "location": {
-        "latitude": 43.656821,
-        "longitude": -79.453463
-      }
+      "station_id": "ttc-station-dundas-west"
     },
     {
       "id": "9855",
-      "name": "Edna Ave at Dundas St West",
-      "location": {
-        "latitude": 43.657134,
-        "longitude": -79.453027
-      }
+      "station_id": "ttc-stop-9855"
     },
     {
       "id": "9856",
-      "name": "Dundas St West at Bloor St West",
-      "location": {
-        "latitude": 43.656442,
-        "longitude": -79.452572
-      }
+      "station_id": "ttc-stop-2150"
     },
     {
       "id": "4569",
-      "name": "Roncesvalles Ave at Boustead Ave South Side",
-      "location": {
-        "latitude": 43.653079,
-        "longitude": -79.45167
-      }
+      "station_id": "ttc-stop-4569"
     },
     {
       "id": "15039",
-      "name": "Roncesvalles Ave at Howard Park Ave South Side",
-      "location": {
-        "latitude": 43.650939,
-        "longitude": -79.450927
-      }
+      "station_id": "ttc-stop-15039"
     },
     {
       "id": "14994",
-      "name": "Roncesvalles Ave at Grenadier Rd",
-      "location": {
-        "latitude": 43.648885,
-        "longitude": -79.450121
-      }
+      "station_id": "ttc-stop-14994"
     },
     {
       "id": "14993",
-      "name": "Roncesvalles Ave at High Park Blvd South Side",
-      "location": {
-        "latitude": 43.645921,
-        "longitude": -79.448985
-      }
+      "station_id": "ttc-stop-14993"
     },
     {
       "id": "4573",
-      "name": "Roncesvalles Ave at Galley Ave",
-      "location": {
-        "latitude": 43.642982,
-        "longitude": -79.447845
-      }
+      "station_id": "ttc-stop-4573"
     },
     {
       "id": "14992",
-      "name": "Roncesvalles Ave at Marion St South Side",
-      "location": {
-        "latitude": 43.640654,
-        "longitude": -79.446945
-      }
+      "station_id": "ttc-stop-14992"
     },
     {
       "id": "4582",
-      "name": "Roncesvalles Ave at Queen St West",
-      "location": {
-        "latitude": 43.638925,
-        "longitude": -79.446287
-      }
+      "station_id": "ttc-stop-4582"
     },
     {
       "id": "16429",
-      "name": "Queen St West at Roncesvalles Ave East Side",
-      "location": {
-        "latitude": 43.638812,
-        "longitude": -79.445427
-      }
+      "station_id": "ttc-stop-16429"
     },
     {
       "id": "15341",
-      "name": "Queen St West at Triller Ave",
-      "location": {
-        "latitude": 43.639092,
-        "longitude": -79.443874
-      }
+      "station_id": "ttc-stop-6857"
     },
     {
       "id": "10152",
-      "name": "Queen St West at Beaty Ave",
-      "location": {
-        "latitude": 43.639599,
-        "longitude": -79.441272
-      }
+      "station_id": "ttc-stop-10152"
     },
     {
       "id": "6840",
-      "name": "Queen St West at Jameson Ave",
-      "location": {
-        "latitude": 43.64039,
-        "longitude": -79.437517
-      }
+      "station_id": "ttc-stop-6840"
     },
     {
       "id": "6835",
-      "name": "Queen St West at Dunn Ave",
-      "location": {
-        "latitude": 43.640919,
-        "longitude": -79.434664
-      }
+      "station_id": "ttc-stop-6835"
     },
     {
       "id": "6836",
-      "name": "Queen St West at Brock Ave",
-      "location": {
-        "latitude": 43.641387,
-        "longitude": -79.432411
-      }
+      "station_id": "ttc-stop-6836"
     },
     {
       "id": "6834",
-      "name": "Queen St West at Dufferin St",
-      "location": {
-        "latitude": 43.642115,
-        "longitude": -79.428787
-      }
+      "station_id": "ttc-stop-6834"
     },
     {
       "id": "15348",
-      "name": "Queen St West at Sudbury St",
-      "location": {
-        "latitude": 43.642398,
-        "longitude": -79.427345
-      }
+      "station_id": "ttc-stop-15348"
     },
     {
       "id": "6831",
-      "name": "Queen St West at Dovercourt Rd",
-      "location": {
-        "latitude": 43.643394,
-        "longitude": -79.422528
-      }
+      "station_id": "ttc-stop-6831"
     },
     {
       "id": "6846",
-      "name": "Queen St West at Ossington Ave",
-      "location": {
-        "latitude": 43.64406,
-        "longitude": -79.418976
-      }
+      "station_id": "ttc-stop-6846"
     },
     {
       "id": "6850",
-      "name": "Queen St West at Shaw St",
-      "location": {
-        "latitude": 43.64456,
-        "longitude": -79.416511
-      }
+      "station_id": "ttc-stop-6051"
     },
     {
       "id": "6854",
-      "name": "Queen St West at Strachan Ave",
-      "location": {
-        "latitude": 43.645241,
-        "longitude": -79.413308
-      }
+      "station_id": "ttc-stop-6854"
     },
     {
       "id": "6844",
-      "name": "Queen St West at Niagara St",
-      "location": {
-        "latitude": 43.645898,
-        "longitude": -79.410006
-      }
+      "station_id": "ttc-stop-6844"
     },
     {
       "id": "6856",
-      "name": "Queen St West at Tecumseth St",
-      "location": {
-        "latitude": 43.646569,
-        "longitude": -79.406716
-      }
+      "station_id": "ttc-stop-6856"
     },
     {
       "id": "6827",
-      "name": "Queen St West at Bathurst St",
-      "location": {
-        "latitude": 43.647084,
-        "longitude": -79.40418
-      }
+      "station_id": "ttc-stop-3081"
     },
     {
       "id": "6826",
-      "name": "Queen St West at Augusta Ave",
-      "location": {
-        "latitude": 43.647951,
-        "longitude": -79.399869
-      }
+      "station_id": "ttc-stop-3080"
     },
     {
       "id": "6853",
-      "name": "Queen St West at Spadina Ave",
-      "location": {
-        "latitude": 43.648381,
-        "longitude": -79.397609
-      }
+      "station_id": "ttc-stop-6853"
     },
     {
       "id": "8129",
-      "name": "Spadina Ave at Queen St West South Side",
-      "location": {
-        "latitude": 43.64822,
-        "longitude": -79.396223
-      }
+      "station_id": "ttc-stop-8129"
     },
     {
       "id": "8126",
-      "name": "Spadina Ave at King St West",
-      "location": {
-        "latitude": 43.645671,
-        "longitude": -79.395169
-      }
+      "station_id": "ttc-stop-8126"
     },
     {
       "id": "15648",
-      "name": "King St West at Spadina Ave East Side",
-      "location": {
-        "latitude": 43.645507,
-        "longitude": -79.394296
-      }
+      "station_id": "ttc-stop-15648"
     },
     {
       "id": "15646",
-      "name": "King St West at Blue Jays Way East Side",
-      "location": {
-        "latitude": 43.646101,
-        "longitude": -79.391644
-      }
+      "station_id": "ttc-stop-15646"
     },
     {
       "id": "15644",
-      "name": "King St West at John St East Side",
-      "location": {
-        "latitude": 43.646614,
-        "longitude": -79.389267
-      }
+      "station_id": "ttc-stop-15644"
     },
     {
       "id": "15642",
-      "name": "King St West at York St - St Andrew Station",
-      "location": {
-        "latitude": 43.647809,
-        "longitude": -79.383692
-      }
+      "station_id": "ttc-stop-15642"
     },
     {
       "id": "15640",
-      "name": "King St West at Bay St East Side",
-      "location": {
-        "latitude": 43.648724,
-        "longitude": -79.379621
-      }
+      "station_id": "ttc-stop-15640"
     },
     {
       "id": "15638",
-      "name": "King St West at Yonge St East Side - King Station",
-      "location": {
-        "latitude": 43.649232,
-        "longitude": -79.377256
-      }
+      "station_id": "ttc-stop-15638"
     },
     {
       "id": "12537",
-      "name": "King St East at Church St East Side",
-      "location": {
-        "latitude": 43.649982,
-        "longitude": -79.373826
-      }
+      "station_id": "ttc-stop-12537"
     },
     {
       "id": "15636",
-      "name": "King St West at Jarvis St East Side",
-      "location": {
-        "latitude": 43.650541,
-        "longitude": -79.371287
-      }
+      "station_id": "ttc-stop-15636"
     },
     {
       "id": "4145",
-      "name": "King St East at Sherbourne St",
-      "location": {
-        "latitude": 43.651169,
-        "longitude": -79.368367
-      }
+      "station_id": "ttc-stop-4145"
     },
     {
       "id": "15352",
-      "name": "King St East at Ontario St",
-      "location": {
-        "latitude": 43.651647,
-        "longitude": -79.366167
-      }
+      "station_id": "ttc-stop-4139"
     },
     {
       "id": "4140",
-      "name": "King St East at Parliament St",
-      "location": {
-        "latitude": 43.652556,
-        "longitude": -79.363371
-      }
+      "station_id": "ttc-stop-4140"
     },
     {
       "id": "4143",
-      "name": "King St East at Sackville St",
-      "location": {
-        "latitude": 43.6543,
-        "longitude": -79.360379
-      }
+      "station_id": "ttc-stop-4143"
     },
     {
       "id": "4148",
-      "name": "King St East at Sumach St",
-      "location": {
-        "latitude": 43.65528,
-        "longitude": -79.358705
-      }
+      "station_id": "ttc-stop-4148"
     },
     {
       "id": "15351",
-      "name": "King St East at Lower River St",
-      "location": {
-        "latitude": 43.65673,
-        "longitude": -79.356254
-      }
+      "station_id": "ttc-stop-15351"
     },
     {
       "id": "3038",
-      "name": "Queen St East at Carroll St",
-      "location": {
-        "latitude": 43.658204,
-        "longitude": -79.352454
-      }
+      "station_id": "ttc-stop-3038"
     },
     {
       "id": "3032",
-      "name": "Queen St East at Broadview Ave",
-      "location": {
-        "latitude": 43.658746,
-        "longitude": -79.35006
-      }
+      "station_id": "ttc-stop-3032"
     },
     {
       "id": "3372",
-      "name": "Broadview Ave at Dundas St East",
-      "location": {
-        "latitude": 43.662248,
-        "longitude": -79.351175
-      }
+      "station_id": "ttc-stop-1756"
     },
     {
       "id": "9317",
-      "name": "Broadview Ave at Mountstephen St",
-      "location": {
-        "latitude": 43.663942,
-        "longitude": -79.35187
-      }
+      "station_id": "ttc-stop-9317"
     },
     {
       "id": "1757",
-      "name": "Broadview Ave at Gerrard St East",
-      "location": {
-        "latitude": 43.665274,
-        "longitude": -79.352444
-      }
+      "station_id": "ttc-stop-1757"
     },
     {
       "id": "1759",
-      "name": "Broadview Ave at Langley Ave-Hennick Bridgepoint Hospital",
-      "location": {
-        "latitude": 43.667664,
-        "longitude": -79.353308
-      }
+      "station_id": "ttc-stop-1759"
     },
     {
       "id": "1766",
-      "name": "Broadview Ave at Withrow Ave",
-      "location": {
-        "latitude": 43.669638,
-        "longitude": -79.35303
-      }
+      "station_id": "ttc-stop-1766"
     },
     {
       "id": "1761",
-      "name": "Broadview Ave at Millbrook Cres",
-      "location": {
-        "latitude": 43.671897,
-        "longitude": -79.354734
-      }
+      "station_id": "ttc-stop-1761"
     },
     {
       "id": "1768",
-      "name": "Broadview Ave at Wolfrey Ave",
-      "location": {
-        "latitude": 43.674192,
-        "longitude": -79.356904
-      }
+      "station_id": "ttc-stop-1768"
     },
     {
       "id": "1755",
-      "name": "Broadview Ave at Danforth Ave",
-      "location": {
-        "latitude": 43.676051,
-        "longitude": -79.358601
-      }
+      "station_id": "ttc-stop-1755"
     },
     {
       "id": "14640",
-      "name": "Broadview Station",
-      "location": {
-        "latitude": 43.677134,
-        "longitude": -79.358206
-      }
+      "station_id": "ttc-station-broadview"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-streetcar-504:vehicle-01",
       "current_station": "9856",
       "next_station": "4569",
-      "value": 0.447,
+      "value": 0.46,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-streetcar-504:vehicle-02",
       "current_station": "15039",
       "next_station": "14994",
-      "value": 0.647,
+      "value": 0.747,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-streetcar-504:vehicle-03",
       "current_station": "14993",
       "next_station": "4573",
-      "value": 0.541,
+      "value": 0.602,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-04",
-      "current_station": "14992",
-      "next_station": "4582",
-      "value": 0.929,
+      "id": "ttc-streetcar-504:vehicle-04",
+      "current_station": "4582",
+      "next_station": "16429",
+      "value": 0.047,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-streetcar-504:vehicle-05",
       "current_station": "10152",
       "next_station": "6840",
-      "value": 0.57,
+      "value": 0.613,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-streetcar-504:vehicle-06",
       "current_station": "6836",
       "next_station": "6834",
-      "value": 0.161,
+      "value": 0.195,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-streetcar-504:vehicle-07",
       "current_station": "15348",
       "next_station": "6831",
-      "value": 0.584,
+      "value": 0.602,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-streetcar-504:vehicle-08",
       "current_station": "6846",
       "next_station": "6850",
-      "value": 0.713,
+      "value": 0.849,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-streetcar-504:vehicle-09",
       "current_station": "6844",
       "next_station": "6856",
-      "value": 0.023,
+      "value": 0.026,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-streetcar-504:vehicle-10",
       "current_station": "6827",
       "next_station": "6826",
-      "value": 0.358,
+      "value": 0.237,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-streetcar-504:vehicle-11",
       "current_station": "8129",
       "next_station": "8126",
-      "value": 0.262,
+      "value": 0.24,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-streetcar-504:vehicle-12",
       "current_station": "15646",
       "next_station": "15644",
-      "value": 0.478,
+      "value": 0.43,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-streetcar-504:vehicle-13",
       "current_station": "15642",
       "next_station": "15640",
-      "value": 0.11,
+      "value": 0.072,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-streetcar-504:vehicle-14",
       "current_station": "15638",
       "next_station": "12537",
-      "value": 0.367,
+      "value": 0.312,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-streetcar-504:vehicle-15",
       "current_station": "15636",
       "next_station": "4145",
-      "value": 0.872,
+      "value": 0.794,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-streetcar-504:vehicle-16",
       "current_station": "4140",
       "next_station": "4143",
-      "value": 0.475,
+      "value": 0.406,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-17",
-      "current_station": "15351",
-      "next_station": "3038",
-      "value": 0.056,
+      "id": "ttc-streetcar-504:vehicle-17",
+      "current_station": "4148",
+      "next_station": "15351",
+      "value": 0.98,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-streetcar-504:vehicle-18",
       "current_station": "3032",
       "next_station": "3372",
-      "value": 0.201,
+      "value": 0.119,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-streetcar-504:vehicle-19",
       "current_station": "9317",
       "next_station": "1757",
-      "value": 0.605,
+      "value": 0.407,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-streetcar-504:vehicle-20",
       "current_station": "1766",
       "next_station": "1761",
-      "value": 0.186,
+      "value": 0.067,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-21",
+      "id": "ttc-streetcar-504:vehicle-21",
       "current_station": "1768",
       "next_station": "1755",
-      "value": 0.272,
+      "value": 0.123,
       "direction": "to Broadview Station"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-streetcar-504:vehicle-22",
       "current_station": "1755",
       "next_station": "1768",
-      "value": 0.728,
+      "value": 0.877,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-23",
+      "id": "ttc-streetcar-504:vehicle-23",
       "current_station": "1761",
       "next_station": "1766",
-      "value": 0.814,
+      "value": 0.933,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-24",
+      "id": "ttc-streetcar-504:vehicle-24",
       "current_station": "1757",
       "next_station": "9317",
-      "value": 0.395,
+      "value": 0.593,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-25",
+      "id": "ttc-streetcar-504:vehicle-25",
       "current_station": "3372",
       "next_station": "3032",
-      "value": 0.799,
+      "value": 0.881,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-26",
-      "current_station": "3038",
-      "next_station": "15351",
-      "value": 0.944,
+      "id": "ttc-streetcar-504:vehicle-26",
+      "current_station": "15351",
+      "next_station": "4148",
+      "value": 0.02,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-27",
+      "id": "ttc-streetcar-504:vehicle-27",
       "current_station": "4143",
       "next_station": "4140",
-      "value": 0.525,
+      "value": 0.594,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-28",
+      "id": "ttc-streetcar-504:vehicle-28",
       "current_station": "4145",
       "next_station": "15636",
-      "value": 0.128,
+      "value": 0.206,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-29",
+      "id": "ttc-streetcar-504:vehicle-29",
       "current_station": "12537",
       "next_station": "15638",
-      "value": 0.633,
+      "value": 0.688,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-30",
+      "id": "ttc-streetcar-504:vehicle-30",
       "current_station": "15640",
       "next_station": "15642",
-      "value": 0.89,
+      "value": 0.928,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-31",
+      "id": "ttc-streetcar-504:vehicle-31",
       "current_station": "15644",
       "next_station": "15646",
-      "value": 0.522,
+      "value": 0.57,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-32",
+      "id": "ttc-streetcar-504:vehicle-32",
       "current_station": "8126",
       "next_station": "8129",
-      "value": 0.738,
+      "value": 0.76,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-33",
+      "id": "ttc-streetcar-504:vehicle-33",
       "current_station": "6826",
       "next_station": "6827",
-      "value": 0.642,
+      "value": 0.763,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-34",
+      "id": "ttc-streetcar-504:vehicle-34",
       "current_station": "6856",
       "next_station": "6844",
-      "value": 0.977,
+      "value": 0.974,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-35",
+      "id": "ttc-streetcar-504:vehicle-35",
       "current_station": "6850",
       "next_station": "6846",
-      "value": 0.287,
+      "value": 0.151,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-36",
+      "id": "ttc-streetcar-504:vehicle-36",
       "current_station": "6831",
       "next_station": "15348",
-      "value": 0.416,
+      "value": 0.398,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-37",
+      "id": "ttc-streetcar-504:vehicle-37",
       "current_station": "6834",
       "next_station": "6836",
-      "value": 0.839,
+      "value": 0.805,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-38",
+      "id": "ttc-streetcar-504:vehicle-38",
       "current_station": "6840",
       "next_station": "10152",
-      "value": 0.43,
+      "value": 0.387,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-39",
-      "current_station": "4582",
-      "next_station": "14992",
-      "value": 0.071,
+      "id": "ttc-streetcar-504:vehicle-39",
+      "current_station": "16429",
+      "next_station": "4582",
+      "value": 0.953,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-40",
+      "id": "ttc-streetcar-504:vehicle-40",
       "current_station": "4573",
       "next_station": "14993",
-      "value": 0.459,
+      "value": 0.398,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-41",
+      "id": "ttc-streetcar-504:vehicle-41",
       "current_station": "14994",
       "next_station": "15039",
-      "value": 0.353,
+      "value": 0.253,
       "direction": "to Dundas West Station"
     },
     {
-      "id": "vehicle-42",
+      "id": "ttc-streetcar-504:vehicle-42",
       "current_station": "4569",
       "next_station": "9856",
-      "value": 0.553,
+      "value": 0.54,
       "direction": "to Dundas West Station"
     }
   ]

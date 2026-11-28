@@ -9,403 +9,235 @@
   "stops": [
     {
       "id": "16391",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.732014,
-        "longitude": -79.263424
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16912",
-      "name": "Tara Mooregate",
-      "location": {
-        "latitude": 43.742683,
-        "longitude": -79.267034
-      }
+      "station_id": "ttc-stop-16912"
     },
     {
       "id": "16914",
-      "name": "Lawrence East",
-      "location": {
-        "latitude": 43.74964,
-        "longitude": -79.269965
-      }
+      "station_id": "ttc-stop-16914"
     },
     {
       "id": "16916",
-      "name": "Ellesmere",
-      "location": {
-        "latitude": 43.766819,
-        "longitude": -79.27646
-      }
+      "station_id": "ttc-stop-16916"
     },
     {
       "id": "16374",
-      "name": "Ellesmere Rd at Midland Ave East Side",
-      "location": {
-        "latitude": 43.767989,
-        "longitude": -79.270397
-      }
+      "station_id": "ttc-stop-16374"
     },
     {
       "id": "1613",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773482,
-        "longitude": -79.261427
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "14762",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774436,
-        "longitude": -79.258212
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "16529",
-      "name": "McCowan Rd at 300 Consilium Pl",
-      "location": {
-        "latitude": 43.778273,
-        "longitude": -79.253618
-      }
+      "station_id": "ttc-stop-16529"
     },
     {
       "id": "12078",
-      "name": "McCowan Rd at Highway 401",
-      "location": {
-        "latitude": 43.782557,
-        "longitude": -79.255208
-      }
+      "station_id": "ttc-stop-12078"
     },
     {
       "id": "1308",
-      "name": "McCowan Rd at Milner Ave North Side",
-      "location": {
-        "latitude": 43.785961,
-        "longitude": -79.256495
-      }
+      "station_id": "ttc-stop-1308"
     },
     {
       "id": "1300",
-      "name": "McCowan Rd at Invergordon Ave",
-      "location": {
-        "latitude": 43.787318,
-        "longitude": -79.257047
-      }
+      "station_id": "ttc-stop-1300"
     },
     {
       "id": "1317",
-      "name": "McCowan Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.789465,
-        "longitude": -79.258561
-      }
+      "station_id": "ttc-stop-1317"
     },
     {
       "id": "16750",
-      "name": "55 Nugget Ave",
-      "location": {
-        "latitude": 43.792306,
-        "longitude": -79.258159
-      }
+      "station_id": "ttc-stop-16750"
     },
     {
       "id": "9565",
-      "name": "105 Nugget Ave",
-      "location": {
-        "latitude": 43.793328,
-        "longitude": -79.255755
-      }
+      "station_id": "ttc-stop-9565"
     },
     {
       "id": "9648",
-      "name": "191 Nugget Ave",
-      "location": {
-        "latitude": 43.794928,
-        "longitude": -79.253156
-      }
+      "station_id": "ttc-stop-9648"
     },
     {
       "id": "9566",
-      "name": "Nugget Ave at Shorting Rd",
-      "location": {
-        "latitude": 43.796251,
-        "longitude": -79.251224
-      }
+      "station_id": "ttc-stop-9566"
     },
     {
       "id": "9567",
-      "name": "Nugget Ave at Dovedale Crt",
-      "location": {
-        "latitude": 43.796749,
-        "longitude": -79.24753
-      }
+      "station_id": "ttc-stop-9567"
     },
     {
       "id": "9568",
-      "name": "Nugget Ave at Transfer Pl",
-      "location": {
-        "latitude": 43.797902,
-        "longitude": -79.244522
-      }
+      "station_id": "ttc-stop-9568"
     },
     {
       "id": "14085",
-      "name": "Nugget Ave at Markham Rd",
-      "location": {
-        "latitude": 43.798356,
-        "longitude": -79.24176
-      }
+      "station_id": "ttc-stop-14085"
     },
     {
       "id": "9570",
-      "name": "McLevin Ave at Malvern St",
-      "location": {
-        "latitude": 43.799705,
-        "longitude": -79.237767
-      }
+      "station_id": "ttc-stop-9570"
     },
     {
       "id": "9571",
-      "name": "Opposite 120 McLevin Ave",
-      "location": {
-        "latitude": 43.801589,
-        "longitude": -79.235258
-      }
+      "station_id": "ttc-stop-9571"
     },
     {
       "id": "9572",
-      "name": "McLevin Ave at Greenspire Rd",
-      "location": {
-        "latitude": 43.802912,
-        "longitude": -79.232596
-      }
+      "station_id": "ttc-stop-9572"
     },
     {
       "id": "9574",
-      "name": "McLevin Ave at Tapscott Rd",
-      "location": {
-        "latitude": 43.80495,
-        "longitude": -79.226855
-      }
+      "station_id": "ttc-stop-9574"
     },
     {
       "id": "4665",
-      "name": "Tapscott Rd at Washburn Way",
-      "location": {
-        "latitude": 43.804389,
-        "longitude": -79.2244
-      }
+      "station_id": "ttc-stop-4665"
     },
     {
       "id": "9975",
-      "name": "Tapscott Rd at Blackwell Ave",
-      "location": {
-        "latitude": 43.805402,
-        "longitude": -79.22109
-      }
+      "station_id": "ttc-stop-9975"
     },
     {
       "id": "11949",
-      "name": "Sewells Rd at Neilson Rd",
-      "location": {
-        "latitude": 43.806301,
-        "longitude": -79.218935
-      }
+      "station_id": "ttc-stop-11949"
     },
     {
       "id": "10870",
-      "name": "Sewells Rd at Brenyon Way East Side",
-      "location": {
-        "latitude": 43.807953,
-        "longitude": -79.215028
-      }
+      "station_id": "ttc-stop-10870"
     },
     {
       "id": "9842",
-      "name": "Sewells Rd at Alford Cres",
-      "location": {
-        "latitude": 43.809182,
-        "longitude": -79.213953
-      }
+      "station_id": "ttc-stop-9842"
     },
     {
       "id": "10871",
-      "name": "Sewells Rd at McLevin Ave",
-      "location": {
-        "latitude": 43.810308,
-        "longitude": -79.213775
-      }
+      "station_id": "ttc-stop-10871"
     },
     {
       "id": "9579",
-      "name": "McLevin Ave at Empringham Dr East Side",
-      "location": {
-        "latitude": 43.809704,
-        "longitude": -79.210692
-      }
+      "station_id": "ttc-stop-9579"
     },
     {
       "id": "9580",
-      "name": "McLevin Ave at John Tabor Trail",
-      "location": {
-        "latitude": 43.80779,
-        "longitude": -79.206871
-      }
+      "station_id": "ttc-stop-9580"
     },
     {
       "id": "10947",
-      "name": "Morningside Ave at Casebridge Crt North Side",
-      "location": {
-        "latitude": 43.809256,
-        "longitude": -79.20275
-      }
+      "station_id": "ttc-stop-10947"
     },
     {
       "id": "2970",
-      "name": "1415 Morningside Ave",
-      "location": {
-        "latitude": 43.810785,
-        "longitude": -79.203418
-      }
+      "station_id": "ttc-stop-2970"
     },
     {
       "id": "2948",
-      "name": "Morningside Ave at Morningview Trail",
-      "location": {
-        "latitude": 43.813343,
-        "longitude": -79.206063
-      }
+      "station_id": "ttc-stop-2948"
     },
     {
       "id": "11241",
-      "name": "Morningview Trail at Gennela Sq",
-      "location": {
-        "latitude": 43.814468,
-        "longitude": -79.202932
-      }
+      "station_id": "ttc-stop-11241"
     },
     {
       "id": "11242",
-      "name": "Littles Rd at Grayson Cres (North)",
-      "location": {
-        "latitude": 43.815917,
-        "longitude": -79.202967
-      }
+      "station_id": "ttc-stop-11242"
     },
     {
       "id": "11243",
-      "name": "Littles Rd at Birrell Ave",
-      "location": {
-        "latitude": 43.817234,
-        "longitude": -79.204301
-      }
+      "station_id": "ttc-stop-11243"
     },
     {
       "id": "10950",
-      "name": "Littles Rd at Sewells Rd North Side",
-      "location": {
-        "latitude": 43.819188,
-        "longitude": -79.205285
-      }
+      "station_id": "ttc-stop-10950"
     },
     {
       "id": "10951",
-      "name": "Littles Rd at Old Finch Ave",
-      "location": {
-        "latitude": 43.820932,
-        "longitude": -79.206036
-      }
+      "station_id": "ttc-stop-10951"
     },
     {
       "id": "10952",
-      "name": "Old Finch Ave at Kengate Dr",
-      "location": {
-        "latitude": 43.821434,
-        "longitude": -79.204264
-      }
+      "station_id": "ttc-stop-10952"
     },
     {
       "id": "13325",
-      "name": "Morningview Trail at Old Finch Ave South Side",
-      "location": {
-        "latitude": 43.821706,
-        "longitude": -79.201763
-      }
+      "station_id": "ttc-stop-13325"
     },
     {
       "id": "13326",
-      "name": "Morningview Trail at Sewells Rd",
-      "location": {
-        "latitude": 43.819952,
-        "longitude": -79.201003
-      }
+      "station_id": "ttc-stop-13326"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-131:vehicle-01",
       "current_station": "16912",
       "next_station": "16914",
-      "value": 0.6,
+      "value": 0.642,
       "direction": "to Old Finch/Morningview via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-131:vehicle-02",
       "current_station": "16374",
       "next_station": "1613",
-      "value": 0.64,
+      "value": 0.668,
       "direction": "to Old Finch/Morningview via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-131:vehicle-03",
       "current_station": "9648",
       "next_station": "9566",
-      "value": 0.483,
+      "value": 0.52,
       "direction": "to Old Finch/Morningview via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-131:vehicle-04",
       "current_station": "10870",
       "next_station": "9842",
-      "value": 0.149,
+      "value": 0.174,
       "direction": "to Old Finch/Morningview via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-131:vehicle-05",
       "current_station": "13326",
       "next_station": "13325",
       "value": 0.0,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-131:vehicle-06",
       "current_station": "9842",
       "next_station": "10870",
-      "value": 0.851,
+      "value": 0.826,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-131:vehicle-07",
       "current_station": "9566",
       "next_station": "9648",
-      "value": 0.517,
+      "value": 0.48,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-131:vehicle-08",
       "current_station": "1613",
       "next_station": "16374",
-      "value": 0.36,
+      "value": 0.332,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-131:vehicle-09",
       "current_station": "16914",
       "next_station": "16912",
-      "value": 0.4,
+      "value": 0.358,
       "direction": "to Kennedy Station - Platform B"
     }
   ]

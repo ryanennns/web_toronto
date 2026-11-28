@@ -9,740 +9,484 @@
   "stops": [
     {
       "id": "14741",
-      "name": "Main Street Station",
-      "location": {
-        "latitude": 43.688861,
-        "longitude": -79.301804
-      }
+      "station_id": "ttc-station-main-street"
     },
     {
       "id": "1263",
-      "name": "Main St at Danforth Ave - Danforth GO Station",
-      "location": {
-        "latitude": 43.688299,
-        "longitude": -79.302006
-      }
+      "station_id": "ttc-stop-1263"
     },
     {
       "id": "13923",
-      "name": "Main St at Gerrard St East",
-      "location": {
-        "latitude": 43.684182,
-        "longitude": -79.300207
-      }
+      "station_id": "ttc-stop-5533"
     },
     {
       "id": "1126",
-      "name": "Gerrard St East at Norwood Rd",
-      "location": {
-        "latitude": 43.683463,
-        "longitude": -79.302731
-      }
+      "station_id": "ttc-stop-1126"
     },
     {
       "id": "1119",
-      "name": "Gerrard St East at Glenmount Park Rd",
-      "location": {
-        "latitude": 43.682773,
-        "longitude": -79.305845
-      }
+      "station_id": "ttc-stop-1119"
     },
     {
       "id": "1121",
-      "name": "Gerrard St East at Golfview Ave",
-      "location": {
-        "latitude": 43.682091,
-        "longitude": -79.308289
-      }
+      "station_id": "ttc-stop-1121"
     },
     {
       "id": "1128",
-      "name": "Gerrard St East at Woodbine Ave",
-      "location": {
-        "latitude": 43.680919,
-        "longitude": -79.310592
-      }
+      "station_id": "ttc-stop-1128"
     },
     {
       "id": "1123",
-      "name": "Gerrard St East at Kingsmount Park Rd",
-      "location": {
-        "latitude": 43.67986,
-        "longitude": -79.312662
-      }
+      "station_id": "ttc-stop-1123"
     },
     {
       "id": "1116",
-      "name": "Gerrard St East at Bowmore Rd",
-      "location": {
-        "latitude": 43.67819,
-        "longitude": -79.314912
-      }
+      "station_id": "ttc-stop-1116"
     },
     {
       "id": "1114",
-      "name": "Gerrard St East at Beaton Ave",
-      "location": {
-        "latitude": 43.67629,
-        "longitude": -79.316879
-      }
+      "station_id": "ttc-stop-1114"
     },
     {
       "id": "1117",
-      "name": "Gerrard St East at Coxwell Ave",
-      "location": {
-        "latitude": 43.675659,
-        "longitude": -79.319842
-      }
+      "station_id": "ttc-stop-1117"
     },
     {
       "id": "1794",
-      "name": "Coxwell Ave at Lower Gerrard St East",
-      "location": {
-        "latitude": 43.673091,
-        "longitude": -79.319449
-      }
+      "station_id": "ttc-stop-1794"
     },
     {
       "id": "1079",
-      "name": "Gerrard St East at Ashdale Ave",
-      "location": {
-        "latitude": 43.67239,
-        "longitude": -79.321719
-      }
+      "station_id": "ttc-stop-1079"
     },
     {
       "id": "15357",
-      "name": "Gerrard St East at Woodfield Rd",
-      "location": {
-        "latitude": 43.671946,
-        "longitude": -79.323676
-      }
+      "station_id": "ttc-stop-15357"
     },
     {
       "id": "1090",
-      "name": "Gerrard St East at Greenwood Ave",
-      "location": {
-        "latitude": 43.671001,
-        "longitude": -79.327856
-      }
+      "station_id": "ttc-stop-1090"
     },
     {
       "id": "1103",
-      "name": "Gerrard St East at Prust Ave",
-      "location": {
-        "latitude": 43.670451,
-        "longitude": -79.330316
-      }
+      "station_id": "ttc-stop-1103"
     },
     {
       "id": "1095",
-      "name": "Gerrard St East at Leslie St",
-      "location": {
-        "latitude": 43.66988,
-        "longitude": -79.332933
-      }
+      "station_id": "ttc-stop-1095"
     },
     {
       "id": "1093",
-      "name": "Gerrard St East at Jones Ave",
-      "location": {
-        "latitude": 43.669327,
-        "longitude": -79.335419
-      }
+      "station_id": "ttc-stop-1093"
     },
     {
       "id": "1099",
-      "name": "Gerrard St East at Marjory Ave",
-      "location": {
-        "latitude": 43.668855,
-        "longitude": -79.337448
-      }
+      "station_id": "ttc-stop-1099"
     },
     {
       "id": "1101",
-      "name": "Gerrard St East at Pape Ave",
-      "location": {
-        "latitude": 43.668233,
-        "longitude": -79.340247
-      }
+      "station_id": "ttc-stop-1101"
     },
     {
       "id": "16906",
-      "name": "Gerrard St East at Carlaw Ave",
-      "location": {
-        "latitude": 43.66795,
-        "longitude": -79.341655
-      }
+      "station_id": "ttc-stop-16906"
     },
     {
       "id": "1097",
-      "name": "Gerrard St East at Logan Ave",
-      "location": {
-        "latitude": 43.667162,
-        "longitude": -79.345079
-      }
+      "station_id": "ttc-stop-1097"
     },
     {
       "id": "1086",
-      "name": "Gerrard St East at De Grassi St",
-      "location": {
-        "latitude": 43.66641,
-        "longitude": -79.348419
-      }
+      "station_id": "ttc-stop-1086"
     },
     {
       "id": "1082",
-      "name": "Gerrard St East at Broadview Ave",
-      "location": {
-        "latitude": 43.665547,
-        "longitude": -79.352365
-      }
+      "station_id": "ttc-stop-1082"
     },
     {
       "id": "1108",
-      "name": "Gerrard St East at St Matthews Rd",
-      "location": {
-        "latitude": 43.664968,
-        "longitude": -79.354903
-      }
+      "station_id": "ttc-stop-1108"
     },
     {
       "id": "1105",
-      "name": "Gerrard St East at River St",
-      "location": {
-        "latitude": 43.66382,
-        "longitude": -79.359047
-      }
+      "station_id": "ttc-stop-1105"
     },
     {
       "id": "1110",
-      "name": "Gerrard St East at Sumach St",
-      "location": {
-        "latitude": 43.66327,
-        "longitude": -79.361269
-      }
+      "station_id": "ttc-stop-1110"
     },
     {
       "id": "1107",
-      "name": "Gerrard St East at Sackville St",
-      "location": {
-        "latitude": 43.662685,
-        "longitude": -79.363903
-      }
+      "station_id": "ttc-stop-1107"
     },
     {
       "id": "1102",
-      "name": "Gerrard St East at Parliament St",
-      "location": {
-        "latitude": 43.662071,
-        "longitude": -79.3667
-      }
+      "station_id": "ttc-stop-1102"
     },
     {
       "id": "6641",
-      "name": "Parliament St at Oak St",
-      "location": {
-        "latitude": 43.660975,
-        "longitude": -79.366731
-      }
+      "station_id": "ttc-stop-6641"
     },
     {
       "id": "6635",
-      "name": "Parliament St at Dundas St East",
-      "location": {
-        "latitude": 43.659597,
-        "longitude": -79.366164
-      }
+      "station_id": "ttc-stop-6635"
     },
     {
       "id": "2123",
-      "name": "Dundas St East at Ontario St",
-      "location": {
-        "latitude": 43.658961,
-        "longitude": -79.368357
-      }
+      "station_id": "ttc-stop-2123"
     },
     {
       "id": "2131",
-      "name": "Dundas St East at Sherbourne St",
-      "location": {
-        "latitude": 43.658406,
-        "longitude": -79.370878
-      }
+      "station_id": "ttc-stop-2131"
     },
     {
       "id": "2119",
-      "name": "Dundas St East at Jarvis St",
-      "location": {
-        "latitude": 43.657163,
-        "longitude": -79.374378
-      }
+      "station_id": "ttc-stop-2119"
     },
     {
       "id": "2117",
-      "name": "Dundas St East at Church St",
-      "location": {
-        "latitude": 43.656583,
-        "longitude": -79.376993
-      }
+      "station_id": "ttc-stop-2117"
     },
     {
       "id": "2136",
-      "name": "Dundas St East at Yonge St - TMU Station",
-      "location": {
-        "latitude": 43.656426,
-        "longitude": -79.380755
-      }
+      "station_id": "ttc-stop-2136"
     },
     {
       "id": "2143",
-      "name": "Dundas St West at Bay St",
-      "location": {
-        "latitude": 43.655845,
-        "longitude": -79.383493
-      }
+      "station_id": "ttc-stop-2143"
     },
     {
       "id": "244",
-      "name": "Bay St at Elm St",
-      "location": {
-        "latitude": 43.657136,
-        "longitude": -79.384178
-      }
+      "station_id": "ttc-stop-244"
     },
     {
       "id": "248",
-      "name": "Bay St at Gerrard St West North Side",
-      "location": {
-        "latitude": 43.65878,
-        "longitude": -79.384865
-      }
+      "station_id": "ttc-stop-248"
     },
     {
       "id": "238",
-      "name": "Bay St at College St",
-      "location": {
-        "latitude": 43.660671,
-        "longitude": -79.385671
-      }
+      "station_id": "ttc-stop-238"
     },
     {
       "id": "829",
-      "name": "College St at Elizabeth St",
-      "location": {
-        "latitude": 43.660618,
-        "longitude": -79.387271
-      }
+      "station_id": "ttc-stop-829"
     },
     {
       "id": "841",
-      "name": "College St at Queen's Park - Queen's Park Station",
-      "location": {
-        "latitude": 43.659999,
-        "longitude": -79.390138
-      }
+      "station_id": "ttc-stop-841"
     },
     {
       "id": "838",
-      "name": "College St at McCaul St",
-      "location": {
-        "latitude": 43.659317,
-        "longitude": -79.393278
-      }
+      "station_id": "ttc-stop-838"
     },
     {
       "id": "845",
-      "name": "College St at St George St",
-      "location": {
-        "latitude": 43.658801,
-        "longitude": -79.395745
-      }
+      "station_id": "ttc-stop-845"
     },
     {
       "id": "844",
-      "name": "College St at Spadina Ave",
-      "location": {
-        "latitude": 43.658013,
-        "longitude": -79.399632
-      }
+      "station_id": "ttc-stop-844"
     },
     {
       "id": "12338",
-      "name": "College St at Augusta Ave",
-      "location": {
-        "latitude": 43.657485,
-        "longitude": -79.403078
-      }
+      "station_id": "ttc-stop-12338"
     },
     {
       "id": "817",
-      "name": "College St at Borden St",
-      "location": {
-        "latitude": 43.657064,
-        "longitude": -79.405017
-      }
+      "station_id": "ttc-stop-817"
     },
     {
       "id": "812",
-      "name": "College St at Bathurst St",
-      "location": {
-        "latitude": 43.65657,
-        "longitude": -79.407339
-      }
+      "station_id": "ttc-stop-812"
     },
     {
       "id": "831",
-      "name": "College St at Euclid Ave",
-      "location": {
-        "latitude": 43.655822,
-        "longitude": -79.411298
-      }
+      "station_id": "ttc-stop-831"
     },
     {
       "id": "833",
-      "name": "College St at Grace St",
-      "location": {
-        "latitude": 43.654987,
-        "longitude": -79.415437
-      }
+      "station_id": "ttc-stop-833"
     },
     {
       "id": "823",
-      "name": "College St at Crawford St",
-      "location": {
-        "latitude": 43.65523,
-        "longitude": -79.418874
-      }
+      "station_id": "ttc-stop-823"
     },
     {
       "id": "840",
-      "name": "College St at Ossington Ave",
-      "location": {
-        "latitude": 43.654475,
-        "longitude": -79.422554
-      }
+      "station_id": "ttc-stop-840"
     },
     {
       "id": "825",
-      "name": "College St at Dovercourt Rd",
-      "location": {
-        "latitude": 43.653692,
-        "longitude": -79.426251
-      }
+      "station_id": "ttc-stop-825"
     },
     {
       "id": "834",
-      "name": "College St at Havelock St",
-      "location": {
-        "latitude": 43.653051,
-        "longitude": -79.429269
-      }
+      "station_id": "ttc-stop-834"
     },
     {
       "id": "827",
-      "name": "College St at Dufferin St",
-      "location": {
-        "latitude": 43.652635,
-        "longitude": -79.432423
-      }
+      "station_id": "ttc-stop-827"
     },
     {
       "id": "819",
-      "name": "College St at Brock Ave",
-      "location": {
-        "latitude": 43.651884,
-        "longitude": -79.4362
-      }
+      "station_id": "ttc-stop-819"
     },
     {
       "id": "836",
-      "name": "College St at Lansdowne Ave",
-      "location": {
-        "latitude": 43.651168,
-        "longitude": -79.439866
-      }
+      "station_id": "ttc-stop-836"
     },
     {
       "id": "990",
-      "name": "Dundas St West at Sterling Rd",
-      "location": {
-        "latitude": 43.650684,
-        "longitude": -79.442777
-      }
+      "station_id": "ttc-stop-990"
     },
     {
       "id": "988",
-      "name": "Dundas St West at Sorauren Ave",
-      "location": {
-        "latitude": 43.651198,
-        "longitude": -79.445012
-      }
+      "station_id": "ttc-stop-988"
     },
     {
       "id": "986",
-      "name": "Dundas St West at Howard Park Ave",
-      "location": {
-        "latitude": 43.651921,
-        "longitude": -79.447458
-      }
+      "station_id": "ttc-stop-986"
     },
     {
       "id": "1155",
-      "name": "Howard Park Ave at Roncesvalles Ave",
-      "location": {
-        "latitude": 43.651592,
-        "longitude": -79.45081
-      }
+      "station_id": "ttc-stop-1155"
     },
     {
       "id": "1151",
-      "name": "Howard Park Ave at Indian Rd",
-      "location": {
-        "latitude": 43.650763,
-        "longitude": -79.454889
-      }
+      "station_id": "ttc-stop-1151"
     },
     {
       "id": "1153",
-      "name": "Howard Park Ave at Parkside Dr",
-      "location": {
-        "latitude": 43.649162,
-        "longitude": -79.457476
-      }
+      "station_id": "ttc-stop-1153"
     },
     {
       "id": "1252",
-      "name": "High Park Loop",
-      "location": {
-        "latitude": 43.647681,
-        "longitude": -79.458045
-      }
+      "station_id": "ttc-stop-1252"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-streetcar-506:vehicle-01",
       "current_station": "1263",
       "next_station": "13923",
-      "value": 0.858,
+      "value": 0.761,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-streetcar-506:vehicle-02",
       "current_station": "1121",
       "next_station": "1128",
-      "value": 0.855,
+      "value": 0.617,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-streetcar-506:vehicle-03",
       "current_station": "1114",
       "next_station": "1117",
-      "value": 0.775,
+      "value": 0.574,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-streetcar-506:vehicle-04",
       "current_station": "15357",
       "next_station": "1090",
-      "value": 0.698,
+      "value": 0.567,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "1099",
-      "next_station": "1101",
-      "value": 0.165,
+      "id": "ttc-streetcar-506:vehicle-05",
+      "current_station": "1093",
+      "next_station": "1099",
+      "value": 0.978,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-streetcar-506:vehicle-06",
       "current_station": "1086",
       "next_station": "1082",
-      "value": 0.205,
+      "value": 0.088,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-streetcar-506:vehicle-07",
       "current_station": "1105",
       "next_station": "1110",
-      "value": 0.624,
+      "value": 0.438,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-streetcar-506:vehicle-08",
       "current_station": "6635",
       "next_station": "2123",
-      "value": 0.753,
+      "value": 0.587,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-streetcar-506:vehicle-09",
       "current_station": "2117",
       "next_station": "2136",
-      "value": 0.528,
+      "value": 0.436,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-10",
-      "current_station": "238",
-      "next_station": "829",
-      "value": 0.117,
+      "id": "ttc-streetcar-506:vehicle-10",
+      "current_station": "248",
+      "next_station": "238",
+      "value": 0.959,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-streetcar-506:vehicle-11",
       "current_station": "845",
       "next_station": "844",
-      "value": 0.394,
+      "value": 0.331,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-streetcar-506:vehicle-12",
       "current_station": "812",
       "next_station": "831",
-      "value": 0.349,
+      "value": 0.298,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-streetcar-506:vehicle-13",
       "current_station": "823",
       "next_station": "840",
-      "value": 0.372,
+      "value": 0.33,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-streetcar-506:vehicle-14",
       "current_station": "834",
       "next_station": "827",
-      "value": 0.762,
+      "value": 0.726,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-streetcar-506:vehicle-15",
       "current_station": "990",
       "next_station": "988",
-      "value": 0.16,
+      "value": 0.131,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-streetcar-506:vehicle-16",
       "current_station": "1155",
       "next_station": "1151",
-      "value": 0.908,
+      "value": 0.902,
       "direction": "to High Park"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-streetcar-506:vehicle-17",
       "current_station": "1151",
       "next_station": "1155",
-      "value": 0.092,
+      "value": 0.098,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-streetcar-506:vehicle-18",
       "current_station": "988",
       "next_station": "990",
-      "value": 0.84,
+      "value": 0.869,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-streetcar-506:vehicle-19",
       "current_station": "827",
       "next_station": "834",
-      "value": 0.238,
+      "value": 0.274,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-streetcar-506:vehicle-20",
       "current_station": "840",
       "next_station": "823",
-      "value": 0.628,
+      "value": 0.67,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-21",
+      "id": "ttc-streetcar-506:vehicle-21",
       "current_station": "831",
       "next_station": "812",
-      "value": 0.651,
+      "value": 0.702,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-streetcar-506:vehicle-22",
       "current_station": "844",
       "next_station": "845",
-      "value": 0.606,
+      "value": 0.669,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-23",
-      "current_station": "829",
-      "next_station": "238",
-      "value": 0.883,
+      "id": "ttc-streetcar-506:vehicle-23",
+      "current_station": "238",
+      "next_station": "248",
+      "value": 0.041,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-24",
+      "id": "ttc-streetcar-506:vehicle-24",
       "current_station": "2136",
       "next_station": "2117",
-      "value": 0.472,
+      "value": 0.564,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-25",
+      "id": "ttc-streetcar-506:vehicle-25",
       "current_station": "2123",
       "next_station": "6635",
-      "value": 0.247,
+      "value": 0.413,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-26",
+      "id": "ttc-streetcar-506:vehicle-26",
       "current_station": "1110",
       "next_station": "1105",
-      "value": 0.376,
+      "value": 0.562,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-27",
+      "id": "ttc-streetcar-506:vehicle-27",
       "current_station": "1082",
       "next_station": "1086",
-      "value": 0.795,
+      "value": 0.912,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-28",
-      "current_station": "1101",
-      "next_station": "1099",
-      "value": 0.835,
+      "id": "ttc-streetcar-506:vehicle-28",
+      "current_station": "1099",
+      "next_station": "1093",
+      "value": 0.022,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-29",
+      "id": "ttc-streetcar-506:vehicle-29",
       "current_station": "1090",
       "next_station": "15357",
-      "value": 0.302,
+      "value": 0.433,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-30",
+      "id": "ttc-streetcar-506:vehicle-30",
       "current_station": "1117",
       "next_station": "1114",
-      "value": 0.225,
+      "value": 0.426,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-31",
+      "id": "ttc-streetcar-506:vehicle-31",
       "current_station": "1128",
       "next_station": "1121",
-      "value": 0.145,
+      "value": 0.383,
       "direction": "to Main Street Station"
     },
     {
-      "id": "vehicle-32",
+      "id": "ttc-streetcar-506:vehicle-32",
       "current_station": "13923",
       "next_station": "1263",
-      "value": 0.142,
+      "value": 0.239,
       "direction": "to Main Street Station"
     }
   ]

@@ -9,281 +9,153 @@
   "stops": [
     {
       "id": "15581",
-      "name": "Pioneer Village Station",
-      "location": {
-        "latitude": 43.776783,
-        "longitude": -79.50861
-      }
+      "station_id": "ttc-station-pioneer-village"
     },
     {
       "id": "1602",
-      "name": "Steeles Ave West at Northwest Gate",
-      "location": {
-        "latitude": 43.777918,
-        "longitude": -79.510766
-      }
+      "station_id": "ttc-stop-1602"
     },
     {
       "id": "1593",
-      "name": "Steeles Ave West at Murray Ross Pkwy",
-      "location": {
-        "latitude": 43.776613,
-        "longitude": -79.516784
-      }
+      "station_id": "ttc-stop-1593"
     },
     {
       "id": "8286",
-      "name": "Steeles Ave West at Jane St West Side",
-      "location": {
-        "latitude": 43.775471,
-        "longitude": -79.522085
-      }
+      "station_id": "ttc-stop-8286"
     },
     {
       "id": "8253",
-      "name": "Steeles Ave West at Adesso Dr",
-      "location": {
-        "latitude": 43.77444,
-        "longitude": -79.526647
-      }
+      "station_id": "ttc-stop-8253"
     },
     {
       "id": "8295",
-      "name": "Steeles Ave West at Norfinch Dr",
-      "location": {
-        "latitude": 43.773471,
-        "longitude": -79.531611
-      }
+      "station_id": "ttc-stop-8294"
     },
     {
       "id": "8296",
-      "name": "3600 Steeles Ave West",
-      "location": {
-        "latitude": 43.77211,
-        "longitude": -79.538315
-      }
+      "station_id": "ttc-stop-8296"
     },
     {
       "id": "8302",
-      "name": "Steeles Ave West at Rossdean Dr",
-      "location": {
-        "latitude": 43.77169,
-        "longitude": -79.54045
-      }
+      "station_id": "ttc-stop-8301"
     },
     {
       "id": "8307",
-      "name": "Steeles Ave West at Old Weston Rd",
-      "location": {
-        "latitude": 43.771107,
-        "longitude": -79.543085
-      }
+      "station_id": "ttc-stop-8307"
     },
     {
       "id": "8316",
-      "name": "Steeles Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.770521,
-        "longitude": -79.546149
-      }
+      "station_id": "ttc-stop-8316"
     },
     {
       "id": "8297",
-      "name": "Steeles Ave West at Pearce Rd",
-      "location": {
-        "latitude": 43.769841,
-        "longitude": -79.54938
-      }
+      "station_id": "ttc-stop-8297"
     },
     {
       "id": "8288",
-      "name": "Steeles Ave West at Klondike Dr",
-      "location": {
-        "latitude": 43.76923,
-        "longitude": -79.552088
-      }
+      "station_id": "ttc-stop-8288"
     },
     {
       "id": "8303",
-      "name": "Steeles Ave West at Scholes Rd/Barmac Dr",
-      "location": {
-        "latitude": 43.768748,
-        "longitude": -79.554719
-      }
+      "station_id": "ttc-stop-8260"
     },
     {
       "id": "8312",
-      "name": "Steeles Ave West at Turbine Dr West Side",
-      "location": {
-        "latitude": 43.767973,
-        "longitude": -79.558138
-      }
+      "station_id": "ttc-stop-8312"
     },
     {
       "id": "8277",
-      "name": "Steeles Ave West at Gaudaur Rd",
-      "location": {
-        "latitude": 43.767589,
-        "longitude": -79.560311
-      }
+      "station_id": "ttc-stop-8277"
     },
     {
       "id": "8298",
-      "name": "Steeles Ave West at Pine Valley Dr",
-      "location": {
-        "latitude": 43.766739,
-        "longitude": -79.564649
-      }
+      "station_id": "ttc-stop-8298"
     },
     {
       "id": "13518",
-      "name": "Islington Ave at Steeles Ave West",
-      "location": {
-        "latitude": 43.763708,
-        "longitude": -79.574525
-      }
+      "station_id": "ttc-stop-13518"
     },
     {
       "id": "3803",
-      "name": "Islington Ave at Humber Summit Lane",
-      "location": {
-        "latitude": 43.761881,
-        "longitude": -79.573211
-      }
+      "station_id": "ttc-stop-3803"
     },
     {
       "id": "16493",
-      "name": "Millwick Dr at Plunkett Rd",
-      "location": {
-        "latitude": 43.760326,
-        "longitude": -79.570189
-      }
+      "station_id": "ttc-stop-16493"
     },
     {
       "id": "16495",
-      "name": "Millwick Dr at Milvan Dr",
-      "location": {
-        "latitude": 43.760565,
-        "longitude": -79.566249
-      }
+      "station_id": "ttc-stop-16495"
     },
     {
       "id": "16498",
-      "name": "243 Toryork Dr",
-      "location": {
-        "latitude": 43.762101,
-        "longitude": -79.563385
-      }
+      "station_id": "ttc-stop-16498"
     },
     {
       "id": "16499",
-      "name": "215 Toryork Dr",
-      "location": {
-        "latitude": 43.760949,
-        "longitude": -79.560477
-      }
+      "station_id": "ttc-stop-16499"
     },
     {
       "id": "16500",
-      "name": "Toryork Dr at Ormont Dr",
-      "location": {
-        "latitude": 43.760029,
-        "longitude": -79.55823
-      }
+      "station_id": "ttc-stop-16500"
     },
     {
       "id": "16501",
-      "name": "157 Toryork Dr",
-      "location": {
-        "latitude": 43.758616,
-        "longitude": -79.55592
-      }
+      "station_id": "ttc-stop-16501"
     },
     {
       "id": "16502",
-      "name": "143 Toryork Dr",
-      "location": {
-        "latitude": 43.75765,
-        "longitude": -79.554271
-      }
+      "station_id": "ttc-stop-16502"
     },
     {
       "id": "16503",
-      "name": "113 Toryork Dr",
-      "location": {
-        "latitude": 43.756462,
-        "longitude": -79.551388
-      }
+      "station_id": "ttc-stop-16503"
     },
     {
       "id": "16504",
-      "name": "61 Toryork Dr",
-      "location": {
-        "latitude": 43.755184,
-        "longitude": -79.54833
-      }
+      "station_id": "ttc-stop-16504"
     },
     {
       "id": "16505",
-      "name": "Toryork Dr at Weston Rd",
-      "location": {
-        "latitude": 43.753219,
-        "longitude": -79.543188
-      }
+      "station_id": "ttc-stop-16505"
     },
     {
       "id": "7761",
-      "name": "Finch Ave West at Weston Rd West Side",
-      "location": {
-        "latitude": 43.752093,
-        "longitude": -79.542932
-      }
+      "station_id": "ttc-stop-7761"
     },
     {
       "id": "2608",
-      "name": "Finch Ave West at Jayzel Dr",
-      "location": {
-        "latitude": 43.75079,
-        "longitude": -79.548836
-      }
+      "station_id": "ttc-stop-2608"
     },
     {
       "id": "2620",
-      "name": "Finch Ave West at Milvan Dr",
-      "location": {
-        "latitude": 43.750105,
-        "longitude": -79.552105
-      }
+      "station_id": "ttc-stop-2620"
     },
     {
       "id": "16508",
-      "name": "Milvan Dr at Penn Drive (South) North Side",
-      "location": {
-        "latitude": 43.751683,
-        "longitude": -79.552922
-      }
+      "station_id": "ttc-stop-16508"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-166:vehicle-01",
       "current_station": "8316",
       "next_station": "8297",
-      "value": 0.223,
+      "value": 0.325,
       "direction": "to Milvan"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-166:vehicle-02",
       "current_station": "16508",
       "next_station": "2620",
       "value": 0.0,
       "direction": "to Pioneer Village Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-166:vehicle-03",
       "current_station": "8297",
       "next_station": "8316",
-      "value": 0.777,
+      "value": 0.675,
       "direction": "to Pioneer Village Station"
     }
   ]

@@ -9,351 +9,195 @@
   "stops": [
     {
       "id": "11384",
-      "name": "Morrish Rd at Ellesmere Rd",
-      "location": {
-        "latitude": 43.79041,
-        "longitude": -79.173512
-      }
+      "station_id": "ttc-stop-11384"
     },
     {
       "id": "10527",
-      "name": "Ellesmere Rd at Calverley Trail",
-      "location": {
-        "latitude": 43.78949,
-        "longitude": -79.176571
-      }
+      "station_id": "ttc-stop-10527"
     },
     {
       "id": "10528",
-      "name": "Ellesmere Rd at Highland Creek Park",
-      "location": {
-        "latitude": 43.788976,
-        "longitude": -79.178809
-      }
+      "station_id": "ttc-stop-10528"
     },
     {
       "id": "9471",
-      "name": "Ellesmere Rd at Calthorpe Ave",
-      "location": {
-        "latitude": 43.788586,
-        "longitude": -79.180524
-      }
+      "station_id": "ttc-stop-9469"
     },
     {
       "id": "9472",
-      "name": "Ellesmere Rd at Conlins Rd",
-      "location": {
-        "latitude": 43.788024,
-        "longitude": -79.182973
-      }
+      "station_id": "ttc-stop-9468"
     },
     {
       "id": "9473",
-      "name": "Ellesmere Rd at Military Trail (East)",
-      "location": {
-        "latitude": 43.78669,
-        "longitude": -79.188167
-      }
+      "station_id": "ttc-stop-7698"
     },
     {
       "id": "7703",
-      "name": "Ellesmere Rd at Morningside Ave",
-      "location": {
-        "latitude": 43.785523,
-        "longitude": -79.193129
-      }
+      "station_id": "ttc-stop-7702"
     },
     {
       "id": "7701",
-      "name": "Ellesmere Rd at Mornelle Crt",
-      "location": {
-        "latitude": 43.785001,
-        "longitude": -79.195193
-      }
+      "station_id": "ttc-stop-7701"
     },
     {
       "id": "7705",
-      "name": "Ellesmere Rd at Neilson Rd - Scarborough Health Network Centenary Hospital",
-      "location": {
-        "latitude": 43.782805,
-        "longitude": -79.204762
-      }
+      "station_id": "ttc-stop-7704"
     },
     {
       "id": "16554",
-      "name": "Orton Park Rd at Ellesmere Rd South Side",
-      "location": {
-        "latitude": 43.779426,
-        "longitude": -79.217085
-      }
+      "station_id": "ttc-stop-16554"
     },
     {
       "id": "16552",
-      "name": "350 Orton Park Rd - Henry Hudson Senior Public School",
-      "location": {
-        "latitude": 43.778249,
-        "longitude": -79.214892
-      }
+      "station_id": "ttc-stop-16552"
     },
     {
       "id": "16550",
-      "name": "Orton Park Rd at Slan Ave",
-      "location": {
-        "latitude": 43.776344,
-        "longitude": -79.210906
-      }
+      "station_id": "ttc-stop-16550"
     },
     {
       "id": "16548",
-      "name": "Orton Park Rd at Brimorton Dr",
-      "location": {
-        "latitude": 43.771528,
-        "longitude": -79.208885
-      }
+      "station_id": "ttc-stop-16548"
     },
     {
       "id": "4841",
-      "name": "Brimorton Dr at Orton Park Rd West Side",
-      "location": {
-        "latitude": 43.77125,
-        "longitude": -79.210112
-      }
+      "station_id": "ttc-stop-4841"
     },
     {
       "id": "4840",
-      "name": "Brimorton Dr at Mid Pines Rd",
-      "location": {
-        "latitude": 43.771233,
-        "longitude": -79.211723
-      }
+      "station_id": "ttc-stop-4840"
     },
     {
       "id": "4838",
-      "name": "Brimorton Dr at Dalehurst Ave",
-      "location": {
-        "latitude": 43.770891,
-        "longitude": -79.214209
-      }
+      "station_id": "ttc-stop-4838"
     },
     {
       "id": "4839",
-      "name": "Brimorton Dr at Linville Rd",
-      "location": {
-        "latitude": 43.77042,
-        "longitude": -79.216335
-      }
+      "station_id": "ttc-stop-4839"
     },
     {
       "id": "4842",
-      "name": "Brimorton Dr at Scarborough Golf Club Rd",
-      "location": {
-        "latitude": 43.770016,
-        "longitude": -79.218094
-      }
+      "station_id": "ttc-stop-4842"
     },
     {
       "id": "6039",
-      "name": "Scarborough Golf Club Rd at Densgrove Rd",
-      "location": {
-        "latitude": 43.767633,
-        "longitude": -79.217915
-      }
+      "station_id": "ttc-stop-6039"
     },
     {
       "id": "6040",
-      "name": "Scarborough Golf Club Rd at Chandler Dr South Side",
-      "location": {
-        "latitude": 43.764649,
-        "longitude": -79.216685
-      }
+      "station_id": "ttc-stop-6040"
     },
     {
       "id": "6042",
-      "name": "Scarborough Golf Club Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.762027,
-        "longitude": -79.215999
-      }
+      "station_id": "ttc-stop-6042"
     },
     {
       "id": "5265",
-      "name": "Lawrence Ave East at Fortune Gate",
-      "location": {
-        "latitude": 43.76116,
-        "longitude": -79.219676
-      }
+      "station_id": "ttc-stop-5265"
     },
     {
       "id": "5272",
-      "name": "Lawrence Ave East at Greenholm Circt",
-      "location": {
-        "latitude": 43.760464,
-        "longitude": -79.222841
-      }
+      "station_id": "ttc-stop-5272"
     },
     {
       "id": "9504",
-      "name": "Lawrence Ave East at Markham Rd",
-      "location": {
-        "latitude": 43.759995,
-        "longitude": -79.225042
-      }
+      "station_id": "ttc-stop-9503"
     },
     {
       "id": "5308",
-      "name": "Lawrence Ave East at Opposite Cedarbrae Mall",
-      "location": {
-        "latitude": 43.758785,
-        "longitude": -79.230855
-      }
+      "station_id": "ttc-stop-5308"
     },
     {
       "id": "5271",
-      "name": "Lawrence Ave East at Greenbrae Circt",
-      "location": {
-        "latitude": 43.758343,
-        "longitude": -79.23285
-      }
+      "station_id": "ttc-stop-5271"
     },
     {
       "id": "5232",
-      "name": "Lawrence Ave East at Bellamy Rd North West Side",
-      "location": {
-        "latitude": 43.757749,
-        "longitude": -79.235742
-      }
+      "station_id": "ttc-stop-5232"
     },
     {
       "id": "5234",
-      "name": "Lawrence Ave East at Ben Stanton Blvd",
-      "location": {
-        "latitude": 43.757245,
-        "longitude": -79.238096
-      }
+      "station_id": "ttc-stop-5234"
     },
     {
       "id": "5241",
-      "name": "Lawrence Ave East at Burnview Cres West Side",
-      "location": {
-        "latitude": 43.756528,
-        "longitude": -79.241423
-      }
+      "station_id": "ttc-stop-5241"
     },
     {
       "id": "5289",
-      "name": "Lawrence Ave East at Valparaiso Ave Scarborough General Hospital",
-      "location": {
-        "latitude": 43.755437,
-        "longitude": -79.246651
-      }
+      "station_id": "ttc-stop-5289"
     },
     {
       "id": "5230",
-      "name": "Lawrence Ave East at Barrymore Rd",
-      "location": {
-        "latitude": 43.754448,
-        "longitude": -79.251333
-      }
+      "station_id": "ttc-stop-5229"
     },
     {
       "id": "5238",
-      "name": "Lawrence Ave East at Brimley Rd West Side",
-      "location": {
-        "latitude": 43.753545,
-        "longitude": -79.255814
-      }
+      "station_id": "ttc-stop-5238"
     },
     {
       "id": "16737",
-      "name": "Lawrence Ave East at Danielle Moore Cir West Side",
-      "location": {
-        "latitude": 43.752733,
-        "longitude": -79.259749
-      }
+      "station_id": "ttc-stop-16737"
     },
     {
       "id": "5240",
-      "name": "Lawrence Ave East at Brockley Dr",
-      "location": {
-        "latitude": 43.752209,
-        "longitude": -79.262362
-      }
+      "station_id": "ttc-stop-5240"
     },
     {
       "id": "5293",
-      "name": "Lawrence Ave East at Midland Ave West Side",
-      "location": {
-        "latitude": 43.751534,
-        "longitude": -79.265714
-      }
+      "station_id": "ttc-stop-5293"
     },
     {
       "id": "16915",
-      "name": "Lawrence East",
-      "location": {
-        "latitude": 43.749381,
-        "longitude": -79.270003
-      }
+      "station_id": "ttc-stop-16914"
     },
     {
       "id": "16913",
-      "name": "Tara Mooregate",
-      "location": {
-        "latitude": 43.742028,
-        "longitude": -79.266923
-      }
+      "station_id": "ttc-stop-16913"
     },
     {
       "id": "16453",
-      "name": "Kennedy Station Drop-off Platform",
-      "location": {
-        "latitude": 43.732229,
-        "longitude": -79.263511
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "14710",
-      "name": "Kennedy Station - Platform A",
-      "location": {
-        "latitude": 43.732361,
-        "longitude": -79.26374
-      }
+      "station_id": "ttc-station-kennedy"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-154:vehicle-01",
       "current_station": "7701",
       "next_station": "7705",
-      "value": 0.97,
+      "value": 0.918,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-154:vehicle-02",
       "current_station": "5308",
       "next_station": "5271",
-      "value": 0.514,
+      "value": 0.414,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "14710",
-      "next_station": "16453",
+      "id": "ttc-bus-154:vehicle-03",
+      "current_station": "16453",
+      "next_station": "16913",
       "value": 0.0,
       "direction": "to Morrish Rd at Ellesmere Rd"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-154:vehicle-04",
       "current_station": "5271",
       "next_station": "5308",
-      "value": 0.486,
+      "value": 0.586,
       "direction": "to Morrish Rd at Ellesmere Rd"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-154:vehicle-05",
       "current_station": "7705",
       "next_station": "7701",
-      "value": 0.03,
+      "value": 0.082,
       "direction": "to Morrish Rd at Ellesmere Rd"
     }
   ]

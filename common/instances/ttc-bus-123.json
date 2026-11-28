@@ -9,377 +9,229 @@
   "stops": [
     {
       "id": "4435",
-      "name": "Long Branch Loop - Long Branch GO Station",
-      "location": {
-        "latitude": 43.592111,
-        "longitude": -79.5437
-      }
+      "station_id": "ttc-stop-4435"
     },
     {
       "id": "15428",
-      "name": "Lake Shore Blvd West at Fortieth St",
-      "location": {
-        "latitude": 43.592468,
-        "longitude": -79.541863
-      }
+      "station_id": "ttc-stop-15428"
     },
     {
       "id": "3386",
-      "name": "Brown's Line at Lake Shore Blvd West North Side",
-      "location": {
-        "latitude": 43.593263,
-        "longitude": -79.539318
-      }
+      "station_id": "ttc-stop-3386"
     },
     {
       "id": "3384",
-      "name": "Brown's Line at Jellicoe Ave",
-      "location": {
-        "latitude": 43.5964,
-        "longitude": -79.542659
-      }
+      "station_id": "ttc-stop-3384"
     },
     {
       "id": "15805",
-      "name": "Brown's Line at Woodbury Rd",
-      "location": {
-        "latitude": 43.599214,
-        "longitude": -79.543953
-      }
+      "station_id": "ttc-stop-3388"
     },
     {
       "id": "3383",
-      "name": "Brown's Line at Horner Ave",
-      "location": {
-        "latitude": 43.601526,
-        "longitude": -79.545017
-      }
+      "station_id": "ttc-stop-3383"
     },
     {
       "id": "6271",
-      "name": "Brown's Line at Rimilton Ave",
-      "location": {
-        "latitude": 43.603759,
-        "longitude": -79.545963
-      }
+      "station_id": "ttc-stop-6271"
     },
     {
       "id": "6272",
-      "name": "Brown's Line at Valermo Dr",
-      "location": {
-        "latitude": 43.605912,
-        "longitude": -79.546909
-      }
+      "station_id": "ttc-stop-6272"
     },
     {
       "id": "6267",
-      "name": "Brown's Line at Coules Crt (North) North Side",
-      "location": {
-        "latitude": 43.608822,
-        "longitude": -79.548079
-      }
+      "station_id": "ttc-stop-6267"
     },
     {
       "id": "2435",
-      "name": "Evans Ave at Brown's Line",
-      "location": {
-        "latitude": 43.610792,
-        "longitude": -79.549007
-      }
+      "station_id": "ttc-stop-2434"
     },
     {
       "id": "2429",
-      "name": "620 Evans Ave",
-      "location": {
-        "latitude": 43.610447,
-        "longitude": -79.550449
-      }
+      "station_id": "ttc-stop-2429"
     },
     {
       "id": "2441",
-      "name": "Evans Ave at Gair Dr",
-      "location": {
-        "latitude": 43.610092,
-        "longitude": -79.551991
-      }
+      "station_id": "ttc-stop-2440"
     },
     {
       "id": "2454",
-      "name": "Evans Ave at Sherway Gate West Side",
-      "location": {
-        "latitude": 43.609022,
-        "longitude": -79.556933
-      }
+      "station_id": "ttc-stop-2454"
     },
     {
       "id": "3169",
-      "name": "The West Mall at Sherway Dr - Trillium Health Centre (South Stop)",
-      "location": {
-        "latitude": 43.609417,
-        "longitude": -79.559813
-      }
+      "station_id": "ttc-stop-3169"
     },
     {
       "id": "3117",
-      "name": "Sherway Gardens Rd at Sherway Gate (Mall)",
-      "location": {
-        "latitude": 43.609729,
-        "longitude": -79.558438
-      }
+      "station_id": "ttc-stop-3117"
     },
     {
       "id": "9109",
-      "name": "Sherway Gardens Rd at Sherway Gate Mall",
-      "location": {
-        "latitude": 43.609785,
-        "longitude": -79.558022
-      }
+      "station_id": "ttc-stop-9109"
     },
     {
       "id": "2454-2",
-      "name": "Evans Ave at Sherway Gate West Side",
-      "location": {
-        "latitude": 43.609022,
-        "longitude": -79.556933
-      }
+      "station_id": "ttc-stop-2454"
     },
     {
       "id": "3169-2",
-      "name": "The West Mall at Sherway Dr - Trillium Health Centre (South Stop)",
-      "location": {
-        "latitude": 43.609417,
-        "longitude": -79.559813
-      }
+      "station_id": "ttc-stop-3169"
     },
     {
       "id": "1632",
-      "name": "The West Mall at Sherway Dr North Side",
-      "location": {
-        "latitude": 43.609781,
-        "longitude": -79.560638
-      }
+      "station_id": "ttc-stop-1632"
     },
     {
       "id": "1638",
-      "name": "The West Mall at The Queensway",
-      "location": {
-        "latitude": 43.611806,
-        "longitude": -79.562012
-      }
+      "station_id": "ttc-stop-1638"
     },
     {
       "id": "10621",
-      "name": "North Queen St at The Queensway North Side",
-      "location": {
-        "latitude": 43.61511,
-        "longitude": -79.556375
-      }
+      "station_id": "ttc-stop-10621"
     },
     {
       "id": "13670",
-      "name": "North Queen St at Nova Rd",
-      "location": {
-        "latitude": 43.615963,
-        "longitude": -79.556747
-      }
+      "station_id": "ttc-stop-13670"
     },
     {
       "id": "10623",
-      "name": "North Queen St at Manstor Rd",
-      "location": {
-        "latitude": 43.617687,
-        "longitude": -79.557511
-      }
+      "station_id": "ttc-stop-10623"
     },
     {
       "id": "10624",
-      "name": "North Queen St at Index Rd",
-      "location": {
-        "latitude": 43.619294,
-        "longitude": -79.554263
-      }
+      "station_id": "ttc-stop-10624"
     },
     {
       "id": "10625",
-      "name": "North Queen St at Eastside Dr East Side",
-      "location": {
-        "latitude": 43.619815,
-        "longitude": -79.552003
-      }
+      "station_id": "ttc-stop-10625"
     },
     {
       "id": "14320",
-      "name": "North Queen St at The East Mall East Side",
-      "location": {
-        "latitude": 43.620509,
-        "longitude": -79.548785
-      }
+      "station_id": "ttc-stop-14320"
     },
     {
       "id": "9241",
-      "name": "North Queen St at Medulla Ave",
-      "location": {
-        "latitude": 43.62126,
-        "longitude": -79.54552
-      }
+      "station_id": "ttc-stop-9241"
     },
     {
       "id": "9510",
-      "name": "North Queen St at Atomic Ave",
-      "location": {
-        "latitude": 43.621833,
-        "longitude": -79.543026
-      }
+      "station_id": "ttc-stop-9510"
     },
     {
       "id": "9242",
-      "name": "Shorncliffe Rd at North Queen St North Side",
-      "location": {
-        "latitude": 43.623031,
-        "longitude": -79.540769
-      }
+      "station_id": "ttc-stop-9242"
     },
     {
       "id": "9243",
-      "name": "Shorncliffe Ave at Newbridge Rd",
-      "location": {
-        "latitude": 43.625836,
-        "longitude": -79.541965
-      }
+      "station_id": "ttc-stop-9243"
     },
     {
       "id": "9244",
-      "name": "Shorncliffe Ave at Lockport Ave",
-      "location": {
-        "latitude": 43.627616,
-        "longitude": -79.542736
-      }
+      "station_id": "ttc-stop-9244"
     },
     {
       "id": "9245",
-      "name": "Shorncliffe Rd at Dundas St West",
-      "location": {
-        "latitude": 43.631979,
-        "longitude": -79.544419
-      }
+      "station_id": "ttc-stop-9245"
     },
     {
       "id": "2195",
-      "name": "Dundas St West at Wilmar Rd",
-      "location": {
-        "latitude": 43.63448,
-        "longitude": -79.541382
-      }
+      "station_id": "ttc-stop-2195"
     },
     {
       "id": "16875",
-      "name": "Dundas St West at Samuel Wood Way",
-      "location": {
-        "latitude": 43.635449,
-        "longitude": -79.540513
-      }
+      "station_id": "ttc-stop-16875"
     },
     {
       "id": "2137",
-      "name": "Dundas St West at Acorn Ave",
-      "location": {
-        "latitude": 43.637002,
-        "longitude": -79.539088
-      }
+      "station_id": "ttc-stop-2137"
     },
     {
       "id": "2139",
-      "name": "Dundas St West at Aukland Rd",
-      "location": {
-        "latitude": 43.637943,
-        "longitude": -79.538266
-      }
+      "station_id": "ttc-stop-2139"
     },
     {
       "id": "14720",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.637717,
-        "longitude": -79.535511
-      }
+      "station_id": "ttc-station-kipling"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-123:vehicle-01",
       "current_station": "3386",
       "next_station": "3384",
-      "value": 0.941,
+      "value": 0.925,
       "direction": "to Kipling Station via North Queen and Shorncliffe"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-123:vehicle-02",
       "current_station": "6267",
       "next_station": "2435",
-      "value": 0.465,
+      "value": 0.398,
       "direction": "to Kipling Station via North Queen and Shorncliffe"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-123:vehicle-03",
       "current_station": "3169-2",
       "next_station": "1632",
-      "value": 0.599,
+      "value": 0.881,
       "direction": "to Kipling Station via North Queen and Shorncliffe"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-123:vehicle-04",
       "current_station": "10624",
       "next_station": "10625",
-      "value": 0.518,
+      "value": 0.555,
       "direction": "to Kipling Station via North Queen and Shorncliffe"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-123:vehicle-05",
       "current_station": "9243",
       "next_station": "9244",
-      "value": 0.876,
+      "value": 0.839,
       "direction": "to Kipling Station via North Queen and Shorncliffe"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-123:vehicle-06",
       "current_station": "14720",
       "next_station": "2139",
       "value": 0.0,
       "direction": "to Long Branch Loop - Long Branch GO Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-123:vehicle-07",
       "current_station": "9244",
       "next_station": "9243",
-      "value": 0.124,
+      "value": 0.161,
       "direction": "to Long Branch Loop - Long Branch GO Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-123:vehicle-08",
       "current_station": "10625",
       "next_station": "10624",
-      "value": 0.482,
+      "value": 0.445,
       "direction": "to Long Branch Loop - Long Branch GO Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-123:vehicle-09",
       "current_station": "1632",
       "next_station": "3169-2",
-      "value": 0.401,
+      "value": 0.119,
       "direction": "to Long Branch Loop - Long Branch GO Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-123:vehicle-10",
       "current_station": "2435",
       "next_station": "6267",
-      "value": 0.535,
+      "value": 0.602,
       "direction": "to Long Branch Loop - Long Branch GO Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-123:vehicle-11",
       "current_station": "3384",
       "next_station": "3386",
-      "value": 0.059,
+      "value": 0.075,
       "direction": "to Long Branch Loop - Long Branch GO Station"
     }
   ]

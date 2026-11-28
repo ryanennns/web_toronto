@@ -9,413 +9,233 @@
   "stops": [
     {
       "id": "16392",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.732067,
-        "longitude": -79.263249
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "3539",
-      "name": "Eglinton Ave East at Kennedy Station",
-      "location": {
-        "latitude": 43.732292,
-        "longitude": -79.267117
-      }
+      "station_id": "ttc-stop-3539"
     },
     {
       "id": "1037",
-      "name": "Eglinton Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.73431,
-        "longitude": -79.258468
-      }
+      "station_id": "ttc-stop-1037"
     },
     {
       "id": "1032",
-      "name": "Eglinton Ave East at Falmouth Ave",
-      "location": {
-        "latitude": 43.735453,
-        "longitude": -79.253308
-      }
+      "station_id": "ttc-stop-1032"
     },
     {
       "id": "625",
-      "name": "Brimley Rd at Eglinton Ave East North Side",
-      "location": {
-        "latitude": 43.737162,
-        "longitude": -79.248253
-      }
+      "station_id": "ttc-stop-625"
     },
     {
       "id": "646",
-      "name": "Brimley Rd at Strode Dr",
-      "location": {
-        "latitude": 43.739443,
-        "longitude": -79.249414
-      }
+      "station_id": "ttc-stop-646"
     },
     {
       "id": "627",
-      "name": "Brimley Rd at Elgar Ave",
-      "location": {
-        "latitude": 43.74108,
-        "longitude": -79.250082
-      }
+      "station_id": "ttc-stop-627"
     },
     {
       "id": "633",
-      "name": "Brimley Rd at Gully Dr",
-      "location": {
-        "latitude": 43.74353,
-        "longitude": -79.251113
-      }
+      "station_id": "ttc-stop-633"
     },
     {
       "id": "640",
-      "name": "Brimley Rd at Seminole Ave North Side",
-      "location": {
-        "latitude": 43.745342,
-        "longitude": -79.251847
-      }
+      "station_id": "ttc-stop-640"
     },
     {
       "id": "635",
-      "name": "Brimley Rd at Largo Lane",
-      "location": {
-        "latitude": 43.747161,
-        "longitude": -79.252597
-      }
+      "station_id": "ttc-stop-635"
     },
     {
       "id": "642",
-      "name": "Brimley Rd at Fraserton Gate",
-      "location": {
-        "latitude": 43.748774,
-        "longitude": -79.253297
-      }
+      "station_id": "ttc-stop-642"
     },
     {
       "id": "636",
-      "name": "Brimley Rd at Larkhall Ave North Side",
-      "location": {
-        "latitude": 43.751108,
-        "longitude": -79.25425
-      }
+      "station_id": "ttc-stop-636"
     },
     {
       "id": "637",
-      "name": "Brimley Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.753163,
-        "longitude": -79.255078
-      }
+      "station_id": "ttc-stop-637"
     },
     {
       "id": "620",
-      "name": "Brimley Rd at Britwell Ave",
-      "location": {
-        "latitude": 43.755975,
-        "longitude": -79.255807
-      }
+      "station_id": "ttc-stop-620"
     },
     {
       "id": "16893",
-      "name": "Brimley Rd at Dorcot Ave North Side",
-      "location": {
-        "latitude": 43.759265,
-        "longitude": -79.257132
-      }
+      "station_id": "ttc-stop-16893"
     },
     {
       "id": "644",
-      "name": "Brimley Rd at St Andrews Rd",
-      "location": {
-        "latitude": 43.761927,
-        "longitude": -79.258147
-      }
+      "station_id": "ttc-stop-644"
     },
     {
       "id": "619",
-      "name": "Brimley Rd at Brimorton Dr",
-      "location": {
-        "latitude": 43.765029,
-        "longitude": -79.259375
-      }
+      "station_id": "ttc-stop-619"
     },
     {
       "id": "618",
-      "name": "Brimley Rd at Bernadine St",
-      "location": {
-        "latitude": 43.768103,
-        "longitude": -79.260567
-      }
+      "station_id": "ttc-stop-618"
     },
     {
       "id": "16378",
-      "name": "Brimley Rd at Ellesmere Rd",
-      "location": {
-        "latitude": 43.769818,
-        "longitude": -79.261129
-      }
+      "station_id": "ttc-stop-16378"
     },
     {
       "id": "630",
-      "name": "Brimley Rd at Omni Dr North Side",
-      "location": {
-        "latitude": 43.772371,
-        "longitude": -79.261895
-      }
+      "station_id": "ttc-stop-630"
     },
     {
       "id": "1613",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773482,
-        "longitude": -79.261427
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "15002",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774141,
-        "longitude": -79.258721
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "1612",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773658,
-        "longitude": -79.261533
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "10143",
-      "name": "Brimley Rd at Progress Ave",
-      "location": {
-        "latitude": 43.775111,
-        "longitude": -79.262909
-      }
+      "station_id": "ttc-stop-10143"
     },
     {
       "id": "10718",
-      "name": "Opposite 1750 Brimley Rd",
-      "location": {
-        "latitude": 43.776672,
-        "longitude": -79.26351
-      }
+      "station_id": "ttc-stop-10718"
     },
     {
       "id": "10144",
-      "name": "Brimley Rd at Grittani Lane",
-      "location": {
-        "latitude": 43.780755,
-        "longitude": -79.265176
-      }
+      "station_id": "ttc-stop-10144"
     },
     {
       "id": "15817",
-      "name": "Brimley Rd at Pitfield Rd",
-      "location": {
-        "latitude": 43.78327,
-        "longitude": -79.266209
-      }
+      "station_id": "ttc-stop-15817"
     },
     {
       "id": "15818",
-      "name": "1965 Brimley Rd",
-      "location": {
-        "latitude": 43.785127,
-        "longitude": -79.266951
-      }
+      "station_id": "ttc-stop-15818"
     },
     {
       "id": "10146",
-      "name": "Brimley Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.787394,
-        "longitude": -79.268016
-      }
+      "station_id": "ttc-stop-10146"
     },
     {
       "id": "15863",
-      "name": "Brimley Rd at Heather Rd",
-      "location": {
-        "latitude": 43.790846,
-        "longitude": -79.26995
-      }
+      "station_id": "ttc-stop-15863"
     },
     {
       "id": "15733",
-      "name": "Brimley Rd at Dennett Dr North Side",
-      "location": {
-        "latitude": 43.793438,
-        "longitude": -79.271063
-      }
+      "station_id": "ttc-stop-15733"
     },
     {
       "id": "4830",
-      "name": "Opposite 2278 Brimley Rd",
-      "location": {
-        "latitude": 43.796697,
-        "longitude": -79.272467
-      }
+      "station_id": "ttc-stop-4830"
     },
     {
       "id": "4825",
-      "name": "Brimley Rd at Huntingwood Dr",
-      "location": {
-        "latitude": 43.79823,
-        "longitude": -79.273117
-      }
+      "station_id": "ttc-stop-4825"
     },
     {
       "id": "4817",
-      "name": "Brimley Rd at Chartland Blvd South",
-      "location": {
-        "latitude": 43.801303,
-        "longitude": -79.274493
-      }
+      "station_id": "ttc-stop-4817"
     },
     {
       "id": "4821",
-      "name": "Brimley Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.80535,
-        "longitude": -79.277042
-      }
+      "station_id": "ttc-stop-4821"
     },
     {
       "id": "4815",
-      "name": "Brimley Rd at Brimley Woods Park",
-      "location": {
-        "latitude": 43.80931,
-        "longitude": -79.278836
-      }
+      "station_id": "ttc-stop-4815"
     },
     {
       "id": "4816",
-      "name": "Brimley Rd at Brimwood Blvd",
-      "location": {
-        "latitude": 43.810933,
-        "longitude": -79.279562
-      }
+      "station_id": "ttc-stop-4816"
     },
     {
       "id": "4829",
-      "name": "Brimley Rd at Danjohn Cres (North)",
-      "location": {
-        "latitude": 43.812904,
-        "longitude": -79.280443
-      }
+      "station_id": "ttc-stop-4829"
     },
     {
       "id": "4827",
-      "name": "Brimley Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.815485,
-        "longitude": -79.28163
-      }
+      "station_id": "ttc-stop-4827"
     },
     {
       "id": "4835",
-      "name": "Brimley Rd at Walkway to Goldhawk Trail",
-      "location": {
-        "latitude": 43.818639,
-        "longitude": -79.28304
-      }
+      "station_id": "ttc-stop-4835"
     },
     {
       "id": "4837",
-      "name": "Brimley Rd at Wenlock Gate",
-      "location": {
-        "latitude": 43.821165,
-        "longitude": -79.284157
-      }
+      "station_id": "ttc-stop-4837"
     },
     {
       "id": "9392",
-      "name": "Brimley Rd at Opposite Walkway to Audrelane Crt",
-      "location": {
-        "latitude": 43.822934,
-        "longitude": -79.284963
-      }
+      "station_id": "ttc-stop-9392"
     },
     {
       "id": "9673",
-      "name": "Brimley Rd at Eagledance Dr",
-      "location": {
-        "latitude": 43.824863,
-        "longitude": -79.285856
-      }
+      "station_id": "ttc-stop-9673"
     },
     {
       "id": "9678",
-      "name": "Brimley Rd at Steeles Ave East",
-      "location": {
-        "latitude": 43.828106,
-        "longitude": -79.287072
-      }
+      "station_id": "ttc-stop-9678"
     },
     {
       "id": "9679",
-      "name": "Brimley Rd at Steeles Ave East North Side",
-      "location": {
-        "latitude": 43.82885,
-        "longitude": -79.287081
-      }
+      "station_id": "ttc-stop-9679"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "1032",
-      "next_station": "625",
-      "value": 0.873,
+      "id": "ttc-bus-21:vehicle-01",
+      "current_station": "625",
+      "next_station": "646",
+      "value": 0.24,
       "direction": "to Steeles via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "618",
-      "next_station": "16378",
-      "value": 0.487,
+      "id": "ttc-bus-21:vehicle-02",
+      "current_station": "16378",
+      "next_station": "630",
+      "value": 0.059,
       "direction": "to Steeles via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-21:vehicle-03",
       "current_station": "4830",
       "next_station": "4825",
-      "value": 0.2,
+      "value": 0.223,
       "direction": "to Steeles via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-21:vehicle-04",
       "current_station": "9679",
       "next_station": "9678",
       "value": 0.0,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-21:vehicle-05",
       "current_station": "4825",
       "next_station": "4830",
-      "value": 0.8,
+      "value": 0.777,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-06",
-      "current_station": "16378",
-      "next_station": "618",
-      "value": 0.513,
+      "id": "ttc-bus-21:vehicle-06",
+      "current_station": "630",
+      "next_station": "16378",
+      "value": 0.941,
       "direction": "to Kennedy Station - Platform B"
     },
     {
-      "id": "vehicle-07",
-      "current_station": "625",
-      "next_station": "1032",
-      "value": 0.127,
+      "id": "ttc-bus-21:vehicle-07",
+      "current_station": "646",
+      "next_station": "625",
+      "value": 0.76,
       "direction": "to Kennedy Station - Platform B"
     }
   ]

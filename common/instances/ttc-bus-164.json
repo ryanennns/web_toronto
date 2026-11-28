@@ -9,177 +9,101 @@
   "stops": [
     {
       "id": "14682",
-      "name": "Cedarvale Station",
-      "location": {
-        "latitude": 43.699302,
-        "longitude": -79.435846
-      }
+      "station_id": "ttc-station-cedarvale"
     },
     {
       "id": "13440",
-      "name": "Eglinton Ave West at Marlee Ave",
-      "location": {
-        "latitude": 43.698177,
-        "longitude": -79.438962
-      }
+      "station_id": "ttc-stop-2379"
     },
     {
       "id": "6557",
-      "name": "Marlee Ave at Whitmore Ave",
-      "location": {
-        "latitude": 43.699828,
-        "longitude": -79.440014
-      }
+      "station_id": "ttc-stop-6557"
     },
     {
       "id": "16099",
-      "name": "Roselawn Ave at Marlee Ave West Side",
-      "location": {
-        "latitude": 43.702282,
-        "longitude": -79.441417
-      }
+      "station_id": "ttc-stop-16099"
     },
     {
       "id": "16101",
-      "name": "Roselawn Ave at Times Rd",
-      "location": {
-        "latitude": 43.701321,
-        "longitude": -79.445926
-      }
+      "station_id": "ttc-stop-16101"
     },
     {
       "id": "12289",
-      "name": "Castlefield Ave at Dufferin St",
-      "location": {
-        "latitude": 43.700924,
-        "longitude": -79.451457
-      }
+      "station_id": "ttc-stop-12289"
     },
     {
       "id": "16105",
-      "name": "Castlefield Ave at Fairbank Ave",
-      "location": {
-        "latitude": 43.70016,
-        "longitude": -79.45477
-      }
+      "station_id": "ttc-stop-16105"
     },
     {
       "id": "16107",
-      "name": "Castlefield Ave at Ronald Ave West Side",
-      "location": {
-        "latitude": 43.698776,
-        "longitude": -79.460312
-      }
+      "station_id": "ttc-stop-16107"
     },
     {
       "id": "16109",
-      "name": "Castlefield Ave at Caledonia Rd",
-      "location": {
-        "latitude": 43.698533,
-        "longitude": -79.463351
-      }
+      "station_id": "ttc-stop-16109"
     },
     {
       "id": "16111",
-      "name": "Castlefield Ave at Kincort St",
-      "location": {
-        "latitude": 43.697436,
-        "longitude": -79.46756
-      }
+      "station_id": "ttc-stop-16111"
     },
     {
       "id": "9869",
-      "name": "Ingram Dr at Kincort St",
-      "location": {
-        "latitude": 43.700822,
-        "longitude": -79.469969
-      }
+      "station_id": "ttc-stop-9869"
     },
     {
       "id": "9870",
-      "name": "28 Ingram Dr",
-      "location": {
-        "latitude": 43.699998,
-        "longitude": -79.473545
-      }
+      "station_id": "ttc-stop-9870"
     },
     {
       "id": "3998",
-      "name": "Keele St at Greenbrook Dr South Side",
-      "location": {
-        "latitude": 43.696813,
-        "longitude": -79.475456
-      }
+      "station_id": "ttc-stop-3998"
     },
     {
       "id": "3970",
-      "name": "Keele St at Clearview Heights South Side",
-      "location": {
-        "latitude": 43.693687,
-        "longitude": -79.474736
-      }
+      "station_id": "ttc-stop-3970"
     },
     {
       "id": "15994",
-      "name": "Trethewey Dr at Eglinton Ave West",
-      "location": {
-        "latitude": 43.690333,
-        "longitude": -79.475237
-      }
+      "station_id": "ttc-stop-15994"
     },
     {
       "id": "2330",
-      "name": "Eglinton Ave West at Municipal Dr - York Civic Centre",
-      "location": {
-        "latitude": 43.689752,
-        "longitude": -79.477026
-      }
+      "station_id": "ttc-stop-2330"
     },
     {
       "id": "15964",
-      "name": "Eglinton Ave West at Black Creek Dr",
-      "location": {
-        "latitude": 43.688535,
-        "longitude": -79.482595
-      }
+      "station_id": "ttc-stop-2331"
     },
     {
       "id": "16746",
-      "name": "Keelesdale Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.687574,
-        "longitude": -79.484512
-      }
+      "station_id": "ttc-stop-16746"
     },
     {
       "id": "16591",
-      "name": "Mount Dennis Station",
-      "location": {
-        "latitude": 43.68881,
-        "longitude": -79.488917
-      }
+      "station_id": "ttc-station-mount-dennis"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "16105",
-      "next_station": "16107",
-      "value": 0.244,
+      "id": "ttc-bus-164:vehicle-01",
+      "current_station": "12289",
+      "next_station": "16105",
+      "value": 0.912,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-164:vehicle-02",
       "current_station": "16591",
       "next_station": "16746",
       "value": 0.0,
       "direction": "to Cedarvale Station"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "16107",
-      "next_station": "16105",
-      "value": 0.756,
+      "id": "ttc-bus-164:vehicle-03",
+      "current_station": "16105",
+      "next_station": "12289",
+      "value": 0.088,
       "direction": "to Cedarvale Station"
     }
   ]

@@ -9,216 +9,124 @@
   "stops": [
     {
       "id": "940",
-      "name": "Davenport Rd at Dupont St",
-      "location": {
-        "latitude": 43.675511,
-        "longitude": -79.401938
-      }
+      "station_id": "ttc-stop-940"
     },
     {
       "id": "998",
-      "name": "Dupont St at Bedford Rd",
-      "location": {
-        "latitude": 43.676176,
-        "longitude": -79.400835
-      }
+      "station_id": "ttc-stop-998"
     },
     {
       "id": "334",
-      "name": "Bedford Rd at Davenport Rd",
-      "location": {
-        "latitude": 43.674533,
-        "longitude": -79.399915
-      }
+      "station_id": "ttc-stop-334"
     },
     {
       "id": "926",
-      "name": "Davenport Rd at Avenue Rd",
-      "location": {
-        "latitude": 43.674582,
-        "longitude": -79.396689
-      }
+      "station_id": "ttc-stop-926"
     },
     {
       "id": "948",
-      "name": "Davenport Rd at New St",
-      "location": {
-        "latitude": 43.6747,
-        "longitude": -79.39311
-      }
+      "station_id": "ttc-stop-948"
     },
     {
       "id": "16259",
-      "name": "Bay St at Scollard St",
-      "location": {
-        "latitude": 43.672256,
-        "longitude": -79.39068
-      }
+      "station_id": "ttc-stop-16259"
     },
     {
       "id": "235",
-      "name": "Bay St at Bloor St West - Bay Station",
-      "location": {
-        "latitude": 43.670012,
-        "longitude": -79.389721
-      }
+      "station_id": "ttc-stop-235"
     },
     {
       "id": "236",
-      "name": "Bay St at Charles St West South Side",
-      "location": {
-        "latitude": 43.667981,
-        "longitude": -79.388876
-      }
+      "station_id": "ttc-stop-236"
     },
     {
       "id": "265",
-      "name": "Bay St at St Joseph St",
-      "location": {
-        "latitude": 43.665791,
-        "longitude": -79.387868
-      }
+      "station_id": "ttc-stop-265"
     },
     {
       "id": "267",
-      "name": "Bay St at Wellesley St West South Side",
-      "location": {
-        "latitude": 43.663965,
-        "longitude": -79.387105
-      }
+      "station_id": "ttc-stop-267"
     },
     {
       "id": "251",
-      "name": "Bay St at Grosvenor St",
-      "location": {
-        "latitude": 43.662647,
-        "longitude": -79.386557
-      }
+      "station_id": "ttc-stop-251"
     },
     {
       "id": "239",
-      "name": "Bay St at College St",
-      "location": {
-        "latitude": 43.660921,
-        "longitude": -79.386005
-      }
+      "station_id": "ttc-stop-238"
     },
     {
       "id": "249",
-      "name": "Bay St at Gerrard St West",
-      "location": {
-        "latitude": 43.6586,
-        "longitude": -79.38502
-      }
+      "station_id": "ttc-stop-249"
     },
     {
       "id": "245",
-      "name": "Bay St at Elm St",
-      "location": {
-        "latitude": 43.657387,
-        "longitude": -79.384516
-      }
+      "station_id": "ttc-stop-244"
     },
     {
       "id": "242",
-      "name": "Bay St at Dundas St West",
-      "location": {
-        "latitude": 43.655825,
-        "longitude": -79.383879
-      }
+      "station_id": "ttc-stop-242"
     },
     {
       "id": "253",
-      "name": "Bay St at Hagerman St",
-      "location": {
-        "latitude": 43.654565,
-        "longitude": -79.383369
-      }
+      "station_id": "ttc-stop-253"
     },
     {
       "id": "234",
-      "name": "Bay St at Albert St",
-      "location": {
-        "latitude": 43.653029,
-        "longitude": -79.38278
-      }
+      "station_id": "ttc-stop-234"
     },
     {
       "id": "260",
-      "name": "Bay St at Queen St West",
-      "location": {
-        "latitude": 43.651901,
-        "longitude": -79.382172
-      }
+      "station_id": "ttc-stop-260"
     },
     {
       "id": "232",
-      "name": "Bay St at Adelaide St West",
-      "location": {
-        "latitude": 43.649997,
-        "longitude": -79.380909
-      }
+      "station_id": "ttc-stop-232"
     },
     {
       "id": "16524",
-      "name": "300 Bay St",
-      "location": {
-        "latitude": 43.649243,
-        "longitude": -79.380617
-      }
+      "station_id": "ttc-stop-16524"
     },
     {
       "id": "3247",
-      "name": "Yonge St at Wellington St West",
-      "location": {
-        "latitude": 43.648025,
-        "longitude": -79.377521
-      }
+      "station_id": "ttc-stop-3247"
     },
     {
       "id": "1671",
-      "name": "Yonge St at Front St West",
-      "location": {
-        "latitude": 43.647003,
-        "longitude": -79.377086
-      }
+      "station_id": "ttc-stop-1671"
     },
     {
       "id": "1069",
-      "name": "Front St West at Bay St",
-      "location": {
-        "latitude": 43.64617,
-        "longitude": -79.37883
-      }
+      "station_id": "ttc-stop-1069"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-19:vehicle-01",
       "current_station": "948",
       "next_station": "16259",
-      "value": 0.756,
+      "value": 0.758,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-19:vehicle-02",
       "current_station": "253",
       "next_station": "234",
-      "value": 0.514,
+      "value": 0.511,
       "direction": "to Union Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-19:vehicle-03",
       "current_station": "234",
       "next_station": "253",
-      "value": 0.486,
+      "value": 0.489,
       "direction": "to Davenport Rd at Dupont St"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-19:vehicle-04",
       "current_station": "16259",
       "next_station": "948",
-      "value": 0.244,
+      "value": 0.242,
       "direction": "to Davenport Rd at Dupont St"
     }
   ]

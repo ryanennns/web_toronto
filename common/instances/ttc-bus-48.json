@@ -9,273 +9,149 @@
   "stops": [
     {
       "id": "14752",
-      "name": "Royal York Station",
-      "location": {
-        "latitude": 43.648282,
-        "longitude": -79.511038
-      }
+      "station_id": "ttc-station-royal-york"
     },
     {
       "id": "1513",
-      "name": "Royal York Rd at King Georges Rd",
-      "location": {
-        "latitude": 43.649956,
-        "longitude": -79.512407
-      }
+      "station_id": "ttc-stop-1513"
     },
     {
       "id": "1520",
-      "name": "Royal York Rd at Tremayne Ave",
-      "location": {
-        "latitude": 43.651534,
-        "longitude": -79.513105
-      }
+      "station_id": "ttc-stop-1520"
     },
     {
       "id": "1515",
-      "name": "Royal York Rd at Kingsgrove Blvd",
-      "location": {
-        "latitude": 43.653388,
-        "longitude": -79.513913
-      }
+      "station_id": "ttc-stop-1515"
     },
     {
       "id": "1521",
-      "name": "Royal York Rd at Usher Ave",
-      "location": {
-        "latitude": 43.655551,
-        "longitude": -79.514837
-      }
+      "station_id": "ttc-stop-1521"
     },
     {
       "id": "1511",
-      "name": "Royal York Rd at Dundas St West",
-      "location": {
-        "latitude": 43.657704,
-        "longitude": -79.515878
-      }
+      "station_id": "ttc-stop-1511"
     },
     {
       "id": "1518",
-      "name": "Royal York Rd at Strath Humber Crt",
-      "location": {
-        "latitude": 43.661189,
-        "longitude": -79.517388
-      }
+      "station_id": "ttc-stop-1518"
     },
     {
       "id": "1510",
-      "name": "Royal York Rd at Ashley Park Rd (North) North Side",
-      "location": {
-        "latitude": 43.663913,
-        "longitude": -79.518628
-      }
+      "station_id": "ttc-stop-1510"
     },
     {
       "id": "16",
-      "name": "Anglesey Blvd at Royal York Rd West Side",
-      "location": {
-        "latitude": 43.665864,
-        "longitude": -79.52024
-      }
+      "station_id": "ttc-stop-16"
     },
     {
       "id": "13",
-      "name": "Anglesey Blvd at The Kingsway",
-      "location": {
-        "latitude": 43.6642,
-        "longitude": -79.521751
-      }
+      "station_id": "ttc-stop-13"
     },
     {
       "id": "15",
-      "name": "Anglesey Blvd at Pinehurst Cres North Side",
-      "location": {
-        "latitude": 43.663562,
-        "longitude": -79.524999
-      }
+      "station_id": "ttc-stop-15"
     },
     {
       "id": "19",
-      "name": "Anglesey Blvd at Wimbleton Rd",
-      "location": {
-        "latitude": 43.66478,
-        "longitude": -79.528983
-      }
+      "station_id": "ttc-stop-19"
     },
     {
       "id": "11",
-      "name": "Anglesey Blvd at Islington Ave",
-      "location": {
-        "latitude": 43.664493,
-        "longitude": -79.531543
-      }
+      "station_id": "ttc-stop-11"
     },
     {
       "id": "1482",
-      "name": "Rathburn Rd at Islington Ave West Side",
-      "location": {
-        "latitude": 43.662364,
-        "longitude": -79.531737
-      }
+      "station_id": "ttc-stop-1482"
     },
     {
       "id": "1468",
-      "name": "Rathburn Rd at Birchcroft Rd West Side",
-      "location": {
-        "latitude": 43.661951,
-        "longitude": -79.533659
-      }
+      "station_id": "ttc-stop-1468"
     },
     {
       "id": "1495",
-      "name": "Rathburn Rd at Pheasant Lane",
-      "location": {
-        "latitude": 43.66157,
-        "longitude": -79.535378
-      }
+      "station_id": "ttc-stop-1495"
     },
     {
       "id": "1502",
-      "name": "Rathburn Rd at The Wynd",
-      "location": {
-        "latitude": 43.660935,
-        "longitude": -79.538389
-      }
+      "station_id": "ttc-stop-1502"
     },
     {
       "id": "1487",
-      "name": "Rathburn Rd at Kipling Ave",
-      "location": {
-        "latitude": 43.659984,
-        "longitude": -79.543032
-      }
+      "station_id": "ttc-stop-1487"
     },
     {
       "id": "6010",
-      "name": "Rathburn Rd at Kipling Ave West Side",
-      "location": {
-        "latitude": 43.659829,
-        "longitude": -79.54369
-      }
+      "station_id": "ttc-stop-6010"
     },
     {
       "id": "1489",
-      "name": "Rathburn Rd at Lloyd Manor Rd West Side",
-      "location": {
-        "latitude": 43.658947,
-        "longitude": -79.547446
-      }
+      "station_id": "ttc-stop-1489"
     },
     {
       "id": "1496",
-      "name": "Rathburn Rd at Ravenscrest Dr",
-      "location": {
-        "latitude": 43.658494,
-        "longitude": -79.549408
-      }
+      "station_id": "ttc-stop-1496"
     },
     {
       "id": "13134",
-      "name": "Rathburn Rd at Martin Grove Rd",
-      "location": {
-        "latitude": 43.657072,
-        "longitude": -79.555617
-      }
+      "station_id": "ttc-stop-13134"
     },
     {
       "id": "15894",
-      "name": "Rathburn Rd at Walkway to Merrygale Crescent",
-      "location": {
-        "latitude": 43.656197,
-        "longitude": -79.559387
-      }
+      "station_id": "ttc-stop-15894"
     },
     {
       "id": "1473",
-      "name": "Rathburn Rd at The East Mall West Side",
-      "location": {
-        "latitude": 43.654977,
-        "longitude": -79.564857
-      }
+      "station_id": "ttc-stop-1473"
     },
     {
       "id": "1505",
-      "name": "Rathburn Rd at The West Mall",
-      "location": {
-        "latitude": 43.653248,
-        "longitude": -79.572307
-      }
+      "station_id": "ttc-stop-1505"
     },
     {
       "id": "15541",
-      "name": "480 Rathburn Rd",
-      "location": {
-        "latitude": 43.652398,
-        "longitude": -79.575634
-      }
+      "station_id": "ttc-stop-15541"
     },
     {
       "id": "1498",
-      "name": "Rathburn Rd at Renforth Dr West Side",
-      "location": {
-        "latitude": 43.651448,
-        "longitude": -79.579936
-      }
+      "station_id": "ttc-stop-1498"
     },
     {
       "id": "1501",
-      "name": "580 Rathburn Rd - Seneca School",
-      "location": {
-        "latitude": 43.650674,
-        "longitude": -79.581797
-      }
+      "station_id": "ttc-stop-1501"
     },
     {
       "id": "1477",
-      "name": "590 Rathburn Rd",
-      "location": {
-        "latitude": 43.649652,
-        "longitude": -79.583489
-      }
+      "station_id": "ttc-stop-1477"
     },
     {
       "id": "1475",
-      "name": "Rathburn Rd at Elmcrest Rd",
-      "location": {
-        "latitude": 43.647665,
-        "longitude": -79.586672
-      }
+      "station_id": "ttc-stop-1475"
     },
     {
       "id": "1494",
-      "name": "Mill Rd at Rathburn Rd Loop",
-      "location": {
-        "latitude": 43.645355,
-        "longitude": -79.590085
-      }
+      "station_id": "ttc-stop-1494"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-48:vehicle-01",
       "current_station": "15",
       "next_station": "19",
-      "value": 0.707,
+      "value": 0.669,
       "direction": "to Mill Rd"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-48:vehicle-02",
       "current_station": "1494",
       "next_station": "1475",
       "value": 0.0,
       "direction": "to Royal York Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-48:vehicle-03",
       "current_station": "19",
       "next_station": "15",
-      "value": 0.293,
+      "value": 0.331,
       "direction": "to Royal York Station"
     }
   ]

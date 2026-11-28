@@ -9,663 +9,379 @@
   "stops": [
     {
       "id": "15557",
-      "name": "Rougeside Promenade at Uptown Dr",
-      "location": {
-        "latitude": 43.856324,
-        "longitude": -79.324977
-      }
+      "station_id": "ttc-stop-15557"
     },
     {
       "id": "15558",
-      "name": "Uptown Dr at Highway 7",
-      "location": {
-        "latitude": 43.8574,
-        "longitude": -79.32581
-      }
+      "station_id": "ttc-stop-15558"
     },
     {
       "id": "15556",
-      "name": "Highway 7 at Birchmount Rd",
-      "location": {
-        "latitude": 43.857688,
-        "longitude": -79.324653
-      }
+      "station_id": "ttc-stop-15556"
     },
     {
       "id": "15559",
-      "name": "Birchmount Rd at Rougeside Promenade",
-      "location": {
-        "latitude": 43.856419,
-        "longitude": -79.324148
-      }
+      "station_id": "ttc-stop-15559"
     },
     {
       "id": "15417",
-      "name": "Birchmount Rd at Rougeside Promenade South Side",
-      "location": {
-        "latitude": 43.855767,
-        "longitude": -79.324092
-      }
+      "station_id": "ttc-stop-15417"
     },
     {
       "id": "15418",
-      "name": "Birchmount Rd at Verdale Crossing",
-      "location": {
-        "latitude": 43.852091,
-        "longitude": -79.325465
-      }
+      "station_id": "ttc-stop-15418"
     },
     {
       "id": "15419",
-      "name": "Birchmount Rd at Enterprise Blvd",
-      "location": {
-        "latitude": 43.849554,
-        "longitude": -79.325046
-      }
+      "station_id": "ttc-stop-15419"
     },
     {
       "id": "16629",
-      "name": "Birchmount Rd at Aviva Way",
-      "location": {
-        "latitude": 43.848358,
-        "longitude": -79.324457
-      }
+      "station_id": "ttc-stop-16629"
     },
     {
       "id": "15420",
-      "name": "Birchmount Rd at Royal Crest Crt",
-      "location": {
-        "latitude": 43.842307,
-        "longitude": -79.321578
-      }
+      "station_id": "ttc-stop-15420"
     },
     {
       "id": "415",
-      "name": "Birchmount Rd at 14th Ave South Side",
-      "location": {
-        "latitude": 43.839298,
-        "longitude": -79.320309
-      }
+      "station_id": "ttc-stop-415"
     },
     {
       "id": "15806",
-      "name": "Birchmount Rd at McNabb St",
-      "location": {
-        "latitude": 43.837105,
-        "longitude": -79.319634
-      }
+      "station_id": "ttc-stop-15806"
     },
     {
       "id": "15807",
-      "name": "Birchmount Rd at McNabb St South Side",
-      "location": {
-        "latitude": 43.834783,
-        "longitude": -79.319487
-      }
+      "station_id": "ttc-stop-15807"
     },
     {
       "id": "401",
-      "name": "Birchmount Rd at Denison St",
-      "location": {
-        "latitude": 43.832967,
-        "longitude": -79.318991
-      }
+      "station_id": "ttc-stop-401"
     },
     {
       "id": "410",
-      "name": "Birchmount Rd at Ferguson Gate",
-      "location": {
-        "latitude": 43.829894,
-        "longitude": -79.317913
-      }
+      "station_id": "ttc-stop-410"
     },
     {
       "id": "9172",
-      "name": "Birchmount Rd at Risebrough Circt (North)",
-      "location": {
-        "latitude": 43.826823,
-        "longitude": -79.317703
-      }
+      "station_id": "ttc-stop-9172"
     },
     {
       "id": "9173",
-      "name": "Birchmount Rd at Risebrough Circt (South)",
-      "location": {
-        "latitude": 43.824208,
-        "longitude": -79.318211
-      }
+      "station_id": "ttc-stop-9173"
     },
     {
       "id": "456",
-      "name": "Birchmount Rd at Steeles Ave East",
-      "location": {
-        "latitude": 43.821616,
-        "longitude": -79.317153
-      }
+      "station_id": "ttc-stop-456"
     },
     {
       "id": "9720",
-      "name": "Birchmount Rd at Steeles Ave South Side",
-      "location": {
-        "latitude": 43.820861,
-        "longitude": -79.316825
-      }
+      "station_id": "ttc-stop-9720"
     },
     {
       "id": "458",
-      "name": "Birchmount Rd at Walkway to River Grove Dr",
-      "location": {
-        "latitude": 43.818466,
-        "longitude": -79.315655
-      }
+      "station_id": "ttc-stop-458"
     },
     {
       "id": "469",
-      "name": "Birchmount Rd at Wintermute Blvd",
-      "location": {
-        "latitude": 43.816283,
-        "longitude": -79.314742
-      }
+      "station_id": "ttc-stop-469"
     },
     {
       "id": "466",
-      "name": "Birchmount Rd at Walkway to Ambercroft Blvd",
-      "location": {
-        "latitude": 43.813872,
-        "longitude": -79.313644
-      }
+      "station_id": "ttc-stop-466"
     },
     {
       "id": "418",
-      "name": "Birchmount Rd at Fundy Bay Blvd",
-      "location": {
-        "latitude": 43.810951,
-        "longitude": -79.312305
-      }
+      "station_id": "ttc-stop-418"
     },
     {
       "id": "434",
-      "name": "Birchmount Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.808754,
-        "longitude": -79.311362
-      }
+      "station_id": "ttc-stop-434"
     },
     {
       "id": "454",
-      "name": "Birchmount Rd at Staley Ter",
-      "location": {
-        "latitude": 43.807046,
-        "longitude": -79.310572
-      }
+      "station_id": "ttc-stop-454"
     },
     {
       "id": "9748",
-      "name": "3030 Birchmount Rd - Scarborough Health Network Birchmount Hospital",
-      "location": {
-        "latitude": 43.802862,
-        "longitude": -79.308625
-      }
+      "station_id": "ttc-stop-9748"
     },
     {
       "id": "428",
-      "name": "Birchmount Rd at L'Amoreaux Dr",
-      "location": {
-        "latitude": 43.800672,
-        "longitude": -79.307267
-      }
+      "station_id": "ttc-stop-428"
     },
     {
       "id": "1740",
-      "name": "Birchmount Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.799148,
-        "longitude": -79.306217
-      }
+      "station_id": "ttc-stop-1740"
     },
     {
       "id": "459",
-      "name": "Birchmount Rd at Timberbank Blvd",
-      "location": {
-        "latitude": 43.797215,
-        "longitude": -79.305331
-      }
+      "station_id": "ttc-stop-459"
     },
     {
       "id": "392",
-      "name": "Birchmount Rd at Chaldean St",
-      "location": {
-        "latitude": 43.793417,
-        "longitude": -79.303706
-      }
+      "station_id": "ttc-stop-392"
     },
     {
       "id": "426",
-      "name": "Birchmount Rd at Huntingwood Dr",
-      "location": {
-        "latitude": 43.790601,
-        "longitude": -79.302489
-      }
+      "station_id": "ttc-stop-426"
     },
     {
       "id": "431",
-      "name": "2450 Birchmount Rd - Stephen Leacock Collegiate",
-      "location": {
-        "latitude": 43.786076,
-        "longitude": -79.300578
-      }
+      "station_id": "ttc-stop-431"
     },
     {
       "id": "378",
-      "name": "Birchmount Rd at Bay Mills Blvd",
-      "location": {
-        "latitude": 43.783702,
-        "longitude": -79.299549
-      }
+      "station_id": "ttc-stop-378"
     },
     {
       "id": "449",
-      "name": "Birchmount Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.781222,
-        "longitude": -79.298411
-      }
+      "station_id": "ttc-stop-449"
     },
     {
       "id": "391",
-      "name": "Birchmount Rd at Cass Ave",
-      "location": {
-        "latitude": 43.779043,
-        "longitude": -79.297223
-      }
+      "station_id": "ttc-stop-391"
     },
     {
       "id": "389",
-      "name": "Birchmount Rd at Carncastle Gate",
-      "location": {
-        "latitude": 43.777111,
-        "longitude": -79.296393
-      }
+      "station_id": "ttc-stop-389"
     },
     {
       "id": "447",
-      "name": "Birchmount Rd at Scarden Ave",
-      "location": {
-        "latitude": 43.774297,
-        "longitude": -79.295184
-      }
+      "station_id": "ttc-stop-447"
     },
     {
       "id": "446",
-      "name": "Birchmount Rd at Rolark Dr",
-      "location": {
-        "latitude": 43.767899,
-        "longitude": -79.292518
-      }
+      "station_id": "ttc-stop-446"
     },
     {
       "id": "377",
-      "name": "1792 Birchmount Rd",
-      "location": {
-        "latitude": 43.765388,
-        "longitude": -79.291431
-      }
+      "station_id": "ttc-stop-377"
     },
     {
       "id": "407",
-      "name": "Birchmount Rd at Ellesmere Rd",
-      "location": {
-        "latitude": 43.763616,
-        "longitude": -79.291569
-      }
+      "station_id": "ttc-stop-407"
     },
     {
       "id": "387",
-      "name": "Birchmount Rd at Canadian Rd",
-      "location": {
-        "latitude": 43.761471,
-        "longitude": -79.290724
-      }
+      "station_id": "ttc-stop-387"
     },
     {
       "id": "16721",
-      "name": "Birchmount Rd at Burcana Rd South Side",
-      "location": {
-        "latitude": 43.75869,
-        "longitude": -79.289539
-      }
+      "station_id": "ttc-stop-16721"
     },
     {
       "id": "409",
-      "name": "Birchmount Rd at Exford Dr",
-      "location": {
-        "latitude": 43.755068,
-        "longitude": -79.288083
-      }
+      "station_id": "ttc-stop-409"
     },
     {
       "id": "436",
-      "name": "Birchmount Rd at Merryfield Dr",
-      "location": {
-        "latitude": 43.752111,
-        "longitude": -79.286846
-      }
+      "station_id": "ttc-stop-436"
     },
     {
       "id": "421",
-      "name": "1360 Birchmount Rd",
-      "location": {
-        "latitude": 43.749748,
-        "longitude": -79.285884
-      }
+      "station_id": "ttc-stop-421"
     },
     {
       "id": "430",
-      "name": "Birchmount Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.747757,
-        "longitude": -79.285096
-      }
+      "station_id": "ttc-stop-430"
     },
     {
       "id": "437",
-      "name": "Birchmount Rd at Modern Rd",
-      "location": {
-        "latitude": 43.744265,
-        "longitude": -79.283661
-      }
+      "station_id": "ttc-stop-437"
     },
     {
       "id": "414",
-      "name": "Birchmount Rd at Flora Dr",
-      "location": {
-        "latitude": 43.742233,
-        "longitude": -79.28283
-      }
+      "station_id": "ttc-stop-414"
     },
     {
       "id": "398",
-      "name": "Birchmount Rd at Crouse Rd",
-      "location": {
-        "latitude": 43.740861,
-        "longitude": -79.282287
-      }
+      "station_id": "ttc-stop-398"
     },
     {
       "id": "442",
-      "name": "Birchmount Rd at Ranstone Gardens",
-      "location": {
-        "latitude": 43.738819,
-        "longitude": -79.281447
-      }
+      "station_id": "ttc-stop-442"
     },
     {
       "id": "376",
-      "name": "1120 Birchmount Rd",
-      "location": {
-        "latitude": 43.736931,
-        "longitude": -79.280673
-      }
+      "station_id": "ttc-stop-376"
     },
     {
       "id": "380",
-      "name": "Birchmount Rd at Bertrand Ave",
-      "location": {
-        "latitude": 43.735389,
-        "longitude": -79.280047
-      }
+      "station_id": "ttc-stop-380"
     },
     {
       "id": "374",
-      "name": "Birchmount Rd at Ashtonbee Rd",
-      "location": {
-        "latitude": 43.733018,
-        "longitude": -79.279087
-      }
+      "station_id": "ttc-stop-374"
     },
     {
       "id": "404",
-      "name": "Birchmount Rd at Eglinton Ave East",
-      "location": {
-        "latitude": 43.730225,
-        "longitude": -79.278075
-      }
+      "station_id": "ttc-stop-404"
     },
     {
       "id": "383",
-      "name": "Birchmount Rd at Bonniewood Rd South Side",
-      "location": {
-        "latitude": 43.72737,
-        "longitude": -79.277056
-      }
+      "station_id": "ttc-stop-383"
     },
     {
       "id": "393",
-      "name": "Birchmount Rd at Chelwood Rd",
-      "location": {
-        "latitude": 43.725505,
-        "longitude": -79.27619
-      }
+      "station_id": "ttc-stop-393"
     },
     {
       "id": "396",
-      "name": "Birchmount Rd at Comstock Rd",
-      "location": {
-        "latitude": 43.723821,
-        "longitude": -79.275484
-      }
+      "station_id": "ttc-stop-396"
     },
     {
       "id": "416",
-      "name": "Birchmount Rd at Foxridge Dr South Side",
-      "location": {
-        "latitude": 43.721543,
-        "longitude": -79.274496
-      }
+      "station_id": "ttc-stop-416"
     },
     {
       "id": "15652",
-      "name": "Birchmount Rd at Anaconda Ave",
-      "location": {
-        "latitude": 43.718676,
-        "longitude": -79.273241
-      }
+      "station_id": "ttc-stop-15652"
     },
     {
       "id": "7560",
-      "name": "Birchmount Rd at St Clair Ave East South Side",
-      "location": {
-        "latitude": 43.713521,
-        "longitude": -79.270951
-      }
+      "station_id": "ttc-stop-7560"
     },
     {
       "id": "7562",
-      "name": "Birchmount Rd at Zenith Dr",
-      "location": {
-        "latitude": 43.711213,
-        "longitude": -79.269937
-      }
+      "station_id": "ttc-stop-7562"
     },
     {
       "id": "14142",
-      "name": "Birchmount Rd at Newlands Ave",
-      "location": {
-        "latitude": 43.710031,
-        "longitude": -79.269463
-      }
+      "station_id": "ttc-stop-14142"
     },
     {
       "id": "7548",
-      "name": "Birchmount Rd at Danforth Rd",
-      "location": {
-        "latitude": 43.707213,
-        "longitude": -79.26833
-      }
+      "station_id": "ttc-stop-7548"
     },
     {
       "id": "16794",
-      "name": "Danforth Rd at Pilkington Dr",
-      "location": {
-        "latitude": 43.704584,
-        "longitude": -79.269724
-      }
+      "station_id": "ttc-stop-16794"
     },
     {
       "id": "16795",
-      "name": "Danforth Rd at Seminoff St",
-      "location": {
-        "latitude": 43.702918,
-        "longitude": -79.270835
-      }
+      "station_id": "ttc-stop-16795"
     },
     {
       "id": "1853",
-      "name": "Danforth Rd at Mack Ave",
-      "location": {
-        "latitude": 43.700261,
-        "longitude": -79.272824
-      }
+      "station_id": "ttc-stop-1853"
     },
     {
       "id": "1625",
-      "name": "Warden Ave at Mack Ave",
-      "location": {
-        "latitude": 43.700133,
-        "longitude": -79.275932
-      }
+      "station_id": "ttc-stop-1625"
     },
     {
       "id": "1622",
-      "name": "Warden Ave at Cataraqui Cres",
-      "location": {
-        "latitude": 43.702311,
-        "longitude": -79.276824
-      }
+      "station_id": "ttc-stop-1622"
     },
     {
       "id": "15013",
-      "name": "Warden Ave at Firvalley Crt",
-      "location": {
-        "latitude": 43.703967,
-        "longitude": -79.277518
-      }
+      "station_id": "ttc-stop-3160"
     },
     {
       "id": "1626",
-      "name": "673 Warden Ave",
-      "location": {
-        "latitude": 43.705637,
-        "longitude": -79.278232
-      }
+      "station_id": "ttc-stop-1626"
     },
     {
       "id": "1621",
-      "name": "689 Warden Ave",
-      "location": {
-        "latitude": 43.707412,
-        "longitude": -79.278973
-      }
+      "station_id": "ttc-stop-1621"
     },
     {
       "id": "16641",
-      "name": "Warden Station",
-      "location": {
-        "latitude": 43.710346,
-        "longitude": -79.280206
-      }
+      "station_id": "ttc-station-warden"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-17:vehicle-01",
       "current_station": "16629",
       "next_station": "15420",
-      "value": 0.33,
+      "value": 0.336,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-17:vehicle-02",
       "current_station": "9720",
       "next_station": "458",
-      "value": 0.56,
+      "value": 0.605,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-17:vehicle-03",
       "current_station": "392",
       "next_station": "426",
-      "value": 0.006,
+      "value": 0.07,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-17:vehicle-04",
       "current_station": "446",
       "next_station": "377",
-      "value": 0.343,
+      "value": 0.444,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-17:vehicle-05",
       "current_station": "398",
       "next_station": "442",
-      "value": 0.201,
+      "value": 0.362,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-17:vehicle-06",
       "current_station": "15652",
       "next_station": "7560",
-      "value": 0.915,
+      "value": 0.992,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-17:vehicle-07",
       "current_station": "16641",
       "next_station": "1621",
       "value": 0.0,
       "direction": "to Rougeside Promenade at Uptown Dr"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-17:vehicle-08",
       "current_station": "7560",
       "next_station": "15652",
-      "value": 0.085,
+      "value": 0.008,
       "direction": "to Rougeside Promenade at Uptown Dr"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-17:vehicle-09",
       "current_station": "442",
       "next_station": "398",
-      "value": 0.799,
+      "value": 0.638,
       "direction": "to Rougeside Promenade at Uptown Dr"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-17:vehicle-10",
       "current_station": "377",
       "next_station": "446",
-      "value": 0.657,
+      "value": 0.556,
       "direction": "to Rougeside Promenade at Uptown Dr"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-17:vehicle-11",
       "current_station": "426",
       "next_station": "392",
-      "value": 0.994,
+      "value": 0.93,
       "direction": "to Rougeside Promenade at Uptown Dr"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-17:vehicle-12",
       "current_station": "458",
       "next_station": "9720",
-      "value": 0.44,
+      "value": 0.395,
       "direction": "to Rougeside Promenade at Uptown Dr"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-17:vehicle-13",
       "current_station": "15420",
       "next_station": "16629",
-      "value": 0.67,
+      "value": 0.664,
       "direction": "to Rougeside Promenade at Uptown Dr"
     }
   ]

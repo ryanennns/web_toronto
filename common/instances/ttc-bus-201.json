@@ -9,31 +9,23 @@
   "stops": [
     {
       "id": "kennedy-station",
-      "name": "Kennedy Station",
-      "location": {
-        "latitude": 43.732502,
-        "longitude": -79.263315
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "bluffers-park",
-      "name": "Bluffer's Park",
-      "location": {
-        "latitude": 43.7080632,
-        "longitude": -79.2394322
-      }
+      "station_id": "ttc-stop-bluffers-park"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-201:vehicle-01",
       "current_station": "kennedy-station",
       "next_station": "bluffers-park",
       "value": 0.42,
       "direction": "to Bluffer's Park"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-201:vehicle-02",
       "current_station": "bluffers-park",
       "next_station": "kennedy-station",
       "value": 0.08,

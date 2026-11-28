@@ -9,399 +9,219 @@
   "stops": [
     {
       "id": "14732",
-      "name": "Lawrence West Station",
-      "location": {
-        "latitude": 43.715629,
-        "longitude": -79.443912
-      }
+      "station_id": "ttc-station-lawrence-west"
     },
     {
       "id": "5390",
-      "name": "Lawrence Ave West at Marlee Ave West Side",
-      "location": {
-        "latitude": 43.715591,
-        "longitude": -79.447093
-      }
+      "station_id": "ttc-stop-5390"
     },
     {
       "id": "5344",
-      "name": "Lawrence Ave West at Bolingbroke Rd",
-      "location": {
-        "latitude": 43.715134,
-        "longitude": -79.449301
-      }
+      "station_id": "ttc-stop-5343"
     },
     {
       "id": "5354",
-      "name": "Lawrence Ave West at Via Bagnato",
-      "location": {
-        "latitude": 43.71448,
-        "longitude": -79.452245
-      }
+      "station_id": "ttc-stop-5354"
     },
     {
       "id": "5361",
-      "name": "Lawrence Ave West at Dufferin St",
-      "location": {
-        "latitude": 43.714223,
-        "longitude": -79.454377
-      }
+      "station_id": "ttc-stop-5360"
     },
     {
       "id": "5334",
-      "name": "Lawrence Ave West at Apex Rd",
-      "location": {
-        "latitude": 43.713417,
-        "longitude": -79.458406
-      }
+      "station_id": "ttc-stop-5334"
     },
     {
       "id": "5364",
-      "name": "Lawrence Ave West at Dufflaw Rd",
-      "location": {
-        "latitude": 43.712892,
-        "longitude": -79.460753
-      }
+      "station_id": "ttc-stop-5363"
     },
     {
       "id": "5404",
-      "name": "Lawrence Ave West at Sage Ave",
-      "location": {
-        "latitude": 43.712379,
-        "longitude": -79.463057
-      }
+      "station_id": "ttc-stop-5403"
     },
     {
       "id": "5351",
-      "name": "Lawrence Ave West at Caledonia Rd West Side",
-      "location": {
-        "latitude": 43.711463,
-        "longitude": -79.467181
-      }
+      "station_id": "ttc-stop-5351"
     },
     {
       "id": "9864",
-      "name": "Benton Rd at Lawrence Ave West South Side",
-      "location": {
-        "latitude": 43.709849,
-        "longitude": -79.471761
-      }
+      "station_id": "ttc-stop-9864"
     },
     {
       "id": "9865",
-      "name": "Benton Rd at Colville Rd",
-      "location": {
-        "latitude": 43.707841,
-        "longitude": -79.470907
-      }
+      "station_id": "ttc-stop-9865"
     },
     {
       "id": "9866",
-      "name": "Sheffield St at Hafis Rd",
-      "location": {
-        "latitude": 43.706257,
-        "longitude": -79.47105
-      }
+      "station_id": "ttc-stop-9866"
     },
     {
       "id": "9867",
-      "name": "Sheffield St at Densley Ave South Side",
-      "location": {
-        "latitude": 43.704666,
-        "longitude": -79.470556
-      }
+      "station_id": "ttc-stop-9867"
     },
     {
       "id": "9868",
-      "name": "2 Sheffield St",
-      "location": {
-        "latitude": 43.703371,
-        "longitude": -79.470059
-      }
+      "station_id": "ttc-stop-9868"
     },
     {
       "id": "9869",
-      "name": "Ingram Dr at Kincort St",
-      "location": {
-        "latitude": 43.700822,
-        "longitude": -79.469969
-      }
+      "station_id": "ttc-stop-9869"
     },
     {
       "id": "9870",
-      "name": "28 Ingram Dr",
-      "location": {
-        "latitude": 43.699998,
-        "longitude": -79.473545
-      }
+      "station_id": "ttc-stop-9870"
     },
     {
       "id": "5114",
-      "name": "Gulliver Rd at Keele St West Side",
-      "location": {
-        "latitude": 43.699213,
-        "longitude": -79.476584
-      }
+      "station_id": "ttc-stop-5114"
     },
     {
       "id": "16652",
-      "name": "Gulliver Rd at Comay Rd",
-      "location": {
-        "latitude": 43.6988,
-        "longitude": -79.478538
-      }
+      "station_id": "ttc-stop-16652"
     },
     {
       "id": "5112",
-      "name": "Gulliver Rd at Culford Rd",
-      "location": {
-        "latitude": 43.697844,
-        "longitude": -79.483727
-      }
+      "station_id": "ttc-stop-5112"
     },
     {
       "id": "4923",
-      "name": "Culford Rd at Flamborough Dr",
-      "location": {
-        "latitude": 43.699794,
-        "longitude": -79.484354
-      }
+      "station_id": "ttc-stop-4923"
     },
     {
       "id": "4927",
-      "name": "Culford Rd at Harrow Dr",
-      "location": {
-        "latitude": 43.701344,
-        "longitude": -79.485051
-      }
+      "station_id": "ttc-stop-4927"
     },
     {
       "id": "4924",
-      "name": "Culford Rd at George Anderson Dr",
-      "location": {
-        "latitude": 43.703148,
-        "longitude": -79.486494
-      }
+      "station_id": "ttc-stop-4924"
     },
     {
       "id": "9984",
-      "name": "Opposite 150 Culford Rd",
-      "location": {
-        "latitude": 43.705192,
-        "longitude": -79.487119
-      }
+      "station_id": "ttc-stop-9984"
     },
     {
       "id": "4928",
-      "name": "Culford Rd at Lawrence Ave West",
-      "location": {
-        "latitude": 43.706222,
-        "longitude": -79.487509
-      }
+      "station_id": "ttc-stop-4928"
     },
     {
       "id": "4929",
-      "name": "Culford Rd at Lawrence Ave West North Side",
-      "location": {
-        "latitude": 43.706888,
-        "longitude": -79.487765
-      }
+      "station_id": "ttc-stop-4929"
     },
     {
       "id": "4933",
-      "name": "Culford Rd at Valencia Cres",
-      "location": {
-        "latitude": 43.708185,
-        "longitude": -79.488379
-      }
+      "station_id": "ttc-stop-4933"
     },
     {
       "id": "4925",
-      "name": "Culford Rd at Gracefield Ave",
-      "location": {
-        "latitude": 43.709789,
-        "longitude": -79.489355
-      }
+      "station_id": "ttc-stop-4925"
     },
     {
       "id": "4931",
-      "name": "Culford Rd at Maple Leaf Dr",
-      "location": {
-        "latitude": 43.712034,
-        "longitude": -79.48988
-      }
+      "station_id": "ttc-stop-4931"
     },
     {
       "id": "5540",
-      "name": "Maple Leaf Dr at Veerland Dr West Side",
-      "location": {
-        "latitude": 43.711946,
-        "longitude": -79.492171
-      }
+      "station_id": "ttc-stop-5540"
     },
     {
       "id": "5543",
-      "name": "Maple Leaf Dr at Bourdon Ave",
-      "location": {
-        "latitude": 43.711288,
-        "longitude": -79.495864
-      }
+      "station_id": "ttc-stop-5543"
     },
     {
       "id": "5546",
-      "name": "Maple Leaf Dr at Liscombe Rd",
-      "location": {
-        "latitude": 43.7108,
-        "longitude": -79.498067
-      }
+      "station_id": "ttc-stop-5546"
     },
     {
       "id": "5548",
-      "name": "Maple Leaf Dr at Stella St",
-      "location": {
-        "latitude": 43.710329,
-        "longitude": -79.500126
-      }
+      "station_id": "ttc-stop-5548"
     },
     {
       "id": "11517",
-      "name": "Maple Leaf Dr at Opp Roadway to 290-300 Queens Dr Apartments",
-      "location": {
-        "latitude": 43.709813,
-        "longitude": -79.502456
-      }
+      "station_id": "ttc-stop-11517"
     },
     {
       "id": "5545",
-      "name": "Maple Leaf Dr at Jane St",
-      "location": {
-        "latitude": 43.709365,
-        "longitude": -79.505335
-      }
+      "station_id": "ttc-stop-5545"
     },
     {
       "id": "4886",
-      "name": "Church St at Uphill Ave",
-      "location": {
-        "latitude": 43.708692,
-        "longitude": -79.508365
-      }
+      "station_id": "ttc-stop-4886"
     },
     {
       "id": "6150",
-      "name": "Uphill Ave at Woodward Ave",
-      "location": {
-        "latitude": 43.709411,
-        "longitude": -79.508797
-      }
+      "station_id": "ttc-stop-6150"
     },
     {
       "id": "5997",
-      "name": "Pelmo Cres at Longview Dr West Side",
-      "location": {
-        "latitude": 43.710964,
-        "longitude": -79.510853
-      }
+      "station_id": "ttc-stop-5997"
     },
     {
       "id": "5099",
-      "name": "Gary Dr at Dalbeattie Ave",
-      "location": {
-        "latitude": 43.712292,
-        "longitude": -79.513791
-      }
+      "station_id": "ttc-stop-5099"
     },
     {
       "id": "5103",
-      "name": "Gary Dr at Lockerbie Ave West Side",
-      "location": {
-        "latitude": 43.711641,
-        "longitude": -79.516592
-      }
+      "station_id": "ttc-stop-5103"
     },
     {
       "id": "5101",
-      "name": "Gary Dr at Langside Ave",
-      "location": {
-        "latitude": 43.711282,
-        "longitude": -79.518289
-      }
+      "station_id": "ttc-stop-5101"
     },
     {
       "id": "15049",
-      "name": "Gary Dr at Portage Ave",
-      "location": {
-        "latitude": 43.710643,
-        "longitude": -79.521041
-      }
+      "station_id": "ttc-stop-15049"
     },
     {
       "id": "5106",
-      "name": "Gary Dr at Wendell Ave West Side",
-      "location": {
-        "latitude": 43.709852,
-        "longitude": -79.524542
-      }
+      "station_id": "ttc-stop-5106"
     },
     {
       "id": "5109",
-      "name": "Gary Dr at Meadow Oak Pl West Side",
-      "location": {
-        "latitude": 43.70907,
-        "longitude": -79.527969
-      }
+      "station_id": "ttc-stop-5109"
     },
     {
       "id": "5871",
-      "name": "Opposite 35 Oak St",
-      "location": {
-        "latitude": 43.708598,
-        "longitude": -79.530044
-      }
+      "station_id": "ttc-stop-5871"
     },
     {
       "id": "5873",
-      "name": "Oak St at Weston Rd",
-      "location": {
-        "latitude": 43.708091,
-        "longitude": -79.532567
-      }
+      "station_id": "ttc-stop-5873"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "5351",
-      "next_station": "9864",
-      "value": 0.114,
+      "id": "ttc-bus-59:vehicle-01",
+      "current_station": "5404",
+      "next_station": "5351",
+      "value": 0.976,
       "direction": "to Weston Rd via Culford and Benton and Gary Dr"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "4925",
-      "next_station": "4931",
-      "value": 0.04,
+      "id": "ttc-bus-59:vehicle-02",
+      "current_station": "4933",
+      "next_station": "4925",
+      "value": 0.913,
       "direction": "to Weston Rd via Culford and Benton and Gary Dr"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-59:vehicle-03",
       "current_station": "5873",
       "next_station": "5871",
       "value": 0.0,
       "direction": "to Lawrence West Station"
     },
     {
-      "id": "vehicle-04",
-      "current_station": "4931",
-      "next_station": "4925",
-      "value": 0.96,
+      "id": "ttc-bus-59:vehicle-04",
+      "current_station": "4925",
+      "next_station": "4933",
+      "value": 0.087,
       "direction": "to Lawrence West Station"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "9864",
-      "next_station": "5351",
-      "value": 0.886,
+      "id": "ttc-bus-59:vehicle-05",
+      "current_station": "5351",
+      "next_station": "5404",
+      "value": 0.024,
       "direction": "to Lawrence West Station"
     }
   ]

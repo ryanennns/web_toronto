@@ -9,357 +9,205 @@
   "stops": [
     {
       "id": "15715",
-      "name": "Newcastle St at Windsor St - Mimico GO Station",
-      "location": {
-        "latitude": 43.617842,
-        "longitude": -79.497107
-      }
+      "station_id": "ttc-stop-15715"
     },
     {
       "id": "15718",
-      "name": "Manitoba St at Legion Rd",
-      "location": {
-        "latitude": 43.62449,
-        "longitude": -79.488878
-      }
+      "station_id": "ttc-stop-15718"
     },
     {
       "id": "10129",
-      "name": "88 Park Lawn Rd",
-      "location": {
-        "latitude": 43.624275,
-        "longitude": -79.48426
-      }
+      "station_id": "ttc-stop-10129"
     },
     {
       "id": "10130",
-      "name": "Park Lawn Rd at Lake Shore Blvd West",
-      "location": {
-        "latitude": 43.622987,
-        "longitude": -79.481651
-      }
+      "station_id": "ttc-stop-10130"
     },
     {
       "id": "10116",
-      "name": "Marine Parade Dr Loop at Lake Shore Blvd West",
-      "location": {
-        "latitude": 43.622551,
-        "longitude": -79.480911
-      }
+      "station_id": "ttc-stop-10116"
     },
     {
       "id": "14542",
-      "name": "Opposite 2155 Lake Shore Blvd West",
-      "location": {
-        "latitude": 43.625719,
-        "longitude": -79.479637
-      }
+      "station_id": "ttc-stop-14542"
     },
     {
       "id": "14543",
-      "name": "Lake Shore Blvd West at Brookers Lane",
-      "location": {
-        "latitude": 43.62699,
-        "longitude": -79.479017
-      }
+      "station_id": "ttc-stop-14543"
     },
     {
       "id": "14544",
-      "name": "Marine Parade Dr (East) at Lake Shore Blvd West",
-      "location": {
-        "latitude": 43.62998,
-        "longitude": -79.476401
-      }
+      "station_id": "ttc-stop-14544"
     },
     {
       "id": "14545",
-      "name": "58 Marine Parade Dr",
-      "location": {
-        "latitude": 43.626687,
-        "longitude": -79.476853
-      }
+      "station_id": "ttc-stop-14545"
     },
     {
       "id": "16403",
-      "name": "Marine Parade Dr at Silver Moon Dr",
-      "location": {
-        "latitude": 43.624651,
-        "longitude": -79.477619
-      }
+      "station_id": "ttc-stop-16403"
     },
     {
       "id": "14854",
-      "name": "Lake Shore Blvd West at Park Lawn Rd West Side",
-      "location": {
-        "latitude": 43.622623,
-        "longitude": -79.481673
-      }
+      "station_id": "ttc-stop-5196"
     },
     {
       "id": "14829",
-      "name": "Lake Shore Blvd West at Legion Rd",
-      "location": {
-        "latitude": 43.620357,
-        "longitude": -79.483841
-      }
+      "station_id": "ttc-stop-14829"
     },
     {
       "id": "14831",
-      "name": "Lake Shore Blvd West at Louisa St",
-      "location": {
-        "latitude": 43.618653,
-        "longitude": -79.486723
-      }
+      "station_id": "ttc-stop-5190"
     },
     {
       "id": "5174",
-      "name": "Lake Shore Blvd West at Burlington St",
-      "location": {
-        "latitude": 43.617446,
-        "longitude": -79.48738
-      }
+      "station_id": "ttc-stop-5174"
     },
     {
       "id": "5202",
-      "name": "Lake Shore Blvd West at Superior Ave",
-      "location": {
-        "latitude": 43.615096,
-        "longitude": -79.48869
-      }
+      "station_id": "ttc-stop-5202"
     },
     {
       "id": "11584",
-      "name": "Mimico Ave at Lake Shore Blvd West West Side",
-      "location": {
-        "latitude": 43.613708,
-        "longitude": -79.489947
-      }
+      "station_id": "ttc-stop-11584"
     },
     {
       "id": "11585",
-      "name": "Mimico Ave at Wheatfield Rd",
-      "location": {
-        "latitude": 43.613097,
-        "longitude": -79.492905
-      }
+      "station_id": "ttc-stop-11585"
     },
     {
       "id": "11586",
-      "name": "Mimico Ave at Royal York Rd",
-      "location": {
-        "latitude": 43.61236,
-        "longitude": -79.496407
-      }
+      "station_id": "ttc-stop-11586"
     },
     {
       "id": "6978",
-      "name": "Royal York Rd at Cavell Ave - Mimico GO Station",
-      "location": {
-        "latitude": 43.614961,
-        "longitude": -79.497737
-      }
+      "station_id": "ttc-stop-6978"
     },
     {
       "id": "7015",
-      "name": "Royal York Rd at Newcastle St",
-      "location": {
-        "latitude": 43.617438,
-        "longitude": -79.498765
-      }
+      "station_id": "ttc-stop-7015"
     },
     {
       "id": "16743",
-      "name": "Royal York Rd at Algoma St",
-      "location": {
-        "latitude": 43.620671,
-        "longitude": -79.500148
-      }
+      "station_id": "ttc-stop-16743"
     },
     {
       "id": "6987",
-      "name": "Royal York Rd at Dalesford Rd",
-      "location": {
-        "latitude": 43.624359,
-        "longitude": -79.501631
-      }
+      "station_id": "ttc-stop-6987"
     },
     {
       "id": "16831",
-      "name": "The Queensway at Taymall Ave",
-      "location": {
-        "latitude": 43.625513,
-        "longitude": -79.506777
-      }
+      "station_id": "ttc-stop-16831"
     },
     {
       "id": "10655",
-      "name": "The Queensway at Lady Bank Rd",
-      "location": {
-        "latitude": 43.624445,
-        "longitude": -79.511558
-      }
+      "station_id": "ttc-stop-10655"
     },
     {
       "id": "6895",
-      "name": "The Queensway at Islington Ave",
-      "location": {
-        "latitude": 43.62379,
-        "longitude": -79.51454
-      }
+      "station_id": "ttc-stop-6895"
     },
     {
       "id": "6918",
-      "name": "The Queensway at St Lawrence Ave",
-      "location": {
-        "latitude": 43.622815,
-        "longitude": -79.518873
-      }
+      "station_id": "ttc-stop-6918"
     },
     {
       "id": "6874",
-      "name": "The Queensway at Brawley Ave",
-      "location": {
-        "latitude": 43.622221,
-        "longitude": -79.521619
-      }
+      "station_id": "ttc-stop-6874"
     },
     {
       "id": "6883",
-      "name": "The Queensway at Culnan Ave",
-      "location": {
-        "latitude": 43.621659,
-        "longitude": -79.524124
-      }
+      "station_id": "ttc-stop-6883"
     },
     {
       "id": "6897",
-      "name": "The Queensway at Kipling Ave",
-      "location": {
-        "latitude": 43.621127,
-        "longitude": -79.526519
-      }
+      "station_id": "ttc-stop-6897"
     },
     {
       "id": "16245",
-      "name": "The Queensway at Algie Ave",
-      "location": {
-        "latitude": 43.618966,
-        "longitude": -79.536056
-      }
+      "station_id": "ttc-stop-16245"
     },
     {
       "id": "6872",
-      "name": "The Queensway at Atomic Ave",
-      "location": {
-        "latitude": 43.617927,
-        "longitude": -79.540721
-      }
+      "station_id": "ttc-stop-6872"
     },
     {
       "id": "6900",
-      "name": "1610 The Queensway",
-      "location": {
-        "latitude": 43.617112,
-        "longitude": -79.544131
-      }
+      "station_id": "ttc-stop-6900"
     },
     {
       "id": "6885",
-      "name": "The Queensway at The East Mall",
-      "location": {
-        "latitude": 43.616649,
-        "longitude": -79.546058
-      }
+      "station_id": "ttc-stop-6885"
     },
     {
       "id": "6904",
-      "name": "The Queensway at North Queen St",
-      "location": {
-        "latitude": 43.614416,
-        "longitude": -79.555907
-      }
+      "station_id": "ttc-stop-6904"
     },
     {
       "id": "9407",
-      "name": "1800 The Queensway",
-      "location": {
-        "latitude": 43.614118,
-        "longitude": -79.559383
-      }
+      "station_id": "ttc-stop-9407"
     },
     {
       "id": "11119",
-      "name": "The West Mall at The Queensway South Side",
-      "location": {
-        "latitude": 43.61175,
-        "longitude": -79.562334
-      }
+      "station_id": "ttc-stop-11119"
     },
     {
       "id": "1633",
-      "name": "The West Mall at Sherway Dr - Trillium Health Centre (South Stop)",
-      "location": {
-        "latitude": 43.609464,
-        "longitude": -79.560579
-      }
+      "station_id": "ttc-stop-1633"
     },
     {
       "id": "9108",
-      "name": "Sherway Gardens Rd at Sherway Gate Mall West Side",
-      "location": {
-        "latitude": 43.610024,
-        "longitude": -79.558228
-      }
+      "station_id": "ttc-stop-9108"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-80:vehicle-01",
       "current_station": "10116",
       "next_station": "14542",
-      "value": 0.231,
+      "value": 0.232,
       "direction": "to Sherway Gardens via Marine Parade and Mimico GO"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-80:vehicle-02",
       "current_station": "11585",
       "next_station": "11586",
-      "value": 0.929,
+      "value": 0.925,
       "direction": "to Sherway Gardens via Marine Parade and Mimico GO"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-80:vehicle-03",
       "current_station": "6897",
       "next_station": "16245",
-      "value": 0.057,
+      "value": 0.056,
       "direction": "to Sherway Gardens via Marine Parade and Mimico GO"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-80:vehicle-04",
       "current_station": "9108",
       "next_station": "1633",
       "value": 0.0,
       "direction": "to Newcastle St at Windsor St - Mimico GO Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-80:vehicle-05",
       "current_station": "16245",
       "next_station": "6897",
-      "value": 0.943,
+      "value": 0.944,
       "direction": "to Newcastle St at Windsor St - Mimico GO Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-80:vehicle-06",
       "current_station": "11586",
       "next_station": "11585",
-      "value": 0.071,
+      "value": 0.075,
       "direction": "to Newcastle St at Windsor St - Mimico GO Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-80:vehicle-07",
       "current_station": "14542",
       "next_station": "10116",
-      "value": 0.769,
+      "value": 0.768,
       "direction": "to Newcastle St at Windsor St - Mimico GO Station"
     }
   ]

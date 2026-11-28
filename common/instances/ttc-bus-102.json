@@ -9,804 +9,488 @@
   "stops": [
     {
       "id": "16898",
-      "name": "Warden Station",
-      "location": {
-        "latitude": 43.712541,
-        "longitude": -79.278521
-      }
+      "station_id": "ttc-station-warden"
     },
     {
       "id": "4629",
-      "name": "St Clair Ave East at Santamonica Blvd",
-      "location": {
-        "latitude": 43.712912,
-        "longitude": -79.276699
-      }
+      "station_id": "ttc-stop-4629"
     },
     {
       "id": "1559",
-      "name": "St Clair Ave East at Elfreda Blvd",
-      "location": {
-        "latitude": 43.713659,
-        "longitude": -79.273123
-      }
+      "station_id": "ttc-stop-1559"
     },
     {
       "id": "6103",
-      "name": "St Clair Ave East at Birchmount Rd East Side",
-      "location": {
-        "latitude": 43.714182,
-        "longitude": -79.270532
-      }
+      "station_id": "ttc-stop-6103"
     },
     {
       "id": "4628",
-      "name": "St Clair Ave East at North Woodrow Blvd",
-      "location": {
-        "latitude": 43.715113,
-        "longitude": -79.266834
-      }
+      "station_id": "ttc-stop-1571"
     },
     {
       "id": "1556",
-      "name": "St Clair Ave East at Cotton Ave",
-      "location": {
-        "latitude": 43.715853,
-        "longitude": -79.263794
-      }
+      "station_id": "ttc-stop-1556"
     },
     {
       "id": "1562",
-      "name": "St Clair Ave East at Kennedy Rd",
-      "location": {
-        "latitude": 43.716364,
-        "longitude": -79.261557
-      }
+      "station_id": "ttc-stop-1562"
     },
     {
       "id": "4623",
-      "name": "St Clair Ave East at Danforth Rd",
-      "location": {
-        "latitude": 43.71665,
-        "longitude": -79.260259
-      }
+      "station_id": "ttc-stop-4623"
     },
     {
       "id": "1566",
-      "name": "St Clair Ave East at Linden Ave - Scarborough GO Station",
-      "location": {
-        "latitude": 43.717393,
-        "longitude": -79.256113
-      }
+      "station_id": "ttc-stop-1566"
     },
     {
       "id": "1569",
-      "name": "St Clair Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.718543,
-        "longitude": -79.251592
-      }
+      "station_id": "ttc-stop-1569"
     },
     {
       "id": "1561",
-      "name": "St Clair Ave East at Gidley Rd",
-      "location": {
-        "latitude": 43.719424,
-        "longitude": -79.247666
-      }
+      "station_id": "ttc-stop-1561"
     },
     {
       "id": "1552",
-      "name": "St Clair Ave East at Andrew Ave",
-      "location": {
-        "latitude": 43.720079,
-        "longitude": -79.244714
-      }
+      "station_id": "ttc-stop-1552"
     },
     {
       "id": "4622",
-      "name": "St Clair Ave East at Brimley Rd",
-      "location": {
-        "latitude": 43.720746,
-        "longitude": -79.241603
-      }
+      "station_id": "ttc-stop-4622"
     },
     {
       "id": "4624",
-      "name": "St Clair Ave East at Fermoy Rd",
-      "location": {
-        "latitude": 43.72124,
-        "longitude": -79.239268
-      }
+      "station_id": "ttc-stop-1560"
     },
     {
       "id": "4626",
-      "name": "St Clair Ave East at Kingston Rd",
-      "location": {
-        "latitude": 43.721743,
-        "longitude": -79.23683
-      }
+      "station_id": "ttc-stop-4626"
     },
     {
       "id": "4247",
-      "name": "Kingston Rd at Neilson Ave",
-      "location": {
-        "latitude": 43.72337,
-        "longitude": -79.234227
-      }
+      "station_id": "ttc-stop-4247"
     },
     {
       "id": "4211",
-      "name": "Kingston Rd at Cathedral Bluffs Dr",
-      "location": {
-        "latitude": 43.724857,
-        "longitude": -79.232508
-      }
+      "station_id": "ttc-stop-4211"
     },
     {
       "id": "4223",
-      "name": "Kingston Rd at Fenwood Heights",
-      "location": {
-        "latitude": 43.727269,
-        "longitude": -79.229715
-      }
+      "station_id": "ttc-stop-4223"
     },
     {
       "id": "4241",
-      "name": "Kingston Rd at McNab Blvd East Side",
-      "location": {
-        "latitude": 43.728894,
-        "longitude": -79.227864
-      }
+      "station_id": "ttc-stop-4241"
     },
     {
       "id": "4253",
-      "name": "Kingston Rd at Pine Ridge Dr",
-      "location": {
-        "latitude": 43.730112,
-        "longitude": -79.226453
-      }
+      "station_id": "ttc-stop-4253"
     },
     {
       "id": "4258",
-      "name": "Kingston Rd at Ravine Dr",
-      "location": {
-        "latitude": 43.731626,
-        "longitude": -79.224812
-      }
+      "station_id": "ttc-stop-4258"
     },
     {
       "id": "4269",
-      "name": "Kingston Rd at Whitecap Blvd East Side",
-      "location": {
-        "latitude": 43.734323,
-        "longitude": -79.221794
-      }
+      "station_id": "ttc-stop-4269"
     },
     {
       "id": "4250",
-      "name": "Kingston Rd at Parkcrest Dr",
-      "location": {
-        "latitude": 43.73564,
-        "longitude": -79.220356
-      }
+      "station_id": "ttc-stop-4250"
     },
     {
       "id": "2860",
-      "name": "Markham Rd at Kingston Rd North Side",
-      "location": {
-        "latitude": 43.739442,
-        "longitude": -79.217165
-      }
+      "station_id": "ttc-stop-2860"
     },
     {
       "id": "2861",
-      "name": "Markham Rd at Markanna Dr",
-      "location": {
-        "latitude": 43.740623,
-        "longitude": -79.217674
-      }
+      "station_id": "ttc-stop-2861"
     },
     {
       "id": "4466",
-      "name": "Markham Rd at Eglinton Ave East",
-      "location": {
-        "latitude": 43.74298,
-        "longitude": -79.21863
-      }
+      "station_id": "ttc-stop-4466"
     },
     {
       "id": "5557",
-      "name": "Markham Rd at Cougar Crt",
-      "location": {
-        "latitude": 43.744964,
-        "longitude": -79.219554
-      }
+      "station_id": "ttc-stop-5557"
     },
     {
       "id": "5552",
-      "name": "Markham Rd at Blakemanor Blvd",
-      "location": {
-        "latitude": 43.750967,
-        "longitude": -79.22208
-      }
+      "station_id": "ttc-stop-5552"
     },
     {
       "id": "5584",
-      "name": "Markham Rd at Stevenwood Rd North Side",
-      "location": {
-        "latitude": 43.755949,
-        "longitude": -79.223981
-      }
+      "station_id": "ttc-stop-5584"
     },
     {
       "id": "5564",
-      "name": "Markham Rd at Greencrest Circt North Side",
-      "location": {
-        "latitude": 43.758172,
-        "longitude": -79.224634
-      }
+      "station_id": "ttc-stop-5564"
     },
     {
       "id": "5569",
-      "name": "Markham Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.759679,
-        "longitude": -79.225072
-      }
+      "station_id": "ttc-stop-5569"
     },
     {
       "id": "15535",
-      "name": "Markham Rd at Greenholm Circt",
-      "location": {
-        "latitude": 43.762077,
-        "longitude": -79.226054
-      }
+      "station_id": "ttc-stop-15535"
     },
     {
       "id": "5582",
-      "name": "Markham Rd at Scranton Rd",
-      "location": {
-        "latitude": 43.765086,
-        "longitude": -79.227226
-      }
+      "station_id": "ttc-stop-5582"
     },
     {
       "id": "5576",
-      "name": "Markham Rd at Painted Post Dr",
-      "location": {
-        "latitude": 43.767395,
-        "longitude": -79.228128
-      }
+      "station_id": "ttc-stop-5576"
     },
     {
       "id": "5554",
-      "name": "Markham Rd at Brimorton Dr",
-      "location": {
-        "latitude": 43.773367,
-        "longitude": -79.230476
-      }
+      "station_id": "ttc-stop-5554"
     },
     {
       "id": "5561",
-      "name": "Markham Rd at Ellesmere Rd",
-      "location": {
-        "latitude": 43.776283,
-        "longitude": -79.231507
-      }
+      "station_id": "ttc-stop-5561"
     },
     {
       "id": "5585",
-      "name": "Markham Rd at Tuxedo Crt",
-      "location": {
-        "latitude": 43.77944,
-        "longitude": -79.232752
-      }
+      "station_id": "ttc-stop-5585"
     },
     {
       "id": "5580",
-      "name": "Markham Rd at Progress Ave",
-      "location": {
-        "latitude": 43.781634,
-        "longitude": -79.233561
-      }
+      "station_id": "ttc-stop-5580"
     },
     {
       "id": "4468",
-      "name": "Markham Rd at Milner Ave",
-      "location": {
-        "latitude": 43.789364,
-        "longitude": -79.236737
-      }
+      "station_id": "ttc-stop-4468"
     },
     {
       "id": "4471",
-      "name": "Markham Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.793604,
-        "longitude": -79.238418
-      }
+      "station_id": "ttc-stop-4471"
     },
     {
       "id": "5588",
-      "name": "Markham Rd at Verne Cres North Side",
-      "location": {
-        "latitude": 43.79608,
-        "longitude": -79.239867
-      }
+      "station_id": "ttc-stop-5588"
     },
     {
       "id": "5573",
-      "name": "Markham Rd at McLevin Ave",
-      "location": {
-        "latitude": 43.798401,
-        "longitude": -79.24081
-      }
+      "station_id": "ttc-stop-5573"
     },
     {
       "id": "15855",
-      "name": "2201 Markham Rd",
-      "location": {
-        "latitude": 43.808298,
-        "longitude": -79.243613
-      }
+      "station_id": "ttc-stop-15855"
     },
     {
       "id": "13700",
-      "name": "2275 Markham Rd",
-      "location": {
-        "latitude": 43.810593,
-        "longitude": -79.242772
-      }
+      "station_id": "ttc-stop-13700"
     },
     {
       "id": "9333",
-      "name": "Markham Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.812817,
-        "longitude": -79.242767
-      }
+      "station_id": "ttc-stop-9333"
     },
     {
       "id": "12603",
-      "name": "Markham Rd at Nashdene Rd",
-      "location": {
-        "latitude": 43.820127,
-        "longitude": -79.245947
-      }
+      "station_id": "ttc-stop-10841"
     },
     {
       "id": "13629",
-      "name": "Markham Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.823823,
-        "longitude": -79.247559
-      }
+      "station_id": "ttc-stop-13629"
     },
     {
       "id": "13630",
-      "name": "Markham Rd at Turbina Ave",
-      "location": {
-        "latitude": 43.827124,
-        "longitude": -79.249028
-      }
+      "station_id": "ttc-stop-13630"
     },
     {
       "id": "13631",
-      "name": "Markham Rd at Passmore Ave",
-      "location": {
-        "latitude": 43.830357,
-        "longitude": -79.250385
-      }
+      "station_id": "ttc-stop-13631"
     },
     {
       "id": "14608",
-      "name": "Markham Rd at Select Ave",
-      "location": {
-        "latitude": 43.833243,
-        "longitude": -79.25076
-      }
+      "station_id": "ttc-stop-14608"
     },
     {
       "id": "13632",
-      "name": "Markham Rd at Steeles Ave East",
-      "location": {
-        "latitude": 43.836408,
-        "longitude": -79.250894
-      }
+      "station_id": "ttc-stop-13632"
     },
     {
       "id": "16574",
-      "name": "7075 Markham Rd",
-      "location": {
-        "latitude": 43.837999,
-        "longitude": -79.251101
-      }
+      "station_id": "ttc-stop-16574"
     },
     {
       "id": "13633",
-      "name": "Markham Rd at Elson St",
-      "location": {
-        "latitude": 43.840339,
-        "longitude": -79.251667
-      }
+      "station_id": "ttc-stop-13633"
     },
     {
       "id": "13634",
-      "name": "Markham Rd at Denison St",
-      "location": {
-        "latitude": 43.844258,
-        "longitude": -79.252597
-      }
+      "station_id": "ttc-stop-13634"
     },
     {
       "id": "13635",
-      "name": "Markham Rd at New Delhi Dr",
-      "location": {
-        "latitude": 43.847622,
-        "longitude": -79.253399
-      }
+      "station_id": "ttc-stop-13635"
     },
     {
       "id": "13636",
-      "name": "Markham Rd at Kirkham Dr",
-      "location": {
-        "latitude": 43.851046,
-        "longitude": -79.254243
-      }
+      "station_id": "ttc-stop-13636"
     },
     {
       "id": "14157",
-      "name": "7675 Markham Rd",
-      "location": {
-        "latitude": 43.853231,
-        "longitude": -79.254733
-      }
+      "station_id": "ttc-stop-14157"
     },
     {
       "id": "13637",
-      "name": "Markham Rd at 14th Ave",
-      "location": {
-        "latitude": 43.856591,
-        "longitude": -79.255581
-      }
+      "station_id": "ttc-stop-13637"
     },
     {
       "id": "13638",
-      "name": "Markham Rd at Walkway to Clandfield St",
-      "location": {
-        "latitude": 43.859253,
-        "longitude": -79.256305
-      }
+      "station_id": "ttc-stop-13638"
     },
     {
       "id": "13639",
-      "name": "Main St Markham South at James Scott Rd",
-      "location": {
-        "latitude": 43.866411,
-        "longitude": -79.257959
-      }
+      "station_id": "ttc-stop-13639"
     },
     {
       "id": "13640",
-      "name": "Main St Markham South at Highway 7",
-      "location": {
-        "latitude": 43.87375,
-        "longitude": -79.259621
-      }
+      "station_id": "ttc-stop-13640"
     },
     {
       "id": "13641",
-      "name": "Main St Markham North at Thomson Crt",
-      "location": {
-        "latitude": 43.874837,
-        "longitude": -79.259936
-      }
+      "station_id": "ttc-stop-13641"
     },
     {
       "id": "13642",
-      "name": "Main St Markham North at Robinson St",
-      "location": {
-        "latitude": 43.877739,
-        "longitude": -79.260689
-      }
+      "station_id": "ttc-stop-13642"
     },
     {
       "id": "13643",
-      "name": "Main St Markham North at Parkway Ave",
-      "location": {
-        "latitude": 43.881208,
-        "longitude": -79.261486
-      }
+      "station_id": "ttc-stop-13643"
     },
     {
       "id": "13644",
-      "name": "Main St Markham North at Ramona Blvd - Markham GO Station",
-      "location": {
-        "latitude": 43.882893,
-        "longitude": -79.261892
-      }
+      "station_id": "ttc-stop-13644"
     },
     {
       "id": "13645",
-      "name": "Main St Markham North at Springdale Ave",
-      "location": {
-        "latitude": 43.885657,
-        "longitude": -79.26252
-      }
+      "station_id": "ttc-stop-13645"
     },
     {
       "id": "13646",
-      "name": "Main St Markham North at 16th Ave",
-      "location": {
-        "latitude": 43.891827,
-        "longitude": -79.263892
-      }
+      "station_id": "ttc-stop-13646"
     },
     {
       "id": "13647",
-      "name": "9275 Markham Rd",
-      "location": {
-        "latitude": 43.893776,
-        "longitude": -79.264383
-      }
+      "station_id": "ttc-stop-13647"
     },
     {
       "id": "14324",
-      "name": "Markham Rd at Edward Jeffreys Ave",
-      "location": {
-        "latitude": 43.896004,
-        "longitude": -79.264866
-      }
+      "station_id": "ttc-stop-14324"
     },
     {
       "id": "14339",
-      "name": "Markham Rd at Bur Oak Ave - Mount Joy GO Station",
-      "location": {
-        "latitude": 43.900026,
-        "longitude": -79.265771
-      }
+      "station_id": "ttc-stop-14339"
     },
     {
       "id": "15670",
-      "name": "Opposite 9690 Markham Rd",
-      "location": {
-        "latitude": 43.902238,
-        "longitude": -79.266305
-      }
+      "station_id": "ttc-stop-15670"
     },
     {
       "id": "15391",
-      "name": "Castlemore Ave at Markham Rd West Side",
-      "location": {
-        "latitude": 43.904115,
-        "longitude": -79.269109
-      }
+      "station_id": "ttc-stop-15391"
     },
     {
       "id": "16281",
-      "name": "Castlemore Ave at Hammersly Blvd",
-      "location": {
-        "latitude": 43.90365,
-        "longitude": -79.270447
-      }
+      "station_id": "ttc-stop-16281"
     },
     {
       "id": "15392",
-      "name": "Castlemore Ave at Fred McLaren Blvd",
-      "location": {
-        "latitude": 43.902882,
-        "longitude": -79.272971
-      }
+      "station_id": "ttc-stop-15392"
     },
     {
       "id": "15393",
-      "name": "Castlemore Ave at Mingay Ave",
-      "location": {
-        "latitude": 43.901805,
-        "longitude": -79.276284
-      }
+      "station_id": "ttc-stop-15393"
     },
     {
       "id": "15394",
-      "name": "Mingay Ave at Fred McLaren Blvd",
-      "location": {
-        "latitude": 43.903786,
-        "longitude": -79.276762
-      }
+      "station_id": "ttc-stop-15394"
     },
     {
       "id": "15395",
-      "name": "Mingay Ave at Major Mackenzie Dr East",
-      "location": {
-        "latitude": 43.907142,
-        "longitude": -79.277864
-      }
+      "station_id": "ttc-stop-15395"
     },
     {
       "id": "15382",
-      "name": "Major Mackenzie Dr East at Ralph Chalmers Ave",
-      "location": {
-        "latitude": 43.908378,
-        "longitude": -79.273087
-      }
+      "station_id": "ttc-stop-15382"
     },
     {
       "id": "15381",
-      "name": "Major Mackenzie Dr East at Markham Rd",
-      "location": {
-        "latitude": 43.909707,
-        "longitude": -79.268583
-      }
+      "station_id": "ttc-stop-15381"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "4628",
-      "next_station": "1556",
-      "value": 0.551,
+      "id": "ttc-bus-102:vehicle-01",
+      "current_station": "6103",
+      "next_station": "4628",
+      "value": 0.908,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "4624",
-      "next_station": "4626",
-      "value": 0.353,
+      "id": "ttc-bus-102:vehicle-02",
+      "current_station": "4622",
+      "next_station": "4624",
+      "value": 0.658,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "4250",
-      "next_station": "2860",
-      "value": 0.159,
+      "id": "ttc-bus-102:vehicle-03",
+      "current_station": "4269",
+      "next_station": "4250",
+      "value": 0.816,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-102:vehicle-04",
       "current_station": "5552",
       "next_station": "5584",
-      "value": 0.856,
+      "value": 0.68,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-102:vehicle-05",
       "current_station": "5554",
       "next_station": "5561",
-      "value": 0.475,
+      "value": 0.21,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-06",
-      "current_station": "4471",
-      "next_station": "5588",
-      "value": 0.23,
+      "id": "ttc-bus-102:vehicle-06",
+      "current_station": "4468",
+      "next_station": "4471",
+      "value": 0.984,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-102:vehicle-07",
       "current_station": "9333",
       "next_station": "12603",
-      "value": 0.135,
+      "value": 0.057,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-102:vehicle-08",
       "current_station": "13631",
       "next_station": "14608",
-      "value": 0.992,
+      "value": 0.823,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-102:vehicle-09",
       "current_station": "13636",
       "next_station": "14157",
-      "value": 0.991,
+      "value": 0.819,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-102:vehicle-10",
       "current_station": "13639",
       "next_station": "13640",
-      "value": 0.917,
+      "value": 0.88,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-102:vehicle-11",
       "current_station": "13646",
       "next_station": "13647",
-      "value": 0.639,
+      "value": 0.556,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-102:vehicle-12",
       "current_station": "15394",
       "next_station": "15395",
-      "value": 0.145,
+      "value": 0.129,
       "direction": "to Major Mackenzie"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-102:vehicle-13",
       "current_station": "15395",
       "next_station": "15394",
-      "value": 0.855,
+      "value": 0.871,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-102:vehicle-14",
       "current_station": "13647",
       "next_station": "13646",
-      "value": 0.361,
+      "value": 0.444,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-102:vehicle-15",
       "current_station": "13640",
       "next_station": "13639",
-      "value": 0.083,
+      "value": 0.12,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-102:vehicle-16",
       "current_station": "14157",
       "next_station": "13636",
-      "value": 0.009,
+      "value": 0.181,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-102:vehicle-17",
       "current_station": "14608",
       "next_station": "13631",
-      "value": 0.008,
+      "value": 0.177,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-bus-102:vehicle-18",
       "current_station": "12603",
       "next_station": "9333",
-      "value": 0.865,
+      "value": 0.943,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-19",
-      "current_station": "5588",
-      "next_station": "4471",
-      "value": 0.77,
+      "id": "ttc-bus-102:vehicle-19",
+      "current_station": "4471",
+      "next_station": "4468",
+      "value": 0.016,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-bus-102:vehicle-20",
       "current_station": "5561",
       "next_station": "5554",
-      "value": 0.525,
+      "value": 0.79,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-21",
+      "id": "ttc-bus-102:vehicle-21",
       "current_station": "5584",
       "next_station": "5552",
-      "value": 0.144,
+      "value": 0.32,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-22",
-      "current_station": "2860",
-      "next_station": "4250",
-      "value": 0.841,
+      "id": "ttc-bus-102:vehicle-22",
+      "current_station": "4250",
+      "next_station": "4269",
+      "value": 0.184,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-23",
-      "current_station": "4626",
-      "next_station": "4624",
-      "value": 0.647,
+      "id": "ttc-bus-102:vehicle-23",
+      "current_station": "4624",
+      "next_station": "4622",
+      "value": 0.342,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-24",
-      "current_station": "1556",
-      "next_station": "4628",
-      "value": 0.449,
+      "id": "ttc-bus-102:vehicle-24",
+      "current_station": "4628",
+      "next_station": "6103",
+      "value": 0.092,
       "direction": "to Warden Station"
     }
   ]

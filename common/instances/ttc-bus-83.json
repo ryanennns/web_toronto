@@ -9,176 +9,104 @@
   "stops": [
     {
       "id": "14650",
-      "name": "Donlands Station",
-      "location": {
-        "latitude": 43.681048,
-        "longitude": -79.337925
-      }
+      "station_id": "ttc-station-donlands"
     },
     {
       "id": "1183",
-      "name": "Jones Ave at Danforth Ave South Side",
-      "location": {
-        "latitude": 43.679387,
-        "longitude": -79.340036
-      }
+      "station_id": "ttc-stop-1183"
     },
     {
       "id": "1199",
-      "name": "Jones Ave at Strathcona Ave",
-      "location": {
-        "latitude": 43.67714,
-        "longitude": -79.339079
-      }
+      "station_id": "ttc-stop-1199"
     },
     {
       "id": "1196",
-      "name": "Jones Ave at Shudell Ave",
-      "location": {
-        "latitude": 43.675267,
-        "longitude": -79.33828
-      }
+      "station_id": "ttc-stop-1196"
     },
     {
       "id": "1182",
-      "name": "Jones Ave at Boultbee Ave",
-      "location": {
-        "latitude": 43.672735,
-        "longitude": -79.337193
-      }
+      "station_id": "ttc-stop-1182"
     },
     {
       "id": "1190",
-      "name": "Jones Ave at Myrtle Ave South Side",
-      "location": {
-        "latitude": 43.671212,
-        "longitude": -79.336545
-      }
+      "station_id": "ttc-stop-1190"
     },
     {
       "id": "1188",
-      "name": "Jones Ave at Gerrard St East",
-      "location": {
-        "latitude": 43.669347,
-        "longitude": -79.335743
-      }
+      "station_id": "ttc-stop-1188"
     },
     {
       "id": "1197",
-      "name": "Jones Ave at Sproat Ave South Side",
-      "location": {
-        "latitude": 43.667755,
-        "longitude": -79.335064
-      }
+      "station_id": "ttc-stop-1197"
     },
     {
       "id": "1186",
-      "name": "Jones Ave at Dundas St East",
-      "location": {
-        "latitude": 43.666282,
-        "longitude": -79.334444
-      }
+      "station_id": "ttc-stop-1185"
     },
     {
       "id": "1193",
-      "name": "Jones Ave at Queen St East",
-      "location": {
-        "latitude": 43.663137,
-        "longitude": -79.333046
-      }
+      "station_id": "ttc-stop-1193"
     },
     {
       "id": "11377",
-      "name": "Leslie St at Queen St East South Side",
-      "location": {
-        "latitude": 43.662648,
-        "longitude": -79.330047
-      }
+      "station_id": "ttc-stop-11377"
     },
     {
       "id": "11145",
-      "name": "Leslie St at Eastern Ave",
-      "location": {
-        "latitude": 43.661641,
-        "longitude": -79.329622
-      }
+      "station_id": "ttc-stop-11145"
     },
     {
       "id": "1240",
-      "name": "Leslie St at Lake Shore Blvd East",
-      "location": {
-        "latitude": 43.659362,
-        "longitude": -79.328632
-      }
+      "station_id": "ttc-stop-1240"
     },
     {
       "id": "1238",
-      "name": "Leslie St at Commissioners St",
-      "location": {
-        "latitude": 43.656679,
-        "longitude": -79.326626
-      }
+      "station_id": "ttc-stop-1238"
     },
     {
       "id": "849",
-      "name": "600 Commissioners St",
-      "location": {
-        "latitude": 43.655612,
-        "longitude": -79.32871
-      }
+      "station_id": "ttc-stop-849"
     },
     {
       "id": "851",
-      "name": "Lakeshore Garage",
-      "location": {
-        "latitude": 43.656152,
-        "longitude": -79.330193
-      }
+      "station_id": "ttc-stop-851"
     },
     {
       "id": "13536",
-      "name": "Lakeshore Garage Exit at Commissioners St",
-      "location": {
-        "latitude": 43.654958,
-        "longitude": -79.330348
-      }
+      "station_id": "ttc-stop-13536"
     },
     {
       "id": "853",
-      "name": "545 Commissioners St East Side",
-      "location": {
-        "latitude": 43.655232,
-        "longitude": -79.329121
-      }
+      "station_id": "ttc-stop-853"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-83:vehicle-01",
       "current_station": "1196",
       "next_station": "1182",
-      "value": 0.65,
+      "value": 0.814,
       "direction": "to Commissioners"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "11145",
-      "next_station": "1240",
-      "value": 0.973,
-      "direction": "to Commissioners"
-    },
-    {
-      "id": "vehicle-03",
+      "id": "ttc-bus-83:vehicle-02",
       "current_station": "1240",
-      "next_station": "11145",
-      "value": 0.027,
+      "next_station": "1238",
+      "value": 0.026,
+      "direction": "to Commissioners"
+    },
+    {
+      "id": "ttc-bus-83:vehicle-03",
+      "current_station": "1238",
+      "next_station": "1240",
+      "value": 0.974,
       "direction": "to Donlands Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-83:vehicle-04",
       "current_station": "1182",
       "next_station": "1196",
-      "value": 0.35,
+      "value": 0.186,
       "direction": "to Donlands Station"
     }
   ]

@@ -9,879 +9,447 @@
   "stops": [
     {
       "id": "9824",
-      "name": "Steeles Ave West Loop at Martin Grove Rd",
-      "location": {
-        "latitude": 43.756665,
-        "longitude": -79.607838
-      }
+      "station_id": "ttc-stop-9824"
     },
     {
       "id": "9825",
-      "name": "Steeles Ave West at Martin Grove Rd",
-      "location": {
-        "latitude": 43.757668,
-        "longitude": -79.603509
-      }
+      "station_id": "ttc-stop-9823"
     },
     {
       "id": "9261",
-      "name": "Steeles Ave West at Gihon Spring Dr",
-      "location": {
-        "latitude": 43.7591,
-        "longitude": -79.597122
-      }
+      "station_id": "ttc-stop-9261"
     },
     {
       "id": "9262",
-      "name": "Steeles Ave West at Walkway to Cathy Jean Cres",
-      "location": {
-        "latitude": 43.759309,
-        "longitude": -79.592962
-      }
+      "station_id": "ttc-stop-9262"
     },
     {
       "id": "9826",
-      "name": "Steeles Ave West at Kipling Ave",
-      "location": {
-        "latitude": 43.759394,
-        "longitude": -79.59007
-      }
+      "station_id": "ttc-stop-9822"
     },
     {
       "id": "10866",
-      "name": "Steeles Ave West at Markbrook Lane",
-      "location": {
-        "latitude": 43.759988,
-        "longitude": -79.586385
-      }
+      "station_id": "ttc-stop-10866"
     },
     {
       "id": "4643",
-      "name": "Steeles Ave West at Islington Ave",
-      "location": {
-        "latitude": 43.764154,
-        "longitude": -79.574983
-      }
+      "station_id": "ttc-stop-4643"
     },
     {
       "id": "8284",
-      "name": "Steeles Ave West at Islington Ave East Side",
-      "location": {
-        "latitude": 43.76433,
-        "longitude": -79.57411
-      }
+      "station_id": "ttc-stop-8284"
     },
     {
       "id": "8272",
-      "name": "Steeles Ave West at Walkway to Plunkett Rd",
-      "location": {
-        "latitude": 43.764965,
-        "longitude": -79.57122
-      }
+      "station_id": "ttc-stop-8272"
     },
     {
       "id": "8271",
-      "name": "Steeles Ave West at Fenmar Dr East Side",
-      "location": {
-        "latitude": 43.766574,
-        "longitude": -79.563755
-      }
+      "station_id": "ttc-stop-8271"
     },
     {
       "id": "8276",
-      "name": "Steeles Ave West at Gaudaur Rd East Side",
-      "location": {
-        "latitude": 43.767387,
-        "longitude": -79.56018
-      }
+      "station_id": "ttc-stop-8276"
     },
     {
       "id": "8313",
-      "name": "Steeles Ave West at Turbine Dr",
-      "location": {
-        "latitude": 43.767809,
-        "longitude": -79.558204
-      }
+      "station_id": "ttc-stop-8313"
     },
     {
       "id": "8260",
-      "name": "Steeles Ave West at Scholes Rd/Barmac Dr",
-      "location": {
-        "latitude": 43.768372,
-        "longitude": -79.555194
-      }
+      "station_id": "ttc-stop-8260"
     },
     {
       "id": "8289",
-      "name": "Steeles Ave West at Klondike Dr",
-      "location": {
-        "latitude": 43.768972,
-        "longitude": -79.552407
-      }
+      "station_id": "ttc-stop-8288"
     },
     {
       "id": "8281",
-      "name": "Steeles Ave West at Irondale Dr",
-      "location": {
-        "latitude": 43.769499,
-        "longitude": -79.549749
-      }
+      "station_id": "ttc-stop-8281"
     },
     {
       "id": "8315",
-      "name": "Steeles Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.770086,
-        "longitude": -79.546903
-      }
+      "station_id": "ttc-stop-8315"
     },
     {
       "id": "8306",
-      "name": "Steeles Ave West at Signet Dr",
-      "location": {
-        "latitude": 43.770762,
-        "longitude": -79.54357
-      }
+      "station_id": "ttc-stop-8306"
     },
     {
       "id": "8301",
-      "name": "Steeles Ave West at Rossdean Dr",
-      "location": {
-        "latitude": 43.771323,
-        "longitude": -79.540862
-      }
+      "station_id": "ttc-stop-8301"
     },
     {
       "id": "8259",
-      "name": "4545 Steeles Ave West",
-      "location": {
-        "latitude": 43.771904,
-        "longitude": -79.538072
-      }
+      "station_id": "ttc-stop-8259"
     },
     {
       "id": "8294",
-      "name": "Steeles Ave West at Norfinch Dr",
-      "location": {
-        "latitude": 43.773147,
-        "longitude": -79.531973
-      }
+      "station_id": "ttc-stop-8294"
     },
     {
       "id": "6144",
-      "name": "Steeles Ave West at Peter Kaiser Gate",
-      "location": {
-        "latitude": 43.774182,
-        "longitude": -79.527044
-      }
+      "station_id": "ttc-stop-6144"
     },
     {
       "id": "12088",
-      "name": "Steeles Ave West at Jane St",
-      "location": {
-        "latitude": 43.775231,
-        "longitude": -79.52209
-      }
+      "station_id": "ttc-stop-12088"
     },
     {
       "id": "1592",
-      "name": "Steeles Ave West at Murray Ross Pkwy East Side",
-      "location": {
-        "latitude": 43.776344,
-        "longitude": -79.516416
-      }
+      "station_id": "ttc-stop-1592"
     },
     {
       "id": "1601",
-      "name": "Steeles Ave West at Northwest Gate East Side",
-      "location": {
-        "latitude": 43.777721,
-        "longitude": -79.510466
-      }
+      "station_id": "ttc-stop-1601"
     },
     {
       "id": "15573",
-      "name": "Pioneer Village Station",
-      "location": {
-        "latitude": 43.776806,
-        "longitude": -79.509408
-      }
+      "station_id": "ttc-station-pioneer-village"
     },
     {
       "id": "1594",
-      "name": "Steeles Ave West at Founders Rd East Side - York University",
-      "location": {
-        "latitude": 43.779212,
-        "longitude": -79.503758
-      }
+      "station_id": "ttc-stop-1594"
     },
     {
       "id": "1590",
-      "name": "Steeles Ave West at Keele St East Side",
-      "location": {
-        "latitude": 43.781584,
-        "longitude": -79.493751
-      }
+      "station_id": "ttc-stop-1590"
     },
     {
       "id": "1596",
-      "name": "Steeles Ave West at Petrolia Rd",
-      "location": {
-        "latitude": 43.782395,
-        "longitude": -79.490224
-      }
+      "station_id": "ttc-stop-1596"
     },
     {
       "id": "1597",
-      "name": "Steeles Ave West at Shale Gate",
-      "location": {
-        "latitude": 43.783056,
-        "longitude": -79.487457
-      }
+      "station_id": "ttc-stop-1597"
     },
     {
       "id": "8254",
-      "name": "Steeles Ave West at Alness St",
-      "location": {
-        "latitude": 43.784538,
-        "longitude": -79.481222
-      }
+      "station_id": "ttc-stop-8254"
     },
     {
       "id": "8258",
-      "name": "2215 Steeles Ave West",
-      "location": {
-        "latitude": 43.785318,
-        "longitude": -79.477801
-      }
+      "station_id": "ttc-stop-8258"
     },
     {
       "id": "8275",
-      "name": "Steeles Ave West at Gerry Fitzgerald Dr",
-      "location": {
-        "latitude": 43.785992,
-        "longitude": -79.4749
-      }
+      "station_id": "ttc-stop-8275"
     },
     {
       "id": "8268",
-      "name": "Steeles Ave West at Dufferin St",
-      "location": {
-        "latitude": 43.787029,
-        "longitude": -79.470392
-      }
+      "station_id": "ttc-stop-8268"
     },
     {
       "id": "8270",
-      "name": "Steeles Ave West at Dufferin St East Side",
-      "location": {
-        "latitude": 43.787239,
-        "longitude": -79.469563
-      }
+      "station_id": "ttc-stop-8270"
     },
     {
       "id": "8278",
-      "name": "Steeles Ave West at Hidden Trail",
-      "location": {
-        "latitude": 43.788495,
-        "longitude": -79.463345
-      }
+      "station_id": "ttc-stop-8278"
     },
     {
       "id": "8292",
-      "name": "Steeles Ave West at New Westminster Dr",
-      "location": {
-        "latitude": 43.789674,
-        "longitude": -79.457799
-      }
+      "station_id": "ttc-stop-8292"
     },
     {
       "id": "8304",
-      "name": "Steeles Ave West at Sea Hawkway",
-      "location": {
-        "latitude": 43.790082,
-        "longitude": -79.455881
-      }
+      "station_id": "ttc-stop-8304"
     },
     {
       "id": "8310",
-      "name": "Steeles Ave West at Torresdale Ave",
-      "location": {
-        "latitude": 43.790688,
-        "longitude": -79.453166
-      }
+      "station_id": "ttc-stop-8310"
     },
     {
       "id": "8266",
-      "name": "Steeles Ave West at Carpenter Rd",
-      "location": {
-        "latitude": 43.791875,
-        "longitude": -79.447721
-      }
+      "station_id": "ttc-stop-8266"
     },
     {
       "id": "1587",
-      "name": "Steeles Ave West at Bathurst St",
-      "location": {
-        "latitude": 43.792234,
-        "longitude": -79.446093
-      }
+      "station_id": "ttc-stop-1587"
     },
     {
       "id": "1603",
-      "name": "Steeles Ave West at Village Gate",
-      "location": {
-        "latitude": 43.793281,
-        "longitude": -79.441127
-      }
+      "station_id": "ttc-stop-1603"
     },
     {
       "id": "8262",
-      "name": "Steeles Ave West at Cactus Ave",
-      "location": {
-        "latitude": 43.79425,
-        "longitude": -79.436708
-      }
+      "station_id": "ttc-stop-8262"
     },
     {
       "id": "8290",
-      "name": "Opposite 350 Steeles Ave West",
-      "location": {
-        "latitude": 43.795105,
-        "longitude": -79.432906
-      }
+      "station_id": "ttc-stop-8290"
     },
     {
       "id": "8279",
-      "name": "Steeles Ave West at Hilda Ave",
-      "location": {
-        "latitude": 43.795863,
-        "longitude": -79.4294
-      }
+      "station_id": "ttc-stop-8279"
     },
     {
       "id": "8309",
-      "name": "Steeles Ave West at Tangreen Crt",
-      "location": {
-        "latitude": 43.796484,
-        "longitude": -79.42658
-      }
+      "station_id": "ttc-stop-8309"
     },
     {
       "id": "8299",
-      "name": "Steeles Ave West at Yonge St - Centerpoint Mall",
-      "location": {
-        "latitude": 43.797286,
-        "longitude": -79.422816
-      }
+      "station_id": "ttc-stop-8299"
     },
     {
       "id": "8217",
-      "name": "Steeles Ave East at Dumont St",
-      "location": {
-        "latitude": 43.798569,
-        "longitude": -79.417152
-      }
+      "station_id": "ttc-stop-8217"
     },
     {
       "id": "8246",
-      "name": "Steeles Ave East at Willowdale Ave",
-      "location": {
-        "latitude": 43.79913,
-        "longitude": -79.414582
-      }
+      "station_id": "ttc-stop-8246"
     },
     {
       "id": "8230",
-      "name": "Steeles Ave East at Lillian St East Side",
-      "location": {
-        "latitude": 43.799781,
-        "longitude": -79.41153
-      }
+      "station_id": "ttc-stop-8230"
     },
     {
       "id": "8245",
-      "name": "Steeles Ave East at Walkway to Whitman St",
-      "location": {
-        "latitude": 43.800243,
-        "longitude": -79.409414
-      }
+      "station_id": "ttc-stop-8245"
     },
     {
       "id": "15238",
-      "name": "Steeles Ave East at Maxome Ave",
-      "location": {
-        "latitude": 43.800946,
-        "longitude": -79.406362
-      }
+      "station_id": "ttc-stop-15238"
     },
     {
       "id": "15239",
-      "name": "Steeles Ave East at Conacher Dr",
-      "location": {
-        "latitude": 43.802122,
-        "longitude": -79.401007
-      }
+      "station_id": "ttc-stop-15239"
     },
     {
       "id": "8211",
-      "name": "Steeles Ave East at Bayview Ave",
-      "location": {
-        "latitude": 43.802916,
-        "longitude": -79.39735
-      }
+      "station_id": "ttc-stop-8211"
     },
     {
       "id": "8236",
-      "name": "Steeles Ave East at Tarbert Rd",
-      "location": {
-        "latitude": 43.804084,
-        "longitude": -79.392106
-      }
+      "station_id": "ttc-stop-8236"
     },
     {
       "id": "8226",
-      "name": "Steeles Ave East at Laureleaf Rd",
-      "location": {
-        "latitude": 43.805432,
-        "longitude": -79.385852
-      }
+      "station_id": "ttc-stop-8226"
     },
     {
       "id": "8212",
-      "name": "Steeles Ave East at Bestview Dr East Side",
-      "location": {
-        "latitude": 43.806055,
-        "longitude": -79.382961
-      }
+      "station_id": "ttc-stop-8212"
     },
     {
       "id": "8214",
-      "name": "Steeles Ave East at Bluffwood Dr",
-      "location": {
-        "latitude": 43.807554,
-        "longitude": -79.376213
-      }
+      "station_id": "ttc-stop-8214"
     },
     {
       "id": "8228",
-      "name": "Steeles Ave East at Leslie St",
-      "location": {
-        "latitude": 43.808226,
-        "longitude": -79.372863
-      }
+      "station_id": "ttc-stop-8228"
     },
     {
       "id": "6142",
-      "name": "Steeles Ave East at Waggoners Wells Lane",
-      "location": {
-        "latitude": 43.80991,
-        "longitude": -79.366126
-      }
+      "station_id": "ttc-stop-6142"
     },
     {
       "id": "12816",
-      "name": "Steeles Ave East at Don Mills Rd East Side",
-      "location": {
-        "latitude": 43.811216,
-        "longitude": -79.360112
-      }
+      "station_id": "ttc-stop-12816"
     },
     {
       "id": "8237",
-      "name": "Steeles Ave East at Townsend Rd",
-      "location": {
-        "latitude": 43.811738,
-        "longitude": -79.357697
-      }
+      "station_id": "ttc-stop-8237"
     },
     {
       "id": "13339",
-      "name": "Steeles Ave East at Woodbine Ave",
-      "location": {
-        "latitude": 43.813706,
-        "longitude": -79.348866
-      }
+      "station_id": "ttc-stop-13339"
     },
     {
       "id": "8209",
-      "name": "3381 Steeles Ave East",
-      "location": {
-        "latitude": 43.81478,
-        "longitude": -79.344182
-      }
+      "station_id": "ttc-stop-8209"
     },
     {
       "id": "8243",
-      "name": "Steeles Ave East at Victoria Park Ave",
-      "location": {
-        "latitude": 43.815376,
-        "longitude": -79.341773
-      }
+      "station_id": "ttc-stop-8243"
     },
     {
       "id": "8234",
-      "name": "Steeles Ave East at Pharmacy Ave",
-      "location": {
-        "latitude": 43.816625,
-        "longitude": -79.336828
-      }
+      "station_id": "ttc-stop-8234"
     },
     {
       "id": "8221",
-      "name": "Steeles Ave East at Firebrace Rd",
-      "location": {
-        "latitude": 43.817679,
-        "longitude": -79.33227
-      }
+      "station_id": "ttc-stop-8221"
     },
     {
       "id": "16013",
-      "name": "Steeles Ave East at Ferrier St East Side",
-      "location": {
-        "latitude": 43.818427,
-        "longitude": -79.329259
-      }
+      "station_id": "ttc-stop-16013"
     },
     {
       "id": "9344",
-      "name": "Steeles Ave East at Warden Ave",
-      "location": {
-        "latitude": 43.819426,
-        "longitude": -79.324739
-      }
+      "station_id": "ttc-stop-9344"
     },
     {
       "id": "9345",
-      "name": "Steeles Ave East at Mountcastle Gate",
-      "location": {
-        "latitude": 43.820394,
-        "longitude": -79.320622
-      }
+      "station_id": "ttc-stop-9345"
     },
     {
       "id": "9346",
-      "name": "Steeles Ave East at Birchmount Rd",
-      "location": {
-        "latitude": 43.821204,
-        "longitude": -79.317134
-      }
+      "station_id": "ttc-stop-9346"
     },
     {
       "id": "9347",
-      "name": "Steeles Ave East at Kelvin Grove Ave",
-      "location": {
-        "latitude": 43.822309,
-        "longitude": -79.312378
-      }
+      "station_id": "ttc-stop-9347"
     },
     {
       "id": "9780",
-      "name": "Steeles Ave East at Kennedy Rd",
-      "location": {
-        "latitude": 43.823486,
-        "longitude": -79.307333
-      }
+      "station_id": "ttc-stop-9780"
     },
     {
       "id": "14256",
-      "name": "Steeles Ave East at Redlea Ave",
-      "location": {
-        "latitude": 43.823929,
-        "longitude": -79.30533
-      }
+      "station_id": "ttc-stop-14256"
     },
     {
       "id": "10478",
-      "name": "Steeles Ave East at Milliken GO Station",
-      "location": {
-        "latitude": 43.824582,
-        "longitude": -79.302567
-      }
+      "station_id": "ttc-stop-10478"
     },
     {
       "id": "9781",
-      "name": "Steeles Ave East at Silver Star Blvd",
-      "location": {
-        "latitude": 43.825065,
-        "longitude": -79.300444
-      }
+      "station_id": "ttc-stop-9781"
     },
     {
       "id": "16247",
-      "name": "Steeles Ave East at Midland Ave East Side",
-      "location": {
-        "latitude": 43.825932,
-        "longitude": -79.296916
-      }
+      "station_id": "ttc-stop-16247"
     },
     {
       "id": "9783",
-      "name": "Steeles Ave East at Ashcott St",
-      "location": {
-        "latitude": 43.827008,
-        "longitude": -79.292081
-      }
+      "station_id": "ttc-stop-9783"
     },
     {
       "id": "9828",
-      "name": "Steeles Ave East at Brimley Rd",
-      "location": {
-        "latitude": 43.828058,
-        "longitude": -79.287519
-      }
+      "station_id": "ttc-stop-9828"
     },
     {
       "id": "9881",
-      "name": "Steeles Ave East at Opposite Walkway to Dairis Cres",
-      "location": {
-        "latitude": 43.828963,
-        "longitude": -79.28354
-      }
+      "station_id": "ttc-stop-9881"
     },
     {
       "id": "9829",
-      "name": "Steeles Ave East at Strawberry Hills Dr",
-      "location": {
-        "latitude": 43.829662,
-        "longitude": -79.280495
-      }
+      "station_id": "ttc-stop-9829"
     },
     {
       "id": "9830",
-      "name": "Steeles Ave East at Walkway to Enchanted Hills Cres",
-      "location": {
-        "latitude": 43.830278,
-        "longitude": -79.27779
-      }
+      "station_id": "ttc-stop-9830"
     },
     {
       "id": "10919",
-      "name": "Steeles Ave East at McCowan Rd",
-      "location": {
-        "latitude": 43.830837,
-        "longitude": -79.275525
-      }
+      "station_id": "ttc-stop-10919"
     },
     {
       "id": "12076",
-      "name": "Steeles Ave East at Opposite Walkway to Norn Cres",
-      "location": {
-        "latitude": 43.832127,
-        "longitude": -79.269844
-      }
+      "station_id": "ttc-stop-12076"
     },
     {
       "id": "11606",
-      "name": "Steeles Ave East at Middlefield Rd",
-      "location": {
-        "latitude": 43.832511,
-        "longitude": -79.268102
-      }
+      "station_id": "ttc-stop-11606"
     },
     {
       "id": "14374",
-      "name": "5671 Steeles Ave East",
-      "location": {
-        "latitude": 43.83318,
-        "longitude": -79.265322
-      }
+      "station_id": "ttc-stop-14374"
     },
     {
       "id": "11608",
-      "name": "Steeles Ave East at Shadlock St",
-      "location": {
-        "latitude": 43.834084,
-        "longitude": -79.261385
-      }
+      "station_id": "ttc-stop-11608"
     },
     {
       "id": "14375",
-      "name": "Steeles Ave East at Opposite Walkway to Irenemount Cres",
-      "location": {
-        "latitude": 43.83491,
-        "longitude": -79.257864
-      }
+      "station_id": "ttc-stop-14375"
     },
     {
       "id": "14376",
-      "name": "Steeles Ave East at Marydale Ave",
-      "location": {
-        "latitude": 43.835698,
-        "longitude": -79.254563
-      }
+      "station_id": "ttc-stop-14376"
     },
     {
       "id": "14377",
-      "name": "Steeles Ave East at Markham Rd",
-      "location": {
-        "latitude": 43.836389,
-        "longitude": -79.251567
-      }
+      "station_id": "ttc-stop-14377"
     },
     {
       "id": "14981",
-      "name": "Steeles Ave East at Tapscott Rd",
-      "location": {
-        "latitude": 43.837061,
-        "longitude": -79.248697
-      }
+      "station_id": "ttc-stop-14981"
     },
     {
       "id": "16255",
-      "name": "Steeles Ave East at Morningside Ave",
-      "location": {
-        "latitude": 43.838216,
-        "longitude": -79.243873
-      }
+      "station_id": "ttc-stop-16255"
     },
     {
       "id": "14380",
-      "name": "Steeles Ave East at Staines Rd",
-      "location": {
-        "latitude": 43.840734,
-        "longitude": -79.232774
-      }
+      "station_id": "ttc-stop-14380"
     },
     {
       "id": "14382",
-      "name": "Staines Rd at Quietbrook Cres (North)",
-      "location": {
-        "latitude": 43.8387,
-        "longitude": -79.2323
-      }
+      "station_id": "ttc-stop-14382"
     },
     {
       "id": "14984",
-      "name": "Staines Rd at Solstice Dr",
-      "location": {
-        "latitude": 43.836626,
-        "longitude": -79.231597
-      }
+      "station_id": "ttc-stop-14984"
     },
     {
       "id": "14985",
-      "name": "Staines Rd at Hepatica St",
-      "location": {
-        "latitude": 43.834862,
-        "longitude": -79.230163
-      }
+      "station_id": "ttc-stop-14985"
     },
     {
       "id": "14988",
-      "name": "Staines Rd at Boulderbrook Dr",
-      "location": {
-        "latitude": 43.833043,
-        "longitude": -79.224963
-      }
+      "station_id": "ttc-stop-14988"
     },
     {
       "id": "14266",
-      "name": "Staines Rd at Seasons Dr South Side",
-      "location": {
-        "latitude": 43.830149,
-        "longitude": -79.223612
-      }
+      "station_id": "ttc-stop-14266"
     },
     {
       "id": "14107",
-      "name": "Staines Rd at Warbler Cir",
-      "location": {
-        "latitude": 43.82671,
-        "longitude": -79.221682
-      }
+      "station_id": "ttc-stop-14107"
     },
     {
       "id": "14982",
-      "name": "Staines Rd at Point Rouge Trail",
-      "location": {
-        "latitude": 43.825562,
-        "longitude": -79.220539
-      }
+      "station_id": "ttc-stop-14982"
     },
     {
       "id": "14264",
-      "name": "150 Staines Rd West Side",
-      "location": {
-        "latitude": 43.822964,
-        "longitude": -79.219024
-      }
+      "station_id": "ttc-stop-14264"
     },
     {
       "id": "14086",
-      "name": "Staines Rd at Mantis Rd",
-      "location": {
-        "latitude": 43.821587,
-        "longitude": -79.220303
-      }
+      "station_id": "ttc-stop-14086"
     },
     {
       "id": "14445",
-      "name": "Finch Ave East at Morningside Ave West Side",
-      "location": {
-        "latitude": 43.81918,
-        "longitude": -79.221189
-      }
+      "station_id": "ttc-stop-14445"
     },
     {
       "id": "14443",
-      "name": "5910 Finch Ave East",
-      "location": {
-        "latitude": 43.81708,
-        "longitude": -79.224083
-      }
+      "station_id": "ttc-stop-14443"
     },
     {
       "id": "14550",
-      "name": "Finch Ave East at Neilson Rd",
-      "location": {
-        "latitude": 43.816521,
-        "longitude": -79.227338
-      }
+      "station_id": "ttc-stop-14550"
     },
     {
       "id": "16700",
-      "name": "Finch Ave East at Finchdene Sq",
-      "location": {
-        "latitude": 43.815531,
-        "longitude": -79.231326
-      }
+      "station_id": "ttc-stop-16700"
     },
     {
       "id": "9911",
-      "name": "Tapscott Rd at Finch Ave East North Side",
-      "location": {
-        "latitude": 43.814645,
-        "longitude": -79.237169
-      }
+      "station_id": "ttc-stop-9911"
     },
     {
       "id": "6146",
-      "name": "Tapscott Rd at Newgale Gate",
-      "location": {
-        "latitude": 43.818214,
-        "longitude": -79.239653
-      }
+      "station_id": "ttc-stop-6146"
     },
     {
       "id": "5849",
-      "name": "Newgale Gate at Finchdene Sq",
-      "location": {
-        "latitude": 43.818861,
-        "longitude": -79.237676
-      }
+      "station_id": "ttc-stop-5849"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-353:vehicle-01",
       "current_station": "1590",
       "next_station": "1596",
       "value": 0.92,
       "direction": "to Staines"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-353:vehicle-02",
       "current_station": "10919",
       "next_station": "9830",
       "value": 0.58,

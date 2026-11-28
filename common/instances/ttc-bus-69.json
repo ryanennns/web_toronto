@@ -9,273 +9,149 @@
   "stops": [
     {
       "id": "16641",
-      "name": "Warden Station",
-      "location": {
-        "latitude": 43.710346,
-        "longitude": -79.280206
-      }
+      "station_id": "ttc-station-warden"
     },
     {
       "id": "10604",
-      "name": "Opposite 689 Warden Ave",
-      "location": {
-        "latitude": 43.707399,
-        "longitude": -79.2792
-      }
+      "station_id": "ttc-stop-10604"
     },
     {
       "id": "3162",
-      "name": "682 Warden Ave",
-      "location": {
-        "latitude": 43.705852,
-        "longitude": -79.278599
-      }
+      "station_id": "ttc-stop-3162"
     },
     {
       "id": "3160",
-      "name": "Warden Ave at Firvalley Crt",
-      "location": {
-        "latitude": 43.703737,
-        "longitude": -79.277715
-      }
+      "station_id": "ttc-stop-3160"
     },
     {
       "id": "3164",
-      "name": "Warden Ave at Cataraqui Cres",
-      "location": {
-        "latitude": 43.70247,
-        "longitude": -79.277192
-      }
+      "station_id": "ttc-stop-1622"
     },
     {
       "id": "3163",
-      "name": "Warden Ave at Burn Hill Rd",
-      "location": {
-        "latitude": 43.700304,
-        "longitude": -79.276248
-      }
+      "station_id": "ttc-stop-3163"
     },
     {
       "id": "9905",
-      "name": "Warden Ave at Danforth Rd South Side",
-      "location": {
-        "latitude": 43.696469,
-        "longitude": -79.274634
-      }
+      "station_id": "ttc-stop-9905"
     },
     {
       "id": "8554",
-      "name": "Warden Ave at Danforth Ave",
-      "location": {
-        "latitude": 43.694553,
-        "longitude": -79.273869
-      }
+      "station_id": "ttc-stop-8553"
     },
     {
       "id": "8549",
-      "name": "Warden Ave at Clonmore Dr",
-      "location": {
-        "latitude": 43.692947,
-        "longitude": -79.273191
-      }
+      "station_id": "ttc-stop-8549"
     },
     {
       "id": "8578",
-      "name": "Warden Ave at Ionson Blvd",
-      "location": {
-        "latitude": 43.690728,
-        "longitude": -79.272214
-      }
+      "station_id": "ttc-stop-8578"
     },
     {
       "id": "8580",
-      "name": "Warden Ave at Kingston Rd",
-      "location": {
-        "latitude": 43.688074,
-        "longitude": -79.27117
-      }
+      "station_id": "ttc-stop-8580"
     },
     {
       "id": "4235",
-      "name": "Kingston Rd at Manderley Dr",
-      "location": {
-        "latitude": 43.688668,
-        "longitude": -79.269367
-      }
+      "station_id": "ttc-stop-4235"
     },
     {
       "id": "4232",
-      "name": "Kingston Rd at Kildonan Dr",
-      "location": {
-        "latitude": 43.689961,
-        "longitude": -79.267336
-      }
+      "station_id": "ttc-stop-4232"
     },
     {
       "id": "4205",
-      "name": "Kingston Rd at Birchcliff Ave",
-      "location": {
-        "latitude": 43.691339,
-        "longitude": -79.264814
-      }
+      "station_id": "ttc-stop-4205"
     },
     {
       "id": "7563",
-      "name": "Birchmount Rd at Kingston Rd North Side",
-      "location": {
-        "latitude": 43.693823,
-        "longitude": -79.262534
-      }
+      "station_id": "ttc-stop-7563"
     },
     {
       "id": "7551",
-      "name": "Birchmount Rd at Hollis Ave",
-      "location": {
-        "latitude": 43.694991,
-        "longitude": -79.263049
-      }
+      "station_id": "ttc-stop-7551"
     },
     {
       "id": "7547",
-      "name": "Birchmount Rd at Danforth Ave",
-      "location": {
-        "latitude": 43.696844,
-        "longitude": -79.263822
-      }
+      "station_id": "ttc-stop-1739"
     },
     {
       "id": "15011",
-      "name": "3701 Danforth Ave - Variety Village",
-      "location": {
-        "latitude": 43.698844,
-        "longitude": -79.25868
-      }
+      "station_id": "ttc-stop-15011"
     },
     {
       "id": "16851",
-      "name": "Kingston Rd at Cliffside Dr East Side",
-      "location": {
-        "latitude": 43.704175,
-        "longitude": -79.252507
-      }
+      "station_id": "ttc-stop-16851"
     },
     {
       "id": "4259",
-      "name": "Kingston Rd at Ridgemoor Ave",
-      "location": {
-        "latitude": 43.706146,
-        "longitude": -79.251174
-      }
+      "station_id": "ttc-stop-4259"
     },
     {
       "id": "4260",
-      "name": "Kingston Rd at Sandown Ave",
-      "location": {
-        "latitude": 43.70858,
-        "longitude": -79.249674
-      }
+      "station_id": "ttc-stop-4260"
     },
     {
       "id": "4246",
-      "name": "Kingston Rd at Midland Ave",
-      "location": {
-        "latitude": 43.710777,
-        "longitude": -79.248216
-      }
+      "station_id": "ttc-stop-4246"
     },
     {
       "id": "4214",
-      "name": "Kingston Rd at Chine Dr",
-      "location": {
-        "latitude": 43.713921,
-        "longitude": -79.245046
-      }
+      "station_id": "ttc-stop-4214"
     },
     {
       "id": "16719",
-      "name": "2661 Kingston Rd",
-      "location": {
-        "latitude": 43.715423,
-        "longitude": -79.243365
-      }
+      "station_id": "ttc-stop-16719"
     },
     {
       "id": "3361",
-      "name": "Brimley Rd at Kingston Rd North Side",
-      "location": {
-        "latitude": 43.719185,
-        "longitude": -79.240657
-      }
+      "station_id": "ttc-stop-3361"
     },
     {
       "id": "3366",
-      "name": "Brimley Rd at St Clair Ave East",
-      "location": {
-        "latitude": 43.720738,
-        "longitude": -79.241307
-      }
+      "station_id": "ttc-stop-3366"
     },
     {
       "id": "4624",
-      "name": "St Clair Ave East at Fermoy Rd",
-      "location": {
-        "latitude": 43.72124,
-        "longitude": -79.239268
-      }
+      "station_id": "ttc-stop-1560"
     },
     {
       "id": "4626",
-      "name": "St Clair Ave East at Kingston Rd",
-      "location": {
-        "latitude": 43.721743,
-        "longitude": -79.23683
-      }
+      "station_id": "ttc-stop-4626"
     },
     {
       "id": "3378",
-      "name": "Brooklawn Ave at Kingston Rd South Side",
-      "location": {
-        "latitude": 43.72161,
-        "longitude": -79.235893
-      }
+      "station_id": "ttc-stop-3378"
     },
     {
       "id": "3381",
-      "name": "Brooklawn Ave at Sloley Rd",
-      "location": {
-        "latitude": 43.719584,
-        "longitude": -79.23492
-      }
+      "station_id": "ttc-stop-3381"
     },
     {
       "id": "3377",
-      "name": "Brooklawn Ave at Barkdene Hills",
-      "location": {
-        "latitude": 43.71686,
-        "longitude": -79.233802
-      }
+      "station_id": "ttc-stop-3377"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "4235",
-      "next_station": "4232",
-      "value": 0.053,
+      "id": "ttc-bus-69:vehicle-01",
+      "current_station": "8580",
+      "next_station": "4235",
+      "value": 0.942,
       "direction": "to St Clair (Barkdene Hills)"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-69:vehicle-02",
       "current_station": "3377",
       "next_station": "3381",
       "value": 0.0,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "4232",
-      "next_station": "4235",
-      "value": 0.947,
+      "id": "ttc-bus-69:vehicle-03",
+      "current_station": "4235",
+      "next_station": "8580",
+      "value": 0.058,
       "direction": "to Warden Station"
     }
   ]

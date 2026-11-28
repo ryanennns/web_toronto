@@ -9,209 +9,117 @@
   "stops": [
     {
       "id": "9079",
-      "name": "York Mills Rd at Lochinvar Cres",
-      "location": {
-        "latitude": 43.757624,
-        "longitude": -79.339319
-      }
+      "station_id": "ttc-stop-9079"
     },
     {
       "id": "11534",
-      "name": "Silverdale Cres at York Mills Rd South Side",
-      "location": {
-        "latitude": 43.756605,
-        "longitude": -79.341245
-      }
+      "station_id": "ttc-stop-11534"
     },
     {
       "id": "7912",
-      "name": "Laurentide Dr at Bushbury Dr",
-      "location": {
-        "latitude": 43.754865,
-        "longitude": -79.340939
-      }
+      "station_id": "ttc-stop-7912"
     },
     {
       "id": "7911",
-      "name": "Laurentide Dr at Barnwood Crt East Side",
-      "location": {
-        "latitude": 43.753092,
-        "longitude": -79.33874
-      }
+      "station_id": "ttc-stop-7911"
     },
     {
       "id": "7917",
-      "name": "Laurentide Dr at Three Valleys Dr",
-      "location": {
-        "latitude": 43.751768,
-        "longitude": -79.336782
-      }
+      "station_id": "ttc-stop-7917"
     },
     {
       "id": "11106",
-      "name": "Three Valleys Dr at Groveland Cres",
-      "location": {
-        "latitude": 43.751639,
-        "longitude": -79.335076
-      }
+      "station_id": "ttc-stop-11106"
     },
     {
       "id": "7566",
-      "name": "Brookbanks Dr at Valley Woods Rd",
-      "location": {
-        "latitude": 43.752164,
-        "longitude": -79.331971
-      }
+      "station_id": "ttc-stop-7566"
     },
     {
       "id": "8378",
-      "name": "Underhill Dr at Brookbanks Dr South Side",
-      "location": {
-        "latitude": 43.753216,
-        "longitude": -79.327525
-      }
+      "station_id": "ttc-stop-8378"
     },
     {
       "id": "8380",
-      "name": "Underhill Dr at Cassandra Blvd (North) South Side",
-      "location": {
-        "latitude": 43.75243,
-        "longitude": -79.326374
-      }
+      "station_id": "ttc-stop-8380"
     },
     {
       "id": "8385",
-      "name": "Underhill Dr at Kellythorne Dr",
-      "location": {
-        "latitude": 43.750408,
-        "longitude": -79.326334
-      }
+      "station_id": "ttc-stop-8385"
     },
     {
       "id": "8376",
-      "name": "Underhill Dr at Beveridge Dr",
-      "location": {
-        "latitude": 43.748182,
-        "longitude": -79.326399
-      }
+      "station_id": "ttc-stop-8376"
     },
     {
       "id": "8383",
-      "name": "Underhill Dr at Doonaree Dr South Side",
-      "location": {
-        "latitude": 43.745369,
-        "longitude": -79.32597
-      }
+      "station_id": "ttc-stop-8383"
     },
     {
       "id": "8382",
-      "name": "Underhill Dr at Cornerbrook Dr",
-      "location": {
-        "latitude": 43.743816,
-        "longitude": -79.326092
-      }
+      "station_id": "ttc-stop-8382"
     },
     {
       "id": "8387",
-      "name": "Underhill Dr at Roanoke Rd",
-      "location": {
-        "latitude": 43.742,
-        "longitude": -79.325315
-      }
+      "station_id": "ttc-stop-8387"
     },
     {
       "id": "5333",
-      "name": "Lawrence Ave East at Woodcliff Pl West Side",
-      "location": {
-        "latitude": 43.738509,
-        "longitude": -79.337564
-      }
+      "station_id": "ttc-stop-5333"
     },
     {
       "id": "5260",
-      "name": "Lawrence Ave East at The Donway East",
-      "location": {
-        "latitude": 43.737804,
-        "longitude": -79.340749
-      }
+      "station_id": "ttc-stop-5259"
     },
     {
       "id": "14255",
-      "name": "Don Mills Rd at Lawrence Ave East South Side",
-      "location": {
-        "latitude": 43.736625,
-        "longitude": -79.343442
-      }
+      "station_id": "ttc-stop-14255"
     },
     {
       "id": "1962",
-      "name": "Don Mills Rd at Clock Tower Rd",
-      "location": {
-        "latitude": 43.734675,
-        "longitude": -79.342942
-      }
+      "station_id": "ttc-stop-1961"
     },
     {
       "id": "1923",
-      "name": "Don Mills Rd at The Donway West (South)",
-      "location": {
-        "latitude": 43.732335,
-        "longitude": -79.342295
-      }
+      "station_id": "ttc-stop-1923"
     },
     {
       "id": "15526",
-      "name": "Don Mills Rd at Barber Greene Rd South Side",
-      "location": {
-        "latitude": 43.727242,
-        "longitude": -79.340888
-      }
+      "station_id": "ttc-stop-15526"
     },
     {
       "id": "4720",
-      "name": "Wynford Dr at Don Mills Rd East Side",
-      "location": {
-        "latitude": 43.723099,
-        "longitude": -79.338338
-      }
+      "station_id": "ttc-stop-4720"
     },
     {
       "id": "4725",
-      "name": "Wynford Dr at Gervais Dr",
-      "location": {
-        "latitude": 43.723387,
-        "longitude": -79.336594
-      }
+      "station_id": "ttc-stop-4725"
     },
     {
       "id": "16733",
-      "name": "Don Valley Station",
-      "location": {
-        "latitude": 43.721218,
-        "longitude": -79.337832
-      }
+      "station_id": "ttc-station-don-valley"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-191:vehicle-01",
       "current_station": "8385",
       "next_station": "8376",
-      "value": 0.7,
+      "value": 0.932,
       "direction": "to Don Valley Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-191:vehicle-02",
       "current_station": "16733",
       "next_station": "4725",
       "value": 0.0,
       "direction": "to York Mills Rd at Lochinvar Cres"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-191:vehicle-03",
       "current_station": "8376",
       "next_station": "8385",
-      "value": 0.3,
+      "value": 0.068,
       "direction": "to York Mills Rd at Lochinvar Cres"
     }
   ]

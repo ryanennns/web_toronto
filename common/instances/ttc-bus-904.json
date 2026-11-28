@@ -9,142 +9,94 @@
   "stops": [
     {
       "id": "14630",
-      "name": "Don Mills Station",
-      "location": {
-        "latitude": 43.775711,
-        "longitude": -79.345959
-      }
+      "station_id": "ttc-station-don-mills"
     },
     {
       "id": "7175",
-      "name": "Sheppard Ave East at Consumers Rd East Side",
-      "location": {
-        "latitude": 43.774901,
-        "longitude": -79.330647
-      }
+      "station_id": "ttc-stop-7175"
     },
     {
       "id": "13918",
-      "name": "Sheppard Ave East at Victoria Park Ave East Side",
-      "location": {
-        "latitude": 43.775286,
-        "longitude": -79.322236
-      }
+      "station_id": "ttc-stop-13918"
     },
     {
       "id": "7228",
-      "name": "Sheppard Ave East at Pharmacy Ave",
-      "location": {
-        "latitude": 43.776351,
-        "longitude": -79.31788
-      }
+      "station_id": "ttc-stop-7228"
     },
     {
       "id": "7254",
-      "name": "Sheppard Ave East at Warden Ave",
-      "location": {
-        "latitude": 43.778548,
-        "longitude": -79.30811
-      }
+      "station_id": "ttc-stop-7254"
     },
     {
       "id": "7154",
-      "name": "Sheppard Ave East at Birchmount Rd",
-      "location": {
-        "latitude": 43.780868,
-        "longitude": -79.298317
-      }
+      "station_id": "ttc-stop-7154"
     },
     {
       "id": "16769",
-      "name": "Sheppard Ave East at Allanford Rd",
-      "location": {
-        "latitude": 43.781944,
-        "longitude": -79.293625
-      }
+      "station_id": "ttc-stop-16768"
     },
     {
       "id": "7196",
-      "name": "Sheppard Ave East at Kennedy Rd",
-      "location": {
-        "latitude": 43.783046,
-        "longitude": -79.288704
-      }
+      "station_id": "ttc-stop-7196"
     },
     {
       "id": "10480",
-      "name": "Sheppard Ave East at Reidmount Ave - Agincourt GO Station",
-      "location": {
-        "latitude": 43.783793,
-        "longitude": -79.285171
-      }
+      "station_id": "ttc-stop-10480"
     },
     {
       "id": "7217",
-      "name": "Sheppard Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.78511,
-        "longitude": -79.279041
-      }
+      "station_id": "ttc-stop-7217"
     },
     {
       "id": "1613",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773482,
-        "longitude": -79.261427
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "16333",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774771,
-        "longitude": -79.256867
-      }
+      "station_id": "ttc-stop-14758"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-904:vehicle-01",
       "current_station": "7175",
       "next_station": "13918",
-      "value": 0.113,
+      "value": 0.061,
       "direction": "to Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-904:vehicle-02",
       "current_station": "7254",
       "next_station": "7154",
-      "value": 0.999,
+      "value": 0.909,
       "direction": "to Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-904:vehicle-03",
       "current_station": "7217",
       "next_station": "1613",
-      "value": 0.522,
+      "value": 0.466,
       "direction": "to Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-904:vehicle-04",
       "current_station": "1613",
       "next_station": "7217",
-      "value": 0.478,
+      "value": 0.534,
       "direction": "to Don Mills Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-904:vehicle-05",
       "current_station": "7154",
       "next_station": "7254",
-      "value": 0.0,
+      "value": 0.091,
       "direction": "to Don Mills Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-904:vehicle-06",
       "current_station": "13918",
       "next_station": "7175",
-      "value": 0.887,
+      "value": 0.939,
       "direction": "to Don Mills Station"
     }
   ]

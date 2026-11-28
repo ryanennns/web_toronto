@@ -9,583 +9,339 @@
   "stops": [
     {
       "id": "14955",
-      "name": "Finch Station",
-      "location": {
-        "latitude": 43.780488,
-        "longitude": -79.414808
-      }
+      "station_id": "ttc-station-finch"
     },
     {
       "id": "3212",
-      "name": "Yonge St at Bishop Ave North Side - Finch Station",
-      "location": {
-        "latitude": 43.782039,
-        "longitude": -79.415929
-      }
+      "station_id": "ttc-stop-3212"
     },
     {
       "id": "14447",
-      "name": "5799 Yonge St",
-      "location": {
-        "latitude": 43.785048,
-        "longitude": -79.41671
-      }
+      "station_id": "ttc-stop-14447"
     },
     {
       "id": "1828",
-      "name": "Cummer Ave at Yonge St East Side",
-      "location": {
-        "latitude": 43.787115,
-        "longitude": -79.416628
-      }
+      "station_id": "ttc-stop-1828"
     },
     {
       "id": "1818",
-      "name": "Cummer Ave at Silverview Dr",
-      "location": {
-        "latitude": 43.787742,
-        "longitude": -79.413773
-      }
+      "station_id": "ttc-stop-1818"
     },
     {
       "id": "1826",
-      "name": "Cummer Ave at Willowdale Ave",
-      "location": {
-        "latitude": 43.788556,
-        "longitude": -79.410029
-      }
+      "station_id": "ttc-stop-1826"
     },
     {
       "id": "1823",
-      "name": "205 Cummer Ave",
-      "location": {
-        "latitude": 43.788879,
-        "longitude": -79.408567
-      }
+      "station_id": "ttc-stop-1823"
     },
     {
       "id": "1825",
-      "name": "285 Cummer Ave - St John's Rehab Hospital",
-      "location": {
-        "latitude": 43.789637,
-        "longitude": -79.405129
-      }
+      "station_id": "ttc-stop-1825"
     },
     {
       "id": "1812",
-      "name": "Cummer Ave at Maxome Ave",
-      "location": {
-        "latitude": 43.790352,
-        "longitude": -79.401825
-      }
+      "station_id": "ttc-stop-1812"
     },
     {
       "id": "1805",
-      "name": "Cummer Ave at Conacher Dr",
-      "location": {
-        "latitude": 43.791392,
-        "longitude": -79.397163
-      }
+      "station_id": "ttc-stop-1805"
     },
     {
       "id": "1802",
-      "name": "Cummer Ave at Bayview Ave",
-      "location": {
-        "latitude": 43.792124,
-        "longitude": -79.39381
-      }
+      "station_id": "ttc-stop-1802"
     },
     {
       "id": "1817",
-      "name": "Cummer Ave at Ruddington Dr",
-      "location": {
-        "latitude": 43.792957,
-        "longitude": -79.390829
-      }
+      "station_id": "ttc-stop-1817"
     },
     {
       "id": "1822",
-      "name": "Cummer Ave at Snowcrest Ave (West)",
-      "location": {
-        "latitude": 43.7936,
-        "longitude": -79.387913
-      }
+      "station_id": "ttc-stop-1822"
     },
     {
       "id": "1821",
-      "name": "Cummer Ave at Snowcrest Ave (East)",
-      "location": {
-        "latitude": 43.794692,
-        "longitude": -79.382673
-      }
+      "station_id": "ttc-stop-1821"
     },
     {
       "id": "1808",
-      "name": "Cummer Ave at Craigmont Dr",
-      "location": {
-        "latitude": 43.797161,
-        "longitude": -79.379136
-      }
+      "station_id": "ttc-stop-1808"
     },
     {
       "id": "1814",
-      "name": "Cummer Ave at Pineway Blvd East Side",
-      "location": {
-        "latitude": 43.798759,
-        "longitude": -79.375492
-      }
+      "station_id": "ttc-stop-1814"
     },
     {
       "id": "1810",
-      "name": "Cummer Ave at Leslie St",
-      "location": {
-        "latitude": 43.801133,
-        "longitude": -79.370964
-      }
+      "station_id": "ttc-stop-1810"
     },
     {
       "id": "2897",
-      "name": "McNicoll Ave at Myers Lane",
-      "location": {
-        "latitude": 43.802859,
-        "longitude": -79.368176
-      }
+      "station_id": "ttc-stop-2897"
     },
     {
       "id": "2893",
-      "name": "McNicoll Ave at Michael Dr",
-      "location": {
-        "latitude": 43.803117,
-        "longitude": -79.365198
-      }
+      "station_id": "ttc-stop-2893"
     },
     {
       "id": "2883",
-      "name": "McNicoll Ave at Clansman Blvd",
-      "location": {
-        "latitude": 43.801929,
-        "longitude": -79.363231
-      }
+      "station_id": "ttc-stop-2883"
     },
     {
       "id": "2880",
-      "name": "McNicoll Ave at Brahms Ave",
-      "location": {
-        "latitude": 43.799614,
-        "longitude": -79.360212
-      }
+      "station_id": "ttc-stop-2880"
     },
     {
       "id": "2877",
-      "name": "McNicoll Ave at Bedle Ave",
-      "location": {
-        "latitude": 43.799485,
-        "longitude": -79.35716
-      }
+      "station_id": "ttc-stop-2877"
     },
     {
       "id": "2885",
-      "name": "McNicoll Ave at Don Mills Rd",
-      "location": {
-        "latitude": 43.799544,
-        "longitude": -79.35439
-      }
+      "station_id": "ttc-stop-2885"
     },
     {
       "id": "2895",
-      "name": "McNicoll Ave at Mogul Dr",
-      "location": {
-        "latitude": 43.799755,
-        "longitude": -79.351958
-      }
+      "station_id": "ttc-stop-2895"
     },
     {
       "id": "2889",
-      "name": "McNicoll Ave at Hines Dr",
-      "location": {
-        "latitude": 43.801462,
-        "longitude": -79.348424
-      }
+      "station_id": "ttc-stop-2889"
     },
     {
       "id": "2903",
-      "name": "McNicoll Ave at Placer Crt",
-      "location": {
-        "latitude": 43.803283,
-        "longitude": -79.342119
-      }
+      "station_id": "ttc-stop-2903"
     },
     {
       "id": "9179",
-      "name": "McNicoll Ave at Victoria Park Ave",
-      "location": {
-        "latitude": 43.803924,
-        "longitude": -79.336632
-      }
+      "station_id": "ttc-stop-9179"
     },
     {
       "id": "2905",
-      "name": "McNicoll Ave at Victoria Park Ave East Side",
-      "location": {
-        "latitude": 43.804215,
-        "longitude": -79.335379
-      }
+      "station_id": "ttc-stop-2905"
     },
     {
       "id": "2899",
-      "name": "1055 McNicoll Ave",
-      "location": {
-        "latitude": 43.803997,
-        "longitude": -79.333326
-      }
+      "station_id": "ttc-stop-2899"
     },
     {
       "id": "2900",
-      "name": "McNicoll Ave at Pharmacy Ave",
-      "location": {
-        "latitude": 43.80393,
-        "longitude": -79.331097
-      }
+      "station_id": "ttc-stop-2900"
     },
     {
       "id": "2882",
-      "name": "McNicoll Ave at Eagle Point Rd",
-      "location": {
-        "latitude": 43.804986,
-        "longitude": -79.326598
-      }
+      "station_id": "ttc-stop-2882"
     },
     {
       "id": "14116",
-      "name": "McNicoll Ave at Stonebridge Blvd",
-      "location": {
-        "latitude": 43.80556,
-        "longitude": -79.324084
-      }
+      "station_id": "ttc-stop-14116"
     },
     {
       "id": "2909",
-      "name": "McNicoll Ave at Warden Ave",
-      "location": {
-        "latitude": 43.80617,
-        "longitude": -79.321258
-      }
+      "station_id": "ttc-stop-2909"
     },
     {
       "id": "2891",
-      "name": "McNicoll Ave at La Peer Blvd",
-      "location": {
-        "latitude": 43.807417,
-        "longitude": -79.315865
-      }
+      "station_id": "ttc-stop-2891"
     },
     {
       "id": "2907",
-      "name": "McNicoll Ave at Opposite Walkway to Hawkshead Cres",
-      "location": {
-        "latitude": 43.807964,
-        "longitude": -79.313688
-      }
+      "station_id": "ttc-stop-2907"
     },
     {
       "id": "2879",
-      "name": "McNicoll Ave at Birchmount Rd",
-      "location": {
-        "latitude": 43.808458,
-        "longitude": -79.311412
-      }
+      "station_id": "ttc-stop-2879"
     },
     {
       "id": "11071",
-      "name": "McNicoll Ave at Morbank Dr",
-      "location": {
-        "latitude": 43.80906,
-        "longitude": -79.308999
-      }
+      "station_id": "ttc-stop-11071"
     },
     {
       "id": "12017",
-      "name": "McNicoll Ave at Silver Springs Blvd",
-      "location": {
-        "latitude": 43.809896,
-        "longitude": -79.306447
-      }
+      "station_id": "ttc-stop-12017"
     },
     {
       "id": "12018",
-      "name": "McNicoll Ave at Kennedy Rd",
-      "location": {
-        "latitude": 43.811982,
-        "longitude": -79.302128
-      }
+      "station_id": "ttc-stop-12018"
     },
     {
       "id": "16612",
-      "name": "McNicoll Ave at Milliken Blvd",
-      "location": {
-        "latitude": 43.812658,
-        "longitude": -79.29949
-      }
+      "station_id": "ttc-stop-16612"
     },
     {
       "id": "15006",
-      "name": "McNicoll Ave at Silver Star Blvd",
-      "location": {
-        "latitude": 43.813689,
-        "longitude": -79.295226
-      }
+      "station_id": "ttc-stop-15006"
     },
     {
       "id": "12019",
-      "name": "McNicoll Ave at Midland Ave",
-      "location": {
-        "latitude": 43.814437,
-        "longitude": -79.292415
-      }
+      "station_id": "ttc-stop-12019"
     },
     {
       "id": "12020",
-      "name": "McNicoll Ave at Cleadon Rd",
-      "location": {
-        "latitude": 43.814436,
-        "longitude": -79.286171
-      }
+      "station_id": "ttc-stop-12020"
     },
     {
       "id": "12021",
-      "name": "McNicoll Ave at Brimley Rd",
-      "location": {
-        "latitude": 43.815533,
-        "longitude": -79.282137
-      }
+      "station_id": "ttc-stop-12021"
     },
     {
       "id": "12022",
-      "name": "McNicoll Ave at Hutchcroft Ave East Side",
-      "location": {
-        "latitude": 43.816842,
-        "longitude": -79.276515
-      }
+      "station_id": "ttc-stop-12022"
     },
     {
       "id": "12023",
-      "name": "McNicoll Ave at McCowan Rd",
-      "location": {
-        "latitude": 43.817832,
-        "longitude": -79.272213
-      }
+      "station_id": "ttc-stop-12023"
     },
     {
       "id": "12024",
-      "name": "McNicoll Ave at Boxdene Ave",
-      "location": {
-        "latitude": 43.81831,
-        "longitude": -79.269852
-      }
+      "station_id": "ttc-stop-12024"
     },
     {
       "id": "12025",
-      "name": "McNicoll Ave at White Heather Blvd",
-      "location": {
-        "latitude": 43.818827,
-        "longitude": -79.267586
-      }
+      "station_id": "ttc-stop-12025"
     },
     {
       "id": "12049",
-      "name": "McNicoll Ave at Shady Hollow Dr",
-      "location": {
-        "latitude": 43.81937,
-        "longitude": -79.264798
-      }
+      "station_id": "ttc-stop-12049"
     },
     {
       "id": "12026",
-      "name": "McNicoll Ave at Middlefield Rd",
-      "location": {
-        "latitude": 43.819937,
-        "longitude": -79.262383
-      }
+      "station_id": "ttc-stop-12026"
     },
     {
       "id": "6562",
-      "name": "McNicoll Ave at Tiffield Rd East Side",
-      "location": {
-        "latitude": 43.820863,
-        "longitude": -79.259952
-      }
+      "station_id": "ttc-stop-6562"
     },
     {
       "id": "10833",
-      "name": "Maybrook Dr at McNicoll Ave North Side",
-      "location": {
-        "latitude": 43.822016,
-        "longitude": -79.259554
-      }
+      "station_id": "ttc-stop-10833"
     },
     {
       "id": "6559",
-      "name": "61 Maybrook Dr",
-      "location": {
-        "latitude": 43.823488,
-        "longitude": -79.260369
-      }
+      "station_id": "ttc-stop-6559"
     },
     {
       "id": "10237",
-      "name": "Maybrook Dr at Newmill Gate",
-      "location": {
-        "latitude": 43.825459,
-        "longitude": -79.261236
-      }
+      "station_id": "ttc-stop-10237"
     },
     {
       "id": "10236",
-      "name": "Maybrook Dr at Passmore Ave",
-      "location": {
-        "latitude": 43.827861,
-        "longitude": -79.261674
-      }
+      "station_id": "ttc-stop-10236"
     },
     {
       "id": "10834",
-      "name": "Passmore Ave at State Crown Blvd",
-      "location": {
-        "latitude": 43.828583,
-        "longitude": -79.259231
-      }
+      "station_id": "ttc-stop-10834"
     },
     {
       "id": "10835",
-      "name": "395 Passmore Ave",
-      "location": {
-        "latitude": 43.829092,
-        "longitude": -79.25692
-      }
+      "station_id": "ttc-stop-10835"
     },
     {
       "id": "16249",
-      "name": "Dynamic Dr at Passmore Ave South Side",
-      "location": {
-        "latitude": 43.829556,
-        "longitude": -79.253438
-      }
+      "station_id": "ttc-stop-16249"
     },
     {
       "id": "11563",
-      "name": "150 Dynamic Dr",
-      "location": {
-        "latitude": 43.828095,
-        "longitude": -79.252608
-      }
+      "station_id": "ttc-stop-11563"
     },
     {
       "id": "11564",
-      "name": "Dynamic Dr at Turbina Ave",
-      "location": {
-        "latitude": 43.826754,
-        "longitude": -79.252028
-      }
+      "station_id": "ttc-stop-11564"
     },
     {
       "id": "11565",
-      "name": "80 Dynamic Dr",
-      "location": {
-        "latitude": 43.824305,
-        "longitude": -79.251737
-      }
+      "station_id": "ttc-stop-11565"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "1818",
-      "next_station": "1826",
-      "value": 0.845,
+      "id": "ttc-bus-42:vehicle-01",
+      "current_station": "1826",
+      "next_station": "1823",
+      "value": 0.455,
       "direction": "to Middlefield (Dynamic)"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-42:vehicle-02",
       "current_station": "1821",
       "next_station": "1808",
-      "value": 0.484,
+      "value": 0.704,
       "direction": "to Middlefield (Dynamic)"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "2877",
-      "next_station": "2885",
-      "value": 0.917,
+      "id": "ttc-bus-42:vehicle-03",
+      "current_station": "2885",
+      "next_station": "2895",
+      "value": 0.261,
       "direction": "to Middlefield (Dynamic)"
     },
     {
-      "id": "vehicle-04",
-      "current_station": "2882",
-      "next_station": "14116",
-      "value": 0.763,
+      "id": "ttc-bus-42:vehicle-04",
+      "current_station": "14116",
+      "next_station": "2909",
+      "value": 0.009,
       "direction": "to Middlefield (Dynamic)"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "16612",
-      "next_station": "15006",
-      "value": 0.973,
+      "id": "ttc-bus-42:vehicle-05",
+      "current_station": "15006",
+      "next_station": "12019",
+      "value": 0.104,
       "direction": "to Middlefield (Dynamic)"
     },
     {
-      "id": "vehicle-06",
-      "current_station": "12025",
-      "next_station": "12049",
-      "value": 0.945,
+      "id": "ttc-bus-42:vehicle-06",
+      "current_station": "12049",
+      "next_station": "12026",
+      "value": 0.023,
       "direction": "to Middlefield (Dynamic)"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-42:vehicle-07",
       "current_station": "11565",
       "next_station": "11564",
       "value": 0.0,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-08",
-      "current_station": "12049",
-      "next_station": "12025",
-      "value": 0.055,
+      "id": "ttc-bus-42:vehicle-08",
+      "current_station": "12026",
+      "next_station": "12049",
+      "value": 0.977,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-09",
-      "current_station": "15006",
-      "next_station": "16612",
-      "value": 0.027,
+      "id": "ttc-bus-42:vehicle-09",
+      "current_station": "12019",
+      "next_station": "15006",
+      "value": 0.896,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-10",
-      "current_station": "14116",
-      "next_station": "2882",
-      "value": 0.237,
+      "id": "ttc-bus-42:vehicle-10",
+      "current_station": "2909",
+      "next_station": "14116",
+      "value": 0.991,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-11",
-      "current_station": "2885",
-      "next_station": "2877",
-      "value": 0.083,
+      "id": "ttc-bus-42:vehicle-11",
+      "current_station": "2895",
+      "next_station": "2885",
+      "value": 0.739,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-42:vehicle-12",
       "current_station": "1808",
       "next_station": "1821",
-      "value": 0.516,
+      "value": 0.296,
       "direction": "to Finch Station"
     },
     {
-      "id": "vehicle-13",
-      "current_station": "1826",
-      "next_station": "1818",
-      "value": 0.155,
+      "id": "ttc-bus-42:vehicle-13",
+      "current_station": "1823",
+      "next_station": "1826",
+      "value": 0.545,
       "direction": "to Finch Station"
     }
   ]

@@ -9,178 +9,98 @@
   "stops": [
     {
       "id": "14772",
-      "name": "Sheppard-Yonge Station",
-      "location": {
-        "latitude": 43.761886,
-        "longitude": -79.412127
-      }
+      "station_id": "ttc-station-sheppard-yonge"
     },
     {
       "id": "8093",
-      "name": "Sheppard Ave East at Yonge St East Side",
-      "location": {
-        "latitude": 43.761625,
-        "longitude": -79.409843
-      }
+      "station_id": "ttc-stop-8093"
     },
     {
       "id": "13563",
-      "name": "Sheppard Ave East at Doris Ave",
-      "location": {
-        "latitude": 43.761942,
-        "longitude": -79.408411
-      }
+      "station_id": "ttc-stop-1535"
     },
     {
       "id": "1540",
-      "name": "Sheppard Ave East at Leona Dr",
-      "location": {
-        "latitude": 43.762778,
-        "longitude": -79.404772
-      }
+      "station_id": "ttc-stop-1540"
     },
     {
       "id": "1544",
-      "name": "Sheppard Ave East at Willowdale Ave",
-      "location": {
-        "latitude": 43.763809,
-        "longitude": -79.399985
-      }
+      "station_id": "ttc-stop-1544"
     },
     {
       "id": "1543",
-      "name": "Sheppard Ave East at Wilfred Ave",
-      "location": {
-        "latitude": 43.764976,
-        "longitude": -79.394809
-      }
+      "station_id": "ttc-stop-1543"
     },
     {
       "id": "7152",
-      "name": "Sheppard Ave East at Bayview Ave East Side - Bayview Station",
-      "location": {
-        "latitude": 43.766665,
-        "longitude": -79.387427
-      }
+      "station_id": "ttc-stop-7152"
     },
     {
       "id": "13561",
-      "name": "Sheppard Ave East at Barberry Pl",
-      "location": {
-        "latitude": 43.767239,
-        "longitude": -79.385106
-      }
+      "station_id": "ttc-stop-13561"
     },
     {
       "id": "7233",
-      "name": "Sheppard Ave East at Rean Dr",
-      "location": {
-        "latitude": 43.767639,
-        "longitude": -79.38331
-      }
+      "station_id": "ttc-stop-7233"
     },
     {
       "id": "7184",
-      "name": "Sheppard Ave East at Greenbriar Rd",
-      "location": {
-        "latitude": 43.768237,
-        "longitude": -79.38048
-      }
+      "station_id": "ttc-stop-7184"
     },
     {
       "id": "13677",
-      "name": "Sheppard Ave East at Bessarion Rd East Side - Bessarion Station",
-      "location": {
-        "latitude": 43.769184,
-        "longitude": -79.376076
-      }
+      "station_id": "ttc-stop-13677"
     },
     {
       "id": "7157",
-      "name": "Sheppard Ave East at Blue Ridge Rd",
-      "location": {
-        "latitude": 43.769539,
-        "longitude": -79.374392
-      }
+      "station_id": "ttc-stop-7157"
     },
     {
       "id": "7230",
-      "name": "Sheppard Ave East at Provost Dr East Side",
-      "location": {
-        "latitude": 43.770333,
-        "longitude": -79.370641
-      }
+      "station_id": "ttc-stop-7230"
     },
     {
       "id": "7242",
-      "name": "Sheppard Ave East at Old Leslie St - Leslie Station",
-      "location": {
-        "latitude": 43.771198,
-        "longitude": -79.366681
-      }
+      "station_id": "ttc-stop-7242"
     },
     {
       "id": "7203",
-      "name": "Sheppard Ave East at Leslie St East Side - North York General Hospital",
-      "location": {
-        "latitude": 43.771591,
-        "longitude": -79.363431
-      }
+      "station_id": "ttc-stop-7203"
     },
     {
       "id": "7214",
-      "name": "Sheppard Ave East at Maris Shepway East Side",
-      "location": {
-        "latitude": 43.771924,
-        "longitude": -79.360843
-      }
+      "station_id": "ttc-stop-7214"
     },
     {
       "id": "13454",
-      "name": "Sheppard Ave East at Buchan Crt",
-      "location": {
-        "latitude": 43.772377,
-        "longitude": -79.358775
-      }
+      "station_id": "ttc-stop-7168"
     },
     {
       "id": "7246",
-      "name": "Sheppard Ave East at Shaughnessy Blvd",
-      "location": {
-        "latitude": 43.773531,
-        "longitude": -79.353473
-      }
+      "station_id": "ttc-stop-7246"
     },
     {
       "id": "6349",
-      "name": "Don Mills Rd at Sheppard Ave East North Side",
-      "location": {
-        "latitude": 43.775794,
-        "longitude": -79.347104
-      }
+      "station_id": "ttc-stop-6349"
     },
     {
       "id": "14633",
-      "name": "Don Mills Station",
-      "location": {
-        "latitude": 43.775988,
-        "longitude": -79.346987
-      }
+      "station_id": "ttc-station-don-mills"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-185:vehicle-01",
       "current_station": "7184",
       "next_station": "13677",
-      "value": 0.254,
+      "value": 0.489,
       "direction": "to Don Mills Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-185:vehicle-02",
       "current_station": "13677",
       "next_station": "7184",
-      "value": 0.746,
+      "value": 0.511,
       "direction": "to Sheppard-Yonge Station"
     }
   ]

@@ -9,303 +9,199 @@
   "stops": [
     {
       "id": "15116",
-      "name": "University of Toronto Scarborough",
-      "location": {
-        "latitude": 43.784395,
-        "longitude": -79.185665
-      }
+      "station_id": "ttc-stop-15116"
     },
     {
       "id": "7977",
-      "name": "Military Trail at University of Toronto Scarborough",
-      "location": {
-        "latitude": 43.785926,
-        "longitude": -79.186773
-      }
+      "station_id": "ttc-stop-7977"
     },
     {
       "id": "7699",
-      "name": "Ellesmere Rd at Military Trail (East) West Side",
-      "location": {
-        "latitude": 43.786502,
-        "longitude": -79.189027
-      }
+      "station_id": "ttc-stop-7699"
     },
     {
       "id": "7703",
-      "name": "Ellesmere Rd at Morningside Ave",
-      "location": {
-        "latitude": 43.785523,
-        "longitude": -79.193129
-      }
+      "station_id": "ttc-stop-7702"
     },
     {
       "id": "7701",
-      "name": "Ellesmere Rd at Mornelle Crt",
-      "location": {
-        "latitude": 43.785001,
-        "longitude": -79.195193
-      }
+      "station_id": "ttc-stop-7701"
     },
     {
       "id": "7705",
-      "name": "Ellesmere Rd at Neilson Rd - Scarborough Health Network Centenary Hospital",
-      "location": {
-        "latitude": 43.782805,
-        "longitude": -79.204762
-      }
+      "station_id": "ttc-stop-7704"
     },
     {
       "id": "7700",
-      "name": "Ellesmere Rd at Military Trail (West)",
-      "location": {
-        "latitude": 43.779894,
-        "longitude": -79.217004
-      }
+      "station_id": "ttc-stop-7700"
     },
     {
       "id": "7691",
-      "name": "Ellesmere Rd at Helicon Gate West Side",
-      "location": {
-        "latitude": 43.778605,
-        "longitude": -79.222594
-      }
+      "station_id": "ttc-stop-7691"
     },
     {
       "id": "1045",
-      "name": "Ellesmere Rd at Dormington Dr West Side",
-      "location": {
-        "latitude": 43.777547,
-        "longitude": -79.227204
-      }
+      "station_id": "ttc-stop-1045"
     },
     {
       "id": "1049",
-      "name": "Ellesmere Rd at Markham Rd",
-      "location": {
-        "latitude": 43.776669,
-        "longitude": -79.231287
-      }
+      "station_id": "ttc-stop-1049"
     },
     {
       "id": "7677",
-      "name": "Ellesmere Rd at Bellamy Rd North",
-      "location": {
-        "latitude": 43.774537,
-        "longitude": -79.241437
-      }
+      "station_id": "ttc-stop-7677"
     },
     {
       "id": "7695",
-      "name": "Ellesmere Rd at McCowan Rd",
-      "location": {
-        "latitude": 43.77237,
-        "longitude": -79.251163
-      }
+      "station_id": "ttc-stop-7695"
     },
     {
       "id": "7685",
-      "name": "Ellesmere Rd at Brimley Rd",
-      "location": {
-        "latitude": 43.770303,
-        "longitude": -79.261001
-      }
+      "station_id": "ttc-stop-7685"
     },
     {
       "id": "7697",
-      "name": "Ellesmere Rd at Midland Ave",
-      "location": {
-        "latitude": 43.768149,
-        "longitude": -79.270795
-      }
+      "station_id": "ttc-stop-7697"
     },
     {
       "id": "7692",
-      "name": "Ellesmere Rd at Kennedy Rd",
-      "location": {
-        "latitude": 43.766017,
-        "longitude": -79.28076
-      }
+      "station_id": "ttc-stop-7692"
     },
     {
       "id": "7679",
-      "name": "Ellesmere Rd at Birchmount Rd West Side",
-      "location": {
-        "latitude": 43.763409,
-        "longitude": -79.291907
-      }
+      "station_id": "ttc-stop-7679"
     },
     {
       "id": "7720",
-      "name": "Ellesmere Rd at Warden Ave",
-      "location": {
-        "latitude": 43.761429,
-        "longitude": -79.300415
-      }
+      "station_id": "ttc-stop-7720"
     },
     {
       "id": "7714",
-      "name": "Ellesmere Rd at Pharmacy Ave",
-      "location": {
-        "latitude": 43.75918,
-        "longitude": -79.310072
-      }
+      "station_id": "ttc-stop-6368"
     },
     {
       "id": "6372",
-      "name": "Ellesmere Rd at Victoria Park Ave",
-      "location": {
-        "latitude": 43.758123,
-        "longitude": -79.31474
-      }
+      "station_id": "ttc-stop-6372"
     },
     {
       "id": "16689",
-      "name": "Parkwoods Village Dr at York Mills Rd",
-      "location": {
-        "latitude": 43.761128,
-        "longitude": -79.323838
-      }
+      "station_id": "ttc-stop-16689"
     },
     {
       "id": "9083",
-      "name": "York Mills Rd at Sandover Dr (1222 York Mills)",
-      "location": {
-        "latitude": 43.759813,
-        "longitude": -79.331751
-      }
+      "station_id": "ttc-stop-9083"
     },
     {
       "id": "9071",
-      "name": "York Mills Rd at Don Mills Rd",
-      "location": {
-        "latitude": 43.756053,
-        "longitude": -79.3466
-      }
+      "station_id": "ttc-stop-9071"
     },
     {
       "id": "9077",
-      "name": "York Mills Rd at Leslie St West Side",
-      "location": {
-        "latitude": 43.753001,
-        "longitude": -79.360766
-      }
+      "station_id": "ttc-stop-9077"
     },
     {
       "id": "7464",
-      "name": "York Mills Rd at Banbury Rd (West)",
-      "location": {
-        "latitude": 43.751639,
-        "longitude": -79.370302
-      }
+      "station_id": "ttc-stop-7464"
     },
     {
       "id": "9069",
-      "name": "York Mills Rd at Bayview Ave West Side",
-      "location": {
-        "latitude": 43.748013,
-        "longitude": -79.38482
-      }
+      "station_id": "ttc-stop-9069"
     },
     {
       "id": "14813",
-      "name": "York Mills Station",
-      "location": {
-        "latitude": 43.745312,
-        "longitude": -79.406022
-      }
+      "station_id": "ttc-station-york-mills"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-995:vehicle-01",
       "current_station": "7701",
       "next_station": "7705",
-      "value": 0.652,
+      "value": 0.622,
       "direction": "to York Mills Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-995:vehicle-02",
       "current_station": "1049",
       "next_station": "7677",
-      "value": 0.408,
+      "value": 0.412,
       "direction": "to York Mills Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-995:vehicle-03",
       "current_station": "7685",
       "next_station": "7697",
-      "value": 0.877,
+      "value": 0.887,
       "direction": "to York Mills Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-995:vehicle-04",
       "current_station": "7720",
       "next_station": "7714",
       "value": 0.33,
       "direction": "to York Mills Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-995:vehicle-05",
       "current_station": "9083",
       "next_station": "9071",
-      "value": 0.371,
+      "value": 0.384,
       "direction": "to York Mills Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-995:vehicle-06",
       "current_station": "7464",
       "next_station": "9069",
-      "value": 0.081,
+      "value": 0.098,
       "direction": "to York Mills Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-995:vehicle-07",
       "current_station": "14813",
       "next_station": "9069",
       "value": 0.0,
       "direction": "to University of Toronto Scarborough"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-995:vehicle-08",
       "current_station": "9069",
       "next_station": "7464",
-      "value": 0.919,
+      "value": 0.902,
       "direction": "to University of Toronto Scarborough"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-995:vehicle-09",
       "current_station": "9071",
       "next_station": "9083",
-      "value": 0.629,
+      "value": 0.616,
       "direction": "to University of Toronto Scarborough"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-995:vehicle-10",
       "current_station": "7714",
       "next_station": "7720",
       "value": 0.67,
       "direction": "to University of Toronto Scarborough"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-995:vehicle-11",
       "current_station": "7697",
       "next_station": "7685",
-      "value": 0.123,
+      "value": 0.113,
       "direction": "to University of Toronto Scarborough"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-995:vehicle-12",
       "current_station": "7677",
       "next_station": "1049",
-      "value": 0.592,
+      "value": 0.588,
       "direction": "to University of Toronto Scarborough"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-995:vehicle-13",
       "current_station": "7705",
       "next_station": "7701",
-      "value": 0.348,
+      "value": 0.378,
       "direction": "to University of Toronto Scarborough"
     }
   ]

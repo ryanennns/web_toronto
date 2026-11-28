@@ -9,202 +9,110 @@
   "stops": [
     {
       "id": "3289",
-      "name": "Alliance Ave at Jane St",
-      "location": {
-        "latitude": 43.676316,
-        "longitude": -79.495269
-      }
+      "station_id": "ttc-stop-3289"
     },
     {
       "id": "9145",
-      "name": "Jane St at Outlook Ave",
-      "location": {
-        "latitude": 43.678878,
-        "longitude": -79.496666
-      }
+      "station_id": "ttc-stop-9145"
     },
     {
       "id": "11842",
-      "name": "Jane St at Lambton Ave",
-      "location": {
-        "latitude": 43.68093,
-        "longitude": -79.497522
-      }
+      "station_id": "ttc-stop-11842"
     },
     {
       "id": "11843",
-      "name": "Lambton Ave at Beechwood Ave East Side",
-      "location": {
-        "latitude": 43.681788,
-        "longitude": -79.494374
-      }
+      "station_id": "ttc-stop-11843"
     },
     {
       "id": "6960",
-      "name": "Rockcliffe Blvd at Lambton Ave South Side",
-      "location": {
-        "latitude": 43.682009,
-        "longitude": -79.4916
-      }
+      "station_id": "ttc-stop-6960"
     },
     {
       "id": "6962",
-      "name": "Rockcliffe Blvd at Outlook Ave",
-      "location": {
-        "latitude": 43.680334,
-        "longitude": -79.490888
-      }
+      "station_id": "ttc-stop-6962"
     },
     {
       "id": "4564",
-      "name": "Rockcliffe Blvd at Caesar Ave South Side",
-      "location": {
-        "latitude": 43.678867,
-        "longitude": -79.490268
-      }
+      "station_id": "ttc-stop-4564"
     },
     {
       "id": "6954",
-      "name": "Rockcliffe Blvd at Alliance Ave",
-      "location": {
-        "latitude": 43.677021,
-        "longitude": -79.489486
-      }
+      "station_id": "ttc-stop-6953"
     },
     {
       "id": "3286",
-      "name": "425 Alliance Ave",
-      "location": {
-        "latitude": 43.677459,
-        "longitude": -79.486506
-      }
+      "station_id": "ttc-stop-3286"
     },
     {
       "id": "3437",
-      "name": "Cliff St at Alliance Ave North Side",
-      "location": {
-        "latitude": 43.678591,
-        "longitude": -79.483787
-      }
+      "station_id": "ttc-stop-3437"
     },
     {
       "id": "3438",
-      "name": "Cliff St at Cordella Ave",
-      "location": {
-        "latitude": 43.679451,
-        "longitude": -79.484146
-      }
+      "station_id": "ttc-stop-3438"
     },
     {
       "id": "4456",
-      "name": "Louvain St at Humber Blvd",
-      "location": {
-        "latitude": 43.680602,
-        "longitude": -79.482233
-      }
+      "station_id": "ttc-stop-4456"
     },
     {
       "id": "9977",
-      "name": "Humber Blvd at Weston Rd",
-      "location": {
-        "latitude": 43.683149,
-        "longitude": -79.480157
-      }
+      "station_id": "ttc-stop-9977"
     },
     {
       "id": "16841",
-      "name": "Black Creek Dr at Photography Dr",
-      "location": {
-        "latitude": 43.685793,
-        "longitude": -79.48147
-      }
+      "station_id": "ttc-stop-16841"
     },
     {
       "id": "16746",
-      "name": "Keelesdale Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.687574,
-        "longitude": -79.484512
-      }
+      "station_id": "ttc-stop-16746"
     },
     {
       "id": "16592",
-      "name": "Mount Dennis Station",
-      "location": {
-        "latitude": 43.688881,
-        "longitude": -79.488681
-      }
+      "station_id": "ttc-station-mount-dennis"
     },
     {
       "id": "16329",
-      "name": "Eglinton Ave West at Photography Dr",
-      "location": {
-        "latitude": 43.687716,
-        "longitude": -79.486044
-      }
+      "station_id": "ttc-stop-16329"
     },
     {
       "id": "2419",
-      "name": "Eglinton Ave West at Weston Rd",
-      "location": {
-        "latitude": 43.687153,
-        "longitude": -79.489369
-      }
+      "station_id": "ttc-stop-2419"
     },
     {
       "id": "8755",
-      "name": "Weston Rd at Oxford Dr",
-      "location": {
-        "latitude": 43.687906,
-        "longitude": -79.491792
-      }
+      "station_id": "ttc-stop-8755"
     },
     {
       "id": "8759",
-      "name": "Weston Rd at Ray Ave",
-      "location": {
-        "latitude": 43.688657,
-        "longitude": -79.493997
-      }
+      "station_id": "ttc-stop-8759"
     },
     {
       "id": "9323",
-      "name": "Ray Ave at Bartonville Ave East",
-      "location": {
-        "latitude": 43.689654,
-        "longitude": -79.493461
-      }
+      "station_id": "ttc-stop-9323"
     },
     {
       "id": "16834",
-      "name": "109 Industry St",
-      "location": {
-        "latitude": 43.693393,
-        "longitude": -79.492805
-      }
+      "station_id": "ttc-stop-16834"
     },
     {
       "id": "14533",
-      "name": "Mount Dennis Garage",
-      "location": {
-        "latitude": 43.693489,
-        "longitude": -79.495446
-      }
+      "station_id": "ttc-stop-14533"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-171:vehicle-01",
       "current_station": "4456",
       "next_station": "9977",
-      "value": 0.892,
+      "value": 0.159,
       "direction": "to Industry Street via Mount Dennis Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-171:vehicle-02",
       "current_station": "9977",
       "next_station": "4456",
-      "value": 0.108,
+      "value": 0.841,
       "direction": "to Alliance Ave at Jane St"
     }
   ]

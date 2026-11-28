@@ -9,310 +9,206 @@
   "stops": [
     {
       "id": "16898",
-      "name": "Warden Station",
-      "location": {
-        "latitude": 43.712541,
-        "longitude": -79.278521
-      }
+      "station_id": "ttc-station-warden"
     },
     {
       "id": "6103",
-      "name": "St Clair Ave East at Birchmount Rd East Side",
-      "location": {
-        "latitude": 43.714182,
-        "longitude": -79.270532
-      }
+      "station_id": "ttc-stop-6103"
     },
     {
       "id": "4623",
-      "name": "St Clair Ave East at Danforth Rd",
-      "location": {
-        "latitude": 43.71665,
-        "longitude": -79.260259
-      }
+      "station_id": "ttc-stop-4623"
     },
     {
       "id": "1569",
-      "name": "St Clair Ave East at Midland Ave",
-      "location": {
-        "latitude": 43.718543,
-        "longitude": -79.251592
-      }
+      "station_id": "ttc-stop-1569"
     },
     {
       "id": "4622",
-      "name": "St Clair Ave East at Brimley Rd",
-      "location": {
-        "latitude": 43.720746,
-        "longitude": -79.241603
-      }
+      "station_id": "ttc-stop-4622"
     },
     {
       "id": "4626",
-      "name": "St Clair Ave East at Kingston Rd",
-      "location": {
-        "latitude": 43.721743,
-        "longitude": -79.23683
-      }
+      "station_id": "ttc-stop-4626"
     },
     {
       "id": "4211",
-      "name": "Kingston Rd at Cathedral Bluffs Dr",
-      "location": {
-        "latitude": 43.724857,
-        "longitude": -79.232508
-      }
+      "station_id": "ttc-stop-4211"
     },
     {
       "id": "4250",
-      "name": "Kingston Rd at Parkcrest Dr",
-      "location": {
-        "latitude": 43.73564,
-        "longitude": -79.220356
-      }
+      "station_id": "ttc-stop-4250"
     },
     {
       "id": "2860",
-      "name": "Markham Rd at Kingston Rd North Side",
-      "location": {
-        "latitude": 43.739442,
-        "longitude": -79.217165
-      }
+      "station_id": "ttc-stop-2860"
     },
     {
       "id": "4466",
-      "name": "Markham Rd at Eglinton Ave East",
-      "location": {
-        "latitude": 43.74298,
-        "longitude": -79.21863
-      }
+      "station_id": "ttc-stop-4466"
     },
     {
       "id": "5552",
-      "name": "Markham Rd at Blakemanor Blvd",
-      "location": {
-        "latitude": 43.750967,
-        "longitude": -79.22208
-      }
+      "station_id": "ttc-stop-5552"
     },
     {
       "id": "5569",
-      "name": "Markham Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.759679,
-        "longitude": -79.225072
-      }
+      "station_id": "ttc-stop-5569"
     },
     {
       "id": "5576",
-      "name": "Markham Rd at Painted Post Dr",
-      "location": {
-        "latitude": 43.767395,
-        "longitude": -79.228128
-      }
+      "station_id": "ttc-stop-5576"
     },
     {
       "id": "5554",
-      "name": "Markham Rd at Brimorton Dr",
-      "location": {
-        "latitude": 43.773367,
-        "longitude": -79.230476
-      }
+      "station_id": "ttc-stop-5554"
     },
     {
       "id": "5561",
-      "name": "Markham Rd at Ellesmere Rd",
-      "location": {
-        "latitude": 43.776283,
-        "longitude": -79.231507
-      }
+      "station_id": "ttc-stop-5561"
     },
     {
       "id": "5580",
-      "name": "Markham Rd at Progress Ave",
-      "location": {
-        "latitude": 43.781634,
-        "longitude": -79.233561
-      }
+      "station_id": "ttc-stop-5580"
     },
     {
       "id": "15886",
-      "name": "Centennial College Bus Terminal",
-      "location": {
-        "latitude": 43.786119,
-        "longitude": -79.229493
-      }
+      "station_id": "ttc-stop-15886"
     },
     {
       "id": "10749",
-      "name": "Milner Ave at Markham Rd",
-      "location": {
-        "latitude": 43.789771,
-        "longitude": -79.236768
-      }
+      "station_id": "ttc-stop-10749"
     },
     {
       "id": "4471",
-      "name": "Markham Rd at Sheppard Ave East",
-      "location": {
-        "latitude": 43.793604,
-        "longitude": -79.238418
-      }
+      "station_id": "ttc-stop-4471"
     },
     {
       "id": "5573",
-      "name": "Markham Rd at McLevin Ave",
-      "location": {
-        "latitude": 43.798401,
-        "longitude": -79.24081
-      }
+      "station_id": "ttc-stop-5573"
     },
     {
       "id": "9333",
-      "name": "Markham Rd at Finch Ave East",
-      "location": {
-        "latitude": 43.812817,
-        "longitude": -79.242767
-      }
+      "station_id": "ttc-stop-9333"
     },
     {
       "id": "12603",
-      "name": "Markham Rd at Nashdene Rd",
-      "location": {
-        "latitude": 43.820127,
-        "longitude": -79.245947
-      }
+      "station_id": "ttc-stop-10841"
     },
     {
       "id": "13629",
-      "name": "Markham Rd at McNicoll Ave",
-      "location": {
-        "latitude": 43.823823,
-        "longitude": -79.247559
-      }
+      "station_id": "ttc-stop-13629"
     },
     {
       "id": "13631",
-      "name": "Markham Rd at Passmore Ave",
-      "location": {
-        "latitude": 43.830357,
-        "longitude": -79.250385
-      }
+      "station_id": "ttc-stop-13631"
     },
     {
       "id": "13632",
-      "name": "Markham Rd at Steeles Ave East",
-      "location": {
-        "latitude": 43.836408,
-        "longitude": -79.250894
-      }
+      "station_id": "ttc-stop-13632"
     },
     {
       "id": "16252",
-      "name": "Morningside Ave at Passmore Ave - Amazon Fulfillment Centre",
-      "location": {
-        "latitude": 43.835793,
-        "longitude": -79.242093
-      }
+      "station_id": "ttc-stop-16252"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-902:vehicle-01",
       "current_station": "6103",
       "next_station": "4623",
-      "value": 0.732,
+      "value": 0.617,
       "direction": "to Steeles Ave East via Centennial College"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-902:vehicle-02",
       "current_station": "4626",
       "next_station": "4211",
-      "value": 0.837,
+      "value": 0.665,
       "direction": "to Steeles Ave East via Centennial College"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-902:vehicle-03",
       "current_station": "4466",
       "next_station": "5552",
-      "value": 0.084,
+      "value": 0.01,
       "direction": "to Steeles Ave East via Centennial College"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-902:vehicle-04",
       "current_station": "5569",
       "next_station": "5576",
-      "value": 0.851,
+      "value": 0.792,
       "direction": "to Steeles Ave East via Centennial College"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-902:vehicle-05",
       "current_station": "15886",
       "next_station": "10749",
-      "value": 0.335,
+      "value": 0.282,
       "direction": "to Steeles Ave East via Centennial College"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-902:vehicle-06",
       "current_station": "5573",
       "next_station": "9333",
-      "value": 0.697,
+      "value": 0.684,
       "direction": "to Steeles Ave East via Centennial College"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-902:vehicle-07",
       "current_station": "13631",
       "next_station": "13632",
-      "value": 0.116,
+      "value": 0.105,
       "direction": "to Steeles Ave East via Centennial College"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-902:vehicle-08",
       "current_station": "13632",
       "next_station": "13631",
-      "value": 0.884,
+      "value": 0.895,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-902:vehicle-09",
       "current_station": "9333",
       "next_station": "5573",
-      "value": 0.303,
+      "value": 0.316,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-902:vehicle-10",
       "current_station": "10749",
       "next_station": "15886",
-      "value": 0.665,
+      "value": 0.718,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-902:vehicle-11",
       "current_station": "5576",
       "next_station": "5569",
-      "value": 0.149,
+      "value": 0.208,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-902:vehicle-12",
       "current_station": "5552",
       "next_station": "4466",
-      "value": 0.916,
+      "value": 0.99,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-902:vehicle-13",
       "current_station": "4211",
       "next_station": "4626",
-      "value": 0.163,
+      "value": 0.335,
       "direction": "to Warden Station"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-902:vehicle-14",
       "current_station": "4623",
       "next_station": "6103",
-      "value": 0.268,
+      "value": 0.383,
       "direction": "to Warden Station"
     }
   ]

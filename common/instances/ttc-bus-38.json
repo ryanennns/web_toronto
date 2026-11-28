@@ -9,429 +9,269 @@
   "stops": [
     {
       "id": "16037",
-      "name": "Rouge Hill GO Station Loop",
-      "location": {
-        "latitude": 43.780709,
-        "longitude": -79.130359
-      }
+      "station_id": "ttc-stop-5519"
     },
     {
       "id": "13068",
-      "name": "Lawrence Ave East at East Ave - Rouge Hill GO Station",
-      "location": {
-        "latitude": 43.780829,
-        "longitude": -79.131368
-      }
+      "station_id": "ttc-stop-13068"
     },
     {
       "id": "10141",
-      "name": "Port Union Rd at Lawrence Ave East North Side",
-      "location": {
-        "latitude": 43.780021,
-        "longitude": -79.136654
-      }
+      "station_id": "ttc-stop-10141"
     },
     {
       "id": "9885",
-      "name": "Port Union Rd at Adenmore Rd North Side",
-      "location": {
-        "latitude": 43.781768,
-        "longitude": -79.13747
-      }
+      "station_id": "ttc-stop-9885"
     },
     {
       "id": "16808",
-      "name": "Port Union Rd at Conference Blvd",
-      "location": {
-        "latitude": 43.786023,
-        "longitude": -79.139246
-      }
+      "station_id": "ttc-stop-16808"
     },
     {
       "id": "16807",
-      "name": "Port Union Rd at Tilley Dr",
-      "location": {
-        "latitude": 43.788615,
-        "longitude": -79.140347
-      }
+      "station_id": "ttc-stop-16807"
     },
     {
       "id": "9889",
-      "name": "Lawson Rd at Wichey Rd",
-      "location": {
-        "latitude": 43.789085,
-        "longitude": -79.143788
-      }
+      "station_id": "ttc-stop-9889"
     },
     {
       "id": "9890",
-      "name": "Lawson Rd at Brumwell St",
-      "location": {
-        "latitude": 43.788338,
-        "longitude": -79.147327
-      }
+      "station_id": "ttc-stop-9890"
     },
     {
       "id": "7926",
-      "name": "Lawson Rd at Centennial Rd West Side",
-      "location": {
-        "latitude": 43.787462,
-        "longitude": -79.151168
-      }
+      "station_id": "ttc-stop-7926"
     },
     {
       "id": "7925",
-      "name": "Lawson Rd at Cedarview Dr",
-      "location": {
-        "latitude": 43.786901,
-        "longitude": -79.153707
-      }
+      "station_id": "ttc-stop-7925"
     },
     {
       "id": "16416",
-      "name": "Lawson Rd at Satchell Blvd West Side",
-      "location": {
-        "latitude": 43.786135,
-        "longitude": -79.157282
-      }
+      "station_id": "ttc-stop-16416"
     },
     {
       "id": "7932",
-      "name": "Lawson Rd at Meadowvale Rd West Side",
-      "location": {
-        "latitude": 43.785289,
-        "longitude": -79.161088
-      }
+      "station_id": "ttc-stop-7932"
     },
     {
       "id": "7921",
-      "name": "58 Lawson Rd",
-      "location": {
-        "latitude": 43.784124,
-        "longitude": -79.164244
-      }
+      "station_id": "ttc-stop-7921"
     },
     {
       "id": "11560",
-      "name": "Highland Creek Overpass at Kingston Rd",
-      "location": {
-        "latitude": 43.784282,
-        "longitude": -79.168278
-      }
+      "station_id": "ttc-stop-6625"
     },
     {
       "id": "8004",
-      "name": "Old Kingston Rd at Morrish Rd West Side",
-      "location": {
-        "latitude": 43.783129,
-        "longitude": -79.171091
-      }
+      "station_id": "ttc-stop-8004"
     },
     {
       "id": "8002",
-      "name": "Old Kingston Rd at Military Trail",
-      "location": {
-        "latitude": 43.782122,
-        "longitude": -79.172681
-      }
+      "station_id": "ttc-stop-8002"
     },
     {
       "id": "16655",
-      "name": "1410 Military Trail",
-      "location": {
-        "latitude": 43.782914,
-        "longitude": -79.178372
-      }
+      "station_id": "ttc-stop-16655"
     },
     {
       "id": "7971",
-      "name": "Military Trail at Conlins Rd North Side",
-      "location": {
-        "latitude": 43.783779,
-        "longitude": -79.182208
-      }
+      "station_id": "ttc-stop-7971"
     },
     {
       "id": "15114",
-      "name": "University of Toronto Scarborough",
-      "location": {
-        "latitude": 43.78451,
-        "longitude": -79.184841
-      }
+      "station_id": "ttc-stop-15114"
     },
     {
       "id": "7977",
-      "name": "Military Trail at University of Toronto Scarborough",
-      "location": {
-        "latitude": 43.785926,
-        "longitude": -79.186773
-      }
+      "station_id": "ttc-stop-7977"
     },
     {
       "id": "7699",
-      "name": "Ellesmere Rd at Military Trail (East) West Side",
-      "location": {
-        "latitude": 43.786502,
-        "longitude": -79.189027
-      }
+      "station_id": "ttc-stop-7699"
     },
     {
       "id": "7703",
-      "name": "Ellesmere Rd at Morningside Ave",
-      "location": {
-        "latitude": 43.785523,
-        "longitude": -79.193129
-      }
+      "station_id": "ttc-stop-7702"
     },
     {
       "id": "7701",
-      "name": "Ellesmere Rd at Mornelle Crt",
-      "location": {
-        "latitude": 43.785001,
-        "longitude": -79.195193
-      }
+      "station_id": "ttc-stop-7701"
     },
     {
       "id": "7705",
-      "name": "Ellesmere Rd at Neilson Rd - Scarborough Health Network Centenary Hospital",
-      "location": {
-        "latitude": 43.782805,
-        "longitude": -79.204762
-      }
+      "station_id": "ttc-stop-7704"
     },
     {
       "id": "7700",
-      "name": "Ellesmere Rd at Military Trail (West)",
-      "location": {
-        "latitude": 43.779894,
-        "longitude": -79.217004
-      }
+      "station_id": "ttc-stop-7700"
     },
     {
       "id": "7691",
-      "name": "Ellesmere Rd at Helicon Gate West Side",
-      "location": {
-        "latitude": 43.778605,
-        "longitude": -79.222594
-      }
+      "station_id": "ttc-stop-7691"
     },
     {
       "id": "1045",
-      "name": "Ellesmere Rd at Dormington Dr West Side",
-      "location": {
-        "latitude": 43.777547,
-        "longitude": -79.227204
-      }
+      "station_id": "ttc-stop-1045"
     },
     {
       "id": "1049",
-      "name": "Ellesmere Rd at Markham Rd",
-      "location": {
-        "latitude": 43.776669,
-        "longitude": -79.231287
-      }
+      "station_id": "ttc-stop-1049"
     },
     {
       "id": "1043",
-      "name": "Ellesmere Rd at Dolly Varden Blvd West Side",
-      "location": {
-        "latitude": 43.775797,
-        "longitude": -79.235291
-      }
+      "station_id": "ttc-stop-1043"
     },
     {
       "id": "7677",
-      "name": "Ellesmere Rd at Bellamy Rd North",
-      "location": {
-        "latitude": 43.774537,
-        "longitude": -79.241437
-      }
+      "station_id": "ttc-stop-7677"
     },
     {
       "id": "7712",
-      "name": "Ellesmere Rd at Parkington Cres",
-      "location": {
-        "latitude": 43.773539,
-        "longitude": -79.245841
-      }
+      "station_id": "ttc-stop-7711"
     },
     {
       "id": "7695",
-      "name": "Ellesmere Rd at McCowan Rd",
-      "location": {
-        "latitude": 43.77237,
-        "longitude": -79.251163
-      }
+      "station_id": "ttc-stop-7695"
     },
     {
       "id": "14766",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774499,
-        "longitude": -79.257246
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "1612",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773658,
-        "longitude": -79.261533
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "7697",
-      "name": "Ellesmere Rd at Midland Ave",
-      "location": {
-        "latitude": 43.768149,
-        "longitude": -79.270795
-      }
+      "station_id": "ttc-stop-7697"
     },
     {
       "id": "16917",
-      "name": "Ellesmere",
-      "location": {
-        "latitude": 43.76647,
-        "longitude": -79.276535
-      }
+      "station_id": "ttc-stop-16916"
     },
     {
       "id": "16915",
-      "name": "Lawrence East",
-      "location": {
-        "latitude": 43.749381,
-        "longitude": -79.270003
-      }
+      "station_id": "ttc-stop-16914"
     },
     {
       "id": "16913",
-      "name": "Tara Mooregate",
-      "location": {
-        "latitude": 43.742028,
-        "longitude": -79.266923
-      }
+      "station_id": "ttc-stop-16913"
     },
     {
       "id": "16453",
-      "name": "Kennedy Station Drop-off Platform",
-      "location": {
-        "latitude": 43.732229,
-        "longitude": -79.263511
-      }
+      "station_id": "ttc-station-kennedy"
     },
     {
       "id": "16390",
-      "name": "Kennedy Station - Platform B",
-      "location": {
-        "latitude": 43.731978,
-        "longitude": -79.263574
-      }
+      "station_id": "ttc-station-kennedy"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-38:vehicle-01",
       "current_station": "9885",
       "next_station": "16808",
-      "value": 0.873,
+      "value": 0.887,
       "direction": "to Kennedy Station via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-38:vehicle-02",
       "current_station": "7932",
       "next_station": "7921",
-      "value": 0.729,
+      "value": 0.738,
       "direction": "to Kennedy Station via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-38:vehicle-03",
       "current_station": "7699",
       "next_station": "7703",
-      "value": 0.133,
+      "value": 0.075,
       "direction": "to Kennedy Station via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-38:vehicle-04",
       "current_station": "7705",
       "next_station": "7700",
-      "value": 0.988,
+      "value": 0.963,
       "direction": "to Kennedy Station via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-38:vehicle-05",
       "current_station": "7677",
       "next_station": "7712",
-      "value": 0.652,
+      "value": 0.502,
       "direction": "to Kennedy Station via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-38:vehicle-06",
       "current_station": "1612",
       "next_station": "7697",
-      "value": 0.861,
+      "value": 0.846,
       "direction": "to Kennedy Station via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-38:vehicle-07",
       "current_station": "16917",
       "next_station": "16915",
-      "value": 0.849,
+      "value": 0.845,
       "direction": "to Kennedy Station via Scarborough Centre Stn"
     },
     {
-      "id": "vehicle-08",
-      "current_station": "16390",
-      "next_station": "16453",
+      "id": "ttc-bus-38:vehicle-08",
+      "current_station": "16453",
+      "next_station": "16913",
       "value": 0.0,
       "direction": "to Rouge Hill GO Station Loop"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-38:vehicle-09",
       "current_station": "16915",
       "next_station": "16917",
-      "value": 0.151,
+      "value": 0.155,
       "direction": "to Rouge Hill GO Station Loop"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-38:vehicle-10",
       "current_station": "7697",
       "next_station": "1612",
-      "value": 0.139,
+      "value": 0.154,
       "direction": "to Rouge Hill GO Station Loop"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-38:vehicle-11",
       "current_station": "7712",
       "next_station": "7677",
-      "value": 0.348,
+      "value": 0.498,
       "direction": "to Rouge Hill GO Station Loop"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-38:vehicle-12",
       "current_station": "7700",
       "next_station": "7705",
-      "value": 0.012,
+      "value": 0.037,
       "direction": "to Rouge Hill GO Station Loop"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-38:vehicle-13",
       "current_station": "7703",
       "next_station": "7699",
-      "value": 0.867,
+      "value": 0.925,
       "direction": "to Rouge Hill GO Station Loop"
     },
     {
-      "id": "vehicle-14",
+      "id": "ttc-bus-38:vehicle-14",
       "current_station": "7921",
       "next_station": "7932",
-      "value": 0.271,
+      "value": 0.262,
       "direction": "to Rouge Hill GO Station Loop"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-38:vehicle-15",
       "current_station": "16808",
       "next_station": "9885",
-      "value": 0.127,
+      "value": 0.113,
       "direction": "to Rouge Hill GO Station Loop"
     }
   ]

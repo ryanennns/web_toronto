@@ -9,265 +9,145 @@
   "stops": [
     {
       "id": "15463",
-      "name": "Wilson Station",
-      "location": {
-        "latitude": 43.734268,
-        "longitude": -79.450679
-      }
+      "station_id": "ttc-station-wilson"
     },
     {
       "id": "13470",
-      "name": "Opposite 675 Wilson Ave",
-      "location": {
-        "latitude": 43.733006,
-        "longitude": -79.455114
-      }
+      "station_id": "ttc-stop-13470"
     },
     {
       "id": "1656",
-      "name": "Wilson Ave at Dufferin St West Side",
-      "location": {
-        "latitude": 43.732143,
-        "longitude": -79.459421
-      }
+      "station_id": "ttc-stop-1656"
     },
     {
       "id": "8870",
-      "name": "Wilson Ave at Lady York Ave",
-      "location": {
-        "latitude": 43.731296,
-        "longitude": -79.464343
-      }
+      "station_id": "ttc-stop-8870"
     },
     {
       "id": "8857",
-      "name": "Wilson Ave at Garratt Blvd",
-      "location": {
-        "latitude": 43.730462,
-        "longitude": -79.468017
-      }
+      "station_id": "ttc-stop-8857"
     },
     {
       "id": "8876",
-      "name": "Wilson Ave at Murray Rd",
-      "location": {
-        "latitude": 43.729711,
-        "longitude": -79.471403
-      }
+      "station_id": "ttc-stop-8876"
     },
     {
       "id": "8843",
-      "name": "Wilson Ave at Apex Lane",
-      "location": {
-        "latitude": 43.728721,
-        "longitude": -79.475772
-      }
+      "station_id": "ttc-stop-8843"
     },
     {
       "id": "8851",
-      "name": "Wilson Ave at Dubray Ave",
-      "location": {
-        "latitude": 43.728331,
-        "longitude": -79.4775
-      }
+      "station_id": "ttc-stop-8851"
     },
     {
       "id": "14141",
-      "name": "Wilson Ave at Keele St North Side",
-      "location": {
-        "latitude": 43.727289,
-        "longitude": -79.481998
-      }
+      "station_id": "ttc-stop-14141"
     },
     {
       "id": "16444",
-      "name": "Keele St at Paxtonia Blvd North Side",
-      "location": {
-        "latitude": 43.729457,
-        "longitude": -79.482646
-      }
+      "station_id": "ttc-stop-16444"
     },
     {
       "id": "4045",
-      "name": "Keele St at Wandle Ave",
-      "location": {
-        "latitude": 43.731083,
-        "longitude": -79.482944
-      }
+      "station_id": "ttc-stop-4045"
     },
     {
       "id": "9135",
-      "name": "Calvington Dr at Keele St West Side",
-      "location": {
-        "latitude": 43.733493,
-        "longitude": -79.484279
-      }
+      "station_id": "ttc-stop-9135"
     },
     {
       "id": "9136",
-      "name": "Calvington Dr at Renshaw St",
-      "location": {
-        "latitude": 43.732757,
-        "longitude": -79.486776
-      }
+      "station_id": "ttc-stop-9136"
     },
     {
       "id": "3400",
-      "name": "Calvington Dr at Roding St",
-      "location": {
-        "latitude": 43.731519,
-        "longitude": -79.492928
-      }
+      "station_id": "ttc-stop-3400"
     },
     {
       "id": "3394",
-      "name": "Calvington Dr at Exbury Rd",
-      "location": {
-        "latitude": 43.730998,
-        "longitude": -79.495198
-      }
+      "station_id": "ttc-stop-3394"
     },
     {
       "id": "3397",
-      "name": "Calvington Dr at Lexfield Ave",
-      "location": {
-        "latitude": 43.730181,
-        "longitude": -79.498916
-      }
+      "station_id": "ttc-stop-3397"
     },
     {
       "id": "3392",
-      "name": "Calvington Dr at Dalsby Rd",
-      "location": {
-        "latitude": 43.729585,
-        "longitude": -79.501502
-      }
+      "station_id": "ttc-stop-3392"
     },
     {
       "id": "3395",
-      "name": "Calvington Dr at Forthbridge Cres",
-      "location": {
-        "latitude": 43.728042,
-        "longitude": -79.503711
-      }
+      "station_id": "ttc-stop-3395"
     },
     {
       "id": "9201",
-      "name": "Chesham Dr at Heathrow Dr",
-      "location": {
-        "latitude": 43.726974,
-        "longitude": -79.504909
-      }
+      "station_id": "ttc-stop-9201"
     },
     {
       "id": "9202",
-      "name": "Heathrow Dr at Datchet Rd",
-      "location": {
-        "latitude": 43.725878,
-        "longitude": -79.508076
-      }
+      "station_id": "ttc-stop-9202"
     },
     {
       "id": "9203",
-      "name": "Heathrow Dr at Jane St",
-      "location": {
-        "latitude": 43.725031,
-        "longitude": -79.509209
-      }
+      "station_id": "ttc-stop-9203"
     },
     {
       "id": "3910",
-      "name": "2265 Jane St",
-      "location": {
-        "latitude": 43.727526,
-        "longitude": -79.510107
-      }
+      "station_id": "ttc-stop-3910"
     },
     {
       "id": "3888",
-      "name": "Jane St at Exbury Rd North Side",
-      "location": {
-        "latitude": 43.729647,
-        "longitude": -79.510597
-      }
+      "station_id": "ttc-stop-3888"
     },
     {
       "id": "3934",
-      "name": "Jane St at Troutbrooke Dr North Side",
-      "location": {
-        "latitude": 43.732115,
-        "longitude": -79.51113
-      }
+      "station_id": "ttc-stop-3934"
     },
     {
       "id": "3896",
-      "name": "Jane St at Giltspur Dr North Side",
-      "location": {
-        "latitude": 43.734857,
-        "longitude": -79.511818
-      }
+      "station_id": "ttc-stop-3896"
     },
     {
       "id": "6069",
-      "name": "Sheppard Ave West at Jane St East Side",
-      "location": {
-        "latitude": 43.739369,
-        "longitude": -79.512583
-      }
+      "station_id": "ttc-stop-6069"
     },
     {
       "id": "6081",
-      "name": "Sheppard Ave West at Magellan Dr",
-      "location": {
-        "latitude": 43.73954,
-        "longitude": -79.509788
-      }
+      "station_id": "ttc-stop-6080"
     },
     {
       "id": "6082",
-      "name": "Sheppard Ave West at Min Ave",
-      "location": {
-        "latitude": 43.740159,
-        "longitude": -79.507007
-      }
+      "station_id": "ttc-stop-6082"
     },
     {
       "id": "6062",
-      "name": "Sheppard Ave West at Buckland Rd",
-      "location": {
-        "latitude": 43.740796,
-        "longitude": -79.504068
-      }
+      "station_id": "ttc-stop-6062"
     },
     {
       "id": "11222",
-      "name": "Northover St at Sheppard Ave West South Side",
-      "location": {
-        "latitude": 43.74084,
-        "longitude": -79.501268
-      }
+      "station_id": "ttc-stop-11222"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-120:vehicle-01",
       "current_station": "14141",
       "next_station": "16444",
-      "value": 0.352,
+      "value": 0.22,
       "direction": "to Sheppard/Jane"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-120:vehicle-02",
       "current_station": "11222",
       "next_station": "6062",
       "value": 0.0,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-120:vehicle-03",
       "current_station": "16444",
       "next_station": "14141",
-      "value": 0.648,
+      "value": 0.78,
       "direction": "to Wilson Station"
     }
   ]

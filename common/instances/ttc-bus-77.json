@@ -9,169 +9,97 @@
   "stops": [
     {
       "id": "15092",
-      "name": "Runnymede Station",
-      "location": {
-        "latitude": 43.651824,
-        "longitude": -79.475539
-      }
+      "station_id": "ttc-station-runnymede"
     },
     {
       "id": "7049",
-      "name": "Runnymede Rd at Bloor St West South Side",
-      "location": {
-        "latitude": 43.650853,
-        "longitude": -79.47626
-      }
+      "station_id": "ttc-stop-7049"
     },
     {
       "id": "7056",
-      "name": "Runnymede Rd at Deforest Rd",
-      "location": {
-        "latitude": 43.648854,
-        "longitude": -79.47542
-      }
+      "station_id": "ttc-stop-7056"
     },
     {
       "id": "7067",
-      "name": "Runnymede Rd at Morningside Ave",
-      "location": {
-        "latitude": 43.645951,
-        "longitude": -79.474253
-      }
+      "station_id": "ttc-stop-7067"
     },
     {
       "id": "6608",
-      "name": "Morningside Ave at Windermere Ave",
-      "location": {
-        "latitude": 43.644998,
-        "longitude": -79.478178
-      }
+      "station_id": "ttc-stop-6608"
     },
     {
       "id": "7448",
-      "name": "Windermere Ave at St Olaves Rd",
-      "location": {
-        "latitude": 43.642353,
-        "longitude": -79.475947
-      }
+      "station_id": "ttc-stop-7448"
     },
     {
       "id": "6305",
-      "name": "Coe Hill Dr at Windermere Ave South Side",
-      "location": {
-        "latitude": 43.641321,
-        "longitude": -79.474063
-      }
+      "station_id": "ttc-stop-6305"
     },
     {
       "id": "6303",
-      "name": "80 Coe Hill Dr",
-      "location": {
-        "latitude": 43.640484,
-        "longitude": -79.472043
-      }
+      "station_id": "ttc-stop-6303"
     },
     {
       "id": "6302",
-      "name": "44 Coe Hill Dr",
-      "location": {
-        "latitude": 43.639189,
-        "longitude": -79.469561
-      }
+      "station_id": "ttc-stop-6302"
     },
     {
       "id": "6304",
-      "name": "Coe Hill Dr at The Queensway",
-      "location": {
-        "latitude": 43.637672,
-        "longitude": -79.468551
-      }
+      "station_id": "ttc-stop-6304"
     },
     {
       "id": "6923",
-      "name": "The Queensway at Windermere Ave West Side",
-      "location": {
-        "latitude": 43.637314,
-        "longitude": -79.470466
-      }
+      "station_id": "ttc-stop-6923"
     },
     {
       "id": "15146",
-      "name": "The Queensway at South Kingsway",
-      "location": {
-        "latitude": 43.636234,
-        "longitude": -79.472881
-      }
+      "station_id": "ttc-stop-15146"
     },
     {
       "id": "10661",
-      "name": "South Kingsway at Ripley Ave",
-      "location": {
-        "latitude": 43.636704,
-        "longitude": -79.475022
-      }
+      "station_id": "ttc-stop-10661"
     },
     {
       "id": "10662",
-      "name": "South Kingsway at Ormskirk Ave",
-      "location": {
-        "latitude": 43.638666,
-        "longitude": -79.476559
-      }
+      "station_id": "ttc-stop-10662"
     },
     {
       "id": "10673",
-      "name": "Ormskirk Ave at Ripley Ave East Side",
-      "location": {
-        "latitude": 43.639262,
-        "longitude": -79.475792
-      }
+      "station_id": "ttc-stop-10673"
     },
     {
       "id": "10675",
-      "name": "60 Southport St",
-      "location": {
-        "latitude": 43.639349,
-        "longitude": -79.473648
-      }
+      "station_id": "ttc-stop-10675"
     },
     {
       "id": "10995",
-      "name": "Southport St at Windermere Pl",
-      "location": {
-        "latitude": 43.638188,
-        "longitude": -79.472291
-      }
+      "station_id": "ttc-stop-10995"
     },
     {
       "id": "7453",
-      "name": "Windermere Pl at Windermere Ave",
-      "location": {
-        "latitude": 43.63814,
-        "longitude": -79.47108
-      }
+      "station_id": "ttc-stop-7453"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-77:vehicle-01",
       "current_station": "6608",
       "next_station": "7448",
-      "value": 0.441,
+      "value": 0.474,
       "direction": "to Queensway"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-77:vehicle-02",
       "current_station": "7453",
       "next_station": "10995",
       "value": 0.0,
       "direction": "to Runnymede Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-77:vehicle-03",
       "current_station": "7448",
       "next_station": "6608",
-      "value": 0.559,
+      "value": 0.526,
       "direction": "to Runnymede Station"
     }
   ]

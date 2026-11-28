@@ -9,584 +9,336 @@
   "stops": [
     {
       "id": "14751",
-      "name": "Royal York Station",
-      "location": {
-        "latitude": 43.648338,
-        "longitude": -79.511178
-      }
+      "station_id": "ttc-station-royal-york"
     },
     {
       "id": "1513",
-      "name": "Royal York Rd at King Georges Rd",
-      "location": {
-        "latitude": 43.649956,
-        "longitude": -79.512407
-      }
+      "station_id": "ttc-stop-1513"
     },
     {
       "id": "1520",
-      "name": "Royal York Rd at Tremayne Ave",
-      "location": {
-        "latitude": 43.651534,
-        "longitude": -79.513105
-      }
+      "station_id": "ttc-stop-1520"
     },
     {
       "id": "1515",
-      "name": "Royal York Rd at Kingsgrove Blvd",
-      "location": {
-        "latitude": 43.653388,
-        "longitude": -79.513913
-      }
+      "station_id": "ttc-stop-1515"
     },
     {
       "id": "1521",
-      "name": "Royal York Rd at Usher Ave",
-      "location": {
-        "latitude": 43.655551,
-        "longitude": -79.514837
-      }
+      "station_id": "ttc-stop-1521"
     },
     {
       "id": "1511",
-      "name": "Royal York Rd at Dundas St West",
-      "location": {
-        "latitude": 43.657704,
-        "longitude": -79.515878
-      }
+      "station_id": "ttc-stop-1511"
     },
     {
       "id": "1518",
-      "name": "Royal York Rd at Strath Humber Crt",
-      "location": {
-        "latitude": 43.661189,
-        "longitude": -79.517388
-      }
+      "station_id": "ttc-stop-1518"
     },
     {
       "id": "1510",
-      "name": "Royal York Rd at Ashley Park Rd (North) North Side",
-      "location": {
-        "latitude": 43.663913,
-        "longitude": -79.518628
-      }
+      "station_id": "ttc-stop-1510"
     },
     {
       "id": "6971",
-      "name": "Royal York Rd at Anglesey Blvd North Side",
-      "location": {
-        "latitude": 43.666023,
-        "longitude": -79.519512
-      }
+      "station_id": "ttc-stop-6971"
     },
     {
       "id": "7024",
-      "name": "Royal York Rd at Romney Rd",
-      "location": {
-        "latitude": 43.669159,
-        "longitude": -79.520846
-      }
+      "station_id": "ttc-stop-7024"
     },
     {
       "id": "6996",
-      "name": "Royal York Rd at Glendarling Rd",
-      "location": {
-        "latitude": 43.671004,
-        "longitude": -79.521641
-      }
+      "station_id": "ttc-stop-6996"
     },
     {
       "id": "6981",
-      "name": "Royal York Rd at Bell Royal Crt North Side",
-      "location": {
-        "latitude": 43.672553,
-        "longitude": -79.5223
-      }
+      "station_id": "ttc-stop-6981"
     },
     {
       "id": "6985",
-      "name": "Royal York Rd at Country Club Dr",
-      "location": {
-        "latitude": 43.674485,
-        "longitude": -79.523222
-      }
+      "station_id": "ttc-stop-6985"
     },
     {
       "id": "7018",
-      "name": "Royal York Rd at North Dr North Side",
-      "location": {
-        "latitude": 43.677231,
-        "longitude": -79.524277
-      }
+      "station_id": "ttc-stop-7018"
     },
     {
       "id": "6970",
-      "name": "Royal York Rd at Allanhurst Dr",
-      "location": {
-        "latitude": 43.679236,
-        "longitude": -79.525162
-      }
+      "station_id": "ttc-stop-6970"
     },
     {
       "id": "6993",
-      "name": "Royal York Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.682095,
-        "longitude": -79.526306
-      }
+      "station_id": "ttc-stop-6993"
     },
     {
       "id": "7002",
-      "name": "Royal York Rd at La Rose Ave",
-      "location": {
-        "latitude": 43.684028,
-        "longitude": -79.527197
-      }
+      "station_id": "ttc-stop-7002"
     },
     {
       "id": "7029",
-      "name": "Royal York Rd at Renault Cres North Side",
-      "location": {
-        "latitude": 43.686157,
-        "longitude": -79.52813
-      }
+      "station_id": "ttc-stop-7029"
     },
     {
       "id": "6979",
-      "name": "Royal York Rd at Chapman Rd",
-      "location": {
-        "latitude": 43.687475,
-        "longitude": -79.528699
-      }
+      "station_id": "ttc-stop-6979"
     },
     {
       "id": "7034",
-      "name": "Royal York Rd at Trehorne Dr",
-      "location": {
-        "latitude": 43.690289,
-        "longitude": -79.529987
-      }
+      "station_id": "ttc-stop-7034"
     },
     {
       "id": "7038",
-      "name": "Royal York Rd at Weston Wood Rd North Side",
-      "location": {
-        "latitude": 43.692098,
-        "longitude": -79.530804
-      }
+      "station_id": "ttc-stop-7038"
     },
     {
       "id": "7040",
-      "name": "Royal York Rd at Yorkleigh Ave",
-      "location": {
-        "latitude": 43.694162,
-        "longitude": -79.531677
-      }
+      "station_id": "ttc-stop-7040"
     },
     {
       "id": "7005",
-      "name": "Royal York Rd at Lawrence Ave West",
-      "location": {
-        "latitude": 43.696011,
-        "longitude": -79.532473
-      }
+      "station_id": "ttc-stop-7005"
     },
     {
       "id": "7026",
-      "name": "Royal York Rd at Royaleigh Ave",
-      "location": {
-        "latitude": 43.698515,
-        "longitude": -79.533557
-      }
+      "station_id": "ttc-stop-7026"
     },
     {
       "id": "6991",
-      "name": "Royal York Rd at Dixon Rd",
-      "location": {
-        "latitude": 43.699615,
-        "longitude": -79.533986
-      }
+      "station_id": "ttc-stop-6991"
     },
     {
       "id": "7365",
-      "name": "St Phillips Rd at Riverview Heights North Side",
-      "location": {
-        "latitude": 43.703316,
-        "longitude": -79.531666
-      }
+      "station_id": "ttc-stop-7365"
     },
     {
       "id": "7368",
-      "name": "St Phillips Rd at Weston Rd",
-      "location": {
-        "latitude": 43.70584,
-        "longitude": -79.532167
-      }
+      "station_id": "ttc-stop-7368"
     },
     {
       "id": "7443",
-      "name": "Weston Rd at Oak St North Side",
-      "location": {
-        "latitude": 43.708152,
-        "longitude": -79.533625
-      }
+      "station_id": "ttc-stop-7443"
     },
     {
       "id": "14262",
-      "name": "Weston Rd at Cardell Ave",
-      "location": {
-        "latitude": 43.709503,
-        "longitude": -79.5343
-      }
+      "station_id": "ttc-stop-7441"
     },
     {
       "id": "7445",
-      "name": "Weston Rd at Knob Hill Dr",
-      "location": {
-        "latitude": 43.710855,
-        "longitude": -79.534766
-      }
+      "station_id": "ttc-stop-7445"
     },
     {
       "id": "7446",
-      "name": "Weston Rd at Walsh Ave",
-      "location": {
-        "latitude": 43.716396,
-        "longitude": -79.537036
-      }
+      "station_id": "ttc-stop-7446"
     },
     {
       "id": "7439",
-      "name": "Weston Rd at Albion Rd South Side",
-      "location": {
-        "latitude": 43.717017,
-        "longitude": -79.537874
-      }
+      "station_id": "ttc-stop-7439"
     },
     {
       "id": "6233",
-      "name": "Albion Rd at Weston Rd West Side",
-      "location": {
-        "latitude": 43.717594,
-        "longitude": -79.538481
-      }
+      "station_id": "ttc-stop-6233"
     },
     {
       "id": "6217",
-      "name": "Albion Rd at Armel Crt",
-      "location": {
-        "latitude": 43.721252,
-        "longitude": -79.545458
-      }
+      "station_id": "ttc-stop-6217"
     },
     {
       "id": "14315",
-      "name": "Albion Rd at Shendale Dr",
-      "location": {
-        "latitude": 43.722506,
-        "longitude": -79.547278
-      }
+      "station_id": "ttc-stop-14315"
     },
     {
       "id": "6225",
-      "name": "Albion Rd at Golfdown Dr West Side",
-      "location": {
-        "latitude": 43.72375,
-        "longitude": -79.548765
-      }
+      "station_id": "ttc-stop-6225"
     },
     {
       "id": "6222",
-      "name": "Albion Rd at Elmhurst Dr",
-      "location": {
-        "latitude": 43.725042,
-        "longitude": -79.550293
-      }
+      "station_id": "ttc-stop-6222"
     },
     {
       "id": "6215",
-      "name": "Albion Rd at Arcot Blvd North Side",
-      "location": {
-        "latitude": 43.727037,
-        "longitude": -79.552114
-      }
+      "station_id": "ttc-stop-6215"
     },
     {
       "id": "6219",
-      "name": "Albion Rd at Bankfield Dr",
-      "location": {
-        "latitude": 43.730649,
-        "longitude": -79.554146
-      }
+      "station_id": "ttc-stop-6219"
     },
     {
       "id": "6221",
-      "name": "Albion Rd at Calstock Dr",
-      "location": {
-        "latitude": 43.734052,
-        "longitude": -79.557996
-      }
+      "station_id": "ttc-stop-6221"
     },
     {
       "id": "6232",
-      "name": "Albion Rd at Thistle Down Blvd North Side",
-      "location": {
-        "latitude": 43.735665,
-        "longitude": -79.561699
-      }
+      "station_id": "ttc-stop-6232"
     },
     {
       "id": "6228",
-      "name": "Albion Rd at Islington Ave",
-      "location": {
-        "latitude": 43.737291,
-        "longitude": -79.565054
-      }
+      "station_id": "ttc-stop-6228"
     },
     {
       "id": "11718",
-      "name": "1180 Albion Rd",
-      "location": {
-        "latitude": 43.737809,
-        "longitude": -79.568184
-      }
+      "station_id": "ttc-stop-11718"
     },
     {
       "id": "1688",
-      "name": "Albion Rd at Todd Brook Dr",
-      "location": {
-        "latitude": 43.738366,
-        "longitude": -79.571394
-      }
+      "station_id": "ttc-stop-1688"
     },
     {
       "id": "1680",
-      "name": "Albion Rd at Beaumonde Heights Park West Side",
-      "location": {
-        "latitude": 43.738716,
-        "longitude": -79.573613
-      }
+      "station_id": "ttc-stop-1680"
     },
     {
       "id": "1681",
-      "name": "Albion Rd at Benstrow Ave",
-      "location": {
-        "latitude": 43.739092,
-        "longitude": -79.575981
-      }
+      "station_id": "ttc-stop-1681"
     },
     {
       "id": "1683",
-      "name": "Albion Rd at Kipling Ave",
-      "location": {
-        "latitude": 43.739768,
-        "longitude": -79.580072
-      }
+      "station_id": "ttc-stop-1683"
     },
     {
       "id": "1685",
-      "name": "1530 Albion Rd - Albion Centre",
-      "location": {
-        "latitude": 43.740641,
-        "longitude": -79.585511
-      }
+      "station_id": "ttc-stop-1685"
     },
     {
       "id": "11045",
-      "name": "Albion Rd at Finch Ave West",
-      "location": {
-        "latitude": 43.741208,
-        "longitude": -79.588821
-      }
+      "station_id": "ttc-stop-11045"
     },
     {
       "id": "3275",
-      "name": "Albion Rd at Martin Grove Rd",
-      "location": {
-        "latitude": 43.742028,
-        "longitude": -79.593932
-      }
+      "station_id": "ttc-stop-3275"
     },
     {
       "id": "3277",
-      "name": "1686 Albion Rd",
-      "location": {
-        "latitude": 43.742559,
-        "longitude": -79.597147
-      }
+      "station_id": "ttc-stop-3277"
     },
     {
       "id": "3280",
-      "name": "Albion Rd at Silverstone Dr",
-      "location": {
-        "latitude": 43.743061,
-        "longitude": -79.599836
-      }
+      "station_id": "ttc-stop-3280"
     },
     {
       "id": "3283",
-      "name": "Albion Rd at Westmore Dr",
-      "location": {
-        "latitude": 43.743676,
-        "longitude": -79.60368
-      }
+      "station_id": "ttc-stop-3283"
     },
     {
       "id": "3266",
-      "name": "Albion Rd at Highway 27",
-      "location": {
-        "latitude": 43.744355,
-        "longitude": -79.607358
-      }
+      "station_id": "ttc-stop-3266"
     },
     {
       "id": "10809",
-      "name": "Opposite 1801-1821 Albion Rd",
-      "location": {
-        "latitude": 43.745179,
-        "longitude": -79.611781
-      }
+      "station_id": "ttc-stop-10809"
     },
     {
       "id": "3269",
-      "name": "Albion Rd at Carrier Dr",
-      "location": {
-        "latitude": 43.74558,
-        "longitude": -79.61401
-      }
+      "station_id": "ttc-stop-3269"
     },
     {
       "id": "3285",
-      "name": "Opposite 1921 Albion Rd",
-      "location": {
-        "latitude": 43.746443,
-        "longitude": -79.618864
-      }
+      "station_id": "ttc-stop-3285"
     },
     {
       "id": "13427",
-      "name": "Albion Rd at Humberline Dr",
-      "location": {
-        "latitude": 43.746942,
-        "longitude": -79.621692
-      }
+      "station_id": "ttc-stop-13427"
     },
     {
       "id": "13428",
-      "name": "Albion Rd at Steinway Blvd",
-      "location": {
-        "latitude": 43.748129,
-        "longitude": -79.628327
-      }
+      "station_id": "ttc-stop-13428"
     },
     {
       "id": "13429",
-      "name": "Claireport Cres (East) at Albion Rd South Side",
-      "location": {
-        "latitude": 43.74677,
-        "longitude": -79.632156
-      }
+      "station_id": "ttc-stop-13429"
     },
     {
       "id": "13430",
-      "name": "50 Claireport Cres",
-      "location": {
-        "latitude": 43.745865,
-        "longitude": -79.632487
-      }
+      "station_id": "ttc-stop-13430"
     },
     {
       "id": "13431",
-      "name": "Claireport Cres (West) at Albion Rd",
-      "location": {
-        "latitude": 43.746846,
-        "longitude": -79.634653
-      }
+      "station_id": "ttc-stop-13431"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-73:vehicle-01",
       "current_station": "1511",
       "next_station": "1518",
-      "value": 0.783,
+      "value": 0.715,
       "direction": "to Claireport via Albion Rd"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-73:vehicle-02",
       "current_station": "7002",
       "next_station": "7029",
-      "value": 0.445,
+      "value": 0.358,
       "direction": "to Claireport via Albion Rd"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-73:vehicle-03",
       "current_station": "7443",
       "next_station": "14262",
-      "value": 0.836,
+      "value": 0.58,
       "direction": "to Claireport via Albion Rd"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-73:vehicle-04",
       "current_station": "6215",
       "next_station": "6219",
-      "value": 0.75,
+      "value": 0.715,
       "direction": "to Claireport via Albion Rd"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-73:vehicle-05",
       "current_station": "1683",
       "next_station": "1685",
-      "value": 0.785,
+      "value": 0.765,
       "direction": "to Claireport via Albion Rd"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-73:vehicle-06",
       "current_station": "3285",
       "next_station": "13427",
-      "value": 0.025,
+      "value": 0.012,
       "direction": "to Claireport via Albion Rd"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-73:vehicle-07",
       "current_station": "13427",
       "next_station": "3285",
-      "value": 0.975,
+      "value": 0.988,
       "direction": "to Royal York Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-73:vehicle-08",
       "current_station": "1685",
       "next_station": "1683",
-      "value": 0.215,
+      "value": 0.235,
       "direction": "to Royal York Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-73:vehicle-09",
       "current_station": "6219",
       "next_station": "6215",
-      "value": 0.25,
+      "value": 0.285,
       "direction": "to Royal York Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-73:vehicle-10",
       "current_station": "14262",
       "next_station": "7443",
-      "value": 0.164,
+      "value": 0.42,
       "direction": "to Royal York Station"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-73:vehicle-11",
       "current_station": "7029",
       "next_station": "7002",
-      "value": 0.555,
+      "value": 0.642,
       "direction": "to Royal York Station"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-73:vehicle-12",
       "current_station": "1518",
       "next_station": "1511",
-      "value": 0.217,
+      "value": 0.285,
       "direction": "to Royal York Station"
     }
   ]

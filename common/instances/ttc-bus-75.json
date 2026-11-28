@@ -9,250 +9,162 @@
   "stops": [
     {
       "id": "7309",
-      "name": "Sherbourne St at Bloor St East - Sherbourne Station",
-      "location": {
-        "latitude": 43.672155,
-        "longitude": -79.376648
-      }
+      "station_id": "ttc-stop-7309"
     },
     {
       "id": "7326",
-      "name": "Sherbourne St at Maple Ave",
-      "location": {
-        "latitude": 43.674816,
-        "longitude": -79.377618
-      }
+      "station_id": "ttc-stop-7326"
     },
     {
       "id": "6537",
-      "name": "Maple Ave at Glen Rd East Side",
-      "location": {
-        "latitude": 43.674873,
-        "longitude": -79.375273
-      }
+      "station_id": "ttc-stop-6537"
     },
     {
       "id": "6400",
-      "name": "Glen Rd at Elm Ave",
-      "location": {
-        "latitude": 43.67592,
-        "longitude": -79.375063
-      }
+      "station_id": "ttc-stop-6400"
     },
     {
       "id": "7335",
-      "name": "South Dr at Glen Rd",
-      "location": {
-        "latitude": 43.677655,
-        "longitude": -79.374974
-      }
+      "station_id": "ttc-stop-7335"
     },
     {
       "id": "6401",
-      "name": "Glen Rd at Elm Ave",
-      "location": {
-        "latitude": 43.676149,
-        "longitude": -79.37519
-      }
+      "station_id": "ttc-stop-6400"
     },
     {
       "id": "6373",
-      "name": "Elm Ave at Sherbourne St",
-      "location": {
-        "latitude": 43.675161,
-        "longitude": -79.377707
-      }
+      "station_id": "ttc-stop-6373"
     },
     {
       "id": "7308",
-      "name": "Sherbourne St at Bloor St East South Side - Sherbourne Station",
-      "location": {
-        "latitude": 43.672008,
-        "longitude": -79.376834
-      }
+      "station_id": "ttc-stop-7308"
     },
     {
       "id": "7321",
-      "name": "Sherbourne St at Isabella St",
-      "location": {
-        "latitude": 43.669792,
-        "longitude": -79.3759
-      }
+      "station_id": "ttc-stop-7321"
     },
     {
       "id": "7333",
-      "name": "Sherbourne St at Wellesley St East",
-      "location": {
-        "latitude": 43.667257,
-        "longitude": -79.374835
-      }
+      "station_id": "ttc-stop-7333"
     },
     {
       "id": "7306",
-      "name": "418 Sherbourne St",
-      "location": {
-        "latitude": 43.665145,
-        "longitude": -79.373952
-      }
+      "station_id": "ttc-stop-7306"
     },
     {
       "id": "7311",
-      "name": "Sherbourne St at Carlton St",
-      "location": {
-        "latitude": 43.663382,
-        "longitude": -79.373214
-      }
+      "station_id": "ttc-stop-7311"
     },
     {
       "id": "7319",
-      "name": "Sherbourne St at Gerrard St East",
-      "location": {
-        "latitude": 43.661373,
-        "longitude": -79.372381
-      }
+      "station_id": "ttc-stop-7319"
     },
     {
       "id": "7313",
-      "name": "Sherbourne St at Dundas St East",
-      "location": {
-        "latitude": 43.658477,
-        "longitude": -79.371168
-      }
+      "station_id": "ttc-stop-7313"
     },
     {
       "id": "7331",
-      "name": "Sherbourne St at Shuter St",
-      "location": {
-        "latitude": 43.656418,
-        "longitude": -79.370296
-      }
+      "station_id": "ttc-stop-7331"
     },
     {
       "id": "7328",
-      "name": "Sherbourne St at Queen St East",
-      "location": {
-        "latitude": 43.654689,
-        "longitude": -79.369583
-      }
+      "station_id": "ttc-stop-7328"
     },
     {
       "id": "7329",
-      "name": "Sherbourne St at Richmond St East South Side",
-      "location": {
-        "latitude": 43.652663,
-        "longitude": -79.368912
-      }
+      "station_id": "ttc-stop-7329"
     },
     {
       "id": "7323",
-      "name": "Sherbourne St at King St East",
-      "location": {
-        "latitude": 43.651428,
-        "longitude": -79.368398
-      }
+      "station_id": "ttc-stop-7323"
     },
     {
       "id": "7317",
-      "name": "Sherbourne St at Front St East",
-      "location": {
-        "latitude": 43.650576,
-        "longitude": -79.368044
-      }
+      "station_id": "ttc-stop-7317"
     },
     {
       "id": "7315",
-      "name": "Sherbourne St at The Esplanade",
-      "location": {
-        "latitude": 43.649212,
-        "longitude": -79.367441
-      }
+      "station_id": "ttc-stop-7315"
     },
     {
       "id": "14371",
-      "name": "Lower Sherbourne St at Queens Quay East",
-      "location": {
-        "latitude": 43.645353,
-        "longitude": -79.365679
-      }
+      "station_id": "ttc-stop-14371"
     },
     {
       "id": "6477",
-      "name": "Lower Jarvis St at Queens Quay East North Side",
-      "location": {
-        "latitude": 43.64439,
-        "longitude": -79.369148
-      }
+      "station_id": "ttc-stop-6477"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-75:vehicle-01",
       "current_station": "6537",
       "next_station": "6400",
-      "value": 0.009,
+      "value": 0.029,
       "direction": "to Queens Quay via South Drive"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-75:vehicle-02",
       "current_station": "6373",
       "next_station": "7308",
-      "value": 0.792,
+      "value": 0.747,
       "direction": "to Queens Quay via South Drive"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-75:vehicle-03",
       "current_station": "7306",
       "next_station": "7311",
-      "value": 0.585,
+      "value": 0.528,
       "direction": "to Queens Quay via South Drive"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-75:vehicle-04",
       "current_station": "7331",
       "next_station": "7328",
-      "value": 0.485,
+      "value": 0.451,
       "direction": "to Queens Quay via South Drive"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-75:vehicle-05",
       "current_station": "7315",
       "next_station": "14371",
-      "value": 0.564,
+      "value": 0.559,
       "direction": "to Queens Quay via South Drive"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-75:vehicle-06",
       "current_station": "14371",
       "next_station": "7315",
-      "value": 0.436,
+      "value": 0.441,
       "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-75:vehicle-07",
       "current_station": "7328",
       "next_station": "7331",
-      "value": 0.515,
+      "value": 0.549,
       "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-75:vehicle-08",
       "current_station": "7311",
       "next_station": "7306",
-      "value": 0.415,
+      "value": 0.472,
       "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-75:vehicle-09",
       "current_station": "7308",
       "next_station": "6373",
-      "value": 0.208,
+      "value": 0.253,
       "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-75:vehicle-10",
       "current_station": "6400",
       "next_station": "6537",
-      "value": 0.991,
+      "value": 0.971,
       "direction": "to Sherbourne St at Bloor St East - Sherbourne Station"
     }
   ]

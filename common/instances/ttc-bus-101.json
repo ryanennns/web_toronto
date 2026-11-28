@@ -9,351 +9,195 @@
   "stops": [
     {
       "id": "14803",
-      "name": "Wilson Station",
-      "location": {
-        "latitude": 43.73446,
-        "longitude": -79.450745
-      }
+      "station_id": "ttc-station-wilson"
     },
     {
       "id": "13470",
-      "name": "Opposite 675 Wilson Ave",
-      "location": {
-        "latitude": 43.733006,
-        "longitude": -79.455114
-      }
+      "station_id": "ttc-stop-13470"
     },
     {
       "id": "1656",
-      "name": "Wilson Ave at Dufferin St West Side",
-      "location": {
-        "latitude": 43.732143,
-        "longitude": -79.459421
-      }
+      "station_id": "ttc-stop-1656"
     },
     {
       "id": "8870",
-      "name": "Wilson Ave at Lady York Ave",
-      "location": {
-        "latitude": 43.731296,
-        "longitude": -79.464343
-      }
+      "station_id": "ttc-stop-8870"
     },
     {
       "id": "8857",
-      "name": "Wilson Ave at Garratt Blvd",
-      "location": {
-        "latitude": 43.730462,
-        "longitude": -79.468017
-      }
+      "station_id": "ttc-stop-8857"
     },
     {
       "id": "8876",
-      "name": "Wilson Ave at Murray Rd",
-      "location": {
-        "latitude": 43.729711,
-        "longitude": -79.471403
-      }
+      "station_id": "ttc-stop-8876"
     },
     {
       "id": "8843",
-      "name": "Wilson Ave at Apex Lane",
-      "location": {
-        "latitude": 43.728721,
-        "longitude": -79.475772
-      }
+      "station_id": "ttc-stop-8843"
     },
     {
       "id": "8851",
-      "name": "Wilson Ave at Dubray Ave",
-      "location": {
-        "latitude": 43.728331,
-        "longitude": -79.4775
-      }
+      "station_id": "ttc-stop-8851"
     },
     {
       "id": "14141",
-      "name": "Wilson Ave at Keele St North Side",
-      "location": {
-        "latitude": 43.727289,
-        "longitude": -79.481998
-      }
+      "station_id": "ttc-stop-14141"
     },
     {
       "id": "16444",
-      "name": "Keele St at Paxtonia Blvd North Side",
-      "location": {
-        "latitude": 43.729457,
-        "longitude": -79.482646
-      }
+      "station_id": "ttc-stop-16444"
     },
     {
       "id": "4045",
-      "name": "Keele St at Wandle Ave",
-      "location": {
-        "latitude": 43.731083,
-        "longitude": -79.482944
-      }
+      "station_id": "ttc-stop-4045"
     },
     {
       "id": "4003",
-      "name": "Keele St at Keelegate Dr",
-      "location": {
-        "latitude": 43.73283,
-        "longitude": -79.483379
-      }
+      "station_id": "ttc-stop-4003"
     },
     {
       "id": "4047",
-      "name": "Keele St at Downsview Park Blvd",
-      "location": {
-        "latitude": 43.736856,
-        "longitude": -79.48436
-      }
+      "station_id": "ttc-stop-4047"
     },
     {
       "id": "16130",
-      "name": "Downsview Park Blvd at Stanley Greene Blvd",
-      "location": {
-        "latitude": 43.73611,
-        "longitude": -79.479303
-      }
+      "station_id": "ttc-stop-16130"
     },
     {
       "id": "16129",
-      "name": "Locust Lodge Gardens at Stanley Greene Blvd",
-      "location": {
-        "latitude": 43.733692,
-        "longitude": -79.477866
-      }
+      "station_id": "ttc-stop-16129"
     },
     {
       "id": "16131",
-      "name": "Stanley Greene Blvd at Downsview Park Blvd",
-      "location": {
-        "latitude": 43.736155,
-        "longitude": -79.479067
-      }
+      "station_id": "ttc-stop-16131"
     },
     {
       "id": "16514",
-      "name": "Downsview Park Blvd at George Butchart Dr",
-      "location": {
-        "latitude": 43.736619,
-        "longitude": -79.482071
-      }
+      "station_id": "ttc-stop-16514"
     },
     {
       "id": "16515",
-      "name": "Downsview Park Blvd at Keele St",
-      "location": {
-        "latitude": 43.737039,
-        "longitude": -79.484278
-      }
+      "station_id": "ttc-stop-16515"
     },
     {
       "id": "3977",
-      "name": "Keele St at Diana Dr",
-      "location": {
-        "latitude": 43.740992,
-        "longitude": -79.485359
-      }
+      "station_id": "ttc-stop-3977"
     },
     {
       "id": "4051",
-      "name": "Keele St at Wycombe Rd",
-      "location": {
-        "latitude": 43.742976,
-        "longitude": -79.485841
-      }
+      "station_id": "ttc-stop-4051"
     },
     {
       "id": "6075",
-      "name": "Sheppard Ave West at Keele St East Side",
-      "location": {
-        "latitude": 43.744807,
-        "longitude": -79.485775
-      }
+      "station_id": "ttc-stop-6075"
     },
     {
       "id": "6070",
-      "name": "Sheppard Ave West at John Drury Dr",
-      "location": {
-        "latitude": 43.748145,
-        "longitude": -79.48255
-      }
+      "station_id": "ttc-stop-6070"
     },
     {
       "id": "14367",
-      "name": "35 Carl Hall Rd",
-      "location": {
-        "latitude": 43.746767,
-        "longitude": -79.479893
-      }
+      "station_id": "ttc-stop-14367"
     },
     {
       "id": "15913",
-      "name": "Carl Hall Rd at Centennial College",
-      "location": {
-        "latitude": 43.747621,
-        "longitude": -79.476042
-      }
+      "station_id": "ttc-stop-15913"
     },
     {
       "id": "16345",
-      "name": "Downsview Park Trail at Downsview Park Station",
-      "location": {
-        "latitude": 43.753599,
-        "longitude": -79.477497
-      }
+      "station_id": "ttc-stop-16345"
     },
     {
       "id": "16560",
-      "name": "Sheppard Ave West at Chesswood Dr",
-      "location": {
-        "latitude": 43.755609,
-        "longitude": -79.474732
-      }
+      "station_id": "ttc-stop-7271"
     },
     {
       "id": "3106",
-      "name": "Sheppard Ave West at Bakersfield St West Side - Downsview Park Station",
-      "location": {
-        "latitude": 43.754319,
-        "longitude": -79.480593
-      }
+      "station_id": "ttc-stop-3106"
     },
     {
       "id": "3113",
-      "name": "Sheppard Ave West at Tuscan Gate",
-      "location": {
-        "latitude": 43.752994,
-        "longitude": -79.482768
-      }
+      "station_id": "ttc-stop-3113"
     },
     {
       "id": "4678",
-      "name": "Tuscan Gate at St Regis Cres (South)",
-      "location": {
-        "latitude": 43.75434,
-        "longitude": -79.483884
-      }
+      "station_id": "ttc-stop-4678"
     },
     {
       "id": "3303",
-      "name": "St Regis Cres (South) at Bakersfield St",
-      "location": {
-        "latitude": 43.755202,
-        "longitude": -79.480719
-      }
+      "station_id": "ttc-stop-3303"
     },
     {
       "id": "4635",
-      "name": "St Regis Cres North at Bakersfield St West Side",
-      "location": {
-        "latitude": 43.757032,
-        "longitude": -79.481627
-      }
+      "station_id": "ttc-stop-4635"
     },
     {
       "id": "4638",
-      "name": "St Regis Cres North at Ceramic Rd",
-      "location": {
-        "latitude": 43.756548,
-        "longitude": -79.48381
-      }
+      "station_id": "ttc-stop-4638"
     },
     {
       "id": "3404",
-      "name": "Ceramic Rd at Ashwarren Rd",
-      "location": {
-        "latitude": 43.757132,
-        "longitude": -79.484364
-      }
+      "station_id": "ttc-stop-3404"
     },
     {
       "id": "16890",
-      "name": "Le Page Crt at Ceramic Rd West Side",
-      "location": {
-        "latitude": 43.759033,
-        "longitude": -79.485522
-      }
+      "station_id": "ttc-stop-16890"
     },
     {
       "id": "4432",
-      "name": "Le Page Crt at Keele St",
-      "location": {
-        "latitude": 43.758192,
-        "longitude": -79.489184
-      }
+      "station_id": "ttc-stop-4432"
     },
     {
       "id": "4043",
-      "name": "Keele St at Toro Rd",
-      "location": {
-        "latitude": 43.759536,
-        "longitude": -79.489856
-      }
+      "station_id": "ttc-stop-4043"
     },
     {
       "id": "9149",
-      "name": "Keele St at Finch Ave West North Side",
-      "location": {
-        "latitude": 43.764093,
-        "longitude": -79.490996
-      }
+      "station_id": "ttc-stop-9149"
     },
     {
       "id": "15653",
-      "name": "Keele St at Four Winds Dr - Finch West Station",
-      "location": {
-        "latitude": 43.765411,
-        "longitude": -79.491477
-      }
+      "station_id": "ttc-stop-15653"
     },
     {
       "id": "15565",
-      "name": "Finch West Station",
-      "location": {
-        "latitude": 43.765364,
-        "longitude": -79.490954
-      }
+      "station_id": "ttc-station-finch-west"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-101:vehicle-01",
       "current_station": "8843",
       "next_station": "8851",
-      "value": 0.735,
+      "value": 0.548,
       "direction": "to Finch West Station via Downsview Park Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-101:vehicle-02",
       "current_station": "6070",
       "next_station": "14367",
-      "value": 0.711,
+      "value": 0.734,
       "direction": "to Finch West Station via Downsview Park Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-101:vehicle-03",
       "current_station": "15565",
       "next_station": "15653",
       "value": 0.0,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-101:vehicle-04",
       "current_station": "14367",
       "next_station": "6070",
-      "value": 0.289,
+      "value": 0.266,
       "direction": "to Wilson Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-101:vehicle-05",
       "current_station": "8851",
       "next_station": "8843",
-      "value": 0.265,
+      "value": 0.452,
       "direction": "to Wilson Station"
     }
   ]

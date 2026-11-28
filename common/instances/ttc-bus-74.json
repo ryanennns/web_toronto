@@ -9,241 +9,133 @@
   "stops": [
     {
       "id": "15306",
-      "name": "St Clair Station",
-      "location": {
-        "latitude": 43.68768,
-        "longitude": -79.392714
-      }
+      "station_id": "ttc-station-st-clair"
     },
     {
       "id": "7504",
-      "name": "Pleasant Blvd at Avoca Ave",
-      "location": {
-        "latitude": 43.688313,
-        "longitude": -79.389151
-      }
+      "station_id": "ttc-stop-7504"
     },
     {
       "id": "6111",
-      "name": "St Clair Ave East at Inglewood Dr East Side",
-      "location": {
-        "latitude": 43.689575,
-        "longitude": -79.386639
-      }
+      "station_id": "ttc-stop-6111"
     },
     {
       "id": "5844",
-      "name": "Mt Pleasant Rd at St Clair Ave East North Side",
-      "location": {
-        "latitude": 43.690842,
-        "longitude": -79.383386
-      }
+      "station_id": "ttc-stop-5844"
     },
     {
       "id": "5822",
-      "name": "Mt Pleasant Rd at Heath St East",
-      "location": {
-        "latitude": 43.692142,
-        "longitude": -79.383921
-      }
+      "station_id": "ttc-stop-5822"
     },
     {
       "id": "5835",
-      "name": "Mt Pleasant Rd at Moore Ave",
-      "location": {
-        "latitude": 43.693467,
-        "longitude": -79.384469
-      }
+      "station_id": "ttc-stop-5835"
     },
     {
       "id": "5808",
-      "name": "Mt Pleasant Rd at Mt Pleasant Cemetery",
-      "location": {
-        "latitude": 43.695742,
-        "longitude": -79.38538
-      }
+      "station_id": "ttc-stop-5808"
     },
     {
       "id": "5833",
-      "name": "Mt Pleasant Rd at Merton St",
-      "location": {
-        "latitude": 43.698052,
-        "longitude": -79.386295
-      }
+      "station_id": "ttc-stop-5833"
     },
     {
       "id": "5810",
-      "name": "Mt Pleasant Rd at Davisville Ave",
-      "location": {
-        "latitude": 43.700213,
-        "longitude": -79.3868
-      }
+      "station_id": "ttc-stop-5810"
     },
     {
       "id": "5802",
-      "name": "Mt Pleasant Rd at Belsize Dr",
-      "location": {
-        "latitude": 43.702367,
-        "longitude": -79.387635
-      }
+      "station_id": "ttc-stop-5802"
     },
     {
       "id": "5831",
-      "name": "Mt Pleasant Rd at Manor Rd East",
-      "location": {
-        "latitude": 43.70422,
-        "longitude": -79.388369
-      }
+      "station_id": "ttc-stop-5831"
     },
     {
       "id": "5842",
-      "name": "Mt Pleasant Rd at Soudan Ave",
-      "location": {
-        "latitude": 43.705959,
-        "longitude": -79.389091
-      }
+      "station_id": "ttc-stop-5842"
     },
     {
       "id": "5813",
-      "name": "Mt Pleasant Rd at Eglinton Ave East North Side",
-      "location": {
-        "latitude": 43.708909,
-        "longitude": -79.3902
-      }
+      "station_id": "ttc-stop-5813"
     },
     {
       "id": "5806",
-      "name": "Mt Pleasant Rd at Broadway Ave",
-      "location": {
-        "latitude": 43.711019,
-        "longitude": -79.391043
-      }
+      "station_id": "ttc-stop-5806"
     },
     {
       "id": "5816",
-      "name": "Mt Pleasant Rd at Erskine Ave",
-      "location": {
-        "latitude": 43.712508,
-        "longitude": -79.391602
-      }
+      "station_id": "ttc-stop-5816"
     },
     {
       "id": "11995",
-      "name": "Mt Pleasant Rd at Sherwood Ave",
-      "location": {
-        "latitude": 43.714879,
-        "longitude": -79.392503
-      }
+      "station_id": "ttc-stop-11995"
     },
     {
       "id": "5804",
-      "name": "Mt Pleasant Rd at Blythwood Rd",
-      "location": {
-        "latitude": 43.717773,
-        "longitude": -79.393994
-      }
+      "station_id": "ttc-stop-5804"
     },
     {
       "id": "5819",
-      "name": "Mt Pleasant Rd at Glengowan Rd",
-      "location": {
-        "latitude": 43.720261,
-        "longitude": -79.394781
-      }
+      "station_id": "ttc-stop-5819"
     },
     {
       "id": "5812",
-      "name": "Mt Pleasant Rd at Dinnick Cres",
-      "location": {
-        "latitude": 43.722895,
-        "longitude": -79.395847
-      }
+      "station_id": "ttc-stop-5812"
     },
     {
       "id": "5830",
-      "name": "Mt Pleasant Rd at Lawrence Cres",
-      "location": {
-        "latitude": 43.724756,
-        "longitude": -79.396589
-      }
+      "station_id": "ttc-stop-5830"
     },
     {
       "id": "5825",
-      "name": "Mt Pleasant Rd at Lawrence Ave East",
-      "location": {
-        "latitude": 43.725787,
-        "longitude": -79.396998
-      }
+      "station_id": "ttc-stop-5825"
     },
     {
       "id": "5826",
-      "name": "Mt Pleasant Rd at Lawrence Ave East North Side",
-      "location": {
-        "latitude": 43.726749,
-        "longitude": -79.39643
-      }
+      "station_id": "ttc-stop-5826"
     },
     {
       "id": "5837",
-      "name": "Mt Pleasant Rd at Ranleigh Ave North Side",
-      "location": {
-        "latitude": 43.728996,
-        "longitude": -79.39772
-      }
+      "station_id": "ttc-stop-5837"
     },
     {
       "id": "5838",
-      "name": "Mt Pleasant Rd at Roslin Ave",
-      "location": {
-        "latitude": 43.730321,
-        "longitude": -79.398227
-      }
+      "station_id": "ttc-stop-5838"
     },
     {
       "id": "5841",
-      "name": "Mt Pleasant Rd at Snowdon Ave",
-      "location": {
-        "latitude": 43.731983,
-        "longitude": -79.398877
-      }
+      "station_id": "ttc-stop-5841"
     },
     {
       "id": "5847",
-      "name": "Mt Pleasant Rd at Teddington Park Ave",
-      "location": {
-        "latitude": 43.733864,
-        "longitude": -79.399593
-      }
+      "station_id": "ttc-stop-5847"
     },
     {
       "id": "5518",
-      "name": "Doncliffe Loop at Glen Echo Rd",
-      "location": {
-        "latitude": 43.734669,
-        "longitude": -79.400282
-      }
+      "station_id": "ttc-stop-5518"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-74:vehicle-01",
       "current_station": "5810",
       "next_station": "5802",
-      "value": 0.243,
+      "value": 0.13,
       "direction": "to Lawrence"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-74:vehicle-02",
       "current_station": "5518",
       "next_station": "5847",
       "value": 0.0,
       "direction": "to St Clair Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-74:vehicle-03",
       "current_station": "5802",
       "next_station": "5810",
-      "value": 0.757,
+      "value": 0.87,
       "direction": "to St Clair Station"
     }
   ]

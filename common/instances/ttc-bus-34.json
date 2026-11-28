@@ -9,576 +9,332 @@
   "stops": [
     {
       "id": "16591",
-      "name": "Mount Dennis Station",
-      "location": {
-        "latitude": 43.68881,
-        "longitude": -79.488917
-      }
+      "station_id": "ttc-station-mount-dennis"
     },
     {
       "id": "16747",
-      "name": "Keelesdale Rd at Eglinton Ave West",
-      "location": {
-        "latitude": 43.68778,
-        "longitude": -79.484363
-      }
+      "station_id": "ttc-stop-16746"
     },
     {
       "id": "2331",
-      "name": "Eglinton Ave West at Black Creek Dr",
-      "location": {
-        "latitude": 43.688149,
-        "longitude": -79.483113
-      }
+      "station_id": "ttc-stop-2331"
     },
     {
       "id": "16631",
-      "name": "Eglinton Ave West at Bicknell Ave - York Civic Centre",
-      "location": {
-        "latitude": 43.689569,
-        "longitude": -79.477328
-      }
+      "station_id": "ttc-stop-16631"
     },
     {
       "id": "2369",
-      "name": "Eglinton Ave West at Keele St/Trethewey Dr",
-      "location": {
-        "latitude": 43.689983,
-        "longitude": -79.475292
-      }
+      "station_id": "ttc-stop-2369"
     },
     {
       "id": "16196",
-      "name": "Eglinton Ave West at Richardson Ave",
-      "location": {
-        "latitude": 43.690864,
-        "longitude": -79.471637
-      }
+      "station_id": "ttc-stop-16196"
     },
     {
       "id": "10704",
-      "name": "Eglinton Ave West at Gabian Way",
-      "location": {
-        "latitude": 43.691651,
-        "longitude": -79.467936
-      }
+      "station_id": "ttc-stop-10704"
     },
     {
       "id": "2332",
-      "name": "Eglinton Ave West at Blackthorn Ave",
-      "location": {
-        "latitude": 43.691842,
-        "longitude": -79.465459
-      }
+      "station_id": "ttc-stop-2332"
     },
     {
       "id": "2334",
-      "name": "Eglinton Ave West at Caledonia Rd",
-      "location": {
-        "latitude": 43.692905,
-        "longitude": -79.462355
-      }
+      "station_id": "ttc-stop-2334"
     },
     {
       "id": "16121",
-      "name": "Eglinton Ave West at Harvie Ave",
-      "location": {
-        "latitude": 43.694064,
-        "longitude": -79.457229
-      }
+      "station_id": "ttc-stop-16121"
     },
     {
       "id": "2349",
-      "name": "Eglinton Ave West at Ennerdale Rd",
-      "location": {
-        "latitude": 43.694869,
-        "longitude": -79.453583
-      }
+      "station_id": "ttc-stop-2349"
     },
     {
       "id": "2340",
-      "name": "Eglinton Ave West at Dufferin St",
-      "location": {
-        "latitude": 43.69558,
-        "longitude": -79.450496
-      }
+      "station_id": "ttc-stop-2340"
     },
     {
       "id": "2387",
-      "name": "Eglinton Ave West at Northcliffe Blvd",
-      "location": {
-        "latitude": 43.696164,
-        "longitude": -79.447778
-      }
+      "station_id": "ttc-stop-2387"
     },
     {
       "id": "2357",
-      "name": "Eglinton Ave West at Glenholme Ave",
-      "location": {
-        "latitude": 43.696671,
-        "longitude": -79.445418
-      }
+      "station_id": "ttc-stop-2357"
     },
     {
       "id": "2388",
-      "name": "Eglinton Ave West at Oakwood Ave",
-      "location": {
-        "latitude": 43.697197,
-        "longitude": -79.442946
-      }
+      "station_id": "ttc-stop-2388"
     },
     {
       "id": "2379",
-      "name": "Eglinton Ave West at Marlee Ave",
-      "location": {
-        "latitude": 43.697932,
-        "longitude": -79.439508
-      }
+      "station_id": "ttc-stop-2379"
     },
     {
       "id": "14678",
-      "name": "Cedarvale Station",
-      "location": {
-        "latitude": 43.699706,
-        "longitude": -79.436312
-      }
+      "station_id": "ttc-station-cedarvale"
     },
     {
       "id": "2355",
-      "name": "Eglinton Ave West at Glen Cedar Rd",
-      "location": {
-        "latitude": 43.699728,
-        "longitude": -79.431124
-      }
+      "station_id": "ttc-stop-2355"
     },
     {
       "id": "2326",
-      "name": "Eglinton Ave West at Bathurst St",
-      "location": {
-        "latitude": 43.700837,
-        "longitude": -79.42578
-      }
+      "station_id": "ttc-stop-2326"
     },
     {
       "id": "2390",
-      "name": "Eglinton Ave West at Old Forest Hill Rd East Side",
-      "location": {
-        "latitude": 43.701517,
-        "longitude": -79.422636
-      }
+      "station_id": "ttc-stop-2390"
     },
     {
       "id": "2351",
-      "name": "Eglinton Ave West at Gardiner Rd",
-      "location": {
-        "latitude": 43.702096,
-        "longitude": -79.419973
-      }
+      "station_id": "ttc-stop-2351"
     },
     {
       "id": "16200",
-      "name": "Eglinton Ave West at Chaplin Cres East Side",
-      "location": {
-        "latitude": 43.702758,
-        "longitude": -79.416849
-      }
+      "station_id": "ttc-stop-16200"
     },
     {
       "id": "16630",
-      "name": "Eglinton Ave West at Heddington Ave",
-      "location": {
-        "latitude": 43.703386,
-        "longitude": -79.413996
-      }
+      "station_id": "ttc-stop-16630"
     },
     {
       "id": "2346",
-      "name": "Eglinton Ave West at Elmsthorpe Ave",
-      "location": {
-        "latitude": 43.703986,
-        "longitude": -79.411032
-      }
+      "station_id": "ttc-stop-2346"
     },
     {
       "id": "11488",
-      "name": "Eglinton Ave West at Avenue Rd East Side",
-      "location": {
-        "latitude": 43.704641,
-        "longitude": -79.407957
-      }
+      "station_id": "ttc-stop-11488"
     },
     {
       "id": "2394",
-      "name": "Eglinton Ave West at Oriole Pkwy East Side",
-      "location": {
-        "latitude": 43.705148,
-        "longitude": -79.405541
-      }
+      "station_id": "ttc-stop-2394"
     },
     {
       "id": "2374",
-      "name": "Eglinton Ave West at Lascelles Blvd East Side",
-      "location": {
-        "latitude": 43.705641,
-        "longitude": -79.403203
-      }
+      "station_id": "ttc-stop-2374"
     },
     {
       "id": "2342",
-      "name": "Eglinton Ave West at Duplex Ave",
-      "location": {
-        "latitude": 43.706175,
-        "longitude": -79.400656
-      }
+      "station_id": "ttc-stop-2342"
     },
     {
       "id": "14950",
-      "name": "2190 Yonge St",
-      "location": {
-        "latitude": 43.705096,
-        "longitude": -79.398103
-      }
+      "station_id": "ttc-stop-14950"
     },
     {
       "id": "14673",
-      "name": "Eglinton Station",
-      "location": {
-        "latitude": 43.705532,
-        "longitude": -79.399237
-      }
+      "station_id": "ttc-station-eglinton"
     },
     {
       "id": "13898",
-      "name": "Duplex Ave at Eglinton Ave West",
-      "location": {
-        "latitude": 43.70623,
-        "longitude": -79.400108
-      }
+      "station_id": "ttc-stop-13898"
     },
     {
       "id": "16331",
-      "name": "Eglinton Ave West at Yonge St",
-      "location": {
-        "latitude": 43.706643,
-        "longitude": -79.398574
-      }
+      "station_id": "ttc-stop-16331"
     },
     {
       "id": "15702",
-      "name": "Eglinton Ave East at Dunfield Ave",
-      "location": {
-        "latitude": 43.707208,
-        "longitude": -79.395605
-      }
+      "station_id": "ttc-stop-15702"
     },
     {
       "id": "2304",
-      "name": "Eglinton Ave East at Redpath Ave",
-      "location": {
-        "latitude": 43.707755,
-        "longitude": -79.392936
-      }
+      "station_id": "ttc-stop-2304"
     },
     {
       "id": "16332",
-      "name": "Eglinton Ave East at Mount Pleasant Rd",
-      "location": {
-        "latitude": 43.708284,
-        "longitude": -79.390426
-      }
+      "station_id": "ttc-stop-16332"
     },
     {
       "id": "2270",
-      "name": "Eglinton Ave East at Forman Ave",
-      "location": {
-        "latitude": 43.709106,
-        "longitude": -79.38633
-      }
+      "station_id": "ttc-stop-2270"
     },
     {
       "id": "2234",
-      "name": "Eglinton Ave East at Banff Rd",
-      "location": {
-        "latitude": 43.709914,
-        "longitude": -79.382341
-      }
+      "station_id": "ttc-stop-2234"
     },
     {
       "id": "2238",
-      "name": "Eglinton Ave East at Bayview Ave",
-      "location": {
-        "latitude": 43.710886,
-        "longitude": -79.377428
-      }
+      "station_id": "ttc-stop-2238"
     },
     {
       "id": "16123",
-      "name": "Eglinton Ave East at Donlea Dr",
-      "location": {
-        "latitude": 43.711708,
-        "longitude": -79.373605
-      }
+      "station_id": "ttc-stop-16123"
     },
     {
       "id": "2308",
-      "name": "Eglinton Ave East at Rumsey Rd",
-      "location": {
-        "latitude": 43.712456,
-        "longitude": -79.369755
-      }
+      "station_id": "ttc-stop-2308"
     },
     {
       "id": "2312",
-      "name": "Eglinton Ave East at Sutherland Dr",
-      "location": {
-        "latitude": 43.712965,
-        "longitude": -79.367323
-      }
+      "station_id": "ttc-stop-2312"
     },
     {
       "id": "2284",
-      "name": "Eglinton Ave East at Laird Dr East Side",
-      "location": {
-        "latitude": 43.713677,
-        "longitude": -79.363762
-      }
+      "station_id": "ttc-stop-2284"
     },
     {
       "id": "2252",
-      "name": "Eglinton Ave East at Brentcliffe Rd",
-      "location": {
-        "latitude": 43.714457,
-        "longitude": -79.359905
-      }
+      "station_id": "ttc-stop-2252"
     },
     {
       "id": "15965",
-      "name": "Eglinton Ave East at Leslie St",
-      "location": {
-        "latitude": 43.716868,
-        "longitude": -79.350353
-      }
+      "station_id": "ttc-stop-15965"
     },
     {
       "id": "2262",
-      "name": "Eglinton Ave East at Don Mills Rd",
-      "location": {
-        "latitude": 43.720195,
-        "longitude": -79.339257
-      }
+      "station_id": "ttc-stop-2262"
     },
     {
       "id": "2266",
-      "name": "Eglinton Ave East at Don Valley Pkwy West Side",
-      "location": {
-        "latitude": 43.722411,
-        "longitude": -79.332206
-      }
+      "station_id": "ttc-stop-2266"
     },
     {
       "id": "2321",
-      "name": "Eglinton Ave East at Wynford Dr",
-      "location": {
-        "latitude": 43.72404,
-        "longitude": -79.32621
-      }
+      "station_id": "ttc-stop-2321"
     },
     {
       "id": "2258",
-      "name": "Eglinton Ave East at Credit Union Dr",
-      "location": {
-        "latitude": 43.725943,
-        "longitude": -79.318405
-      }
+      "station_id": "ttc-stop-2258"
     },
     {
       "id": "2246",
-      "name": "Eglinton Ave East at Bermondsey Rd",
-      "location": {
-        "latitude": 43.725907,
-        "longitude": -79.3138
-      }
+      "station_id": "ttc-stop-2246"
     },
     {
       "id": "2277",
-      "name": "Eglinton Ave East at Jonesville Cres East Side",
-      "location": {
-        "latitude": 43.724829,
-        "longitude": -79.306245
-      }
+      "station_id": "ttc-stop-2277"
     },
     {
       "id": "15960",
-      "name": "Eglinton Ave East at Victoria Park Ave",
-      "location": {
-        "latitude": 43.724594,
-        "longitude": -79.30288
-      }
+      "station_id": "ttc-stop-15960"
     },
     {
       "id": "16126",
-      "name": "Eglinton Ave East at Eglinton Sq",
-      "location": {
-        "latitude": 43.724843,
-        "longitude": -79.300699
-      }
+      "station_id": "ttc-stop-16126"
     },
     {
       "id": "15961",
-      "name": "Eglinton Ave East at Pharmacy Ave",
-      "location": {
-        "latitude": 43.725469,
-        "longitude": -79.297844
-      }
+      "station_id": "ttc-stop-15961"
     },
     {
       "id": "2271",
-      "name": "Eglinton Ave East at Lebovic Ave",
-      "location": {
-        "latitude": 43.726723,
-        "longitude": -79.291936
-      }
+      "station_id": "ttc-stop-2271"
     },
     {
       "id": "2319",
-      "name": "Eglinton Ave East at Warden Ave",
-      "location": {
-        "latitude": 43.727633,
-        "longitude": -79.287859
-      }
+      "station_id": "ttc-stop-2319"
     },
     {
       "id": "2310",
-      "name": "Eglinton Ave East at Sinnott Rd",
-      "location": {
-        "latitude": 43.72919,
-        "longitude": -79.280808
-      }
+      "station_id": "ttc-stop-2310"
     },
     {
       "id": "2249",
-      "name": "Eglinton Ave East at Birchmount Rd",
-      "location": {
-        "latitude": 43.729763,
-        "longitude": -79.278138
-      }
+      "station_id": "ttc-stop-2249"
     },
     {
       "id": "2306",
-      "name": "Eglinton Ave East at Rosemount Dr",
-      "location": {
-        "latitude": 43.730673,
-        "longitude": -79.273945
-      }
+      "station_id": "ttc-stop-2306"
     },
     {
       "id": "2275",
-      "name": "Eglinton Ave East at Ionview Rd",
-      "location": {
-        "latitude": 43.731214,
-        "longitude": -79.271714
-      }
+      "station_id": "ttc-stop-2275"
     },
     {
       "id": "3539",
-      "name": "Eglinton Ave East at Kennedy Station",
-      "location": {
-        "latitude": 43.732292,
-        "longitude": -79.267117
-      }
+      "station_id": "ttc-stop-3539"
     },
     {
       "id": "14708",
-      "name": "Kennedy Station - Platform A",
-      "location": {
-        "latitude": 43.732502,
-        "longitude": -79.263315
-      }
+      "station_id": "ttc-station-kennedy"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
-      "current_station": "16196",
-      "next_station": "10704",
-      "value": 0.497,
+      "id": "ttc-bus-34:vehicle-01",
+      "current_station": "10704",
+      "next_station": "2332",
+      "value": 0.339,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-02",
-      "current_station": "14678",
-      "next_station": "2355",
-      "value": 0.859,
+      "id": "ttc-bus-34:vehicle-02",
+      "current_station": "2355",
+      "next_station": "2326",
+      "value": 0.195,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-34:vehicle-03",
       "current_station": "16331",
       "next_station": "15702",
-      "value": 0.189,
+      "value": 0.405,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-34:vehicle-04",
       "current_station": "2252",
       "next_station": "15965",
-      "value": 0.066,
+      "value": 0.072,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-34:vehicle-05",
       "current_station": "2321",
       "next_station": "2258",
-      "value": 0.57,
+      "value": 0.502,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-34:vehicle-06",
       "current_station": "2319",
       "next_station": "2310",
-      "value": 0.733,
+      "value": 0.575,
       "direction": "to Kennedy Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-34:vehicle-07",
       "current_station": "2310",
       "next_station": "2319",
-      "value": 0.267,
+      "value": 0.425,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-34:vehicle-08",
       "current_station": "2258",
       "next_station": "2321",
-      "value": 0.43,
+      "value": 0.498,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-34:vehicle-09",
       "current_station": "15965",
       "next_station": "2252",
-      "value": 0.934,
+      "value": 0.928,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-34:vehicle-10",
       "current_station": "15702",
       "next_station": "16331",
-      "value": 0.811,
+      "value": 0.595,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-11",
-      "current_station": "2355",
-      "next_station": "14678",
-      "value": 0.141,
+      "id": "ttc-bus-34:vehicle-11",
+      "current_station": "2326",
+      "next_station": "2355",
+      "value": 0.805,
       "direction": "to Mount Dennis Station"
     },
     {
-      "id": "vehicle-12",
-      "current_station": "10704",
-      "next_station": "16196",
-      "value": 0.503,
+      "id": "ttc-bus-34:vehicle-12",
+      "current_station": "2332",
+      "next_station": "10704",
+      "value": 0.661,
       "direction": "to Mount Dennis Station"
     }
   ]

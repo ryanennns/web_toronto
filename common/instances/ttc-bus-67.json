@@ -9,365 +9,209 @@
   "stops": [
     {
       "id": "6339",
-      "name": "Penworth Rd at Crosland Dr",
-      "location": {
-        "latitude": 43.765213,
-        "longitude": -79.310578
-      }
+      "station_id": "ttc-stop-6339"
     },
     {
       "id": "6657",
-      "name": "Penworth Rd at Pharmacy Ave",
-      "location": {
-        "latitude": 43.764963,
-        "longitude": -79.31254
-      }
+      "station_id": "ttc-stop-6657"
     },
     {
       "id": "6734",
-      "name": "Pharmacy Ave at Pachino Blvd South Side",
-      "location": {
-        "latitude": 43.762974,
-        "longitude": -79.311959
-      }
+      "station_id": "ttc-stop-6734"
     },
     {
       "id": "6678",
-      "name": "Pharmacy Ave at Christina Cres (South)",
-      "location": {
-        "latitude": 43.760833,
-        "longitude": -79.311035
-      }
+      "station_id": "ttc-stop-6678"
     },
     {
       "id": "6699",
-      "name": "Pharmacy Ave at Ellesmere Rd",
-      "location": {
-        "latitude": 43.759303,
-        "longitude": -79.3104
-      }
+      "station_id": "ttc-stop-6699"
     },
     {
       "id": "9827",
-      "name": "Pharmacy Ave at Ellesmere Rd South Side",
-      "location": {
-        "latitude": 43.758635,
-        "longitude": -79.310162
-      }
+      "station_id": "ttc-stop-9827"
     },
     {
       "id": "6719",
-      "name": "Pharmacy Ave at Kellyvale Rd",
-      "location": {
-        "latitude": 43.757372,
-        "longitude": -79.310275
-      }
+      "station_id": "ttc-stop-6719"
     },
     {
       "id": "6692",
-      "name": "Pharmacy Ave at Dewey Dr",
-      "location": {
-        "latitude": 43.755116,
-        "longitude": -79.309498
-      }
+      "station_id": "ttc-stop-6692"
     },
     {
       "id": "6739",
-      "name": "Pharmacy Ave at Princeway Dr",
-      "location": {
-        "latitude": 43.753264,
-        "longitude": -79.308784
-      }
+      "station_id": "ttc-stop-6739"
     },
     {
       "id": "6664",
-      "name": "1222 Pharmacy Ave",
-      "location": {
-        "latitude": 43.748385,
-        "longitude": -79.306796
-      }
+      "station_id": "ttc-stop-6664"
     },
     {
       "id": "6673",
-      "name": "Pharmacy Ave at Brian Ave",
-      "location": {
-        "latitude": 43.7463,
-        "longitude": -79.305996
-      }
+      "station_id": "ttc-stop-6673"
     },
     {
       "id": "6723",
-      "name": "Pharmacy Ave at Lawrence Ave East",
-      "location": {
-        "latitude": 43.743443,
-        "longitude": -79.304881
-      }
+      "station_id": "ttc-stop-6723"
     },
     {
       "id": "6718",
-      "name": "Pharmacy Ave at Janet Blvd",
-      "location": {
-        "latitude": 43.74203,
-        "longitude": -79.304263
-      }
+      "station_id": "ttc-stop-6718"
     },
     {
       "id": "6747",
-      "name": "Pharmacy Ave at Sherwood Ave South Side",
-      "location": {
-        "latitude": 43.739869,
-        "longitude": -79.303394
-      }
+      "station_id": "ttc-stop-6747"
     },
     {
       "id": "6759",
-      "name": "Pharmacy Ave at Surrey Ave",
-      "location": {
-        "latitude": 43.737505,
-        "longitude": -79.302417
-      }
+      "station_id": "ttc-stop-6759"
     },
     {
       "id": "6715",
-      "name": "Pharmacy Ave at Innismore Cres",
-      "location": {
-        "latitude": 43.736208,
-        "longitude": -79.301876
-      }
+      "station_id": "ttc-stop-6715"
     },
     {
       "id": "6701",
-      "name": "Pharmacy Ave at Elm Bank Rd",
-      "location": {
-        "latitude": 43.734485,
-        "longitude": -79.301168
-      }
+      "station_id": "ttc-stop-6701"
     },
     {
       "id": "6670",
-      "name": "Pharmacy Ave at Biscayne Blvd South Side",
-      "location": {
-        "latitude": 43.731048,
-        "longitude": -79.299767
-      }
+      "station_id": "ttc-stop-6670"
     },
     {
       "id": "6741",
-      "name": "Pharmacy Ave at Rannock St",
-      "location": {
-        "latitude": 43.729103,
-        "longitude": -79.298977
-      }
+      "station_id": "ttc-stop-6741"
     },
     {
       "id": "6686",
-      "name": "Pharmacy Ave at Craigton Dr",
-      "location": {
-        "latitude": 43.727371,
-        "longitude": -79.298294
-      }
+      "station_id": "ttc-stop-6686"
     },
     {
       "id": "6000",
-      "name": "Pharmacy Ave at Eglinton Ave East",
-      "location": {
-        "latitude": 43.726007,
-        "longitude": -79.297712
-      }
+      "station_id": "ttc-stop-6000"
     },
     {
       "id": "6728",
-      "name": "Pharmacy Ave at Eglinton Sq - East Entrance",
-      "location": {
-        "latitude": 43.72414,
-        "longitude": -79.297118
-      }
+      "station_id": "ttc-stop-6728"
     },
     {
       "id": "6757",
-      "name": "Pharmacy Ave at Sundridge Dr",
-      "location": {
-        "latitude": 43.721584,
-        "longitude": -79.296037
-      }
+      "station_id": "ttc-stop-6757"
     },
     {
       "id": "6710",
-      "name": "Pharmacy Ave at Holswade Rd South Side",
-      "location": {
-        "latitude": 43.719454,
-        "longitude": -79.295105
-      }
+      "station_id": "ttc-stop-6710"
     },
     {
       "id": "15368",
-      "name": "Pharmacy Ave at Knightsbridge Rd",
-      "location": {
-        "latitude": 43.716352,
-        "longitude": -79.293805
-      }
+      "station_id": "ttc-stop-15368"
     },
     {
       "id": "6755",
-      "name": "Pharmacy Ave at Stellarton Rd",
-      "location": {
-        "latitude": 43.713755,
-        "longitude": -79.292742
-      }
+      "station_id": "ttc-stop-6755"
     },
     {
       "id": "6752",
-      "name": "Pharmacy Ave at Stamford Sq",
-      "location": {
-        "latitude": 43.712033,
-        "longitude": -79.291977
-      }
+      "station_id": "ttc-stop-6752"
     },
     {
       "id": "6750",
-      "name": "Pharmacy Ave at St Clair Ave East",
-      "location": {
-        "latitude": 43.710092,
-        "longitude": -79.291175
-      }
+      "station_id": "ttc-stop-6750"
     },
     {
       "id": "6688",
-      "name": "Pharmacy Ave at Dawes Rd",
-      "location": {
-        "latitude": 43.708426,
-        "longitude": -79.290411
-      }
+      "station_id": "ttc-stop-6688"
     },
     {
       "id": "6671",
-      "name": "Pharmacy Ave at Bolster Ave",
-      "location": {
-        "latitude": 43.70656,
-        "longitude": -79.2896
-      }
+      "station_id": "ttc-stop-6671"
     },
     {
       "id": "6706",
-      "name": "Pharmacy Ave at St Bedes Rd",
-      "location": {
-        "latitude": 43.704685,
-        "longitude": -79.288796
-      }
+      "station_id": "ttc-stop-6706"
     },
     {
       "id": "6682",
-      "name": "Pharmacy Ave at Conroy Ave",
-      "location": {
-        "latitude": 43.702832,
-        "longitude": -79.287997
-      }
+      "station_id": "ttc-stop-6682"
     },
     {
       "id": "6694",
-      "name": "Pharmacy Ave at Dolphin Dr",
-      "location": {
-        "latitude": 43.700196,
-        "longitude": -79.286863
-      }
+      "station_id": "ttc-stop-6694"
     },
     {
       "id": "6761",
-      "name": "Pharmacy Ave at Teesdale Place",
-      "location": {
-        "latitude": 43.697134,
-        "longitude": -79.285559
-      }
+      "station_id": "ttc-stop-6761"
     },
     {
       "id": "6658",
-      "name": "Pharmacy Ave at Albion Ave",
-      "location": {
-        "latitude": 43.695701,
-        "longitude": -79.284922
-      }
+      "station_id": "ttc-stop-6658"
     },
     {
       "id": "6690",
-      "name": "Pharmacy Ave at Denton Ave",
-      "location": {
-        "latitude": 43.694401,
-        "longitude": -79.284381
-      }
+      "station_id": "ttc-stop-6690"
     },
     {
       "id": "1906",
-      "name": "Denton Ave at St Dunstan Dr",
-      "location": {
-        "latitude": 43.693583,
-        "longitude": -79.285951
-      }
+      "station_id": "ttc-stop-1906"
     },
     {
       "id": "6345",
-      "name": "Denton Ave at Macey Ave",
-      "location": {
-        "latitude": 43.693312,
-        "longitude": -79.287138
-      }
+      "station_id": "ttc-stop-6345"
     },
     {
       "id": "14786",
-      "name": "Victoria Park Station",
-      "location": {
-        "latitude": 43.693982,
-        "longitude": -79.288461
-      }
+      "station_id": "ttc-station-victoria-park"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-67:vehicle-01",
       "current_station": "6719",
       "next_station": "6692",
-      "value": 0.834,
+      "value": 0.895,
       "direction": "to Victoria Park Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-67:vehicle-02",
       "current_station": "6701",
       "next_station": "6670",
-      "value": 0.149,
+      "value": 0.267,
       "direction": "to Victoria Park Station"
     },
     {
-      "id": "vehicle-03",
-      "current_station": "6755",
-      "next_station": "6752",
-      "value": 0.737,
+      "id": "ttc-bus-67:vehicle-03",
+      "current_station": "6752",
+      "next_station": "6750",
+      "value": 0.115,
       "direction": "to Victoria Park Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-67:vehicle-04",
       "current_station": "14786",
       "next_station": "6345",
       "value": 0.0,
       "direction": "to Penworth Rd at Crosland Dr"
     },
     {
-      "id": "vehicle-05",
-      "current_station": "6752",
-      "next_station": "6755",
-      "value": 0.263,
+      "id": "ttc-bus-67:vehicle-05",
+      "current_station": "6750",
+      "next_station": "6752",
+      "value": 0.885,
       "direction": "to Penworth Rd at Crosland Dr"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-67:vehicle-06",
       "current_station": "6670",
       "next_station": "6701",
-      "value": 0.851,
+      "value": 0.733,
       "direction": "to Penworth Rd at Crosland Dr"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-67:vehicle-07",
       "current_station": "6692",
       "next_station": "6719",
-      "value": 0.166,
+      "value": 0.105,
       "direction": "to Penworth Rd at Crosland Dr"
     }
   ]

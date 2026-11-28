@@ -9,611 +9,339 @@
   "stops": [
     {
       "id": "14721",
-      "name": "Kipling Station",
-      "location": {
-        "latitude": 43.637851,
-        "longitude": -79.535345
-      }
+      "station_id": "ttc-station-kipling"
     },
     {
       "id": "4699",
-      "name": "St Albans Rd at West Service Rd",
-      "location": {
-        "latitude": 43.639057,
-        "longitude": -79.534403
-      }
+      "station_id": "ttc-stop-4699"
     },
     {
       "id": "2138",
-      "name": "Dundas St West at Acorn Ave",
-      "location": {
-        "latitude": 43.637518,
-        "longitude": -79.539041
-      }
+      "station_id": "ttc-stop-2137"
     },
     {
       "id": "5022",
-      "name": "Dundas St West at Poplar Ave",
-      "location": {
-        "latitude": 43.636297,
-        "longitude": -79.54012
-      }
+      "station_id": "ttc-stop-5022"
     },
     {
       "id": "2196",
-      "name": "Dundas St West at Wilmar Rd",
-      "location": {
-        "latitude": 43.634928,
-        "longitude": -79.541384
-      }
+      "station_id": "ttc-stop-2195"
     },
     {
       "id": "2184",
-      "name": "Dundas St West at Shaver Ave South",
-      "location": {
-        "latitude": 43.632336,
-        "longitude": -79.544636
-      }
+      "station_id": "ttc-stop-2184"
     },
     {
       "id": "2178",
-      "name": "Dundas St West at Paulart Dr",
-      "location": {
-        "latitude": 43.631321,
-        "longitude": -79.546629
-      }
+      "station_id": "ttc-stop-2178"
     },
     {
       "id": "2149",
-      "name": "Dundas St West at East Mall Cres",
-      "location": {
-        "latitude": 43.630726,
-        "longitude": -79.549041
-      }
+      "station_id": "ttc-stop-2149"
     },
     {
       "id": "5014",
-      "name": "Dundas St West at East Mall Cres West Side",
-      "location": {
-        "latitude": 43.630229,
-        "longitude": -79.551376
-      }
+      "station_id": "ttc-stop-5014"
     },
     {
       "id": "9721",
-      "name": "Dundas St West at Highway 427",
-      "location": {
-        "latitude": 43.629242,
-        "longitude": -79.554797
-      }
+      "station_id": "ttc-stop-9721"
     },
     {
       "id": "1642",
-      "name": "West Mall Cres at Dundas St West South Side",
-      "location": {
-        "latitude": 43.626881,
-        "longitude": -79.562135
-      }
+      "station_id": "ttc-stop-1642"
     },
     {
       "id": "1644",
-      "name": "West Mall Cres at The West Mall",
-      "location": {
-        "latitude": 43.627091,
-        "longitude": -79.559674
-      }
+      "station_id": "ttc-stop-1644"
     },
     {
       "id": "8659",
-      "name": "211 The West Mall",
-      "location": {
-        "latitude": 43.630067,
-        "longitude": -79.559337
-      }
+      "station_id": "ttc-stop-8659"
     },
     {
       "id": "8662",
-      "name": "247 The West Mall",
-      "location": {
-        "latitude": 43.632068,
-        "longitude": -79.560219
-      }
+      "station_id": "ttc-stop-8662"
     },
     {
       "id": "8664",
-      "name": "The West Mall at Leavenworth Cres",
-      "location": {
-        "latitude": 43.634096,
-        "longitude": -79.561061
-      }
+      "station_id": "ttc-stop-8664"
     },
     {
       "id": "8667",
-      "name": "The West Mall at Bloor St West",
-      "location": {
-        "latitude": 43.635254,
-        "longitude": -79.56188
-      }
+      "station_id": "ttc-stop-8667"
     },
     {
       "id": "8669",
-      "name": "The West Mall at Bloor St West North Side",
-      "location": {
-        "latitude": 43.636021,
-        "longitude": -79.562345
-      }
+      "station_id": "ttc-stop-8669"
     },
     {
       "id": "8666",
-      "name": "339 The West Mall",
-      "location": {
-        "latitude": 43.637935,
-        "longitude": -79.564062
-      }
+      "station_id": "ttc-stop-8666"
     },
     {
       "id": "8674",
-      "name": "The West Mall at Eva Rd",
-      "location": {
-        "latitude": 43.639177,
-        "longitude": -79.564597
-      }
+      "station_id": "ttc-stop-8674"
     },
     {
       "id": "9992",
-      "name": "361 The West Mall",
-      "location": {
-        "latitude": 43.640811,
-        "longitude": -79.565235
-      }
+      "station_id": "ttc-stop-9992"
     },
     {
       "id": "8672",
-      "name": "The West Mall at Civic Centre Crt",
-      "location": {
-        "latitude": 43.642068,
-        "longitude": -79.56573
-      }
+      "station_id": "ttc-stop-8672"
     },
     {
       "id": "8681",
-      "name": "399 The West Mall - Etobicoke Civic Centre",
-      "location": {
-        "latitude": 43.643275,
-        "longitude": -79.566528
-      }
+      "station_id": "ttc-stop-8681"
     },
     {
       "id": "8670",
-      "name": "The West Mall at Burnhamthorpe Rd",
-      "location": {
-        "latitude": 43.644355,
-        "longitude": -79.566955
-      }
+      "station_id": "ttc-stop-8670"
     },
     {
       "id": "8685",
-      "name": "451 The West Mall",
-      "location": {
-        "latitude": 43.646775,
-        "longitude": -79.567698
-      }
+      "station_id": "ttc-stop-8685"
     },
     {
       "id": "8679",
-      "name": "The West Mall at Holiday Dr",
-      "location": {
-        "latitude": 43.649229,
-        "longitude": -79.568483
-      }
+      "station_id": "ttc-stop-8679"
     },
     {
       "id": "8676",
-      "name": "551 The West Mall",
-      "location": {
-        "latitude": 43.651749,
-        "longitude": -79.569746
-      }
+      "station_id": "ttc-stop-8676"
     },
     {
       "id": "8683",
-      "name": "The West Mall at Rathburn Rd",
-      "location": {
-        "latitude": 43.652803,
-        "longitude": -79.572344
-      }
+      "station_id": "ttc-stop-8683"
     },
     {
       "id": "8648",
-      "name": "Wellesworth Dr at Dixfield Dr (South)",
-      "location": {
-        "latitude": 43.655349,
-        "longitude": -79.572883
-      }
+      "station_id": "ttc-stop-8648"
     },
     {
       "id": "8652",
-      "name": "Wellesworth Dr at Torrington Dr North Side",
-      "location": {
-        "latitude": 43.655378,
-        "longitude": -79.5766
-      }
+      "station_id": "ttc-stop-8652"
     },
     {
       "id": "8647",
-      "name": "Wellesworth Dr at Dixfield Dr (North)",
-      "location": {
-        "latitude": 43.656904,
-        "longitude": -79.577284
-      }
+      "station_id": "ttc-stop-8647"
     },
     {
       "id": "8650",
-      "name": "Wellesworth Dr at Faversham Cres North Side",
-      "location": {
-        "latitude": 43.658794,
-        "longitude": -79.57939
-      }
+      "station_id": "ttc-stop-8650"
     },
     {
       "id": "8649",
-      "name": "Wellesworth Dr at Eringate Dr",
-      "location": {
-        "latitude": 43.660683,
-        "longitude": -79.580662
-      }
+      "station_id": "ttc-stop-8649"
     },
     {
       "id": "7739",
-      "name": "Eringate Dr at Sigmont Rd",
-      "location": {
-        "latitude": 43.661924,
-        "longitude": -79.577148
-      }
+      "station_id": "ttc-stop-7739"
     },
     {
       "id": "8063",
-      "name": "Rangoon Rd at Hagersville Crt North Side",
-      "location": {
-        "latitude": 43.664001,
-        "longitude": -79.577509
-      }
+      "station_id": "ttc-stop-8063"
     },
     {
       "id": "8643",
-      "name": "Wellesworth Dr at Rangoon Rd West Side",
-      "location": {
-        "latitude": 43.666198,
-        "longitude": -79.579569
-      }
+      "station_id": "ttc-stop-8643"
     },
     {
       "id": "8642",
-      "name": "Wellesworth Dr at Gentian Dr",
-      "location": {
-        "latitude": 43.665383,
-        "longitude": -79.581455
-      }
+      "station_id": "ttc-stop-8642"
     },
     {
       "id": "7772",
-      "name": "Gentian Dr at Renforth Dr",
-      "location": {
-        "latitude": 43.665005,
-        "longitude": -79.58541
-      }
+      "station_id": "ttc-stop-7772"
     },
     {
       "id": "8069",
-      "name": "Renforth Dr at Eglinton Ave West",
-      "location": {
-        "latitude": 43.666096,
-        "longitude": -79.587166
-      }
+      "station_id": "ttc-stop-8069"
     },
     {
       "id": "15599",
-      "name": "Renforth Station at Bus Bay 3",
-      "location": {
-        "latitude": 43.663613,
-        "longitude": -79.590482
-      }
+      "station_id": "ttc-stop-15599"
     },
     {
       "id": "15594",
-      "name": "Renforth Station at Bus Bay 6",
-      "location": {
-        "latitude": 43.66359,
-        "longitude": -79.590572
-      }
+      "station_id": "ttc-stop-15594"
     },
     {
       "id": "8066",
-      "name": "Renforth Dr at Convair Dr",
-      "location": {
-        "latitude": 43.672064,
-        "longitude": -79.59309
-      }
+      "station_id": "ttc-stop-8066"
     },
     {
       "id": "9294",
-      "name": "International Blvd at Carlingview Dr East Side",
-      "location": {
-        "latitude": 43.676924,
-        "longitude": -79.5905
-      }
+      "station_id": "ttc-stop-9294"
     },
     {
       "id": "9295",
-      "name": "International Blvd at Voyager Crt South",
-      "location": {
-        "latitude": 43.677487,
-        "longitude": -79.588184
-      }
+      "station_id": "ttc-stop-9295"
     },
     {
       "id": "9296",
-      "name": "International Blvd at Galaxy Blvd",
-      "location": {
-        "latitude": 43.678068,
-        "longitude": -79.585698
-      }
+      "station_id": "ttc-stop-9296"
     },
     {
       "id": "9297",
-      "name": "Opposite 195 Galaxy Blvd",
-      "location": {
-        "latitude": 43.677121,
-        "longitude": -79.583776
-      }
+      "station_id": "ttc-stop-9297"
     },
     {
       "id": "9298",
-      "name": "Skyway Ave at Meridian Rd (South)",
-      "location": {
-        "latitude": 43.682479,
-        "longitude": -79.581726
-      }
+      "station_id": "ttc-stop-9298"
     },
     {
       "id": "9299",
-      "name": "115 Skyway Ave",
-      "location": {
-        "latitude": 43.683855,
-        "longitude": -79.583031
-      }
+      "station_id": "ttc-stop-9299"
     },
     {
       "id": "10752",
-      "name": "87 Skyway Ave",
-      "location": {
-        "latitude": 43.685402,
-        "longitude": -79.58405
-      }
+      "station_id": "ttc-stop-10752"
     },
     {
       "id": "9300",
-      "name": "65 Skyway Ave",
-      "location": {
-        "latitude": 43.686617,
-        "longitude": -79.5857
-      }
+      "station_id": "ttc-stop-9300"
     },
     {
       "id": "9301",
-      "name": "Skyway Ave at Dixon Rd",
-      "location": {
-        "latitude": 43.687681,
-        "longitude": -79.586549
-      }
+      "station_id": "ttc-stop-9301"
     },
     {
       "id": "9302",
-      "name": "Attwell Dr at Carlson Crt",
-      "location": {
-        "latitude": 43.68919,
-        "longitude": -79.587189
-      }
+      "station_id": "ttc-stop-9302"
     },
     {
       "id": "9303",
-      "name": "Attwell Dr at Farnboro Rd",
-      "location": {
-        "latitude": 43.691339,
-        "longitude": -79.587417
-      }
+      "station_id": "ttc-stop-9303"
     },
     {
       "id": "11196",
-      "name": "Attwell Dr at McLachlan Dr North Side",
-      "location": {
-        "latitude": 43.693563,
-        "longitude": -79.588478
-      }
+      "station_id": "ttc-stop-11196"
     },
     {
       "id": "16650",
-      "name": "Opposite 272 Attwell Dr",
-      "location": {
-        "latitude": 43.696496,
-        "longitude": -79.59151
-      }
+      "station_id": "ttc-stop-16650"
     },
     {
       "id": "3323",
-      "name": "Belfield Rd at Attwell Dr East Side",
-      "location": {
-        "latitude": 43.697942,
-        "longitude": -79.59228
-      }
+      "station_id": "ttc-stop-3323"
     },
     {
       "id": "11696",
-      "name": "Brockport Dr at Belfield Rd North Side",
-      "location": {
-        "latitude": 43.699977,
-        "longitude": -79.587936
-      }
+      "station_id": "ttc-stop-11696"
     },
     {
       "id": "11697",
-      "name": "Opposite 200 Brockport Dr",
-      "location": {
-        "latitude": 43.701588,
-        "longitude": -79.588513
-      }
+      "station_id": "ttc-stop-11697"
     },
     {
       "id": "11698",
-      "name": "Disco Rd at Brockport Dr West Side",
-      "location": {
-        "latitude": 43.702435,
-        "longitude": -79.590215
-      }
+      "station_id": "ttc-stop-11698"
     },
     {
       "id": "11699",
-      "name": "10 Disco Rd",
-      "location": {
-        "latitude": 43.701867,
-        "longitude": -79.592678
-      }
+      "station_id": "ttc-stop-11699"
     },
     {
       "id": "11700",
-      "name": "Disco Rd at Attwell Dr",
-      "location": {
-        "latitude": 43.701362,
-        "longitude": -79.594843
-      }
+      "station_id": "ttc-stop-11700"
     },
     {
       "id": "3482",
-      "name": "Opposite 111 Disco Rd",
-      "location": {
-        "latitude": 43.700349,
-        "longitude": -79.599302
-      }
+      "station_id": "ttc-stop-3482"
     },
     {
       "id": "7575",
-      "name": "Carlingview Dr at Disco Rd South Side",
-      "location": {
-        "latitude": 43.699305,
-        "longitude": -79.601374
-      }
+      "station_id": "ttc-stop-7575"
     },
     {
       "id": "16665",
-      "name": "Carlingview Dr at Worcester Rd",
-      "location": {
-        "latitude": 43.693831,
-        "longitude": -79.598864
-      }
+      "station_id": "ttc-stop-16665"
     },
     {
       "id": "7580",
-      "name": "Carlingview Dr at Fasken Dr South Side",
-      "location": {
-        "latitude": 43.691115,
-        "longitude": -79.597649
-      }
+      "station_id": "ttc-stop-7580"
     },
     {
       "id": "7578",
-      "name": "Carlingview Dr at Dixon Rd",
-      "location": {
-        "latitude": 43.68704,
-        "longitude": -79.595817
-      }
+      "station_id": "ttc-stop-7578"
     },
     {
       "id": "7585",
-      "name": "Opposite 215 Carlingview Dr",
-      "location": {
-        "latitude": 43.683178,
-        "longitude": -79.594033
-      }
+      "station_id": "ttc-stop-7585"
     },
     {
       "id": "7583",
-      "name": "Carlingview Dr at Meteor Dr South Side",
-      "location": {
-        "latitude": 43.680524,
-        "longitude": -79.592833
-      }
+      "station_id": "ttc-stop-7583"
     },
     {
       "id": "7582",
-      "name": "Carlingview Dr at Renforth Dr",
-      "location": {
-        "latitude": 43.677093,
-        "longitude": -79.5913
-      }
+      "station_id": "ttc-stop-7582"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-112:vehicle-01",
       "current_station": "5014",
       "next_station": "9721",
-      "value": 0.507,
+      "value": 0.334,
       "direction": "to Disco Rd via Renforth Station"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-112:vehicle-02",
       "current_station": "8676",
       "next_station": "8683",
-      "value": 0.836,
+      "value": 0.676,
       "direction": "to Disco Rd via Renforth Station"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-112:vehicle-03",
       "current_station": "15594",
       "next_station": "8066",
-      "value": 0.899,
+      "value": 0.873,
       "direction": "to Disco Rd via Renforth Station"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-112:vehicle-04",
       "current_station": "3323",
       "next_station": "11696",
-      "value": 0.588,
+      "value": 0.558,
       "direction": "to Disco Rd via Renforth Station"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-112:vehicle-05",
       "current_station": "7582",
       "next_station": "7583",
       "value": 0.0,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-112:vehicle-06",
       "current_station": "11696",
       "next_station": "3323",
-      "value": 0.412,
+      "value": 0.442,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-112:vehicle-07",
       "current_station": "8066",
       "next_station": "15594",
-      "value": 0.101,
+      "value": 0.127,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-112:vehicle-08",
       "current_station": "8683",
       "next_station": "8676",
-      "value": 0.164,
+      "value": 0.324,
       "direction": "to Kipling Station"
     },
     {
-      "id": "vehicle-09",
+      "id": "ttc-bus-112:vehicle-09",
       "current_station": "9721",
       "next_station": "5014",
-      "value": 0.493,
+      "value": 0.666,
       "direction": "to Kipling Station"
     }
   ]

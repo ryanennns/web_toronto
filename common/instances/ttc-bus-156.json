@@ -9,175 +9,95 @@
   "stops": [
     {
       "id": "11702",
-      "name": "Wicksteed Ave at Leslie St",
-      "location": {
-        "latitude": 43.71271,
-        "longitude": -79.350915
-      }
+      "station_id": "ttc-stop-11702"
     },
     {
       "id": "16569",
-      "name": "Vanderhoof Ave at Brian Peck Cres",
-      "location": {
-        "latitude": 43.713947,
-        "longitude": -79.354254
-      }
+      "station_id": "ttc-stop-16569"
     },
     {
       "id": "12838",
-      "name": "Vanderhoof Ave at Brentcliffe Rd",
-      "location": {
-        "latitude": 43.713117,
-        "longitude": -79.358159
-      }
+      "station_id": "ttc-stop-12838"
     },
     {
       "id": "16685",
-      "name": "Laird Dr at Parklea Dr South Side",
-      "location": {
-        "latitude": 43.712756,
-        "longitude": -79.364571
-      }
+      "station_id": "ttc-stop-16685"
     },
     {
       "id": "7960",
-      "name": "McRae Dr at Laird Dr West Side",
-      "location": {
-        "latitude": 43.710017,
-        "longitude": -79.363889
-      }
+      "station_id": "ttc-stop-7960"
     },
     {
       "id": "7963",
-      "name": "McRae Dr at Sutherland Dr West Side",
-      "location": {
-        "latitude": 43.708563,
-        "longitude": -79.365684
-      }
+      "station_id": "ttc-stop-7963"
     },
     {
       "id": "7962",
-      "name": "McRae Dr at Rumsey Rd",
-      "location": {
-        "latitude": 43.707391,
-        "longitude": -79.367245
-      }
+      "station_id": "ttc-stop-7962"
     },
     {
       "id": "16895",
-      "name": "Millwood Rd at Rumsey Rd",
-      "location": {
-        "latitude": 43.704502,
-        "longitude": -79.367114
-      }
+      "station_id": "ttc-stop-16895"
     },
     {
       "id": "11621",
-      "name": "Millwood Rd at Randolph Rd",
-      "location": {
-        "latitude": 43.703118,
-        "longitude": -79.363458
-      }
+      "station_id": "ttc-stop-11621"
     },
     {
       "id": "7981",
-      "name": "Millwood Rd at Southvale Dr",
-      "location": {
-        "latitude": 43.702461,
-        "longitude": -79.361822
-      }
+      "station_id": "ttc-stop-7981"
     },
     {
       "id": "5752",
-      "name": "Millwood Rd at Redway Rd South Side",
-      "location": {
-        "latitude": 43.701745,
-        "longitude": -79.357668
-      }
+      "station_id": "ttc-stop-5752"
     },
     {
       "id": "2979",
-      "name": "Overlea Blvd at Millwood Rd East Side",
-      "location": {
-        "latitude": 43.702452,
-        "longitude": -79.35223
-      }
+      "station_id": "ttc-stop-2979"
     },
     {
       "id": "2980",
-      "name": "Overlea Blvd at Leaside Park Dr East Side",
-      "location": {
-        "latitude": 43.703699,
-        "longitude": -79.350961
-      }
+      "station_id": "ttc-stop-2980"
     },
     {
       "id": "4520",
-      "name": "Overlea Blvd at Thorncliffe Park Dr (West)",
-      "location": {
-        "latitude": 43.704776,
-        "longitude": -79.349853
-      }
+      "station_id": "ttc-stop-4520"
     },
     {
       "id": "8349",
-      "name": "11 Thorncliffe Park Dr",
-      "location": {
-        "latitude": 43.704287,
-        "longitude": -79.348715
-      }
+      "station_id": "ttc-stop-8349"
     },
     {
       "id": "8350",
-      "name": "Thorncliffe Park Dr at Milepost Pl",
-      "location": {
-        "latitude": 43.703301,
-        "longitude": -79.346929
-      }
+      "station_id": "ttc-stop-8350"
     },
     {
       "id": "8358",
-      "name": "35 Thorncliffe Park Dr",
-      "location": {
-        "latitude": 43.701905,
-        "longitude": -79.344381
-      }
+      "station_id": "ttc-stop-8358"
     },
     {
       "id": "8344",
-      "name": "49 Thorncliffe Park Dr",
-      "location": {
-        "latitude": 43.702437,
-        "longitude": -79.342468
-      }
+      "station_id": "ttc-stop-8344"
     },
     {
       "id": "9498",
-      "name": "75 Thorncliffe Park Dr",
-      "location": {
-        "latitude": 43.70495,
-        "longitude": -79.341952
-      }
+      "station_id": "ttc-stop-9498"
     },
     {
       "id": "8352",
-      "name": "Thorncliffe Park Dr (East) at Overlea Blvd",
-      "location": {
-        "latitude": 43.706926,
-        "longitude": -79.343188
-      }
+      "station_id": "ttc-stop-8352"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-156:vehicle-01",
       "current_station": "16895",
       "next_station": "11621",
       "value": 0.979,
       "direction": "to Thorncliffe Park"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-156:vehicle-02",
       "current_station": "11621",
       "next_station": "16895",
       "value": 0.021,

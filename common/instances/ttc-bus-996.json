@@ -9,510 +9,334 @@
   "stops": [
     {
       "id": "14759",
-      "name": "Scarborough Centre Station",
-      "location": {
-        "latitude": 43.774207,
-        "longitude": -79.258411
-      }
+      "station_id": "ttc-stop-14758"
     },
     {
       "id": "1612",
-      "name": "Triton Rd at Borough Dr",
-      "location": {
-        "latitude": 43.773658,
-        "longitude": -79.261533
-      }
+      "station_id": "ttc-stop-1612"
     },
     {
       "id": "7697",
-      "name": "Ellesmere Rd at Midland Ave",
-      "location": {
-        "latitude": 43.768149,
-        "longitude": -79.270795
-      }
+      "station_id": "ttc-stop-7697"
     },
     {
       "id": "7692",
-      "name": "Ellesmere Rd at Kennedy Rd",
-      "location": {
-        "latitude": 43.766017,
-        "longitude": -79.28076
-      }
+      "station_id": "ttc-stop-7692"
     },
     {
       "id": "7679",
-      "name": "Ellesmere Rd at Birchmount Rd West Side",
-      "location": {
-        "latitude": 43.763409,
-        "longitude": -79.291907
-      }
+      "station_id": "ttc-stop-7679"
     },
     {
       "id": "7720",
-      "name": "Ellesmere Rd at Warden Ave",
-      "location": {
-        "latitude": 43.761429,
-        "longitude": -79.300415
-      }
+      "station_id": "ttc-stop-7720"
     },
     {
       "id": "7714",
-      "name": "Ellesmere Rd at Pharmacy Ave",
-      "location": {
-        "latitude": 43.75918,
-        "longitude": -79.310072
-      }
+      "station_id": "ttc-stop-6368"
     },
     {
       "id": "6372",
-      "name": "Ellesmere Rd at Victoria Park Ave",
-      "location": {
-        "latitude": 43.758123,
-        "longitude": -79.31474
-      }
+      "station_id": "ttc-stop-6372"
     },
     {
       "id": "16689",
-      "name": "Parkwoods Village Dr at York Mills Rd",
-      "location": {
-        "latitude": 43.761128,
-        "longitude": -79.323838
-      }
+      "station_id": "ttc-stop-16689"
     },
     {
       "id": "9083",
-      "name": "York Mills Rd at Sandover Dr (1222 York Mills)",
-      "location": {
-        "latitude": 43.759813,
-        "longitude": -79.331751
-      }
+      "station_id": "ttc-stop-9083"
     },
     {
       "id": "9071",
-      "name": "York Mills Rd at Don Mills Rd",
-      "location": {
-        "latitude": 43.756053,
-        "longitude": -79.3466
-      }
+      "station_id": "ttc-stop-9071"
     },
     {
       "id": "9077",
-      "name": "York Mills Rd at Leslie St West Side",
-      "location": {
-        "latitude": 43.753001,
-        "longitude": -79.360766
-      }
+      "station_id": "ttc-stop-9077"
     },
     {
       "id": "7464",
-      "name": "York Mills Rd at Banbury Rd (West)",
-      "location": {
-        "latitude": 43.751639,
-        "longitude": -79.370302
-      }
+      "station_id": "ttc-stop-7464"
     },
     {
       "id": "9069",
-      "name": "York Mills Rd at Bayview Ave West Side",
-      "location": {
-        "latitude": 43.748013,
-        "longitude": -79.38482
-      }
+      "station_id": "ttc-stop-9069"
     },
     {
       "id": "14806",
-      "name": "York Mills Station",
-      "location": {
-        "latitude": 43.745172,
-        "longitude": -79.40593
-      }
+      "station_id": "ttc-station-york-mills"
     },
     {
       "id": "8838",
-      "name": "Wilson Ave at Avenue Rd",
-      "location": {
-        "latitude": 43.740088,
-        "longitude": -79.421033
-      }
+      "station_id": "ttc-stop-8838"
     },
     {
       "id": "1654",
-      "name": "Wilson Ave at Bathurst St West Side",
-      "location": {
-        "latitude": 43.737389,
-        "longitude": -79.434643
-      }
+      "station_id": "ttc-stop-1654"
     },
     {
       "id": "15317",
-      "name": "Wilson Station",
-      "location": {
-        "latitude": 43.734804,
-        "longitude": -79.451075
-      }
+      "station_id": "ttc-station-wilson"
     },
     {
       "id": "1656",
-      "name": "Wilson Ave at Dufferin St West Side",
-      "location": {
-        "latitude": 43.732143,
-        "longitude": -79.459421
-      }
+      "station_id": "ttc-stop-1656"
     },
     {
       "id": "8851",
-      "name": "Wilson Ave at Dubray Ave",
-      "location": {
-        "latitude": 43.728331,
-        "longitude": -79.4775
-      }
+      "station_id": "ttc-stop-8851"
     },
     {
       "id": "8869",
-      "name": "Wilson Ave at Keele St",
-      "location": {
-        "latitude": 43.726925,
-        "longitude": -79.481737
-      }
+      "station_id": "ttc-stop-8869"
     },
     {
       "id": "8866",
-      "name": "Wilson Ave at Julian Rd West Side - Humber River Hospital",
-      "location": {
-        "latitude": 43.724669,
-        "longitude": -79.491492
-      }
+      "station_id": "ttc-stop-8866"
     },
     {
       "id": "8862",
-      "name": "Wilson Ave at Jane St",
-      "location": {
-        "latitude": 43.721071,
-        "longitude": -79.508391
-      }
+      "station_id": "ttc-stop-8862"
     },
     {
       "id": "8844",
-      "name": "Wilson Ave at Clayson Rd West Side",
-      "location": {
-        "latitude": 43.717719,
-        "longitude": -79.523505
-      }
+      "station_id": "ttc-stop-8844"
     },
     {
       "id": "8524",
-      "name": "Walsh Ave at Weston Rd",
-      "location": {
-        "latitude": 43.717159,
-        "longitude": -79.537219
-      }
+      "station_id": "ttc-stop-8524"
     },
     {
       "id": "6233",
-      "name": "Albion Rd at Weston Rd West Side",
-      "location": {
-        "latitude": 43.717594,
-        "longitude": -79.538481
-      }
+      "station_id": "ttc-stop-6233"
     },
     {
       "id": "6217",
-      "name": "Albion Rd at Armel Crt",
-      "location": {
-        "latitude": 43.721252,
-        "longitude": -79.545458
-      }
+      "station_id": "ttc-stop-6217"
     },
     {
       "id": "7723",
-      "name": "Elmhurst Dr at Albion Rd West Side",
-      "location": {
-        "latitude": 43.725017,
-        "longitude": -79.551193
-      }
+      "station_id": "ttc-stop-7723"
     },
     {
       "id": "7732",
-      "name": "Elmhurst Dr at Islington Ave",
-      "location": {
-        "latitude": 43.723235,
-        "longitude": -79.558658
-      }
+      "station_id": "ttc-stop-7732"
     },
     {
       "id": "7569",
-      "name": "Brookmere Rd at Kipling Ave",
-      "location": {
-        "latitude": 43.728245,
-        "longitude": -79.57441
-      }
+      "station_id": "ttc-stop-7569"
     },
     {
       "id": "7957",
-      "name": "Westhumber Blvd at Martin Grove Rd North Side",
-      "location": {
-        "latitude": 43.726355,
-        "longitude": -79.586705
-      }
+      "station_id": "ttc-stop-7957"
     },
     {
       "id": "7875",
-      "name": "John Garland Blvd at Martin Grove Rd West Side",
-      "location": {
-        "latitude": 43.732009,
-        "longitude": -79.589827
-      }
+      "station_id": "ttc-stop-7875"
     },
     {
       "id": "7867",
-      "name": "Humber College Blvd at Westmore Dr - William Osler Health",
-      "location": {
-        "latitude": 43.731137,
-        "longitude": -79.598867
-      }
+      "station_id": "ttc-stop-7867"
     },
     {
       "id": "11272",
-      "name": "Humber College Blvd at Highway 27",
-      "location": {
-        "latitude": 43.730352,
-        "longitude": -79.602333
-      }
+      "station_id": "ttc-stop-11272"
     },
     {
       "id": "15405",
-      "name": "Humber College Bus Terminal",
-      "location": {
-        "latitude": 43.728683,
-        "longitude": -79.605058
-      }
+      "station_id": "ttc-stop-15403"
     },
     {
       "id": "12064",
-      "name": "Humberline Dr at Humber College Blvd West Side",
-      "location": {
-        "latitude": 43.731956,
-        "longitude": -79.609689
-      }
+      "station_id": "ttc-stop-12064"
     },
     {
       "id": "11030",
-      "name": "Humberline Dr at Holyoake Cres (East) West Side",
-      "location": {
-        "latitude": 43.731879,
-        "longitude": -79.612198
-      }
+      "station_id": "ttc-stop-11030"
     },
     {
       "id": "11032",
-      "name": "Humberline Dr at Woodlot Cres (West)",
-      "location": {
-        "latitude": 43.732149,
-        "longitude": -79.614745
-      }
+      "station_id": "ttc-stop-11032"
     },
     {
       "id": "13473",
-      "name": "Humberline Dr at Viewcrest Cir",
-      "location": {
-        "latitude": 43.732276,
-        "longitude": -79.617211
-      }
+      "station_id": "ttc-stop-13473"
     },
     {
       "id": "11417",
-      "name": "Humberwood Blvd at Honeyview Pl",
-      "location": {
-        "latitude": 43.733402,
-        "longitude": -79.619198
-      }
+      "station_id": "ttc-stop-11417"
     },
     {
       "id": "12199",
-      "name": "Humberwood Blvd at Topbank Dr",
-      "location": {
-        "latitude": 43.730432,
-        "longitude": -79.619758
-      }
+      "station_id": "ttc-stop-12199"
     },
     {
       "id": "11848",
-      "name": "Humberwood Blvd at Pinecone Dr",
-      "location": {
-        "latitude": 43.729112,
-        "longitude": -79.620083
-      }
+      "station_id": "ttc-stop-11848"
     },
     {
       "id": "14514",
-      "name": "Humberwood Blvd at Morning Star Dr",
-      "location": {
-        "latitude": 43.726267,
-        "longitude": -79.622332
-      }
+      "station_id": "ttc-stop-14513"
     },
     {
       "id": "11289",
-      "name": "Humberwood Blvd Loop at View Green Cres",
-      "location": {
-        "latitude": 43.724472,
-        "longitude": -79.621226
-      }
+      "station_id": "ttc-stop-11289"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-996:vehicle-01",
       "current_station": "7697",
       "next_station": "7692",
-      "value": 0.304,
+      "value": 0.278,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-996:vehicle-02",
       "current_station": "7720",
       "next_station": "7714",
-      "value": 0.874,
+      "value": 0.8,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-03",
+      "id": "ttc-bus-996:vehicle-03",
       "current_station": "9083",
       "next_station": "9071",
-      "value": 0.791,
+      "value": 0.763,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-04",
+      "id": "ttc-bus-996:vehicle-04",
       "current_station": "7464",
       "next_station": "9069",
-      "value": 0.583,
+      "value": 0.549,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-05",
+      "id": "ttc-bus-996:vehicle-05",
       "current_station": "14806",
       "next_station": "8838",
-      "value": 0.532,
+      "value": 0.491,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-06",
+      "id": "ttc-bus-996:vehicle-06",
       "current_station": "1654",
       "next_station": "15317",
-      "value": 0.881,
+      "value": 0.897,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-07",
+      "id": "ttc-bus-996:vehicle-07",
       "current_station": "8869",
       "next_station": "8866",
-      "value": 0.206,
+      "value": 0.166,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-08",
+      "id": "ttc-bus-996:vehicle-08",
       "current_station": "8862",
       "next_station": "8844",
-      "value": 0.694,
+      "value": 0.664,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-09",
-      "current_station": "7723",
-      "next_station": "7732",
-      "value": 0.049,
+      "id": "ttc-bus-996:vehicle-09",
+      "current_station": "6217",
+      "next_station": "7723",
+      "value": 0.977,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-10",
+      "id": "ttc-bus-996:vehicle-10",
       "current_station": "7569",
       "next_station": "7957",
-      "value": 0.958,
+      "value": 0.907,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-11",
+      "id": "ttc-bus-996:vehicle-11",
       "current_station": "11030",
       "next_station": "11032",
-      "value": 0.957,
+      "value": 0.878,
       "direction": "to Humberwood"
     },
     {
-      "id": "vehicle-12",
+      "id": "ttc-bus-996:vehicle-12",
       "current_station": "11032",
       "next_station": "11030",
-      "value": 0.043,
+      "value": 0.122,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-13",
+      "id": "ttc-bus-996:vehicle-13",
       "current_station": "7957",
       "next_station": "7569",
-      "value": 0.042,
+      "value": 0.093,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-14",
-      "current_station": "7732",
-      "next_station": "7723",
-      "value": 0.951,
+      "id": "ttc-bus-996:vehicle-14",
+      "current_station": "7723",
+      "next_station": "6217",
+      "value": 0.023,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-15",
+      "id": "ttc-bus-996:vehicle-15",
       "current_station": "8844",
       "next_station": "8862",
-      "value": 0.306,
+      "value": 0.336,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-16",
+      "id": "ttc-bus-996:vehicle-16",
       "current_station": "8866",
       "next_station": "8869",
-      "value": 0.794,
+      "value": 0.834,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-17",
+      "id": "ttc-bus-996:vehicle-17",
       "current_station": "15317",
       "next_station": "1654",
-      "value": 0.119,
+      "value": 0.103,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-18",
+      "id": "ttc-bus-996:vehicle-18",
       "current_station": "8838",
       "next_station": "14806",
-      "value": 0.468,
+      "value": 0.509,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-19",
+      "id": "ttc-bus-996:vehicle-19",
       "current_station": "9069",
       "next_station": "7464",
-      "value": 0.417,
+      "value": 0.451,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-20",
+      "id": "ttc-bus-996:vehicle-20",
       "current_station": "9071",
       "next_station": "9083",
-      "value": 0.209,
+      "value": 0.237,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-21",
+      "id": "ttc-bus-996:vehicle-21",
       "current_station": "7714",
       "next_station": "7720",
-      "value": 0.126,
+      "value": 0.2,
       "direction": "to Scarborough Centre Station"
     },
     {
-      "id": "vehicle-22",
+      "id": "ttc-bus-996:vehicle-22",
       "current_station": "7692",
       "next_station": "7697",
-      "value": 0.696,
+      "value": 0.722,
       "direction": "to Scarborough Centre Station"
     }
   ]

@@ -9,282 +9,150 @@
   "stops": [
     {
       "id": "14629",
-      "name": "Don Mills Station",
-      "location": {
-        "latitude": 43.775755,
-        "longitude": -79.345605
-      }
+      "station_id": "ttc-station-don-mills"
     },
     {
       "id": "13705",
-      "name": "Sheppard Ave East at Parkway Forest Dr East Side",
-      "location": {
-        "latitude": 43.775897,
-        "longitude": -79.342662
-      }
+      "station_id": "ttc-stop-13705"
     },
     {
       "id": "7190",
-      "name": "2025 Sheppard Ave East",
-      "location": {
-        "latitude": 43.77545,
-        "longitude": -79.335424
-      }
+      "station_id": "ttc-stop-7190"
     },
     {
       "id": "13683",
-      "name": "Consumers Rd at Sheppard Ave East South Side",
-      "location": {
-        "latitude": 43.774466,
-        "longitude": -79.331542
-      }
+      "station_id": "ttc-stop-13683"
     },
     {
       "id": "7476",
-      "name": "Yorkland Blvd (North) at Consumers Rd West Side",
-      "location": {
-        "latitude": 43.773758,
-        "longitude": -79.332559
-      }
+      "station_id": "ttc-stop-7476"
     },
     {
       "id": "7475",
-      "name": "279 Yorkland Blvd (North)",
-      "location": {
-        "latitude": 43.773357,
-        "longitude": -79.334456
-      }
+      "station_id": "ttc-stop-7475"
     },
     {
       "id": "7477",
-      "name": "Yorkland Blvd (North) at Yorkland Rd",
-      "location": {
-        "latitude": 43.773014,
-        "longitude": -79.335988
-      }
+      "station_id": "ttc-stop-7477"
     },
     {
       "id": "13684",
-      "name": "185 Yorkland Blvd",
-      "location": {
-        "latitude": 43.771262,
-        "longitude": -79.335442
-      }
+      "station_id": "ttc-stop-13684"
     },
     {
       "id": "13685",
-      "name": "Yorkland Blvd (South) at Consumers Rd",
-      "location": {
-        "latitude": 43.771042,
-        "longitude": -79.331989
-      }
+      "station_id": "ttc-stop-13685"
     },
     {
       "id": "13686",
-      "name": "251 Consumers Rd",
-      "location": {
-        "latitude": 43.77037,
-        "longitude": -79.330219
-      }
+      "station_id": "ttc-stop-13686"
     },
     {
       "id": "12352",
-      "name": "501 Consumers Rd",
-      "location": {
-        "latitude": 43.770613,
-        "longitude": -79.327515
-      }
+      "station_id": "ttc-stop-12352"
     },
     {
       "id": "13687",
-      "name": "Consumers Rd at Hallcrown Pl",
-      "location": {
-        "latitude": 43.771524,
-        "longitude": -79.323434
-      }
+      "station_id": "ttc-stop-13687"
     },
     {
       "id": "7412",
-      "name": "Victoria Park Ave at Esquire Rd",
-      "location": {
-        "latitude": 43.77342,
-        "longitude": -79.321965
-      }
+      "station_id": "ttc-stop-7412"
     },
     {
       "id": "8497",
-      "name": "Victoria Park Ave at Sheppard Ave East",
-      "location": {
-        "latitude": 43.775084,
-        "longitude": -79.322721
-      }
+      "station_id": "ttc-stop-8497"
     },
     {
       "id": "6745",
-      "name": "Pharmacy Ave at Sheppard Ave East North Side",
-      "location": {
-        "latitude": 43.777067,
-        "longitude": -79.317954
-      }
+      "station_id": "ttc-stop-6745"
     },
     {
       "id": "6730",
-      "name": "Opposite 2036 Pharmacy Ave",
-      "location": {
-        "latitude": 43.779418,
-        "longitude": -79.319082
-      }
+      "station_id": "ttc-stop-6730"
     },
     {
       "id": "6712",
-      "name": "Pharmacy Ave at Huntingwood Dr",
-      "location": {
-        "latitude": 43.781496,
-        "longitude": -79.319955
-      }
+      "station_id": "ttc-stop-6712"
     },
     {
       "id": "6744",
-      "name": "Pharmacy Ave at Rosscowan Gate",
-      "location": {
-        "latitude": 43.785219,
-        "longitude": -79.321597
-      }
+      "station_id": "ttc-stop-6744"
     },
     {
       "id": "6680",
-      "name": "Pharmacy Ave at Collingsbrook Blvd",
-      "location": {
-        "latitude": 43.789346,
-        "longitude": -79.323385
-      }
+      "station_id": "ttc-stop-6680"
     },
     {
       "id": "6737",
-      "name": "Pharmacy Ave at Pinemeadow Blvd",
-      "location": {
-        "latitude": 43.792638,
-        "longitude": -79.324805
-      }
+      "station_id": "ttc-stop-6737"
     },
     {
       "id": "6703",
-      "name": "Pharmacy Ave at Finch Ave East",
-      "location": {
-        "latitude": 43.794107,
-        "longitude": -79.325661
-      }
+      "station_id": "ttc-stop-6703"
     },
     {
       "id": "6702",
-      "name": "Pharmacy Ave at Finch Ave East North Side",
-      "location": {
-        "latitude": 43.795092,
-        "longitude": -79.326333
-      }
+      "station_id": "ttc-stop-6702"
     },
     {
       "id": "6711",
-      "name": "Pharmacy Ave at Huntingdale Blvd",
-      "location": {
-        "latitude": 43.796249,
-        "longitude": -79.327024
-      }
+      "station_id": "ttc-stop-6711"
     },
     {
       "id": "6731",
-      "name": "Opposite 3200 Pharmacy Ave at Walkway to Deerbrook Trail",
-      "location": {
-        "latitude": 43.800107,
-        "longitude": -79.328794
-      }
+      "station_id": "ttc-stop-6731"
     },
     {
       "id": "6669",
-      "name": "Pharmacy Ave at Beverly Glen Blvd",
-      "location": {
-        "latitude": 43.801691,
-        "longitude": -79.329506
-      }
+      "station_id": "ttc-stop-6669"
     },
     {
       "id": "6726",
-      "name": "Pharmacy Ave at McNicoll Ave",
-      "location": {
-        "latitude": 43.803881,
-        "longitude": -79.330511
-      }
+      "station_id": "ttc-stop-6726"
     },
     {
       "id": "6732",
-      "name": "Opposite 3370 Pharmacy Ave",
-      "location": {
-        "latitude": 43.805715,
-        "longitude": -79.331356
-      }
+      "station_id": "ttc-stop-6732"
     },
     {
       "id": "6661",
-      "name": "Pharmacy Ave at Arnall Ave",
-      "location": {
-        "latitude": 43.807108,
-        "longitude": -79.331997
-      }
+      "station_id": "ttc-stop-6661"
     },
     {
       "id": "6762",
-      "name": "Pharmacy Ave at Walkway to Ecclesfield Dr",
-      "location": {
-        "latitude": 43.809041,
-        "longitude": -79.332875
-      }
+      "station_id": "ttc-stop-6762"
     },
     {
       "id": "6707",
-      "name": "Pharmacy Ave at Glendinning Ave",
-      "location": {
-        "latitude": 43.8116,
-        "longitude": -79.333977
-      }
+      "station_id": "ttc-stop-6707"
     },
     {
       "id": "9440",
-      "name": "Pharmacy Ave at Walkway to Crayford Dr",
-      "location": {
-        "latitude": 43.813989,
-        "longitude": -79.335042
-      }
+      "station_id": "ttc-stop-9440"
     },
     {
       "id": "6754",
-      "name": "Pharmacy Ave at Steeles Ave East",
-      "location": {
-        "latitude": 43.81668,
-        "longitude": -79.336221
-      }
+      "station_id": "ttc-stop-6754"
     },
     {
       "id": "10722",
-      "name": "Esna Park Dr Loop at Steeles Ave East",
-      "location": {
-        "latitude": 43.818156,
-        "longitude": -79.336961
-      }
+      "station_id": "ttc-stop-10722"
     }
   ],
   "vehicles": [
     {
-      "id": "vehicle-01",
+      "id": "ttc-bus-167:vehicle-01",
       "current_station": "6712",
       "next_station": "6744",
-      "value": 0.177,
+      "value": 0.113,
       "direction": "to Steeles via Consumers Rd"
     },
     {
-      "id": "vehicle-02",
+      "id": "ttc-bus-167:vehicle-02",
       "current_station": "6744",
       "next_station": "6712",
-      "value": 0.823,
+      "value": 0.887,
       "direction": "to Don Mills Station"
     }
   ]
