@@ -1,0 +1,631 @@
+{
+  "id": "ttc-streetcar-306",
+  "name": "Carlton",
+  "short_name": "306",
+  "mode": "streetcar",
+  "color": "#0054A6",
+  "max_active_vehicles": null,
+  "max_active_period": null,
+  "stops": [
+    {
+      "id": "14741",
+      "station_id": "ttc-station-main-street",
+      "point": {
+        "x": 6299.03,
+        "y": 4797.25,
+        "z": 0
+      }
+    },
+    {
+      "id": "1263",
+      "station_id": "ttc-stop-1263",
+      "point": {
+        "x": 6311.83,
+        "y": 4747.99,
+        "z": 0
+      }
+    },
+    {
+      "id": "13923",
+      "station_id": "ttc-stop-5533",
+      "point": {
+        "x": 6450.45,
+        "y": 4267.33,
+        "z": 0
+      }
+    },
+    {
+      "id": "1126",
+      "station_id": "ttc-stop-1126",
+      "point": {
+        "x": 6248.69,
+        "y": 4205.41,
+        "z": 0
+      }
+    },
+    {
+      "id": "1119",
+      "station_id": "ttc-stop-1119",
+      "point": {
+        "x": 5997.9,
+        "y": 4128.54,
+        "z": 0
+      }
+    },
+    {
+      "id": "1121",
+      "station_id": "ttc-stop-1121",
+      "point": {
+        "x": 5801.31,
+        "y": 4052.51,
+        "z": 0
+      }
+    },
+    {
+      "id": "1128",
+      "station_id": "ttc-stop-1128",
+      "point": {
+        "x": 5615.54,
+        "y": 3923.22,
+        "z": 0
+      }
+    },
+    {
+      "id": "1123",
+      "station_id": "ttc-stop-1123",
+      "point": {
+        "x": 5449.21,
+        "y": 3805.6,
+        "z": 0
+      }
+    },
+    {
+      "id": "1116",
+      "station_id": "ttc-stop-1116",
+      "point": {
+        "x": 5268.55,
+        "y": 3619.28,
+        "z": 0
+      }
+    },
+    {
+      "id": "1114",
+      "station_id": "ttc-stop-1114",
+      "point": {
+        "x": 5109.63,
+        "y": 3407.92,
+        "z": 0
+      }
+    },
+    {
+      "id": "1117",
+      "station_id": "ttc-stop-1117",
+      "point": {
+        "x": 4870.63,
+        "y": 3337.62,
+        "z": 0
+      }
+    },
+    {
+      "id": "1794",
+      "station_id": "ttc-stop-1794",
+      "point": {
+        "x": 4906.1,
+        "y": 3056.69,
+        "z": 0
+      }
+    },
+    {
+      "id": "1079",
+      "station_id": "ttc-stop-1079",
+      "point": {
+        "x": 4718.7,
+        "y": 2973.5,
+        "z": 0
+      }
+    },
+    {
+      "id": "15357",
+      "station_id": "ttc-stop-15357",
+      "point": {
+        "x": 4560.87,
+        "y": 2924.16,
+        "z": 0
+      }
+    },
+    {
+      "id": "1090",
+      "station_id": "ttc-stop-1090",
+      "point": {
+        "x": 4223.74,
+        "y": 2819.16,
+        "z": 0
+      }
+    },
+    {
+      "id": "1103",
+      "station_id": "ttc-stop-1103",
+      "point": {
+        "x": 4025.46,
+        "y": 2757.72,
+        "z": 0
+      }
+    },
+    {
+      "id": "1095",
+      "station_id": "ttc-stop-1095",
+      "point": {
+        "x": 3814.4,
+        "y": 2694.19,
+        "z": 0
+      }
+    },
+    {
+      "id": "1093",
+      "station_id": "ttc-stop-1093",
+      "point": {
+        "x": 3614.11,
+        "y": 2632.61,
+        "z": 0
+      }
+    },
+    {
+      "id": "1099",
+      "station_id": "ttc-stop-1099",
+      "point": {
+        "x": 3450.26,
+        "y": 2580.36,
+        "z": 0
+      }
+    },
+    {
+      "id": "1101",
+      "station_id": "ttc-stop-1101",
+      "point": {
+        "x": 3224.62,
+        "y": 2510.71,
+        "z": 0
+      }
+    },
+    {
+      "id": "16906",
+      "station_id": "ttc-stop-16906",
+      "point": {
+        "x": 3111.86,
+        "y": 2476.86,
+        "z": 0
+      }
+    },
+    {
+      "id": "1097",
+      "station_id": "ttc-stop-1097",
+      "point": {
+        "x": 2834.95,
+        "y": 2391.69,
+        "z": 0
+      }
+    },
+    {
+      "id": "1086",
+      "station_id": "ttc-stop-1086",
+      "point": {
+        "x": 2565.47,
+        "y": 2308.53,
+        "z": 0
+      }
+    },
+    {
+      "id": "1082",
+      "station_id": "ttc-stop-1082",
+      "point": {
+        "x": 2247.14,
+        "y": 2212.81,
+        "z": 0
+      }
+    },
+    {
+      "id": "1108",
+      "station_id": "ttc-stop-1108",
+      "point": {
+        "x": 2043.21,
+        "y": 2147.12,
+        "z": 0
+      }
+    },
+    {
+      "id": "1105",
+      "station_id": "ttc-stop-1105",
+      "point": {
+        "x": 1709.3,
+        "y": 2018.6,
+        "z": 0
+      }
+    },
+    {
+      "id": "1110",
+      "station_id": "ttc-stop-1110",
+      "point": {
+        "x": 1529.53,
+        "y": 1958.09,
+        "z": 0
+      }
+    },
+    {
+      "id": "1107",
+      "station_id": "ttc-stop-1107",
+      "point": {
+        "x": 1316.97,
+        "y": 1893.43,
+        "z": 0
+      }
+    },
+    {
+      "id": "1102",
+      "station_id": "ttc-stop-1102",
+      "point": {
+        "x": 1091.44,
+        "y": 1824.94,
+        "z": 0
+      }
+    },
+    {
+      "id": "6641",
+      "station_id": "ttc-stop-6641",
+      "point": {
+        "x": 1093.93,
+        "y": 1708.82,
+        "z": 0
+      }
+    },
+    {
+      "id": "6635",
+      "station_id": "ttc-stop-6635",
+      "point": {
+        "x": 1139.09,
+        "y": 1554.99,
+        "z": 0
+      }
+    },
+    {
+      "id": "2123",
+      "station_id": "ttc-stop-2123",
+      "point": {
+        "x": 957.54,
+        "y": 1478.79,
+        "z": 0
+      }
+    },
+    {
+      "id": "2131",
+      "station_id": "ttc-stop-2131",
+      "point": {
+        "x": 754.75,
+        "y": 1416.9,
+        "z": 0
+      }
+    },
+    {
+      "id": "2119",
+      "station_id": "ttc-stop-2119",
+      "point": {
+        "x": 472.5,
+        "y": 1278.36,
+        "z": 0
+      }
+    },
+    {
+      "id": "2117",
+      "station_id": "ttc-stop-2117",
+      "point": {
+        "x": 261.02,
+        "y": 1215.59,
+        "z": 0
+      }
+    },
+    {
+      "id": "2136",
+      "station_id": "ttc-stop-2136",
+      "point": {
+        "x": -42.18,
+        "y": 1197.34,
+        "z": 0
+      }
+    },
+    {
+      "id": "2143",
+      "station_id": "ttc-stop-2143",
+      "point": {
+        "x": -262.97,
+        "y": 1132.38,
+        "z": 0
+      }
+    },
+    {
+      "id": "244",
+      "station_id": "ttc-stop-244",
+      "point": {
+        "x": -326.84,
+        "y": 1278.18,
+        "z": 0
+      }
+    },
+    {
+      "id": "248",
+      "station_id": "ttc-stop-248",
+      "point": {
+        "x": -381.74,
+        "y": 1460.94,
+        "z": 0
+      }
+    },
+    {
+      "id": "238",
+      "station_id": "ttc-stop-238",
+      "point": {
+        "x": -446.87,
+        "y": 1671.06,
+        "z": 0
+      }
+    },
+    {
+      "id": "829",
+      "station_id": "ttc-stop-829",
+      "point": {
+        "x": -567.29,
+        "y": 1661.44,
+        "z": 0
+      }
+    },
+    {
+      "id": "841",
+      "station_id": "ttc-stop-841",
+      "point": {
+        "x": -798.41,
+        "y": 1592.36,
+        "z": 0
+      }
+    },
+    {
+      "id": "838",
+      "station_id": "ttc-stop-838",
+      "point": {
+        "x": -1051.89,
+        "y": 1517.22,
+        "z": 0
+      }
+    },
+    {
+      "id": "845",
+      "station_id": "ttc-stop-845",
+      "point": {
+        "x": -1251.44,
+        "y": 1459.87,
+        "z": 0
+      }
+    },
+    {
+      "id": "844",
+      "station_id": "ttc-stop-844",
+      "point": {
+        "x": -1565.38,
+        "y": 1375.3,
+        "z": 0
+      }
+    },
+    {
+      "id": "12338",
+      "station_id": "ttc-stop-12338",
+      "point": {
+        "x": -1841.38,
+        "y": 1309.41,
+        "z": 0
+      }
+    },
+    {
+      "id": "817",
+      "station_id": "ttc-stop-817",
+      "point": {
+        "x": -1999.06,
+        "y": 1267.09,
+        "z": 0
+      }
+    },
+    {
+      "id": "812",
+      "station_id": "ttc-stop-812",
+      "point": {
+        "x": -2187.45,
+        "y": 1216.35,
+        "z": 0
+      }
+    },
+    {
+      "id": "831",
+      "station_id": "ttc-stop-831",
+      "point": {
+        "x": -2505.19,
+        "y": 1127.42,
+        "z": 0
+      }
+    },
+    {
+      "id": "833",
+      "station_id": "ttc-stop-833",
+      "point": {
+        "x": -2841.31,
+        "y": 1038.32,
+        "z": 0
+      }
+    },
+    {
+      "id": "823",
+      "station_id": "ttc-stop-823",
+      "point": {
+        "x": -3117.64,
+        "y": 1065.07,
+        "z": 0
+      }
+    },
+    {
+      "id": "840",
+      "station_id": "ttc-stop-840",
+      "point": {
+        "x": -3414.4,
+        "y": 982.08,
+        "z": 0
+      }
+    },
+    {
+      "id": "825",
+      "station_id": "ttc-stop-825",
+      "point": {
+        "x": -3712.46,
+        "y": 894.71,
+        "z": 0
+      }
+    },
+    {
+      "id": "834",
+      "station_id": "ttc-stop-834",
+      "point": {
+        "x": -3956.08,
+        "y": 824.04,
+        "z": 0
+      }
+    },
+    {
+      "id": "827",
+      "station_id": "ttc-stop-827",
+      "point": {
+        "x": -4210.39,
+        "y": 777.38,
+        "z": 0
+      }
+    },
+    {
+      "id": "819",
+      "station_id": "ttc-stop-819",
+      "point": {
+        "x": -4515.21,
+        "y": 693.52,
+        "z": 0
+      }
+    },
+    {
+      "id": "836",
+      "station_id": "ttc-stop-836",
+      "point": {
+        "x": -4809.25,
+        "y": 613.05,
+        "z": 0
+      }
+    },
+    {
+      "id": "990",
+      "station_id": "ttc-stop-990",
+      "point": {
+        "x": -5048.84,
+        "y": 560,
+        "z": 0
+      }
+    },
+    {
+      "id": "988",
+      "station_id": "ttc-stop-988",
+      "point": {
+        "x": -5229.13,
+        "y": 617.27,
+        "z": 0
+      }
+    },
+    {
+      "id": "986",
+      "station_id": "ttc-stop-986",
+      "point": {
+        "x": -5427.52,
+        "y": 698.61,
+        "z": 0
+      }
+    },
+    {
+      "id": "1155",
+      "station_id": "ttc-stop-1155",
+      "point": {
+        "x": -5694.36,
+        "y": 664.37,
+        "z": 0
+      }
+    },
+    {
+      "id": "1151",
+      "station_id": "ttc-stop-1151",
+      "point": {
+        "x": -6022.6,
+        "y": 570.96,
+        "z": 0
+      }
+    },
+    {
+      "id": "1153",
+      "station_id": "ttc-stop-1153",
+      "point": {
+        "x": -6229.52,
+        "y": 395.32,
+        "z": 0
+      }
+    },
+    {
+      "id": "1252",
+      "station_id": "ttc-stop-1252",
+      "point": {
+        "x": -6276.27,
+        "y": 243.62,
+        "z": 0
+      }
+    }
+  ],
+  "vehicle_spec": {
+    "max_speed": 14,
+    "time_to_max_speed": 11,
+    "time_from_max_speed_to_stop": 11,
+    "stop_time": 15
+  },
+  "vehicles": [
+    {
+      "id": "ttc-streetcar-306:vehicle-01",
+      "current_station": "1116",
+      "next_station": "1114",
+      "value": 0.045,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-streetcar-306:vehicle-02",
+      "current_station": "1108",
+      "next_station": "1082",
+      "value": 0.205,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    },
+    {
+      "id": "ttc-streetcar-306:vehicle-03",
+      "current_station": "238",
+      "next_station": "829",
+      "value": 0.545,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "westbound"
+    },
+    {
+      "id": "ttc-streetcar-306:vehicle-04",
+      "current_station": "836",
+      "next_station": "819",
+      "value": 0.705,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "eastbound"
+    }
+  ]
+}
