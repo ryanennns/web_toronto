@@ -1,6 +1,7 @@
 import type { TransitLine } from "../common/types.ts";
 import { toLocal } from "../common/coordinates.ts";
 import stationSet from "../common/stations.json";
+import lineGeometry from "../common/transit-line-geometry.json";
 
 const stationPositions = new Map(
   stationSet.stations.map((station) => [station.id, station.location]),
@@ -97,6 +98,9 @@ function render(line: TransitLine) {
     stops.flatMap(({ stop, point }) =>
       point ? [{ label: `${stop.id} (${stop.station_id})`, ...point }] : [],
     ),
+    lineGeometry.line_id === line.id
+      ? lineGeometry.segments.map((segment) => segment.path)
+      : [],
   );
 }
 
@@ -116,9 +120,10 @@ function svg<K extends keyof SVGElementTagNameMap>(
 function renderChart(
   color: string,
   points: { label: string; x: number; y: number }[],
+  paths: { x: number; y: number }[][],
 ) {
-  const xs = points.map((p) => p.x);
-  const ys = points.map((p) => p.y);
+  const xs = [...points, ...paths.flat()].map((p) => p.x);
+  const ys = [...points, ...paths.flat()].map((p) => p.y);
   const span = Math.max(
     Math.max(...xs) - Math.min(...xs),
     Math.max(...ys) - Math.min(...ys),
@@ -224,14 +229,16 @@ function renderChart(
       },
       "y (north)",
     ),
-    svg("polyline", {
-      ...line,
-      points: points.map(({ x, y }) => `${x},${-y}`).join(" "),
-      fill: "none",
-      stroke: color,
-      "stroke-opacity": 0.35,
-      "stroke-width": 2,
-    }),
+    ...paths.map((path) =>
+      svg("polyline", {
+        ...line,
+        points: path.map(({ x, y }) => `${x},${-y}`).join(" "),
+        fill: "none",
+        stroke: color,
+        "stroke-width": 2.5,
+        "stroke-linejoin": "round",
+      }),
+    ),
     ...points.map(({ label, x, y }) => {
       const dot = svg("circle", {
         cx: x,
