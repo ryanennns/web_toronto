@@ -172,13 +172,21 @@ function render() {
     ),
     el("h2", `Vehicles (${line.vehicles.length})`),
     table(
-      ["ID", "Direction", "Current station", "Next station", "Value"],
+      [
+        "ID",
+        "Direction",
+        "Current station",
+        "Next station",
+        "Value",
+        "Velocity (m/s)",
+      ],
       line.vehicles.map((vehicle) => [
         vehicle.id,
         vehicle.direction,
         vehicle.current_station,
         vehicle.next_station,
         vehicle.value.toFixed(3),
+        vehicle.velocity.toFixed(1),
       ]),
     ),
   );

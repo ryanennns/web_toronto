@@ -30,6 +30,7 @@ export interface TransitVehicle {
   current_station: string;
   next_station: string;
   value: number;
+  velocity: number;
   direction: string;
 }
 

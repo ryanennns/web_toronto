@@ -25,6 +25,21 @@ test("every station has a point built from its location", () => {
   }
 });
 
+test("every vehicle starts at rest", () => {
+  const vehicles = state.transitLines.flatMap((line) => line.vehicles);
+  assert.equal(vehicles.length, 65);
+  for (const vehicle of vehicles) assert.equal(vehicle.velocity, 0);
+});
+
+test("rejects a vehicle without a velocity", () => {
+  const broken = copy();
+  delete (broken.transitLines[0].vehicles[2] as { velocity?: number }).velocity;
+  assert.throws(
+    () => validateState(broken),
+    /ttc-line-1:vehicle-03 velocity must be a number/,
+  );
+});
+
 test("rejects a stop that references an unknown station", () => {
   const broken = copy();
   broken.transitLines[0].stops[3].station_id = "ttc-station-nowhere";

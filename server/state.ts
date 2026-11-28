@@ -43,6 +43,13 @@ export function validateState(state: State) {
         );
       }
     }
+    for (const vehicle of line.vehicles) {
+      if (!Number.isFinite(vehicle.velocity)) {
+        throw new Error(
+          `${vehicle.id} velocity must be a number, got ${vehicle.velocity}`,
+        );
+      }
+    }
   }
 
   for (const geometry of state.transitLineGeometries) {
