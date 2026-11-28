@@ -38,7 +38,7 @@ process.on("SIGINT", () => shutdown(0));
 process.on("SIGTERM", () => shutdown(0));
 
 let clientStarted = false;
-run("server", ["server/server.ts"], { PORT: port }, (line) => {
+run("server", ["--watch-path=server", "--watch-path=common", "--watch-preserve-output", "server/server.ts"], { PORT: port }, (line) => {
   if (!clientStarted && line.includes("Listening")) {
     clientStarted = true;
     run("client", ["node_modules/vite/bin/vite.js", "client"], { PORT: port });
