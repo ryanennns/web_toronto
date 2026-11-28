@@ -25,6 +25,16 @@ const streetcars = [
     backward: "eastbound",
     each: 2,
   },
+  // TTC lists 304's stops from Dundas West; they're reversed here so that
+  // westbound runs toward higher stop indexes, as on every other line.
+  {
+    id: "ttc-streetcar-304",
+    first: "Broadview Station",
+    last: "Dundas West Station",
+    forward: "westbound",
+    backward: "eastbound",
+    each: 2,
+  },
 ];
 const lineIds = [
   "ttc-line-1",
