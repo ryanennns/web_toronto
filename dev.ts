@@ -7,7 +7,12 @@ const children: ChildProcess[] = [];
 
 const root = fileURLToPath(new URL(".", import.meta.url));
 
-function run(name: string, args: string[], env: NodeJS.ProcessEnv, onLine?: (line: string) => void) {
+function run(
+  name: string,
+  args: string[],
+  env: NodeJS.ProcessEnv,
+  onLine?: (line: string) => void,
+) {
   const child = spawn(process.execPath, args, {
     cwd: root,
     env: { ...process.env, ...env },
@@ -38,9 +43,21 @@ process.on("SIGINT", () => shutdown(0));
 process.on("SIGTERM", () => shutdown(0));
 
 let clientStarted = false;
-run("server", ["--watch-path=server", "--watch-path=common", "--watch-preserve-output", "server/server.ts"], { PORT: port }, (line) => {
-  if (!clientStarted && line.includes("Listening")) {
-    clientStarted = true;
-    run("client", ["node_modules/vite/bin/vite.js", "client"], { PORT: port });
-  }
-});
+run(
+  "server",
+  [
+    "--watch-path=server",
+    "--watch-path=common",
+    "--watch-preserve-output",
+    "server/server.ts",
+  ],
+  { PORT: port },
+  (line) => {
+    if (!clientStarted && line.includes("Listening")) {
+      clientStarted = true;
+      run("client", ["node_modules/vite/bin/vite.js", "client"], {
+        PORT: port,
+      });
+    }
+  },
+);

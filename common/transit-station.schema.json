@@ -11,7 +11,11 @@
     "rules": { "type": "object", "additionalProperties": { "type": "string" } },
     "generated_at": { "type": "string" },
     "count": { "type": "integer", "minimum": 1 },
-    "stations": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/station" } }
+    "stations": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/station" }
+    }
   },
   "$defs": {
     "station": {
@@ -25,7 +29,11 @@
           "pattern": "^ttc-(?:station|stop)-[a-z0-9]+(?:-[a-z0-9]+)*$",
           "description": "ttc-station-<slug> for rapid-transit stations (e.g. ttc-station-eglinton), ttc-stop-<GTFS stop id> for surface stops."
         },
-        "name": { "type": "string", "minLength": 1, "description": "e.g. Eglinton Station" },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "e.g. Eglinton Station"
+        },
         "location": {
           "type": "object",
           "additionalProperties": false,

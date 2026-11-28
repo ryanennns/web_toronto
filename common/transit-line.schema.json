@@ -34,12 +34,7 @@
     },
     "mode": {
       "type": "string",
-      "enum": [
-        "subway",
-        "streetcar",
-        "light_rail",
-        "bus"
-      ],
+      "enum": ["subway", "streetcar", "light_rail", "bus"],
       "description": "Service mode for this line."
     },
     "color": {
@@ -48,23 +43,13 @@
       "description": "Route colour as a six-digit hex string."
     },
     "max_active_vehicles": {
-      "type": [
-        "number",
-        "null"
-      ],
+      "type": ["number", "null"],
       "minimum": 0,
       "description": "Official maximum weekday peak-period service vehicles. Subway/LRT: trains. Streetcar/bus: vehicles. Null when the TTC Service Summary has no weekday peak service."
     },
     "max_active_period": {
-      "type": [
-        "string",
-        "null"
-      ],
-      "enum": [
-        "am",
-        "pm",
-        null
-      ],
+      "type": ["string", "null"],
+      "enum": ["am", "pm", null],
       "description": "Peak period (am or pm) in which max_active_vehicles occurs; null when there is no peak count."
     },
     "stops": {
@@ -88,10 +73,7 @@
       "title": "TransitStop",
       "type": "object",
       "additionalProperties": false,
-      "required": [
-        "id",
-        "station_id"
-      ],
+      "required": ["id", "station_id"],
       "description": "One stop on the line: a position in the route that references a unique station in stations.json. Names and locations live on the station.",
       "properties": {
         "id": {

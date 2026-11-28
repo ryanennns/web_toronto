@@ -10,7 +10,10 @@ let connected = false;
 let received = 0;
 let lastRaw: string | undefined;
 
-function el<K extends keyof HTMLElementTagNameMap>(tag: K, text?: string): HTMLElementTagNameMap[K] {
+function el<K extends keyof HTMLElementTagNameMap>(
+  tag: K,
+  text?: string,
+): HTMLElementTagNameMap[K] {
   const node = document.createElement(tag);
   if (text !== undefined) node.textContent = text;
   return node;
@@ -36,9 +39,10 @@ function render(line: TransitLine) {
   title.append(swatch, `${line.name} `, el("small", line.id));
 
   const details = el("dl");
-  const peak = line.max_active_vehicles === null
-    ? "none"
-    : `${line.max_active_vehicles} (${line.max_active_period} peak)`;
+  const peak =
+    line.max_active_vehicles === null
+      ? "none"
+      : `${line.max_active_vehicles} (${line.max_active_period} peak)`;
   for (const [term, value] of [
     ["Short name", line.short_name],
     ["Mode", line.mode],
