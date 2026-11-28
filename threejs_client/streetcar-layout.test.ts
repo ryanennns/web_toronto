@@ -33,22 +33,37 @@ const onSection = (pose: CarPose, car: number, x: number) => {
   };
 };
 
-test("five streetcar sections, 30.2 m end to end, matching build.py", () => {
-  const lengths = STREETCAR_SECTIONS.map(([a, b]) => b - a);
-  [7.05, 4.5, 4.5, 4.5, 7.05].forEach((length, i) =>
-    assert.ok(near(lengths[i], length), `section ${i} is ${lengths[i]} m`),
+// build.py's plan: x = (pixel - 460) * 0.0367, modules B, E, C, D and A.
+const x = (pixel: number) => (pixel - 460) * 0.0367;
+const MODULE_PIXELS = [
+  [43, 234],
+  [258, 378],
+  [400, 520],
+  [542, 661],
+  [685, 878],
+];
+
+test("five streetcar modules in train order, matching build.py's plan", () => {
+  assert.deepEqual(
+    STREETCAR_CARS.map((car) => car.name),
+    ["Module B", "Module E", "Module C", "Module D", "Module A"],
   );
-  STREETCAR_SECTIONS.slice(1).forEach(([a], i) =>
-    assert.ok(near(a - STREETCAR_SECTIONS[i][1], 0.65), `bellows ${i}`),
+  MODULE_PIXELS.forEach(([a, b], i) => {
+    assert.ok(near(STREETCAR_SECTIONS[i][0], x(a), 1e-4), `module ${i}`);
+    assert.ok(near(STREETCAR_SECTIONS[i][1], x(b), 1e-4), `module ${i}`);
+  });
+  [190, 464, 738].forEach((pixel, i) =>
+    assert.ok(near(STREETCAR_BOGIES[i], x(pixel), 1e-4), `bogie ${i}`),
   );
-  assert.ok(near(STREETCAR_SECTIONS[4][1] - STREETCAR_SECTIONS[0][0], 30.2));
+  const length = STREETCAR_SECTIONS[4][1] - STREETCAR_SECTIONS[0][0];
+  assert.ok(near(length, 30.645, 0.001), `${length} m long`);
 });
 
-test("each joint is mid-bellows and both its sections ride it", () => {
+test("each joint is mid-gangway and both its modules ride it", () => {
   STREETCAR_JOINTS.forEach((joint, i) => {
     const between =
       (STREETCAR_SECTIONS[i][1] + STREETCAR_SECTIONS[i + 1][0]) / 2;
-    assert.ok(near(joint, between), `joint ${i}`);
+    assert.ok(near(joint, between, 1e-4), `joint ${i}`);
     assert.equal(STREETCAR_CARS[i].trucks[1], joint);
     assert.equal(STREETCAR_CARS[i + 1].trucks[0], joint);
   });
@@ -60,7 +75,8 @@ test("the cabs ride their bogies, and the centre section hangs over its own", ()
   assert.ok(e > STREETCAR_SECTIONS[4][0] && e < STREETCAR_SECTIONS[4][1]);
   assert.equal(STREETCAR_CARS[0].trucks[0], a);
   assert.equal(STREETCAR_CARS[4].trucks[1], e);
-  assert.ok(near(carAnchor(STREETCAR_CARS[2]), c));
+  // C is posed from its joints; its bogie is 15 cm from their midpoint.
+  assert.ok(near(carAnchor(STREETCAR_CARS[2]), c, 0.15));
 });
 
 test("round a 15 m street corner the bogies and joints stay on the rail", () => {

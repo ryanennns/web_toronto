@@ -1,28 +1,30 @@
-// The TTC streetcar's five sections in train order, as
-// scripts/export-sectioned-vehicle.py exports them from ttc_streetcar.blend:
-// a 30.2 m car from x = -15.1 m, cabs 7.05 m, three 4.5 m middle sections
-// and four 0.65 m bellows. Like the Flexity Freedom, only the two cabs and
-// the centre section ride on a bogie, so each section is posed the same way:
-// the cabs from their bogie and their inner joint, the middle sections from
-// their two joints (the bellows centres), and neighbours share their joint.
+// The TTC streetcar (Flexity Outlook 4425) in train order, as
+// scripts/export-train.py exports it from
+// ~/code/game/models/ttc_streetcar/gpt-6.2-sol_multiprompt/ttc_streetcar.blend:
+// five modules, rear cab B, E, centre C, D and front cab A, joined by four
+// gangways. Positions are build.py's, x = (plan pixel - 460) * 0.0367 m.
 export const STREETCAR_SECTIONS = [
-  [-15.1, -8.05],
-  [-7.4, -2.9],
-  [-2.25, 2.25],
-  [2.9, 7.4],
-  [8.05, 15.1],
+  [-15.3039, -8.2942],
+  [-7.4134, -3.0094],
+  [-2.202, 2.202],
+  [3.0094, 7.3767],
+  [8.2575, 15.3406],
 ] as const;
 
-// Bogie centres, 5.3 m in from each end and under the centre section.
-export const STREETCAR_BOGIES = [-9.8, 0, 9.8] as const;
+// Bogies under B, C and A; E and D are suspended between their neighbours.
+export const STREETCAR_BOGIES = [-9.909, 0.1468, 10.2026] as const;
 
-// Bellows centres between consecutive sections.
-export const STREETCAR_JOINTS = [-7.725, -2.575, 2.575, 7.725] as const;
+// Articulation pivots between consecutive modules (the armature's bones).
+export const STREETCAR_JOINTS = [-7.8538, -2.6057, 2.6057, 7.8171] as const;
 
+// Like the Flexity Freedom, each module is posed from two points on the
+// track: the cabs from their bogie and inner joint, the other modules from
+// their two joints. Neighbours share their joint, so they meet there on any
+// curve. C's bogie is 15 cm from the midpoint of its joints.
 export const STREETCAR_CARS = [
-  { name: "Cab A", trucks: [STREETCAR_BOGIES[0], STREETCAR_JOINTS[0]] },
-  { name: "Section 2", trucks: [STREETCAR_JOINTS[0], STREETCAR_JOINTS[1]] },
-  { name: "Section 3", trucks: [STREETCAR_JOINTS[1], STREETCAR_JOINTS[2]] },
-  { name: "Section 4", trucks: [STREETCAR_JOINTS[2], STREETCAR_JOINTS[3]] },
-  { name: "Cab B", trucks: [STREETCAR_JOINTS[3], STREETCAR_BOGIES[2]] },
+  { name: "Module B", trucks: [STREETCAR_BOGIES[0], STREETCAR_JOINTS[0]] },
+  { name: "Module E", trucks: [STREETCAR_JOINTS[0], STREETCAR_JOINTS[1]] },
+  { name: "Module C", trucks: [STREETCAR_JOINTS[1], STREETCAR_JOINTS[2]] },
+  { name: "Module D", trucks: [STREETCAR_JOINTS[2], STREETCAR_JOINTS[3]] },
+  { name: "Module A", trucks: [STREETCAR_JOINTS[3], STREETCAR_BOGIES[2]] },
 ] as const;
