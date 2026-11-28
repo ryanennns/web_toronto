@@ -1,0 +1,66 @@
+{
+  "image": "terrain-map.png",
+  "width": 2200,
+  "height": 1600,
+  "cell": 20,
+  "west": -22000,
+  "north": 24000,
+  "waterTolerance": 0.1,
+  "flatTolerance": 0.01,
+  "water": [
+    104,
+    150,
+    196
+  ],
+  "ramp": [
+    [
+      0,
+      [
+        84,
+        140,
+        84
+      ]
+    ],
+    [
+      0.3,
+      [
+        158,
+        180,
+        104
+      ]
+    ],
+    [
+      0.6,
+      [
+        214,
+        190,
+        126
+      ]
+    ],
+    [
+      0.85,
+      [
+        196,
+        156,
+        120
+      ]
+    ],
+    [
+      1,
+      [
+        240,
+        232,
+        220
+      ]
+    ]
+  ],
+  "azimuth": 315,
+  "altitude": 45,
+  "exaggeration": 4,
+  "ambient": 0.45,
+  "contourInterval": 10,
+  "contourStrength": 0.18,
+  "low": 74.07,
+  "high": 230,
+  "waterLevel": 74.07
+}
