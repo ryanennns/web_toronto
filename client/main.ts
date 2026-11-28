@@ -1,6 +1,12 @@
-import type { State, TransitStation } from "../common/types.ts";
+import type {
+  State,
+  TransitLine,
+  TransitStation,
+  TransitVehicle,
+} from "../common/types.ts";
 import type { ServerMessage } from "../common/protocol.ts";
-import { createTransitMap } from "./transit-map.ts";
+import { vehiclePosition } from "../common/geometry.ts";
+import { createTransitMap, type VehicleMarker } from "./transit-map.ts";
 
 const lineId = "ttc-line-1";
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
@@ -22,6 +28,68 @@ map.setShowJoints(showJoints.checked);
 showJoints.addEventListener("change", () =>
   map.setShowJoints(showJoints.checked),
 );
+
+const vehicleSelect = document.querySelector<HTMLSelectElement>("#vehicle")!;
+const zoomVehicle = document.querySelector<HTMLButtonElement>("#zoom-vehicle")!;
+const vehicleInfo = document.querySelector<HTMLElement>("#vehicle-info")!;
+let selectedVehicleId = new URLSearchParams(location.hash.slice(1)).get(
+  "vehicle",
+);
+let selectedMarker: VehicleMarker | undefined;
+
+function selectVehicle(id: string | null) {
+  selectedVehicleId = id || null;
+  vehicleSelect.value = selectedVehicleId ?? "";
+  history.replaceState(
+    null,
+    "",
+    selectedVehicleId
+      ? `#${new URLSearchParams({ vehicle: selectedVehicleId })}`
+      : location.pathname + location.search,
+  );
+  render();
+}
+
+vehicleSelect.addEventListener("change", () =>
+  selectVehicle(vehicleSelect.value),
+);
+zoomVehicle.addEventListener("click", () => {
+  if (selectedMarker) map.focus(selectedMarker);
+});
+stateEl.addEventListener("pointerdown", (event) => {
+  const row = (event.target as Element).closest<HTMLElement>(
+    "tr[data-vehicle]",
+  );
+  if (row) selectVehicle(row.dataset.vehicle!);
+});
+
+const shortId = (vehicle: TransitVehicle) =>
+  vehicle.id.split(":").at(-1) ?? vehicle.id;
+
+function syncVehicleOptions(line: TransitLine) {
+  const ids = line.vehicles.map((vehicle) => vehicle.id);
+  const current = [...vehicleSelect.options].slice(1).map((o) => o.value);
+  if (current.join() !== ids.join()) {
+    vehicleSelect.replaceChildren(
+      new Option("None", ""),
+      ...line.vehicles.map(
+        (vehicle) => new Option(shortId(vehicle), vehicle.id),
+      ),
+    );
+  }
+  if (selectedVehicleId && !ids.includes(selectedVehicleId)) {
+    selectedVehicleId = null;
+  }
+  vehicleSelect.value = selectedVehicleId ?? "";
+}
+
+function describe(vehicle: TransitVehicle) {
+  const where =
+    vehicle.stop_time_remaining > 0
+      ? `stopped at ${vehicle.current_station}, leaving in ${vehicle.stop_time_remaining.toFixed(1)} s`
+      : `${(vehicle.value * 100).toFixed(0)}% from ${vehicle.current_station} to ${vehicle.next_station}`;
+  return `${vehicle.direction}, ${where}, ${vehicle.velocity.toFixed(1)} m/s (${(vehicle.velocity * 3.6).toFixed(0)} km/h)`;
+}
 
 let connected = false;
 let received = 0;
@@ -131,6 +199,26 @@ function render() {
     (g) => g.line_id === line.id,
   );
 
+  syncVehicleOptions(line);
+  const selected = line.vehicles.find((v) => v.id === selectedVehicleId);
+  const position =
+    selected && geometry ? vehiclePosition(geometry, selected) : undefined;
+  selectedMarker =
+    selected && position
+      ? {
+          x: position.point.x,
+          y: position.point.y,
+          heading: position.heading,
+          label: shortId(selected),
+        }
+      : undefined;
+  zoomVehicle.disabled = !selectedMarker;
+  vehicleInfo.textContent = selected
+    ? position
+      ? describe(selected)
+      : `${shortId(selected)} is not on any segment of ${line.id}`
+    : "";
+
   const title = el("h1");
   const swatch = el("span");
   swatch.className = "swatch";
@@ -162,6 +250,32 @@ function render() {
     return { stop, point: stationsById.get(stop.station_id)?.point };
   });
 
+  const vehicleTable = table(
+    [
+      "ID",
+      "Direction",
+      "Current station",
+      "Next station",
+      "Value",
+      "Velocity (m/s)",
+      "Stop time left (s)",
+    ],
+    line.vehicles.map((vehicle) => [
+      vehicle.id,
+      vehicle.direction,
+      vehicle.current_station,
+      vehicle.next_station,
+      vehicle.value.toFixed(3),
+      vehicle.velocity.toFixed(1),
+      vehicle.stop_time_remaining.toFixed(1),
+    ]),
+  );
+  line.vehicles.forEach((vehicle, i) => {
+    const row = vehicleTable.tBodies[0].rows[i];
+    row.dataset.vehicle = vehicle.id;
+    row.classList.toggle("selected", vehicle.id === selectedVehicleId);
+  });
+
   stateEl.replaceChildren(
     title,
     details,
@@ -178,26 +292,7 @@ function render() {
       ]),
     ),
     el("h2", `Vehicles (${line.vehicles.length})`),
-    table(
-      [
-        "ID",
-        "Direction",
-        "Current station",
-        "Next station",
-        "Value",
-        "Velocity (m/s)",
-        "Stop time left (s)",
-      ],
-      line.vehicles.map((vehicle) => [
-        vehicle.id,
-        vehicle.direction,
-        vehicle.current_station,
-        vehicle.next_station,
-        vehicle.value.toFixed(3),
-        vehicle.velocity.toFixed(1),
-        vehicle.stop_time_remaining.toFixed(1),
-      ]),
-    ),
+    vehicleTable,
   );
 
   map.setData(
@@ -206,6 +301,7 @@ function render() {
       point ? [{ label: `${stop.id} (${stop.station_id})`, ...point }] : [],
     ),
     geometry?.segments.map((segment) => segment.path) ?? [],
+    selectedMarker,
   );
 }
 

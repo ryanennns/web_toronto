@@ -6,11 +6,7 @@ import type {
   TransitVehicleSpec,
 } from "../common/types.ts";
 import { loadState } from "./state.ts";
-import {
-  createVehicleControl,
-  pathLength,
-  stepVehicle,
-} from "./vehicle-control.ts";
+import { createVehicleControl, stepVehicle } from "./vehicle-control.ts";
 
 const dt = 1 / 20;
 
@@ -87,17 +83,6 @@ function assertRates(
     );
   }
 }
-
-test("pathLength adds up every piece of the path", () => {
-  assert.equal(
-    pathLength([
-      { x: 0, y: 0, z: 0 },
-      { x: 3, y: 4, z: 0 },
-      { x: 3, y: 4, z: 12 },
-    ]),
-    17,
-  );
-});
 
 test("accelerates over the first 200 m, holds max speed, brakes over the last 200 m", () => {
   const line = makeLine();

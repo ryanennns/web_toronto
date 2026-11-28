@@ -39,6 +39,30 @@ aside {
   padding: 0.25rem 0.5rem;
   background: rgb(255 255 255 / 0.85);
   font-size: 0.9rem;
+  max-width: calc(100% - 5rem);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.chart-options p {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+#chart text.vehicle-label {
+  fill: #d62828;
+  font-weight: 600;
+}
+
+tr.selected td {
+  background: #fde8e8;
+}
+
+tbody tr[data-vehicle] {
+  cursor: pointer;
 }
 
 .chart-controls {

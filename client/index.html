@@ -20,10 +20,22 @@
           tabindex="0"
           aria-label="Stations, top down. Scroll or pinch to zoom, drag to pan, arrow keys to move, + and - to zoom, 0 to fit."
         ></svg>
-        <label class="chart-options">
-          <input id="show-joints" type="checkbox" />
-          Show joints
-        </label>
+        <div class="chart-options">
+          <label>
+            <input id="show-joints" type="checkbox" />
+            Show joints
+          </label>
+          <label>
+            Vehicle
+            <select id="vehicle">
+              <option value="">None</option>
+            </select>
+          </label>
+          <button id="zoom-vehicle" type="button" disabled>
+            Zoom to vehicle
+          </button>
+          <p id="vehicle-info"></p>
+        </div>
         <div class="chart-controls">
           <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
           <button id="zoom-out" type="button" aria-label="Zoom out">−</button>

@@ -1,25 +1,15 @@
+import { pathLength } from "../common/geometry.ts";
 import type {
   State,
   TransitLine,
   TransitVehicle,
   TransitVehicleSpec,
-  Vector3D,
 } from "../common/types.ts";
 
 export const directionSteps: Record<string, 1 | -1> = {
   northbound: 1,
   southbound: -1,
 };
-
-export function pathLength(path: Vector3D[]): number {
-  let length = 0;
-  for (let i = 1; i < path.length; i++) {
-    const a = path[i - 1];
-    const b = path[i];
-    length += Math.hypot(b.x - a.x, b.y - a.y, b.z - a.z);
-  }
-  return length;
-}
 
 export function nextSpeed(
   spec: TransitVehicleSpec,

@@ -1,5 +1,6 @@
 type Point = { x: number; y: number };
 type Stop = Point & { label: string };
+export type VehicleMarker = Point & { label: string; heading: Point };
 type View = { left: number; top: number; width: number; height: number };
 
 const TICK_SPACINGS = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000];
@@ -27,16 +28,23 @@ export function createTransitMap(root: SVGSVGElement) {
   let stops: Stop[] = [];
   let paths: Point[][] = [];
   let vertices: Point[] = [];
+  let vehicle: VehicleMarker | undefined;
   let showJoints = false;
   let fit: View | undefined;
   let view: View | undefined;
   let moved = false;
   let frame = 0;
 
-  function setData(lineColor: string, lineStops: Stop[], linePaths: Point[][]) {
+  function setData(
+    lineColor: string,
+    lineStops: Stop[],
+    linePaths: Point[][],
+    selectedVehicle?: VehicleMarker,
+  ) {
     color = lineColor;
     stops = lineStops;
     paths = linePaths;
+    vehicle = selectedVehicle;
     vertices = [
       ...new Map(paths.flat().map((p) => [`${p.x},${p.y}`, p])).values(),
     ];
@@ -204,7 +212,62 @@ export function createTransitMap(root: SVGSVGElement) {
         );
         return dot;
       }),
+      ...(vehicle ? drawVehicle(vehicle, unit) : []),
     );
+  }
+
+  function drawVehicle(marker: VehicleMarker, unit: number) {
+    const size = unit * 1.6;
+    const { x, y, heading } = marker;
+    const h = Math.hypot(heading.x, heading.y) ? heading : { x: 1, y: 0 };
+    const side = { x: -h.y, y: h.x };
+    const corner = (along: number, across: number) =>
+      `${x + h.x * along + side.x * across},${-(y + h.y * along + side.y * across)}`;
+    const arrow = svg("polygon", {
+      class: "vehicle",
+      points: [
+        corner(size, 0),
+        corner(-size * 0.7, size * 0.7),
+        corner(-size * 0.3, 0),
+        corner(-size * 0.7, -size * 0.7),
+      ].join(" "),
+      fill: "#d62828",
+      stroke: "#fff",
+      "stroke-width": unit * 0.2,
+      "stroke-linejoin": "round",
+    });
+    arrow.append(
+      svg(
+        "title",
+        {},
+        `${marker.label}: x ${x.toFixed(1)} m, y ${y.toFixed(1)} m`,
+      ),
+    );
+    const ring = svg("circle", {
+      cx: x,
+      cy: -y,
+      r: size * 2,
+      fill: "none",
+      stroke: "#d62828",
+      "stroke-width": unit * 0.15,
+      "stroke-opacity": 0.6,
+    });
+    const labelLeft = !!view && x > view.left + view.width / 2;
+    const label = svg(
+      "text",
+      {
+        class: "vehicle-label",
+        x: labelLeft ? x - size * 2.4 : x + size * 2.4,
+        y: -y + unit * 0.8,
+        "text-anchor": labelLeft ? "end" : "start",
+        "font-size": unit * 2.4,
+        stroke: "#fff",
+        "stroke-width": unit * 0.5,
+        "paint-order": "stroke",
+      },
+      marker.label,
+    );
+    return [ring, arrow, label];
   }
 
   function toChart(clientX: number, clientY: number): Point {
@@ -246,6 +309,15 @@ export function createTransitMap(root: SVGSVGElement) {
   function pan(dx: number, dy: number) {
     if (!view) return;
     view = { ...view, left: view.left - dx, top: view.top - dy };
+    moved = true;
+    requestDraw();
+  }
+
+  function focus(at: Point, width = 3000) {
+    if (!view) return;
+    const w = clamp(width, MIN_WIDTH, view.width);
+    const h = (view.height / view.width) * w;
+    view = { left: at.x - w / 2, top: -at.y - h / 2, width: w, height: h };
     moved = true;
     requestDraw();
   }
@@ -341,5 +413,5 @@ export function createTransitMap(root: SVGSVGElement) {
     requestDraw();
   }
 
-  return { setData, zoom, reset, setShowJoints };
+  return { setData, zoom, focus, reset, setShowJoints };
 }
