@@ -35,6 +35,14 @@ const streetcars = [
     backward: "eastbound",
     each: 2,
   },
+  {
+    id: "ttc-streetcar-305",
+    first: "Broadview Station",
+    last: "Dundas West Station",
+    forward: "westbound",
+    backward: "eastbound",
+    each: 2,
+  },
 ];
 const lineIds = [
   "ttc-line-1",
