@@ -18,23 +18,11 @@ export interface TransitStop {
 export interface TransitStation {
   id: string;
   name: string;
+  point: Vector3D;
   location: {
     latitude: number;
     longitude: number;
   };
-}
-
-export interface TransitStationSet {
-  description: string;
-  rules: Record<string, string>;
-  generated_at: string;
-  count: number;
-  stations: TransitStation[];
-}
-
-export interface LineSnapshot {
-  line: TransitLine;
-  stations: TransitStation[];
 }
 
 export interface TransitVehicle {
@@ -45,20 +33,19 @@ export interface TransitVehicle {
   direction: string;
 }
 
-export interface LineGeometry {
+export interface Vector3D {
+  x: number;
+  y: number;
+  z: number;
+}
+
+export interface TransitSegment {
+  stop_a_id: string;
+  stop_b_id: string;
+  path: Array<Vector3D>;
+}
+
+export interface TransitLineGeometry {
   line_id: string;
-  segments: TrackSegment[];
-}
-
-export interface TrackSegment {
-  to: string;
-  from: string;
-  path: { latitude: number; longitude: number }[];
-  speed_limit_mps?: number;
-}
-
-export interface VehicleProfile {
-  max_speed_mps: number;
-  acceleration_mps2: number;
-  dwell_s: number;
+  segments: Array<TransitSegment>;
 }
