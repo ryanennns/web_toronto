@@ -1,7 +1,7 @@
 import { createServer } from "node:http";
-import { WebSocketServer } from "ws";
+import { WebSocket, WebSocketServer } from "ws";
 import { loadState } from "./state.ts";
-import type { ClientMessage, ServerMessage } from "../common/protocol.ts";
+import type { ServerMessage } from "../common/protocol.ts";
 
 const state = loadState();
 const line1 = state.transitLines.find((line) => line.id === "ttc-line-1")!;
@@ -9,6 +9,7 @@ const line1 = state.transitLines.find((line) => line.id === "ttc-line-1")!;
 console.log(line1);
 
 const port = Number(process.env.PORT ?? 3000);
+const ticksPerSecond = 20;
 
 const server = createServer((_req, res) => {
   res.writeHead(404).end();
@@ -16,26 +17,25 @@ const server = createServer((_req, res) => {
 
 const sockets = new WebSocketServer({ server, path: "/line" });
 
+const send = (socket: WebSocket, message: ServerMessage) =>
+  socket.send(JSON.stringify(message));
+
 sockets.on("connection", (socket) => {
-  socket.on("message", (message) => {
-    const request = message.toString() as ClientMessage;
-    let reply: ServerMessage | undefined = undefined;
-    if (request === "state") {
-      reply = { kind: "state", state };
-    }
-
-    if (request !== "state" && request === "lines") {
-      reply = { kind: "lines", transitLines: state.transitLines };
-    }
-
-    if (reply) {
-      socket.send(JSON.stringify(reply));
-    }
-  }); 
+  send(socket, { kind: "state", state });
 });
+
+setInterval(() => {
+  const tick = JSON.stringify({
+    kind: "lines",
+    transitLines: state.transitLines,
+  } satisfies ServerMessage);
+  for (const socket of sockets.clients) {
+    if (socket.readyState === WebSocket.OPEN) socket.send(tick);
+  }
+}, 1000 / ticksPerSecond);
 
 server.listen(port, () => {
   console.log(
-    `Holding ${state.transitLines.length} transit line(s), ${state.transitLineGeometries.length} geometry, ${state.transitStations.length} stations in memory. Listening on port ${port}.`,
+    `Holding ${state.transitLines.length} transit line(s), ${state.transitLineGeometries.length} geometry, ${state.transitStations.length} stations in memory. Sending ${ticksPerSecond} ticks per second. Listening on port ${port}.`,
   );
 });

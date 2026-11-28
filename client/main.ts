@@ -1,9 +1,8 @@
 import type { State, TransitStation } from "../common/types.ts";
-import type { ClientMessage, ServerMessage } from "../common/protocol.ts";
+import type { ServerMessage } from "../common/protocol.ts";
 import { createTransitMap } from "./transit-map.ts";
 
 const lineId = "ttc-line-1";
-const requestsPerSecond = 20;
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
 
 const statusEl = document.querySelector<HTMLElement>("#status")!;
@@ -195,14 +194,9 @@ function render() {
 
 function connect() {
   const socket = new WebSocket(url);
-  let timer: ReturnType<typeof setInterval> | undefined;
-
-  const send = (message: ClientMessage) => socket.send(message);
 
   socket.addEventListener("open", () => {
     connected = true;
-    send("state");
-    timer = setInterval(() => send("lines"), 1000 / requestsPerSecond);
   });
 
   socket.addEventListener("message", (event) => {
@@ -222,14 +216,13 @@ function connect() {
 
   socket.addEventListener("close", () => {
     connected = false;
-    clearInterval(timer);
     setTimeout(connect, 1000);
   });
 }
 
 setInterval(() => {
   statusEl.textContent = connected
-    ? `Connected to ${url} · ${received} responses in the last second`
+    ? `Connected to ${url} · ${received} ticks in the last second`
     : `Disconnected from ${url}, retrying…`;
   statusEl.className = connected ? "ok" : "error";
   received = 0;
