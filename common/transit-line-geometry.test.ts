@@ -22,10 +22,12 @@ const gap = (a: Vector3D, b: Vector3D) =>
 const length = (path: Vector3D[]) =>
   path.slice(1).reduce((sum, p, i) => sum + gap(p, path[i]), 0);
 
-// Track lengths bracket the published route lengths (38.7 km and 26.2 km).
+// Track lengths bracket the published route lengths (38.7 km, 26.2 km and
+// about 18.6-19 km).
 for (const { dir, minTrack, maxTrack } of [
   { dir: "line-1", minTrack: 38000, maxTrack: 39500 },
   { dir: "line-2", minTrack: 26000, maxTrack: 26800 },
+  { dir: "line-5", minTrack: 18500, maxTrack: 19000 },
 ]) {
   const line = read<TransitLine>(`./lines/${dir}/transit-line.json`);
   const geometry = read<TransitLineGeometry>(
