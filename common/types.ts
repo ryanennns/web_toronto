@@ -49,3 +49,9 @@ export interface TransitLineGeometry {
   line_id: string;
   segments: Array<TransitSegment>;
 }
+
+export interface State {
+  transitLines: TransitLine[];
+  transitLineGeometries: TransitLineGeometry[];
+  transitStations: TransitStation[];
+}
