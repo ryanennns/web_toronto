@@ -74,7 +74,7 @@
       "type": "object",
       "additionalProperties": false,
       "required": ["id", "station_id"],
-      "description": "One stop on the line: a position in the route that references a unique station in stations.json. Names and locations live on the station.",
+      "description": "One stop on the line: a position in the route that references a unique station in stations.json. The name and the station's approximate location live on the station; where this line's vehicles stop is the stop's own point.",
       "properties": {
         "id": {
           "type": "string",
@@ -85,6 +85,17 @@
           "type": "string",
           "pattern": "^ttc-(?:station|stop)-[a-z0-9]+(?:-[a-z0-9]+)*$",
           "description": "The TransitStation this stop calls at, e.g. ttc-station-eglinton (shared by Line 1 and Line 5). validate_line.py checks that it exists."
+        },
+        "point": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["x", "y", "z"],
+          "description": "Where this line's vehicles stop, in local x/y/z metres (see common/coordinates.ts). Unlike the station's location this is per line: Spadina's Line 1 and Line 2 stops are about 230 m apart. Lines with track geometry (common/lines/*) have it, and their segments start and end exactly here.",
+          "properties": {
+            "x": { "type": "number" },
+            "y": { "type": "number" },
+            "z": { "type": "number" }
+          }
         }
       }
     },

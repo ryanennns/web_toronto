@@ -1,10 +1,10 @@
 import { readFileSync } from "node:fs";
-import { toTransitStation } from "../common/stations.ts";
 import type {
   State,
   TransitLine,
   TransitLineGeometry,
   TransitStation,
+  Vector3D,
 } from "../common/types.ts";
 import { directionSteps } from "./vehicle-control.ts";
 
@@ -23,9 +23,9 @@ export function loadState(): State {
         "../common/lines/line-1/transit-line-geometry.json",
       ),
     ],
-    transitStations: readJson<{
-      stations: Omit<TransitStation, "point">[];
-    }>("../common/stations.json").stations.map(toTransitStation),
+    transitStations: readJson<{ stations: TransitStation[] }>(
+      "../common/stations.json",
+    ).stations,
   };
   validateState(state);
   return state;
@@ -45,6 +45,12 @@ export function validateState(state: State) {
       if (!stationIds.has(stop.station_id)) {
         throw new Error(
           `${line.id} stop ${stop.id} references unknown station ${stop.station_id}`,
+        );
+      }
+      const p = stop.point;
+      if (![p?.x, p?.y, p?.z].every(Number.isFinite)) {
+        throw new Error(
+          `${line.id} stop ${stop.id} needs a point with finite x, y and z, got ${JSON.stringify(p)}`,
         );
       }
     }
@@ -101,6 +107,17 @@ export function validateState(state: State) {
         throw new Error(
           `${line.id} segment ${i} joins ${segment.stop_a_id} -> ${segment.stop_b_id}, expected ${a} -> ${b}`,
         );
+      }
+      const ends: [Vector3D, Vector3D][] = [
+        [segment.path[0], line.stops[i].point],
+        [segment.path.at(-1)!, line.stops[i + 1].point],
+      ];
+      for (const [end, stop] of ends) {
+        if (end.x !== stop.x || end.y !== stop.y || end.z !== stop.z) {
+          throw new Error(
+            `${line.id} segment ${i} (${a} -> ${b}) does not start and end at its stops' points`,
+          );
+        }
       }
     });
   }

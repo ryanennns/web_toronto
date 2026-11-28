@@ -1,9 +1,4 @@
-import type {
-  State,
-  TransitLine,
-  TransitStation,
-  TransitVehicle,
-} from "../common/types.ts";
+import type { State, TransitLine, TransitVehicle } from "../common/types.ts";
 import { TICKS_PER_SECOND, type ServerMessage } from "../common/protocol.ts";
 import { vehiclePosition } from "../common/geometry.ts";
 import { createTransitMap, type VehicleMarker } from "./transit-map.ts";
@@ -131,7 +126,6 @@ function describe(vehicle: TransitVehicle) {
 let connected = false;
 let received = 0;
 let state: State | undefined;
-let stationsById = new Map<string, TransitStation>();
 
 function jsonBlock(title: string, value: () => unknown) {
   const details = el("details");
@@ -200,7 +194,6 @@ function table(headers: string[], rows: string[][]): HTMLTableElement {
 
 function receiveState(received: State) {
   state = received;
-  stationsById = new Map(state.transitStations.map((s) => [s.id, s]));
   geometriesJson.title(
     `transitLineGeometries: ${state.transitLineGeometries
       .map((g) => `${g.line_id} (${g.segments.length} segments)`)
@@ -283,10 +276,6 @@ function render() {
     details.append(el("dt", term), el("dd", value));
   }
 
-  const stops = line.stops.map((stop) => {
-    return { stop, point: stationsById.get(stop.station_id)?.point };
-  });
-
   const vehicleTable = table(
     [
       "ID",
@@ -319,13 +308,13 @@ function render() {
     el("h2", `Stops (${line.stops.length})`),
     table(
       ["#", "Stop ID", "Station ID", "x (m)", "y (m)", "z (m)"],
-      stops.map(({ stop, point }, i) => [
+      line.stops.map(({ id, station_id, point }, i) => [
         String(i + 1),
-        stop.id,
-        stop.station_id,
-        point?.x.toFixed(1) ?? "?",
-        point?.y.toFixed(1) ?? "?",
-        point?.z.toFixed(1) ?? "?",
+        id,
+        station_id,
+        point.x.toFixed(1),
+        point.y.toFixed(1),
+        point.z.toFixed(1),
       ]),
     ),
     el("h2", `Vehicles (${line.vehicles.length})`),
@@ -334,9 +323,10 @@ function render() {
 
   map.setData(
     line.color,
-    stops.flatMap(({ stop, point }) =>
-      point ? [{ label: `${stop.id} (${stop.station_id})`, ...point }] : [],
-    ),
+    line.stops.map(({ id, station_id, point }) => ({
+      label: `${id} (${station_id})`,
+      ...point,
+    })),
     geometry?.segments.map((segment) => segment.path) ?? [],
     selectedMarker,
   );

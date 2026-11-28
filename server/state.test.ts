@@ -18,11 +18,41 @@ test("state holds Line 1, its geometry and every station", () => {
   assert.equal(state.transitStations.length, 5342);
 });
 
-test("every station has a point built from its location", () => {
+test("stations hold only an id, a name and an approximate location", () => {
   for (const station of state.transitStations) {
-    assert.deepEqual(Object.keys(station), ["id", "name", "point", "location"]);
-    assert.deepEqual(station.point, toLocal(station.location));
+    assert.deepEqual(Object.keys(station), ["id", "name", "location"]);
   }
+});
+
+test("every Line 1 stop has its own point, near its station", () => {
+  const stations = new Map(state.transitStations.map((s) => [s.id, s]));
+  for (const stop of state.transitLines[0].stops) {
+    const station = toLocal(stations.get(stop.station_id)!.location);
+    const gap = Math.hypot(
+      stop.point.x - station.x,
+      stop.point.y - station.y,
+      stop.point.z - station.z,
+    );
+    assert.ok(gap < 250, `${stop.id} is ${gap.toFixed(0)} m from its station`);
+  }
+});
+
+test("rejects a stop without a point", () => {
+  const broken = copy();
+  delete (broken.transitLines[0].stops[4] as { point?: unknown }).point;
+  assert.throws(
+    () => validateState(broken),
+    /stop finch-west needs a point with finite x, y and z/,
+  );
+});
+
+test("rejects geometry that does not end at its stops' points", () => {
+  const broken = copy();
+  broken.transitLines[0].stops[6].point.x += 1;
+  assert.throws(
+    () => validateState(broken),
+    /segment 5 \(downsview-park -> sheppard-west\) does not start and end at its stops' points/,
+  );
 });
 
 test("every vehicle starts at rest", () => {

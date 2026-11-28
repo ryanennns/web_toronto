@@ -19,7 +19,11 @@ function makeLine(spec: Partial<TransitVehicleSpec> = {}): TransitLine {
     color: "#000",
     max_active_vehicles: null,
     max_active_period: null,
-    stops: ["a", "b", "c"].map((id) => ({ id, station_id: `station-${id}` })),
+    stops: ["a", "b", "c"].map((id, i) => ({
+      id,
+      station_id: `station-${id}`,
+      point: { x: i * 1000, y: 0, z: 0 },
+    })),
     vehicle_spec: {
       max_speed: 20,
       time_to_max_speed: 20,

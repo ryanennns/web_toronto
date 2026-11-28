@@ -21,12 +21,12 @@ export interface TransitVehicleSpec {
 export interface TransitStop {
   id: string;
   station_id: string;
+  point: Vector3D;
 }
 
 export interface TransitStation {
   id: string;
   name: string;
-  point: Vector3D;
   location: {
     latitude: number;
     longitude: number;

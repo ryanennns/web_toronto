@@ -9,155 +9,345 @@
   "stops": [
     {
       "id": "vaughan-metropolitan-centre",
-      "station_id": "ttc-station-vaughan-metropolitan-centre"
+      "station_id": "ttc-station-vaughan-metropolitan-centre",
+      "point": {
+        "x": -11854.8,
+        "y": 16519.43,
+        "z": 0
+      }
     },
     {
       "id": "highway-407",
-      "station_id": "ttc-station-highway-407"
+      "station_id": "ttc-station-highway-407",
+      "point": {
+        "x": -11505.75,
+        "y": 15306.75,
+        "z": 0
+      }
     },
     {
       "id": "pioneer-village",
-      "station_id": "ttc-station-pioneer-village"
+      "station_id": "ttc-station-pioneer-village",
+      "point": {
+        "x": -10392.45,
+        "y": 14586.34,
+        "z": 0
+      }
     },
     {
       "id": "york-university",
-      "station_id": "ttc-station-york-university"
+      "station_id": "ttc-station-york-university",
+      "point": {
+        "x": -9615.48,
+        "y": 14280.89,
+        "z": 0
+      }
     },
     {
       "id": "finch-west",
-      "station_id": "ttc-station-finch-west"
+      "station_id": "ttc-station-finch-west",
+      "point": {
+        "x": -8950.13,
+        "y": 13231.28,
+        "z": 0
+      }
     },
     {
       "id": "downsview-park",
-      "station_id": "ttc-station-downsview-park"
+      "station_id": "ttc-station-downsview-park",
+      "point": {
+        "x": -7838.54,
+        "y": 12017.82,
+        "z": 0
+      }
     },
     {
       "id": "sheppard-west",
-      "station_id": "ttc-station-sheppard-west"
+      "station_id": "ttc-station-sheppard-west",
+      "point": {
+        "x": -6611.32,
+        "y": 11520.62,
+        "z": 0
+      }
     },
     {
       "id": "wilson",
-      "station_id": "ttc-station-wilson"
+      "station_id": "ttc-station-wilson",
+      "point": {
+        "x": -5635.04,
+        "y": 9876.39,
+        "z": 0
+      }
     },
     {
       "id": "yorkdale",
-      "station_id": "ttc-station-yorkdale"
+      "station_id": "ttc-station-yorkdale",
+      "point": {
+        "x": -5406.78,
+        "y": 8708.59,
+        "z": 0
+      }
     },
     {
       "id": "lawrence-west",
-      "station_id": "ttc-station-lawrence-west"
+      "station_id": "ttc-station-lawrence-west",
+      "point": {
+        "x": -5107.59,
+        "y": 7628.19,
+        "z": 0
+      }
     },
     {
       "id": "glencairn",
-      "station_id": "ttc-station-glencairn"
+      "station_id": "ttc-station-glencairn",
+      "point": {
+        "x": -4838.08,
+        "y": 6925.41,
+        "z": 0
+      }
     },
     {
       "id": "eglinton-west",
-      "station_id": "ttc-station-cedarvale"
+      "station_id": "ttc-station-cedarvale",
+      "point": {
+        "x": -4531.78,
+        "y": 6050.16,
+        "z": 0
+      }
     },
     {
       "id": "st-clair-west",
-      "station_id": "ttc-station-st-clair-west"
+      "station_id": "ttc-station-st-clair-west",
+      "point": {
+        "x": -2802.99,
+        "y": 4298.4,
+        "z": 0
+      }
     },
     {
       "id": "dupont",
-      "station_id": "ttc-station-dupont"
+      "station_id": "ttc-station-dupont",
+      "point": {
+        "x": -2168.6,
+        "y": 3261.06,
+        "z": 0
+      }
     },
     {
       "id": "spadina",
-      "station_id": "ttc-station-spadina"
+      "station_id": "ttc-station-spadina",
+      "point": {
+        "x": -1991.9,
+        "y": 2627.18,
+        "z": 0
+      }
     },
     {
       "id": "st-george",
-      "station_id": "ttc-station-st-george"
+      "station_id": "ttc-station-st-george",
+      "point": {
+        "x": -1499.84,
+        "y": 2532.23,
+        "z": 0
+      }
     },
     {
       "id": "museum",
-      "station_id": "ttc-station-museum"
+      "station_id": "ttc-station-museum",
+      "point": {
+        "x": -1064.12,
+        "y": 2356.72,
+        "z": 0
+      }
     },
     {
       "id": "queens-park",
-      "station_id": "ttc-station-queen-s-park"
+      "station_id": "ttc-station-queen-s-park",
+      "point": {
+        "x": -808.1,
+        "y": 1586.48,
+        "z": 0
+      }
     },
     {
       "id": "st-patrick",
-      "station_id": "ttc-station-st-patrick"
+      "station_id": "ttc-station-st-patrick",
+      "point": {
+        "x": -654.72,
+        "y": 1021.46,
+        "z": 0
+      }
     },
     {
       "id": "osgoode",
-      "station_id": "ttc-station-osgoode"
+      "station_id": "ttc-station-osgoode",
+      "point": {
+        "x": -513.22,
+        "y": 569.29,
+        "z": 0
+      }
     },
     {
       "id": "st-andrew",
-      "station_id": "ttc-station-st-andrew"
+      "station_id": "ttc-station-st-andrew",
+      "point": {
+        "x": -382.64,
+        "y": 245.73,
+        "z": 0
+      }
     },
     {
       "id": "union",
-      "station_id": "ttc-station-union"
+      "station_id": "ttc-station-union",
+      "point": {
+        "x": -0.02,
+        "y": 0.04,
+        "z": 0
+      }
     },
     {
       "id": "king",
-      "station_id": "ttc-station-king"
+      "station_id": "ttc-station-king",
+      "point": {
+        "x": 201.09,
+        "y": 370.67,
+        "z": 0
+      }
     },
     {
       "id": "queen",
-      "station_id": "ttc-station-queen"
+      "station_id": "ttc-station-queen",
+      "point": {
+        "x": 61.66,
+        "y": 816.67,
+        "z": 0
+      }
     },
     {
       "id": "dundas",
-      "station_id": "ttc-station-dundas"
+      "station_id": "ttc-station-dundas",
+      "point": {
+        "x": -63.4,
+        "y": 1216.25,
+        "z": 0
+      }
     },
     {
       "id": "college",
-      "station_id": "ttc-station-college"
+      "station_id": "ttc-station-college",
+      "point": {
+        "x": -206.32,
+        "y": 1672.9,
+        "z": 0
+      }
     },
     {
       "id": "wellesley",
-      "station_id": "ttc-station-wellesley"
+      "station_id": "ttc-station-wellesley",
+      "point": {
+        "x": -280.32,
+        "y": 2188.54,
+        "z": 0
+      }
     },
     {
       "id": "bloor-yonge",
-      "station_id": "ttc-station-bloor-yonge"
+      "station_id": "ttc-station-bloor-yonge",
+      "point": {
+        "x": -436.01,
+        "y": 2776.79,
+        "z": 0
+      }
     },
     {
       "id": "rosedale",
-      "station_id": "ttc-station-rosedale"
+      "station_id": "ttc-station-rosedale",
+      "point": {
+        "x": -679,
+        "y": 3489.07,
+        "z": 0
+      }
     },
     {
       "id": "summerhill",
-      "station_id": "ttc-station-summerhill"
+      "station_id": "ttc-station-summerhill",
+      "point": {
+        "x": -825.01,
+        "y": 3999.64,
+        "z": 0
+      }
     },
     {
       "id": "st-clair",
-      "station_id": "ttc-station-st-clair"
+      "station_id": "ttc-station-st-clair",
+      "point": {
+        "x": -1058.29,
+        "y": 4745.05,
+        "z": 0
+      }
     },
     {
       "id": "davisville",
-      "station_id": "ttc-station-davisville"
+      "station_id": "ttc-station-davisville",
+      "point": {
+        "x": -1366.75,
+        "y": 5796.55,
+        "z": 0
+      }
     },
     {
       "id": "eglinton",
-      "station_id": "ttc-station-eglinton"
+      "station_id": "ttc-station-eglinton",
+      "point": {
+        "x": -1470.76,
+        "y": 6723.96,
+        "z": 0
+      }
     },
     {
       "id": "lawrence",
-      "station_id": "ttc-station-lawrence"
+      "station_id": "ttc-station-lawrence",
+      "point": {
+        "x": -1788.89,
+        "y": 8970.69,
+        "z": 0
+      }
     },
     {
       "id": "york-mills",
-      "station_id": "ttc-station-york-mills"
+      "station_id": "ttc-station-york-mills",
+      "point": {
+        "x": -2075.39,
+        "y": 10938.8,
+        "z": 0
+      }
     },
     {
       "id": "sheppard-yonge",
-      "station_id": "ttc-station-sheppard-yonge"
+      "station_id": "ttc-station-sheppard-yonge",
+      "point": {
+        "x": -2464.05,
+        "y": 12857.86,
+        "z": 0
+      }
     },
     {
       "id": "north-york-centre",
-      "station_id": "ttc-station-north-york-centre"
+      "station_id": "ttc-station-north-york-centre",
+      "point": {
+        "x": -2608.03,
+        "y": 13674.33,
+        "z": 0
+      }
     },
     {
       "id": "finch",
-      "station_id": "ttc-station-finch"
+      "station_id": "ttc-station-finch",
+      "point": {
+        "x": -2867.15,
+        "y": 15077.57,
+        "z": 0
+      }
     }
   ],
   "vehicle_spec": {

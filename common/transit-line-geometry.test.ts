@@ -42,18 +42,19 @@ test("one segment per pair of consecutive stops, in order", () => {
   });
 });
 
-test("each path starts and ends at its stops' stations", () => {
-  let worst = 0;
+test("each path starts and ends exactly at its stops' points", () => {
   geometry.segments.forEach((segment, i) => {
-    const a = toLocal(stations.get(line.stops[i].station_id)!.location);
-    const b = toLocal(stations.get(line.stops[i + 1].station_id)!.location);
-    worst = Math.max(
-      worst,
-      gap(segment.path[0], a),
-      gap(segment.path.at(-1)!, b),
-    );
+    assert.deepEqual(segment.path[0], line.stops[i].point);
+    assert.deepEqual(segment.path.at(-1), line.stops[i + 1].point);
   });
-  assert.ok(worst < 0.1, `worst endpoint is ${worst} m from its station`);
+});
+
+test("each stop is within 250 m of its station", () => {
+  for (const stop of line.stops) {
+    const station = toLocal(stations.get(stop.station_id)!.location);
+    const distance = gap(stop.point, station);
+    assert.ok(distance < 250, `${stop.id} is ${distance} m from its station`);
+  }
 });
 
 test("consecutive segments join", () => {
