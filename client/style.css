@@ -22,6 +22,30 @@ aside {
   max-height: calc(100vh - 4rem);
 }
 
+#chart {
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+#chart.dragging {
+  cursor: grabbing;
+}
+
+.chart-controls {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.chart-controls button {
+  min-width: 2rem;
+  height: 2rem;
+}
+
 #chart text {
   fill: #666;
 }

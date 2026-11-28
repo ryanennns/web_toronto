@@ -13,7 +13,19 @@
         <main id="state">Waiting for state…</main>
       </div>
       <aside>
-        <svg id="chart" role="img" aria-label="Stations, top down"></svg>
+        <svg
+          id="chart"
+          role="img"
+          tabindex="0"
+          aria-label="Stations, top down. Scroll or pinch to zoom, drag to pan, arrow keys to move, + and - to zoom, 0 to fit."
+        ></svg>
+        <div class="chart-controls">
+          <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+          <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+          <button id="zoom-fit" type="button" aria-label="Fit the line">
+            Fit
+          </button>
+        </div>
       </aside>
     </div>
     <script type="module" src="./main.ts"></script>

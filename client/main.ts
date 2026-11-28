@@ -1,5 +1,6 @@
 import type { TransitLine } from "../common/types.ts";
 import { toLocal } from "../common/coordinates.ts";
+import { createTransitMap } from "./transit-map.ts";
 import stationSet from "../common/stations.json";
 import lineGeometry from "../common/transit-line-geometry.json";
 
@@ -12,7 +13,16 @@ const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}
 
 const statusEl = document.querySelector<HTMLElement>("#status")!;
 const stateEl = document.querySelector<HTMLElement>("#state")!;
-const chartEl = document.querySelector<SVGSVGElement>("#chart")!;
+const map = createTransitMap(document.querySelector<SVGSVGElement>("#chart")!);
+document
+  .querySelector("#zoom-in")!
+  .addEventListener("click", () => map.zoom(1 / 1.5));
+document
+  .querySelector("#zoom-out")!
+  .addEventListener("click", () => map.zoom(1.5));
+document
+  .querySelector("#zoom-fit")!
+  .addEventListener("click", () => map.reset());
 
 let connected = false;
 let received = 0;
@@ -93,7 +103,7 @@ function render(line: TransitLine) {
     ),
   );
 
-  renderChart(
+  map.setData(
     line.color,
     stops.flatMap(({ stop, point }) =>
       point ? [{ label: `${stop.id} (${stop.station_id})`, ...point }] : [],
@@ -101,158 +111,6 @@ function render(line: TransitLine) {
     lineGeometry.line_id === line.id
       ? lineGeometry.segments.map((segment) => segment.path)
       : [],
-  );
-}
-
-function svg<K extends keyof SVGElementTagNameMap>(
-  tag: K,
-  attributes: Record<string, string | number>,
-  text?: string,
-): SVGElementTagNameMap[K] {
-  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
-  for (const [name, value] of Object.entries(attributes)) {
-    node.setAttribute(name, String(value));
-  }
-  if (text !== undefined) node.textContent = text;
-  return node;
-}
-
-function renderChart(
-  color: string,
-  points: { label: string; x: number; y: number }[],
-  paths: { x: number; y: number }[][],
-) {
-  const xs = [...points, ...paths.flat()].map((p) => p.x);
-  const ys = [...points, ...paths.flat()].map((p) => p.y);
-  const span = Math.max(
-    Math.max(...xs) - Math.min(...xs),
-    Math.max(...ys) - Math.min(...ys),
-  );
-  const margin = Math.max(span * 0.1, 300);
-  const left = Math.min(...xs) - margin;
-  const right = Math.max(...xs) + margin;
-  const top = -(Math.max(...ys) + margin);
-  const bottom = -(Math.min(...ys) - margin);
-  const size = Math.max(right - left, bottom - top);
-  const unit = size / 100;
-  const tickSpacing =
-    [500, 1000, 2000, 5000, 10000, 20000].find((s) => s >= size / 6) ?? 50000;
-  const clamp = (v: number, lo: number, hi: number) =>
-    Math.min(Math.max(v, lo), hi);
-  const xAxis = clamp(0, top, bottom);
-  const yAxis = clamp(0, left, right);
-  const xLabelsBelow = xAxis + unit * 6 < bottom;
-  const yLabelsRight = yAxis + unit * 9 < right;
-  const yNameRight = yAxis + unit * 15 < right;
-  const line = { "vector-effect": "non-scaling-stroke", stroke: "#999" };
-  const km = (t: number) => `${t / 1000} km`;
-
-  const ticks = [];
-  for (
-    let t = Math.ceil(left / tickSpacing) * tickSpacing;
-    t < right - unit * 4;
-    t += tickSpacing
-  ) {
-    if (t === 0 || t < left + unit * 4) continue;
-    ticks.push(
-      svg("line", {
-        ...line,
-        x1: t,
-        y1: xAxis - unit,
-        x2: t,
-        y2: xAxis + unit,
-      }),
-      svg(
-        "text",
-        {
-          x: t,
-          y: xLabelsBelow ? xAxis + unit * 5 : xAxis - unit * 2,
-          "font-size": unit * 2.2,
-          "text-anchor": "middle",
-        },
-        km(t),
-      ),
-    );
-  }
-  for (
-    let t = Math.ceil(-bottom / tickSpacing) * tickSpacing;
-    t < -top - unit * 4;
-    t += tickSpacing
-  ) {
-    if (t === 0 || t < -bottom + unit * 4) continue;
-    ticks.push(
-      svg("line", {
-        ...line,
-        x1: yAxis - unit,
-        y1: -t,
-        x2: yAxis + unit,
-        y2: -t,
-      }),
-      svg(
-        "text",
-        {
-          x: yLabelsRight ? yAxis + unit * 2 : yAxis - unit * 2,
-          y: -t + unit,
-          "font-size": unit * 2.2,
-          "text-anchor": yLabelsRight ? "start" : "end",
-        },
-        km(t),
-      ),
-    );
-  }
-
-  chartEl.setAttribute(
-    "viewBox",
-    `${left} ${top} ${right - left} ${bottom - top}`,
-  );
-  chartEl.replaceChildren(
-    svg("line", { ...line, x1: left, y1: xAxis, x2: right, y2: xAxis }),
-    svg("line", { ...line, x1: yAxis, y1: top, x2: yAxis, y2: bottom }),
-    ...ticks,
-    svg(
-      "text",
-      {
-        x: right - unit,
-        y: xLabelsBelow ? xAxis + unit * 5 : xAxis - unit * 2,
-        "font-size": unit * 2.6,
-        "text-anchor": "end",
-      },
-      "x (east)",
-    ),
-    svg(
-      "text",
-      {
-        x: yNameRight ? yAxis + unit * 2 : yAxis - unit * 2,
-        y: top + unit * 4,
-        "font-size": unit * 2.6,
-        "text-anchor": yNameRight ? "start" : "end",
-      },
-      "y (north)",
-    ),
-    ...paths.map((path) =>
-      svg("polyline", {
-        ...line,
-        points: path.map(({ x, y }) => `${x},${-y}`).join(" "),
-        fill: "none",
-        stroke: color,
-        "stroke-width": 2.5,
-        "stroke-linejoin": "round",
-      }),
-    ),
-    ...points.map(({ label, x, y }) => {
-      const dot = svg("circle", {
-        cx: x,
-        cy: -y,
-        r: unit * 0.7,
-        fill: color,
-        stroke: "#333",
-        "stroke-width": unit * 0.12,
-      });
-      dot.append(
-        svg("title", {}, `${label}: x ${x.toFixed(1)} m, y ${y.toFixed(1)} m`),
-      );
-      return dot;
-    }),
   );
 }
 

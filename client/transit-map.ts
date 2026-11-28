@@ -1,0 +1,325 @@
+type Point = { x: number; y: number };
+type Stop = Point & { label: string };
+type View = { left: number; top: number; width: number; height: number };
+
+const TICK_SPACINGS = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000];
+const MIN_WIDTH = 200;
+const MAX_ZOOM_OUT = 4;
+
+const clamp = (v: number, lo: number, hi: number) =>
+  Math.min(Math.max(v, lo), hi);
+
+function svg<K extends keyof SVGElementTagNameMap>(
+  tag: K,
+  attributes: Record<string, string | number>,
+  text?: string,
+): SVGElementTagNameMap[K] {
+  const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [name, value] of Object.entries(attributes)) {
+    node.setAttribute(name, String(value));
+  }
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+export function createTransitMap(root: SVGSVGElement) {
+  let color = "#000";
+  let stops: Stop[] = [];
+  let paths: Point[][] = [];
+  let fit: View | undefined;
+  let view: View | undefined;
+  let moved = false;
+  let frame = 0;
+
+  function setData(lineColor: string, lineStops: Stop[], linePaths: Point[][]) {
+    color = lineColor;
+    stops = lineStops;
+    paths = linePaths;
+    fit = fitView();
+    if (!moved || !view) view = { ...fit };
+    draw();
+  }
+
+  function fitView(): View {
+    const all = [...stops, ...paths.flat()];
+    const xs = all.map((p) => p.x);
+    const ys = all.map((p) => -p.y);
+    const span = Math.max(
+      Math.max(...xs) - Math.min(...xs),
+      Math.max(...ys) - Math.min(...ys),
+    );
+    const margin = Math.max(span * 0.1, 300);
+    return {
+      left: Math.min(...xs) - margin,
+      top: Math.min(...ys) - margin,
+      width: Math.max(...xs) - Math.min(...xs) + margin * 2,
+      height: Math.max(...ys) - Math.min(...ys) + margin * 2,
+    };
+  }
+
+  function requestDraw() {
+    if (!frame) {
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        draw();
+      });
+    }
+  }
+
+  function draw() {
+    if (!view) return;
+    const { left, top, width, height } = view;
+    const right = left + width;
+    const bottom = top + height;
+    const unit = Math.max(width, height) / 100;
+    const tickSpacing =
+      TICK_SPACINGS.find((s) => s >= Math.max(width, height) / 6) ?? 100000;
+    const xAxis = clamp(0, top, bottom);
+    const yAxis = clamp(0, left, right);
+    const xLabelsBelow = xAxis + unit * 6 < bottom;
+    const yLabelsRight = yAxis + unit * 9 < right;
+    const yNameRight = yAxis + unit * 15 < right;
+    const line = { "vector-effect": "non-scaling-stroke", stroke: "#999" };
+    const km = (t: number) => `${+(t / 1000).toFixed(1)} km`;
+
+    const ticks = [];
+    for (
+      let t = Math.ceil((left + unit * 4) / tickSpacing) * tickSpacing;
+      t < right - unit * 4;
+      t += tickSpacing
+    ) {
+      if (t === 0) continue;
+      ticks.push(
+        svg("line", {
+          ...line,
+          x1: t,
+          y1: xAxis - unit,
+          x2: t,
+          y2: xAxis + unit,
+        }),
+        svg(
+          "text",
+          {
+            x: t,
+            y: xLabelsBelow ? xAxis + unit * 5 : xAxis - unit * 2,
+            "font-size": unit * 2.2,
+            "text-anchor": "middle",
+          },
+          km(t),
+        ),
+      );
+    }
+    for (
+      let t = Math.ceil((-bottom + unit * 4) / tickSpacing) * tickSpacing;
+      t < -top - unit * 4;
+      t += tickSpacing
+    ) {
+      if (t === 0) continue;
+      ticks.push(
+        svg("line", {
+          ...line,
+          x1: yAxis - unit,
+          y1: -t,
+          x2: yAxis + unit,
+          y2: -t,
+        }),
+        svg(
+          "text",
+          {
+            x: yLabelsRight ? yAxis + unit * 2 : yAxis - unit * 2,
+            y: -t + unit,
+            "font-size": unit * 2.2,
+            "text-anchor": yLabelsRight ? "start" : "end",
+          },
+          km(t),
+        ),
+      );
+    }
+
+    root.setAttribute("viewBox", `${left} ${top} ${width} ${height}`);
+    root.replaceChildren(
+      svg("line", { ...line, x1: left, y1: xAxis, x2: right, y2: xAxis }),
+      svg("line", { ...line, x1: yAxis, y1: top, x2: yAxis, y2: bottom }),
+      ...ticks,
+      svg(
+        "text",
+        {
+          x: right - unit,
+          y: xLabelsBelow ? xAxis + unit * 5 : xAxis - unit * 2,
+          "font-size": unit * 2.6,
+          "text-anchor": "end",
+        },
+        "x (east)",
+      ),
+      svg(
+        "text",
+        {
+          x: yNameRight ? yAxis + unit * 2 : yAxis - unit * 2,
+          y: top + unit * 4,
+          "font-size": unit * 2.6,
+          "text-anchor": yNameRight ? "start" : "end",
+        },
+        "y (north)",
+      ),
+      ...paths.map((path) =>
+        svg("polyline", {
+          ...line,
+          points: path.map(({ x, y }) => `${x},${-y}`).join(" "),
+          fill: "none",
+          stroke: color,
+          "stroke-width": 2.5,
+          "stroke-linejoin": "round",
+        }),
+      ),
+      ...stops.map(({ label, x, y }) => {
+        const dot = svg("circle", {
+          cx: x,
+          cy: -y,
+          r: unit * 0.7,
+          fill: color,
+          stroke: "#333",
+          "stroke-width": unit * 0.12,
+        });
+        dot.append(
+          svg(
+            "title",
+            {},
+            `${label}: x ${x.toFixed(1)} m, y ${y.toFixed(1)} m`,
+          ),
+        );
+        return dot;
+      }),
+    );
+  }
+
+  function toChart(clientX: number, clientY: number): Point {
+    const ctm = root.getScreenCTM();
+    if (!ctm) return centre();
+    const p = new DOMPoint(clientX, clientY).matrixTransform(ctm.inverse());
+    return { x: p.x, y: p.y };
+  }
+
+  function centre(): Point {
+    return view
+      ? { x: view.left + view.width / 2, y: view.top + view.height / 2 }
+      : { x: 0, y: 0 };
+  }
+
+  function metresPerPixel() {
+    const ctm = root.getScreenCTM();
+    return ctm && ctm.a ? 1 / ctm.a : 0;
+  }
+
+  function zoom(factor: number, at: Point = centre()) {
+    if (!view || !fit) return;
+    const width = clamp(
+      view.width * factor,
+      MIN_WIDTH,
+      fit.width * MAX_ZOOM_OUT,
+    );
+    const f = width / view.width;
+    view = {
+      left: at.x - (at.x - view.left) * f,
+      top: at.y - (at.y - view.top) * f,
+      width,
+      height: view.height * f,
+    };
+    moved = true;
+    requestDraw();
+  }
+
+  function pan(dx: number, dy: number) {
+    if (!view) return;
+    view = { ...view, left: view.left - dx, top: view.top - dy };
+    moved = true;
+    requestDraw();
+  }
+
+  function reset() {
+    if (!fit) return;
+    view = { ...fit };
+    moved = false;
+    requestDraw();
+  }
+
+  root.addEventListener(
+    "wheel",
+    (event) => {
+      event.preventDefault();
+      const lines =
+        event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? 400 : 1;
+      const speed = event.ctrlKey ? 0.01 : 0.002;
+      zoom(
+        Math.exp(event.deltaY * lines * speed),
+        toChart(event.clientX, event.clientY),
+      );
+    },
+    { passive: false },
+  );
+
+  const pointers = new Map<number, { x: number; y: number }>();
+  root.addEventListener("pointerdown", (event) => {
+    root.setPointerCapture(event.pointerId);
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    root.classList.add("dragging");
+  });
+  root.addEventListener("pointermove", (event) => {
+    const previous = pointers.get(event.pointerId);
+    if (!previous) return;
+    const before = [...pointers.values()];
+    pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    const after = [...pointers.values()];
+    const scale = metresPerPixel();
+    if (after.length === 1) {
+      pan(
+        (event.clientX - previous.x) * scale,
+        (event.clientY - previous.y) * scale,
+      );
+    } else if (after.length === 2) {
+      const mid = (a: Point, b: Point) => ({
+        x: (a.x + b.x) / 2,
+        y: (a.y + b.y) / 2,
+      });
+      const gap = (a: Point, b: Point) => Math.hypot(a.x - b.x, a.y - b.y) || 1;
+      const m0 = mid(before[0], before[1]);
+      const m1 = mid(after[0], after[1]);
+      pan((m1.x - m0.x) * scale, (m1.y - m0.y) * scale);
+      zoom(
+        gap(before[0], before[1]) / gap(after[0], after[1]),
+        toChart(m1.x, m1.y),
+      );
+    }
+  });
+  const release = (event: PointerEvent) => {
+    pointers.delete(event.pointerId);
+    if (!pointers.size) root.classList.remove("dragging");
+  };
+  root.addEventListener("pointerup", release);
+  root.addEventListener("pointercancel", release);
+
+  root.addEventListener("dblclick", (event) => {
+    zoom(event.shiftKey ? 2 : 0.5, toChart(event.clientX, event.clientY));
+  });
+
+  root.addEventListener("keydown", (event) => {
+    if (!view) return;
+    const step = 0.1;
+    const actions: Record<string, () => void> = {
+      ArrowLeft: () => pan(view!.width * step, 0),
+      ArrowRight: () => pan(-view!.width * step, 0),
+      ArrowUp: () => pan(0, view!.height * step),
+      ArrowDown: () => pan(0, -view!.height * step),
+      "+": () => zoom(1 / 1.5),
+      "=": () => zoom(1 / 1.5),
+      "-": () => zoom(1.5),
+      "0": () => reset(),
+    };
+    const action = actions[event.key];
+    if (action) {
+      event.preventDefault();
+      action();
+    }
+  });
+
+  return { setData, zoom, reset };
+}
