@@ -50,6 +50,22 @@ aside {
   fill: #666;
 }
 
+#json details {
+  margin: 0.5rem 0;
+}
+
+#json summary {
+  cursor: pointer;
+}
+
+#json pre {
+  max-height: 60vh;
+  overflow: auto;
+  padding: 0.5rem;
+  background: #f6f6f6;
+  font-size: 0.8rem;
+}
+
 #status {
   font-size: 0.9rem;
   color: #666;

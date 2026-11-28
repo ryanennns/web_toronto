@@ -4,8 +4,8 @@ import { createTransitMap } from "./transit-map.ts";
 import stationSet from "../common/stations.json";
 import lineGeometry from "../common/transit-line-geometry.json";
 
-const stationPositions = new Map(
-  stationSet.stations.map((station) => [station.id, station.location]),
+const stationsById = new Map(
+  stationSet.stations.map((station) => [station.id, station]),
 );
 
 const requestsPerSecond = 20;
@@ -27,6 +27,57 @@ document
 let connected = false;
 let received = 0;
 let lastRaw: string | undefined;
+let currentLine: TransitLine | undefined;
+
+function jsonBlock(title: string, value: () => unknown) {
+  const details = el("details");
+  const summary = el("summary", title);
+  const pre = el("pre");
+  let filled = false;
+  const fill = () => {
+    pre.textContent = JSON.stringify(value(), null, 2);
+    filled = true;
+  };
+  details.addEventListener("toggle", () => {
+    if (details.open && !filled) fill();
+  });
+  details.append(summary, pre);
+  return {
+    details,
+    title: (text: string) => (summary.textContent = text),
+    refresh: () => {
+      filled = false;
+      if (details.open) fill();
+    },
+  };
+}
+
+const lineStations = () => {
+  const ids = new Set(currentLine?.stops.map((stop) => stop.station_id));
+  return stationSet.stations.filter((station) => ids.has(station.id));
+};
+const lineJson = jsonBlock(
+  "TransitLine (waiting for the server)",
+  () => currentLine,
+);
+const geometryJson = jsonBlock(
+  `TransitLineGeometry: ${lineGeometry.line_id}, ${lineGeometry.segments.length} segments (transit-line-geometry.json)`,
+  () => lineGeometry,
+);
+const lineStationsJson = jsonBlock("Stations on this line", lineStations);
+const allStationsJson = jsonBlock(
+  `All stations: ${stationSet.stations.length} (stations.json)`,
+  () => stationSet,
+);
+document
+  .querySelector("#json")!
+  .replaceChildren(
+    el("h2", "JSON"),
+    lineJson.details,
+    geometryJson.details,
+    lineStationsJson.details,
+    allStationsJson.details,
+  );
 
 function el<K extends keyof HTMLElementTagNameMap>(
   tag: K,
@@ -50,6 +101,16 @@ function table(headers: string[], rows: string[][]): HTMLTableElement {
 }
 
 function render(line: TransitLine) {
+  currentLine = line;
+  lineJson.title(
+    `TransitLine: ${line.id}, ${line.stops.length} stops, ${line.vehicles.length} vehicles (as received from the server)`,
+  );
+  lineJson.refresh();
+  lineStationsJson.title(
+    `Stations on this line: ${lineStations().length} TransitStations (from stations.json)`,
+  );
+  lineStationsJson.refresh();
+
   const title = el("h1");
   const swatch = el("span");
   swatch.className = "swatch";
@@ -71,7 +132,7 @@ function render(line: TransitLine) {
   }
 
   const stops = line.stops.map((stop) => {
-    const position = stationPositions.get(stop.station_id);
+    const position = stationsById.get(stop.station_id)?.location;
     return { stop, point: position ? toLocal(position) : undefined };
   });
 
