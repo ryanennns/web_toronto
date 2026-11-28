@@ -27,6 +27,7 @@ import {
 import { loadTrainFleet, type TrainFleet } from "./train-model.ts";
 import { ROCKET_CARS, carAnchor } from "./rocket-layout.ts";
 import { T1_CARS } from "./t1-layout.ts";
+import { FLEXITY_CARS } from "./flexity-layout.ts";
 import { doorOpening } from "./doors.ts";
 
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
@@ -99,7 +100,7 @@ window.addEventListener("resize", () => {
   routeMaterial.resolution.set(window.innerWidth, window.innerHeight);
 });
 
-const [rockets, t1s] = await Promise.all([
+const [rockets, t1s, flexities] = await Promise.all([
   loadTrainFleet(
     "Toronto Rocket",
     `${import.meta.env.BASE_URL}ttc_rocket.glb`,
@@ -112,12 +113,23 @@ const [rockets, t1s] = await Promise.all([
     T1_CARS,
     MAX_TRAINS,
   ),
+  loadTrainFleet(
+    "Flexity Freedom",
+    `${import.meta.env.BASE_URL}ttc_flexity_freedom.glb`,
+    FLEXITY_CARS,
+    MAX_TRAINS,
+  ),
 ]);
-const fleets = [rockets, t1s];
+const fleets = [rockets, t1s, flexities];
 scene.add(...fleets.map((f) => f.object));
-// Line 2 runs T1s; everything else runs Toronto Rockets.
+// Line 2 runs T1s, Line 5 Flexity Freedom LRVs; everything else runs
+// Toronto Rockets.
 const fleetFor = (line: TransitLine): TrainFleet =>
-  line.id === "ttc-line-2" ? t1s : rockets;
+  line.id === "ttc-line-2"
+    ? t1s
+    : line.id === "ttc-line-5"
+      ? flexities
+      : rockets;
 
 let state: State | undefined;
 let lastTickAt = performance.now();

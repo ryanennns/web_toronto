@@ -11,6 +11,7 @@
     "client:3d": "vite threejs_client",
     "export:rocket": "/Applications/Blender.app/Contents/MacOS/Blender -b ~/code/game/models/ttc_rocket/gpt-6.2-sol_multiprompt/ttc_rocket.blend --python scripts/export-train.py -- \"$PWD/threejs_client/public/ttc_rocket.glb\" \"TTC Toronto Rocket\"",
     "export:t1": "/Applications/Blender.app/Contents/MacOS/Blender -b ~/code/game/models/ttc_t1/gpt-6.2-sol_multiprompt/ttc_t1.blend --python scripts/export-train.py -- \"$PWD/threejs_client/public/ttc_t1.glb\" \"TTC T1\"",
+    "export:flexity": "/Applications/Blender.app/Contents/MacOS/Blender -b ~/code/game/models/ttc_flexity_freedom/gpt-6.2-sol_multiprompt/ttc_flexity_freedom.blend --python scripts/export-train.py -- \"$PWD/threejs_client/public/ttc_flexity_freedom.glb\" \"Flexity Freedom 6236\"",
     "dev": "node dev.ts",
     "test": "node --test \"**/*.test.ts\""
   },
