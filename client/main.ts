@@ -117,79 +117,111 @@ function renderChart(
   color: string,
   points: { label: string; x: number; y: number }[],
 ) {
-  const tickSpacing = 5000;
-  const farthest = Math.max(
-    ...points.flatMap(({ x, y }) => [Math.abs(x), Math.abs(y)]),
+  const xs = points.map((p) => p.x);
+  const ys = points.map((p) => p.y);
+  const span = Math.max(
+    Math.max(...xs) - Math.min(...xs),
+    Math.max(...ys) - Math.min(...ys),
   );
-  const extent = Math.ceil((farthest * 1.1) / tickSpacing) * tickSpacing;
-  const unit = extent / 100;
-  const line = { "vector-effect": "non-scaling-stroke" };
+  const margin = Math.max(span * 0.1, 300);
+  const left = Math.min(...xs) - margin;
+  const right = Math.max(...xs) + margin;
+  const top = -(Math.max(...ys) + margin);
+  const bottom = -(Math.min(...ys) - margin);
+  const size = Math.max(right - left, bottom - top);
+  const unit = size / 100;
+  const tickSpacing =
+    [500, 1000, 2000, 5000, 10000, 20000].find((s) => s >= size / 6) ?? 50000;
+  const clamp = (v: number, lo: number, hi: number) =>
+    Math.min(Math.max(v, lo), hi);
+  const xAxis = clamp(0, top, bottom);
+  const yAxis = clamp(0, left, right);
+  const xLabelsBelow = xAxis + unit * 6 < bottom;
+  const yLabelsRight = yAxis + unit * 9 < right;
+  const yNameRight = yAxis + unit * 15 < right;
+  const line = { "vector-effect": "non-scaling-stroke", stroke: "#999" };
+  const km = (t: number) => `${t / 1000} km`;
 
   const ticks = [];
-  for (let t = tickSpacing - extent; t < extent; t += tickSpacing) {
-    if (t === 0) continue;
-    const label = `${t / 1000} km`;
+  for (
+    let t = Math.ceil(left / tickSpacing) * tickSpacing;
+    t < right - unit * 4;
+    t += tickSpacing
+  ) {
+    if (t === 0 || t < left + unit * 4) continue;
     ticks.push(
       svg("line", {
         ...line,
         x1: t,
-        y1: -unit,
+        y1: xAxis - unit,
         x2: t,
-        y2: unit,
-        stroke: "#999",
-      }),
-      svg("line", {
-        ...line,
-        x1: -unit,
-        y1: -t,
-        x2: unit,
-        y2: -t,
-        stroke: "#999",
+        y2: xAxis + unit,
       }),
       svg(
         "text",
-        { x: t, y: unit * 5, "font-size": unit * 3, "text-anchor": "middle" },
-        label,
+        {
+          x: t,
+          y: xLabelsBelow ? xAxis + unit * 5 : xAxis - unit * 2,
+          "font-size": unit * 2.2,
+          "text-anchor": "middle",
+        },
+        km(t),
       ),
-      svg("text", { x: unit * 2, y: -t + unit, "font-size": unit * 3 }, label),
+    );
+  }
+  for (
+    let t = Math.ceil(-bottom / tickSpacing) * tickSpacing;
+    t < -top - unit * 4;
+    t += tickSpacing
+  ) {
+    if (t === 0 || t < -bottom + unit * 4) continue;
+    ticks.push(
+      svg("line", {
+        ...line,
+        x1: yAxis - unit,
+        y1: -t,
+        x2: yAxis + unit,
+        y2: -t,
+      }),
+      svg(
+        "text",
+        {
+          x: yLabelsRight ? yAxis + unit * 2 : yAxis - unit * 2,
+          y: -t + unit,
+          "font-size": unit * 2.2,
+          "text-anchor": yLabelsRight ? "start" : "end",
+        },
+        km(t),
+      ),
     );
   }
 
   chartEl.setAttribute(
     "viewBox",
-    `${-extent} ${-extent} ${extent * 2} ${extent * 2}`,
+    `${left} ${top} ${right - left} ${bottom - top}`,
   );
   chartEl.replaceChildren(
-    svg("line", {
-      ...line,
-      x1: -extent,
-      y1: 0,
-      x2: extent,
-      y2: 0,
-      stroke: "#999",
-    }),
-    svg("line", {
-      ...line,
-      x1: 0,
-      y1: -extent,
-      x2: 0,
-      y2: extent,
-      stroke: "#999",
-    }),
+    svg("line", { ...line, x1: left, y1: xAxis, x2: right, y2: xAxis }),
+    svg("line", { ...line, x1: yAxis, y1: top, x2: yAxis, y2: bottom }),
     ...ticks,
     svg(
       "text",
       {
-        x: extent - unit,
-        y: -unit * 2,
-        "font-size": unit * 3.5,
+        x: right - unit,
+        y: xLabelsBelow ? xAxis + unit * 5 : xAxis - unit * 2,
+        "font-size": unit * 2.6,
         "text-anchor": "end",
       },
       "x (east)",
     ),
     svg(
       "text",
-      { x: unit * 2, y: -extent + unit * 4, "font-size": unit * 3.5 },
+      {
+        x: yNameRight ? yAxis + unit * 2 : yAxis - unit * 2,
+        y: top + unit * 4,
+        "font-size": unit * 2.6,
+        "text-anchor": yNameRight ? "start" : "end",
+      },
       "y (north)",
     ),
     svg("polyline", {
@@ -204,10 +236,10 @@ function renderChart(
       const dot = svg("circle", {
         cx: x,
         cy: -y,
-        r: unit * 0.9,
+        r: unit * 0.7,
         fill: color,
         stroke: "#333",
-        "stroke-width": unit * 0.15,
+        "stroke-width": unit * 0.12,
       });
       dot.append(
         svg("title", {}, `${label}: x ${x.toFixed(1)} m, y ${y.toFixed(1)} m`),
