@@ -58,6 +58,9 @@ run(
       run("client", ["node_modules/vite/bin/vite.js", "client"], {
         PORT: port,
       });
+      run("3d", ["node_modules/vite/bin/vite.js", "threejs_client"], {
+        PORT: port,
+      });
     }
   },
 );

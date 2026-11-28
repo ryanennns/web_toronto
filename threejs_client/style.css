@@ -1,0 +1,42 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  font:
+    14px/1.4 system-ui,
+    sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+.hud {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  max-width: 360px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: rgb(255 255 255 / 0.85);
+  box-shadow: 0 1px 4px rgb(0 0 0 / 0.2);
+}
+
+.hud p {
+  margin: 0 0 6px;
+}
+
+.hud .hint {
+  margin: 6px 0 0;
+  color: #666;
+  font-size: 12px;
+}
+
+#status.ok {
+  color: #2e7d32;
+}
+
+#status.error {
+  color: #c62828;
+}

@@ -3,6 +3,8 @@ import assert from "node:assert/strict";
 import { loadState } from "../server/state.ts";
 import { createVehicleControl } from "../server/vehicle-control.ts";
 import {
+  offsetLineGeometry,
+  offsetPath,
   pathLength,
   pointAlong,
   vehiclePath,
@@ -93,6 +95,62 @@ test("vehicles stay on the track while the controller moves them", () => {
       assert.ok(offTrack < 1e-6, `${vehicle.id} is ${offTrack} m off track`);
       assert.ok(Math.abs(Math.hypot(heading.x, heading.y) - 1) < 1e-9);
     }
+  }
+});
+
+test("offsetPath shifts to the right of travel for positive distances, left for negative", () => {
+  const straight: Vector3D[] = [
+    { x: 0, y: 0, z: 3 },
+    { x: 100, y: 0, z: 3 },
+  ];
+  assert.deepEqual(offsetPath(straight, 2), [
+    { x: 0, y: -2, z: 3 },
+    { x: 100, y: -2, z: 3 },
+  ]);
+  assert.deepEqual(offsetPath(straight, -2), [
+    { x: 0, y: 2, z: 3 },
+    { x: 100, y: 2, z: 3 },
+  ]);
+});
+
+test("offsetPath mitres corners so the copy stays parallel to every piece", () => {
+  const shifted = offsetPath(corner, 2);
+  assert.ok(near(shifted[0], { x: 0, y: -2, z: 0 }));
+  assert.ok(near(shifted[1], { x: 102, y: -2, z: 0 }));
+  assert.ok(near(shifted[2], { x: 102, y: 50, z: 0 }));
+});
+
+test("offsetPath ignores repeated points", () => {
+  const repeated = [corner[0], corner[1], { ...corner[1] }, corner[2]];
+  const shifted = offsetPath(repeated, 2);
+  assert.ok(near(shifted[1], { x: 102, y: -2, z: 0 }));
+  assert.ok(near(shifted[2], { x: 102, y: -2, z: 0 }));
+});
+
+test("the two Line 1 tracks are parallel to the centreline and keep their segments joined", () => {
+  for (const side of [2, -2]) {
+    const track = offsetLineGeometry(geometry, side);
+    assert.equal(track.segments.length, geometry.segments.length);
+    track.segments.forEach((segment, i) => {
+      const centre = geometry.segments[i];
+      assert.equal(segment.stop_a_id, centre.stop_a_id);
+      assert.equal(segment.stop_b_id, centre.stop_b_id);
+      assert.equal(segment.path.length, centre.path.length);
+      segment.path.slice(1).forEach((b, j) => {
+        const a = segment.path[j];
+        const ca = centre.path[j];
+        const cb = centre.path[j + 1];
+        const length = Math.hypot(cb.x - ca.x, cb.y - ca.y);
+        const signedGap = (p: Vector3D) =>
+          ((p.x - ca.x) * (cb.y - ca.y) - (p.y - ca.y) * (cb.x - ca.x)) /
+          length;
+        const where = `${centre.stop_a_id} -> ${centre.stop_b_id} piece ${j}`;
+        assert.ok(Math.abs(signedGap(a) - side) < 1e-6, where);
+        assert.ok(Math.abs(signedGap(b) - side) < 1e-6, where);
+      });
+      const next = track.segments[i + 1];
+      if (next) assert.ok(near(segment.path.at(-1)!, next.path[0]));
+    });
   }
 });
 

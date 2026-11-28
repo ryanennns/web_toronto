@@ -8,13 +8,17 @@
   "scripts": {
     "start": "node server/server.ts",
     "client": "vite client",
+    "client:3d": "vite threejs_client",
+    "export:rocket": "/Applications/Blender.app/Contents/MacOS/Blender -b ~/code/game/models/ttc_rocket/gpt-6.2-sol_multiprompt/ttc_rocket.blend --python scripts/export-ttc-rocket.py -- \"$PWD/threejs_client/public/ttc_rocket.glb\"",
     "dev": "node dev.ts",
     "test": "node --test \"**/*.test.ts\""
   },
   "dependencies": {
+    "three": "^0.187.0",
     "ws": "^8.23.1"
   },
   "devDependencies": {
+    "@types/three": "^0.187.0",
     "@types/ws": "^8.18.2",
     "prettier": "3.10.1",
     "vite": "^8.4.0"
