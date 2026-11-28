@@ -9,5 +9,10 @@ export const ROCKET_CARS = [
 
 export const ROCKET_JOINTS = [-46.38, -23.19, 0, 23.19, 46.38] as const;
 
-export const carAnchor = (car: (typeof ROCKET_CARS)[number]) =>
+export interface CarLayout {
+  name: string;
+  trucks: readonly [number, number];
+}
+
+export const carAnchor = (car: CarLayout) =>
   (car.trucks[0] + car.trucks[1]) / 2;

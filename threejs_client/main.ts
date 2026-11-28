@@ -24,17 +24,20 @@ import {
   type CarPose,
   type LineTrack,
 } from "../common/geometry.ts";
-import { loadTrainFleet } from "./train-model.ts";
+import { loadTrainFleet, type TrainFleet } from "./train-model.ts";
 import { ROCKET_CARS, carAnchor } from "./rocket-layout.ts";
+import { T1_CARS } from "./t1-layout.ts";
 import { doorOpening } from "./doors.ts";
 
-const lineId = "ttc-line-1";
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
 const MAX_TRAINS = 256;
 const TRACK_SPACING = 4.5;
 const PLATFORM_GAP = 1.6;
 const PLATFORM_WIDTH = 4;
 const PLATFORM_HEIGHT = 1.11;
+// Each line sits one level below the one before it, in server order, so
+// Line 2 runs under Line 1 where they cross (as at Bloor-Yonge).
+const LEVEL_DEPTH = 12;
 
 const toScene = (p: Vector3D, lift = 0) =>
   new THREE.Vector3(p.x, p.z + lift, -p.y);
@@ -85,12 +88,8 @@ controls.maxDistance = 80_000;
 
 const routeMaterial = new LineMaterial({ color: 0x000000, linewidth: 2 });
 routeMaterial.resolution.set(window.innerWidth, window.innerHeight);
-const platformMaterial = new THREE.MeshLambertMaterial({
-  color: "#f5c400",
-  side: THREE.DoubleSide,
-});
 const route = new THREE.Group();
-route.name = "Line 1 tracks";
+route.name = "Tracks";
 scene.add(route);
 
 window.addEventListener("resize", () => {
@@ -100,20 +99,48 @@ window.addEventListener("resize", () => {
   routeMaterial.resolution.set(window.innerWidth, window.innerHeight);
 });
 
-const fleet = await loadTrainFleet(
-  `${import.meta.env.BASE_URL}ttc_rocket.glb`,
-  MAX_TRAINS,
-);
-scene.add(fleet.object);
+const [rockets, t1s] = await Promise.all([
+  loadTrainFleet(
+    "Toronto Rocket",
+    `${import.meta.env.BASE_URL}ttc_rocket.glb`,
+    ROCKET_CARS,
+    MAX_TRAINS,
+  ),
+  loadTrainFleet(
+    "T1",
+    `${import.meta.env.BASE_URL}ttc_t1.glb`,
+    T1_CARS,
+    MAX_TRAINS,
+  ),
+]);
+const fleets = [rockets, t1s];
+scene.add(...fleets.map((f) => f.object));
+// Line 2 runs T1s; everything else runs Toronto Rockets.
+const fleetFor = (line: TransitLine): TrainFleet =>
+  line.id === "ttc-line-2" ? t1s : rockets;
 
 let state: State | undefined;
-let line: TransitLine | undefined;
-let geometry: TransitLineGeometry | undefined;
 let lastTickAt = performance.now();
 let connected = false;
 let received = 0;
 
-let tracks: { inStopOrder: LineTrack; reverse: LineTrack } | undefined;
+interface LineView {
+  geometry: TransitLineGeometry;
+  level: number;
+  tracks: { inStopOrder: LineTrack; reverse: LineTrack };
+}
+const views = new Map<string, LineView>();
+
+const lowered = (
+  geometry: TransitLineGeometry,
+  level: number,
+): TransitLineGeometry => ({
+  ...geometry,
+  segments: geometry.segments.map((segment) => ({
+    ...segment,
+    path: segment.path.map((p) => ({ ...p, z: p.z + level })),
+  })),
+});
 
 function trackLine({ track }: LineTrack): Line2 {
   const points = track.points.flatMap((p) => toScene(p, 0.3).toArray());
@@ -124,31 +151,52 @@ function trackLine({ track }: LineTrack): Line2 {
   return line;
 }
 
-function buildRoute() {
+function buildRoutes() {
   for (const child of [...route.children]) {
     route.remove(child);
-    (child as Line2).geometry.dispose();
+    child.traverse((node) => {
+      if (!(node instanceof THREE.Mesh)) return;
+      node.geometry.dispose();
+      // Line2 is a Mesh too, but its material is the shared routeMaterial.
+      if (node.material !== routeMaterial) node.material.dispose();
+    });
   }
-  if (!geometry) {
-    tracks = undefined;
-    return;
-  }
-  const smooth = smoothLineGeometry(geometry);
-  tracks = {
-    inStopOrder: createLineTrack(offsetLineGeometry(smooth, TRACK_SPACING / 2)),
-    reverse: createLineTrack(offsetLineGeometry(smooth, -TRACK_SPACING / 2)),
-  };
-  route.add(
-    trackLine(tracks.inStopOrder),
-    trackLine(tracks.reverse),
-    platforms([
-      { side: 1, lineTrack: tracks.inStopOrder },
-      { side: -1, lineTrack: tracks.reverse },
-    ]),
-  );
+  views.clear();
+  if (!state) return;
+  state.transitLines.forEach((line, i) => {
+    const geometry = state!.transitLineGeometries.find(
+      (g) => g.line_id === line.id,
+    );
+    if (!geometry) return;
+    const level = -i * LEVEL_DEPTH;
+    const smooth = smoothLineGeometry(lowered(geometry, level));
+    const tracks = {
+      inStopOrder: createLineTrack(
+        offsetLineGeometry(smooth, TRACK_SPACING / 2),
+      ),
+      reverse: createLineTrack(offsetLineGeometry(smooth, -TRACK_SPACING / 2)),
+    };
+    views.set(line.id, { geometry, level, tracks });
+    const group = new THREE.Group();
+    group.name = `${line.name} tracks`;
+    group.add(
+      trackLine(tracks.inStopOrder),
+      trackLine(tracks.reverse),
+      platforms(line, [
+        { side: 1, lineTrack: tracks.inStopOrder },
+        { side: -1, lineTrack: tracks.reverse },
+      ]),
+    );
+    route.add(group);
+  });
+  const lowest = Math.min(0, ...[...views.values()].map((v) => v.level));
+  ground.position.y = lowest - 0.05;
 }
 
-function platforms(sides: Array<{ side: 1 | -1; lineTrack: LineTrack }>) {
+function platforms(
+  line: TransitLine,
+  sides: Array<{ side: 1 | -1; lineTrack: LineTrack }>,
+) {
   const positions: number[] = [];
   const quad = (
     a: THREE.Vector3,
@@ -169,7 +217,7 @@ function platforms(sides: Array<{ side: 1 | -1; lineTrack: LineTrack }>) {
       const edges = platformEdges(
         lineTrack.track,
         station,
-        fleet.length,
+        fleetFor(line).length,
         side * PLATFORM_GAP,
         side * (PLATFORM_GAP + PLATFORM_WIDTH),
       ).map(({ inner, outer }) => ({
@@ -195,8 +243,14 @@ function platforms(sides: Array<{ side: 1 | -1; lineTrack: LineTrack }>) {
     new THREE.Float32BufferAttribute(positions, 3),
   );
   geometry.computeVertexNormals();
-  const mesh = new THREE.Mesh(geometry, platformMaterial);
-  mesh.name = "Line 1 platforms";
+  const mesh = new THREE.Mesh(
+    geometry,
+    new THREE.MeshLambertMaterial({
+      color: line.color,
+      side: THREE.DoubleSide,
+    }),
+  );
+  mesh.name = `${line.name} platforms`;
   return mesh;
 }
 
@@ -215,9 +269,7 @@ function frameRoute() {
 
 function receiveState(next: State) {
   state = next;
-  line = state.transitLines.find((l) => l.id === lineId);
-  geometry = state.transitLineGeometries.find((g) => g.line_id === lineId);
-  buildRoute();
+  buildRoutes();
   syncFollowOptions();
   if (followSelect.value === "") frameRoute();
   else snapToFollowed = true;
@@ -227,13 +279,19 @@ const shortId = (vehicle: TransitVehicle) =>
   vehicle.id.split(":").at(-1) ?? vehicle.id;
 
 function syncFollowOptions() {
-  const ids = line?.vehicles.map((v) => v.id) ?? [];
+  const lines = state?.transitLines ?? [];
+  const ids = lines.flatMap((l) => l.vehicles.map((v) => v.id));
   const current = [...followSelect.options].slice(1).map((o) => o.value);
   if (current.join() === ids.join()) return;
   const selected = followSelect.value;
   followSelect.replaceChildren(
-    new Option("Overview (whole line)", ""),
-    ...(line?.vehicles ?? []).map((v) => new Option(shortId(v), v.id)),
+    new Option("Overview (all lines)", ""),
+    ...lines.map((l) => {
+      const group = document.createElement("optgroup");
+      group.label = l.name;
+      group.append(...l.vehicles.map((v) => new Option(shortId(v), v.id)));
+      return group;
+    }),
   );
   followSelect.value = ids.includes(selected) ? selected : (ids[0] ?? "");
 }
@@ -251,7 +309,6 @@ function connect() {
     received++;
     if (!state) return;
     state.transitLines = message.transitLines;
-    line = state.transitLines.find((l) => l.id === lineId);
     syncFollowOptions();
   });
   socket.addEventListener("close", () => {
@@ -262,7 +319,7 @@ function connect() {
 
 setInterval(() => {
   statusEl.textContent = connected
-    ? `Connected · ${received} ticks/s · ${line?.vehicles.length ?? 0} trains`
+    ? `Connected · ${received} ticks/s · ${state?.transitLines.map((l) => `Line ${l.short_name}: ${l.vehicles.length}`).join(", ") ?? 0} trains`
     : `Disconnected from ${url}, retrying…`;
   statusEl.className = connected ? "ok" : "error";
   received = 0;
@@ -275,6 +332,7 @@ const up = new THREE.Vector3(0, 1, 0);
 const unitScale = new THREE.Vector3(1, 1, 1);
 
 interface Placed {
+  fleet: TrainFleet;
   position: THREE.Vector3;
   yaw: number;
   poses: CarPose[];
@@ -284,8 +342,14 @@ interface Placed {
 const yawOf = (heading: { x: number; y: number }) =>
   Math.atan2(heading.y, heading.x);
 
-function place(vehicle: TransitVehicle, sinceTick: number): Placed | undefined {
-  if (!geometry || !tracks) return undefined;
+function place(
+  line: TransitLine,
+  vehicle: TransitVehicle,
+  sinceTick: number,
+): Placed | undefined {
+  const view = views.get(line.id);
+  if (!view) return undefined;
+  const { geometry, tracks } = view;
   const forward = vehicleTrackPosition(geometry, tracks.inStopOrder, vehicle);
   if (!forward) return undefined;
   const lineTrack =
@@ -299,8 +363,10 @@ function place(vehicle: TransitVehicle, sinceTick: number): Placed | undefined {
     ? Math.min(vehicle.velocity * sinceTick, at.remaining)
     : 0;
   const centre = at.distance + at.direction * ahead;
-  const poses = articulate(lineTrack.track, centre, at.direction, ROCKET_CARS);
+  const fleet = fleetFor(line);
+  const poses = articulate(lineTrack.track, centre, at.direction, fleet.cars);
   return {
+    fleet,
     position: toScene(trackPoint(lineTrack.track, centre)),
     yaw: yawOf(poses[Math.floor(poses.length / 2)].heading),
     poses,
@@ -308,16 +374,16 @@ function place(vehicle: TransitVehicle, sinceTick: number): Placed | undefined {
       vehicle.stop_time_remaining > 0
         ? Math.max(0, vehicle.stop_time_remaining - sinceTick)
         : 0,
-      line?.vehicle_spec.stop_time ?? 0,
+      line.vehicle_spec.stop_time,
     ),
   };
 }
 
-function setCarMatrices(train: number, poses: CarPose[]) {
+function setCarMatrices(fleet: TrainFleet, train: number, poses: CarPose[]) {
   poses.forEach((pose, car) => {
     rotation.setFromAxisAngle(up, yawOf(pose.heading));
     matrix.compose(toScene(pose.point), rotation, unitScale);
-    anchorOffset.makeTranslation(-carAnchor(ROCKET_CARS[car]), 0, 0);
+    anchorOffset.makeTranslation(-carAnchor(fleet.cars[car]), 0, 0);
     matrix.multiply(anchorOffset);
     fleet.setCarMatrix(train, car, matrix);
   });
@@ -330,7 +396,7 @@ followSelect.addEventListener("change", () => {
   if (followSelect.value === "") frameRoute();
 });
 
-function describe(vehicle: TransitVehicle, doors: number) {
+function describe(line: TransitLine, vehicle: TransitVehicle, doors: number) {
   const where =
     vehicle.stop_time_remaining > 0
       ? `stopped at ${vehicle.current_station}, leaving in ${vehicle.stop_time_remaining.toFixed(0)} s`
@@ -341,29 +407,35 @@ function describe(vehicle: TransitVehicle, doors: number) {
       : doors > 0
         ? `doors ${(doors * 100).toFixed(0)}% open`
         : "doors closed";
-  return `${shortId(vehicle)} ${vehicle.direction} · ${where} · ${(vehicle.velocity * 3.6).toFixed(0)} km/h · ${doorState}`;
+  return `Line ${line.short_name} ${shortId(vehicle)} ${vehicle.direction} · ${where} · ${(vehicle.velocity * 3.6).toFixed(0)} km/h · ${doorState}`;
 }
 
 function updateTrains() {
-  const vehicles = line?.vehicles ?? [];
   const sinceTick = Math.min(
     (performance.now() - lastTickAt) / 1000,
     2 / TICKS_PER_SECOND,
   );
-  let count = 0;
+  const counts = new Map(fleets.map((f) => [f, 0]));
   let followed: Placed | undefined;
-  for (const vehicle of vehicles) {
-    const placed = place(vehicle, sinceTick);
-    if (!placed) continue;
-    fleet.setDoors(count, placed.doors, 0);
-    setCarMatrices(count++, placed.poses);
-    if (vehicle.id === followSelect.value) {
-      followed = placed;
-      infoEl.textContent = describe(vehicle, placed.doors);
+  for (const line of state?.transitLines ?? []) {
+    for (const vehicle of line.vehicles) {
+      const placed = place(line, vehicle, sinceTick);
+      if (!placed) continue;
+      const train = counts.get(placed.fleet)!;
+      if (train >= MAX_TRAINS) continue;
+      counts.set(placed.fleet, train + 1);
+      placed.fleet.setDoors(train, placed.doors, 0);
+      setCarMatrices(placed.fleet, train, placed.poses);
+      if (vehicle.id === followSelect.value) {
+        followed = placed;
+        infoEl.textContent = describe(line, vehicle, placed.doors);
+      }
     }
   }
-  fleet.setCount(count);
-  fleet.commit();
+  for (const [fleet, count] of counts) {
+    fleet.setCount(count);
+    fleet.commit();
+  }
 
   if (!followed) {
     if (followSelect.value === "") infoEl.textContent = "";
@@ -379,7 +451,7 @@ function updateTrains() {
     );
     camera.position
       .copy(followed.position)
-      .addScaledVector(behind, fleet.length * 0.9)
+      .addScaledVector(behind, followed.fleet.length * 0.9)
       .add(new THREE.Vector3(0, 45, 0))
       .addScaledVector(new THREE.Vector3(behind.z, 0, -behind.x), 60);
   } else {
@@ -402,6 +474,6 @@ Object.assign(window, {
   scene,
   camera,
   controls,
-  fleet,
-  debug: () => ({ state, line, tracks, place }),
+  fleets,
+  debug: () => ({ state, views, place }),
 });

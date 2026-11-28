@@ -2,11 +2,13 @@ import sys
 
 import bpy
 
-output = sys.argv[sys.argv.index("--") + 1]
+# usage: blender -b <train.blend> --python scripts/export-train.py -- <out.glb> <collection>
+# e.g. the collection "TTC Toronto Rocket" or "TTC T1".
+output, collection = sys.argv[sys.argv.index("--") + 1 :][:2]
 scene = bpy.context.scene
 scene.frame_set(1)
 
-asset = bpy.data.collections["TTC Toronto Rocket"]
+asset = bpy.data.collections[collection]
 keep = set(asset.all_objects)
 
 armature = next(obj for obj in keep if obj.type == "ARMATURE")
@@ -49,10 +51,12 @@ def stamp(obj):
 door_controls = [
     obj for obj in keep if obj.type == "EMPTY" and obj.name.endswith("Door Control")
 ]
+# The Rocket keeps its panels in "<car> Sliding doors", the T1 in "<car> Doors".
 door_panels = [
     obj
     for obj in keep
-    if obj.type == "MESH" and obj.users_collection[0].name.endswith("Sliding doors")
+    if obj.type == "MESH"
+    and obj.users_collection[0].name.endswith(("Sliding doors", " Doors"))
 ]
 
 
@@ -88,17 +92,26 @@ print(
 )
 
 
+# Which side of the train each panel is on, from where it actually is: half
+# the T1's cars are turned around, so their "+" doors are on the -Y side.
+door_side = {
+    name: 1.0 if position.y > 0.5 else -1.0 if position.y < -0.5 else 0.0
+    for name, position in closed.items()
+}
+for name, side in door_side.items():
+    if not side:
+        raise RuntimeError(f"{name} is on neither side")
+    if (" +Y " in name and side < 0) or (" -Y " in name and side > 0):
+        raise RuntimeError(f"{name} is on the other side from its name")
+
+
 def stamp_door(obj):
     mesh = obj.data
     if "_DOOR" in mesh.attributes:
         mesh.attributes.remove(mesh.attributes["_DOOR"])
     values = mesh.attributes.new("_DOOR", "FLOAT_VECTOR", "POINT").data
     travel = door_travel.get(obj.name)
-    side = 0.0
-    if travel is not None:
-        side = 1.0 if " +Y " in obj.name else -1.0 if " -Y " in obj.name else 0.0
-        if not side:
-            raise RuntimeError(f"{obj.name} is on neither side")
+    side = door_side.get(obj.name, 0.0)
     for value in values:
         value.vector = (travel.x if travel else 0.0, side, 0.0)
 
