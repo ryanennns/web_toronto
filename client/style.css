@@ -4,6 +4,28 @@ body {
   color: #222;
 }
 
+.layout {
+  display: grid;
+  grid-template-columns: auto minmax(320px, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+aside {
+  position: sticky;
+  top: 2rem;
+}
+
+#chart {
+  width: 100%;
+  max-height: calc(100vh - 4rem);
+  aspect-ratio: 1;
+}
+
+#chart text {
+  fill: #666;
+}
+
 #status {
   font-size: 0.9rem;
   color: #666;

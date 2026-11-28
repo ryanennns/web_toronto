@@ -7,8 +7,15 @@
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <p id="status">Connecting…</p>
-    <main id="state">Waiting for state…</main>
+    <div class="layout">
+      <div>
+        <p id="status">Connecting…</p>
+        <main id="state">Waiting for state…</main>
+      </div>
+      <aside>
+        <svg id="chart" role="img" aria-label="Stations, top down"></svg>
+      </aside>
+    </div>
     <script type="module" src="./main.ts"></script>
   </body>
 </html>
