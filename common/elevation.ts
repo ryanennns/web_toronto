@@ -3,8 +3,8 @@
 // The lidar terrain is bare earth: bridges are taken out, so a street that
 // crosses the Don on a bridge drops to the river in it, and a cut for a rail
 // corridor shows as a ditch across the road. A streetcar's elevation is the
-// ground's with such dips bridged, small bumps shaved off, and the grade
-// eased, all along the route.
+// ground's with such dips bridged and the grade eased, all along the route,
+// and never below the ground: a street runs on it, not under it.
 
 import type { Vector3D } from "./types.ts";
 
@@ -13,17 +13,18 @@ export interface ProfileOptions {
   spacing: number;
   // Dips narrower than this are bridged: a morphological closing.
   bridge: number;
-  // Bumps narrower than this are cut: an opening, after the bridging.
-  bump: number;
-  // Then a moving average this wide, twice over (a triangular window).
+  // Then a moving average this wide, twice over (a triangular window),
+  // lifted back to the bridged ground wherever it dips under it (over a
+  // crest), `passes` times.
   smooth: number;
+  passes: number;
 }
 
 export const DEFAULT_PROFILE: ProfileOptions = {
   spacing: 10,
   bridge: 300,
-  bump: 60,
   smooth: 100,
+  passes: 4,
 };
 
 // The running max (or min) over a window of `half` samples either side.
@@ -57,7 +58,7 @@ export function railProfile(
   // Run on past each end, mirrored through the end point so a slope carries
   // on straight; the windows, cut short there, would lift (or sink) a
   // terminus on a slope.
-  const pad = half(options.bridge) + half(options.bump) + 2 * half(options.smooth);
+  const pad = 2 * half(options.bridge) + 2 * options.passes * half(options.smooth);
   const n = heights.length;
   if (!n) return [];
   const at = (i: number) => heights[Math.min(n - 1, Math.max(0, i))];
@@ -66,9 +67,13 @@ export function railProfile(
     ...heights,
     ...Array.from({ length: pad }, (_, k) => 2 * heights[n - 1] - at(n - 2 - k)),
   ];
+  // A closing is never below what it closes, so neither is the result.
   const bridged = sweep(sweep(padded, half(options.bridge), max), half(options.bridge), min);
-  const shaved = sweep(sweep(bridged, half(options.bump), min), half(options.bump), max);
-  const smoothed = average(average(shaved, half(options.smooth)), half(options.smooth));
+  let smoothed = bridged;
+  for (let pass = 0; pass < options.passes; pass++)
+    smoothed = average(average(smoothed, half(options.smooth)), half(options.smooth)).map(
+      (h, i) => Math.max(h, bridged[i]),
+    );
   return smoothed.slice(pad, pad + heights.length);
 }
 

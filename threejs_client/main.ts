@@ -47,10 +47,13 @@ const STREETCAR_PLATFORM_HEIGHT = 0.3;
 // from a lake level a level above Line 1.
 const LEVEL_DEPTH = 12;
 const STREETCAR_LEVEL = LEVEL_DEPTH;
-// The terrain cover's lake level. The cover rises from it with the same
-// ground and relief as the streetcars, so it stays this far above them.
-const TERRAIN_CLEARANCE = 8;
-const TERRAIN_FLOAT = STREETCAR_LEVEL + TERRAIN_CLEARANCE;
+// The terrain cover is the ground the streetcars stand on: it rises from the
+// same lake level with the same relief. Its mesh only approximates the
+// ground, coming within 0.3 m of a street's track at relief 1 (and the
+// tracks are smoothed again here), so it's sunk a little under, in
+// proportion, or the cars would sink into it.
+const terrainSink = (relief: number) => 0.2 + 0.65 * relief;
+const terrainFloat = (relief: number) => STREETCAR_LEVEL - terrainSink(relief);
 
 const toScene = (p: Vector3D, lift = 0) =>
   new THREE.Vector3(p.x, p.z + lift, -p.y);
@@ -116,9 +119,11 @@ let terrain: TerrainCover | undefined;
 function syncTerrain() {
   if (!terrain) return;
   terrain.setOpacity(terrainShow.checked ? Number(terrainOpacity.value) : 0);
-  terrain.setRelief(Number(terrainRelief.value));
-  terrainReliefValue.textContent = `${Number(terrainRelief.value).toFixed(1)}×`;
-  terrainStatus.textContent = `lake +${TERRAIN_FLOAT} m, ground to +${Math.round(TERRAIN_FLOAT + terrain.range * Number(terrainRelief.value))} m`;
+  const relief = Number(terrainRelief.value);
+  terrain.setRelief(relief);
+  terrain.setFloat(terrainFloat(relief));
+  terrainReliefValue.textContent = `${relief.toFixed(1)}×`;
+  terrainStatus.textContent = `lake +${STREETCAR_LEVEL} m, ground to +${Math.round(STREETCAR_LEVEL + terrain.range * relief)} m`;
 }
 for (const input of [terrainShow, terrainOpacity, terrainRelief])
   input.addEventListener("input", syncTerrain);
@@ -129,7 +134,6 @@ terrainRelief.addEventListener("change", () => buildRoutes());
 loadTerrain(import.meta.env.BASE_URL, renderer).then(
   (cover) => {
     terrain = cover;
-    cover.setFloat(TERRAIN_FLOAT);
     scene.add(cover.object);
     document.querySelector("#terrain-attribution")!.textContent = cover.attribution;
     terrainControls.disabled = false;

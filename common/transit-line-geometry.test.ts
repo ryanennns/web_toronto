@@ -105,8 +105,9 @@ for (const { dir, minTrack, maxTrack } of [
       const sorted = offGround.map(Math.abs).sort((a, b) => a - b);
       const median = sorted[Math.floor(sorted.length / 2)];
       assert.ok(median < 1, `median ${median.toFixed(2)} m off the ground`);
-      // Above the ground over a bridged valley, never far below it.
-      assert.ok(Math.min(...offGround) > -4, `${Math.min(...offGround).toFixed(1)} m under the ground`);
+      // Above the ground over a bridged valley, and never below it, but for
+      // a few centimetres where a point falls between two profile samples.
+      assert.ok(Math.min(...offGround) > -0.5, `${Math.min(...offGround).toFixed(2)} m under the ground`);
       assert.ok(Math.max(...offGround) < 15, `${Math.max(...offGround).toFixed(1)} m over the ground`);
       assert.ok(steepest < 0.07, `a ${(steepest * 100).toFixed(1)}% grade`);
     });

@@ -31,13 +31,15 @@ test("follows a valley wider than the bridge width down and up", () => {
   near(rail[0], 90, 0.01);
 });
 
-test("cuts narrow bumps but keeps hills", () => {
+test("never runs below the ground, over crests and bumps", () => {
+  // A sharp hill, and a narrow bump (a terrain cell catching an embankment).
   const ground = profile(3, (s) =>
-    Math.abs(s - 700) < 20 ? 95 : 80 + Math.max(0, 20 - Math.abs(s - 2000) / 25),
+    Math.abs(s - 700) < 20 ? 85 : 80 + Math.max(0, 20 - Math.abs(s - 2000) / 25),
   );
   const rail = railProfile(ground);
-  near(rail[70], 80, 0.01);
-  near(rail[200], 100, 3); // the hill's peak, eased a little by the smoothing
+  rail.forEach((h, i) => assert.ok(h >= ground[i] - 1e-9, `${h} under ${ground[i]} at ${i * 10} m`));
+  near(rail[200], 100, 1e-9);
+  near(rail[30], 80, 0.01);
 });
 
 test("eases a step into a gentle grade", () => {
