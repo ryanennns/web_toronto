@@ -306,7 +306,7 @@ function routeThroughNetwork(path: string): number[] {
   // Viterbi: the cheapest choice of candidates, stop by stop, where a leg
   // costs its route plus SNAP_WEIGHT per metre its snaps are from the poles.
   // Legs to or from a stop reached by road follow the roads.
-  const SNAP_WEIGHT = 10;
+  const SNAP_WEIGHT = 20;
   type Step = { total: number; from: number; path: number[] };
   let best: Step[] = candidates[0].map((c) => ({
     total: SNAP_WEIGHT * c.gap,
