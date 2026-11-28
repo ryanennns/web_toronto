@@ -6,14 +6,14 @@ import { loadState, validateState, type State } from "./state.ts";
 const state = loadState();
 const copy = (): State => structuredClone(state);
 
-test("state holds Lines 1 and 2, their geometry and every station", () => {
+test("state holds Lines 1, 2 and 5, their geometry and every station", () => {
   assert.deepEqual(
     state.transitLines.map((line) => line.id),
-    ["ttc-line-1", "ttc-line-2"],
+    ["ttc-line-1", "ttc-line-2", "ttc-line-5"],
   );
   assert.deepEqual(
     state.transitLineGeometries.map((geometry) => geometry.line_id),
-    ["ttc-line-1", "ttc-line-2"],
+    ["ttc-line-1", "ttc-line-2", "ttc-line-5"],
   );
   assert.equal(state.transitStations.length, 5342);
 });
@@ -25,6 +25,15 @@ test("Line 2 runs westbound to Kipling and eastbound to Kennedy", () => {
   const directions = line2.vehicles.map((vehicle) => vehicle.direction);
   assert.equal(directions.filter((d) => d === "westbound").length, 22);
   assert.equal(directions.filter((d) => d === "eastbound").length, 23);
+});
+
+test("Line 5 runs westbound to Mount Dennis and eastbound to Kennedy", () => {
+  const line5 = state.transitLines[2];
+  assert.equal(line5.stops[0].station_id, "ttc-station-kennedy");
+  assert.equal(line5.stops.at(-1)!.station_id, "ttc-station-mount-dennis");
+  const directions = line5.vehicles.map((vehicle) => vehicle.direction);
+  assert.equal(directions.filter((d) => d === "westbound").length, 14);
+  assert.equal(directions.filter((d) => d === "eastbound").length, 14);
 });
 
 test("stations hold only an id, a name and an approximate location", () => {
@@ -66,7 +75,7 @@ test("rejects geometry that does not end at its stops' points", () => {
 
 test("every vehicle starts at rest", () => {
   const vehicles = state.transitLines.flatMap((line) => line.vehicles);
-  assert.equal(vehicles.length, 65 + 45);
+  assert.equal(vehicles.length, 65 + 45 + 28);
   for (const vehicle of vehicles) assert.equal(vehicle.velocity, 0);
 });
 
@@ -79,7 +88,9 @@ test("rejects a vehicle without a velocity", () => {
   );
 });
 
-test("Line 1 and Line 2 vehicles share a spec", () => {
+// Line 5's spec is a placeholder copy of Line 1's until there are real
+// LRT figures.
+test("Lines 1, 2 and 5 vehicles share a spec", () => {
   for (const line of state.transitLines) {
     assert.deepEqual(line.vehicle_spec, {
       max_speed: 20,
