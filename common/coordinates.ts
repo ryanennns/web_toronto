@@ -3,8 +3,8 @@ import type { TransitStation, Vector3D } from "./types.ts";
 type GeographicLocation = TransitStation["location"];
 
 export const ORIGIN: GeographicLocation = {
-  latitude: 43.652654,
-  longitude: -79.382143,
+  latitude: 43.645612,
+  longitude: -79.380217,
 };
 
 const A = 6378137;

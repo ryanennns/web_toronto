@@ -22,24 +22,18 @@ function ecef({ latitude, longitude }: TransitStation["location"]) {
   ];
 }
 
-test("Old City Hall is the origin", () => {
-  assert.deepEqual(ORIGIN, { latitude: 43.652654, longitude: -79.382143 });
-  const origin = toLocal(ORIGIN);
-  assert.ok(Math.abs(origin.x) < 1e-9 && Math.abs(origin.y) < 1e-9);
-  assert.equal(origin.z, 0);
-});
-
-test("Union Station is about 780 m south and 150 m east of Old City Hall", () => {
-  const union = toLocal(station("ttc-station-union").location);
-  assert.ok(union.y > -800 && union.y < -760, `y ${union.y}`);
-  assert.ok(union.x > 140 && union.x < 170, `x ${union.x}`);
+test("Union Station is the origin", () => {
+  assert.deepEqual(station("ttc-station-union").location, ORIGIN);
+  const union = toLocal(ORIGIN);
+  assert.ok(Math.abs(union.x) < 1e-9 && Math.abs(union.y) < 1e-9);
+  assert.equal(union.z, 0);
 });
 
 test("x points east, y points north", () => {
   const finch = toLocal(station("ttc-station-finch").location);
   const kennedy = toLocal(station("ttc-station-kennedy").location);
   const kipling = toLocal(station("ttc-station-kipling").location);
-  assert.ok(finch.y > 14000 && Math.abs(finch.x) < 3000);
+  assert.ok(finch.y > 15000 && Math.abs(finch.x) < 3000);
   assert.ok(kennedy.x > 9000);
   assert.ok(kipling.x < -12000);
 });
