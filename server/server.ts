@@ -1,11 +1,12 @@
 import { createServer } from "node:http";
-import { readFileSync } from "node:fs";
 import { WebSocketServer } from "ws";
-import type { TransitLine } from "../common/types.ts";
+import { loadState } from "./state.ts";
+import type { ClientMessage, ServerMessage } from "../common/protocol.ts";
 
-const line1: TransitLine = JSON.parse(
-  readFileSync(new URL("../common/transit-line.json", import.meta.url), "utf8"),
-);
+const state = loadState();
+const line1 = state.transitLines.find((line) => line.id === "ttc-line-1")!;
+
+console.log(line1);
 
 const port = Number(process.env.PORT ?? 3000);
 
@@ -17,12 +18,19 @@ const sockets = new WebSocketServer({ server, path: "/line" });
 
 sockets.on("connection", (socket) => {
   socket.on("message", (message) => {
-    if (message.toString() === "get") socket.send(JSON.stringify(line1));
+    const request = message.toString() as ClientMessage;
+    const reply: ServerMessage | undefined =
+      request === "state"
+        ? { kind: "state", state }
+        : request === "lines"
+          ? { kind: "lines", transitLines: state.transitLines }
+          : undefined;
+    if (reply) socket.send(JSON.stringify(reply));
   });
 });
 
 server.listen(port, () => {
   console.log(
-    `Holding ${line1.id} (${line1.name}) in memory: ${line1.stops.length} stops, ${line1.vehicles.length} vehicles. Listening on port ${port}.`,
+    `Holding ${state.transitLines.length} transit line(s), ${state.transitLineGeometries.length} geometry, ${state.transitStations.length} stations in memory. Listening on port ${port}.`,
   );
 });

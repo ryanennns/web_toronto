@@ -1,13 +1,8 @@
-import type { TransitLine } from "../common/types.ts";
-import { toLocal } from "../common/coordinates.ts";
+import type { State, TransitStation } from "../common/types.ts";
+import type { ClientMessage, ServerMessage } from "../common/protocol.ts";
 import { createTransitMap } from "./transit-map.ts";
-import stationSet from "../common/stations.json";
-import lineGeometry from "../common/transit-line-geometry.json";
 
-const stationsById = new Map(
-  stationSet.stations.map((station) => [station.id, station]),
-);
-
+const lineId = "ttc-line-1";
 const requestsPerSecond = 20;
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
 
@@ -31,8 +26,9 @@ showJoints.addEventListener("change", () =>
 
 let connected = false;
 let received = 0;
-let lastRaw: string | undefined;
-let currentLine: TransitLine | undefined;
+let lastLinesRaw: string | undefined;
+let state: State | undefined;
+let stationsById = new Map<string, TransitStation>();
 
 function jsonBlock(title: string, value: () => unknown) {
   const details = el("details");
@@ -57,31 +53,25 @@ function jsonBlock(title: string, value: () => unknown) {
   };
 }
 
-const lineStations = () => {
-  const ids = new Set(currentLine?.stops.map((stop) => stop.station_id));
-  return stationSet.stations.filter((station) => ids.has(station.id));
-};
-const lineJson = jsonBlock(
-  "TransitLine (waiting for the server)",
-  () => currentLine,
+const linesJson = jsonBlock(
+  "transitLines (waiting for the server)",
+  () => state?.transitLines,
 );
-const geometryJson = jsonBlock(
-  `TransitLineGeometry: ${lineGeometry.line_id}, ${lineGeometry.segments.length} segments (transit-line-geometry.json)`,
-  () => lineGeometry,
+const geometriesJson = jsonBlock(
+  "transitLineGeometries (waiting for the server)",
+  () => state?.transitLineGeometries,
 );
-const lineStationsJson = jsonBlock("Stations on this line", lineStations);
-const allStationsJson = jsonBlock(
-  `All stations: ${stationSet.stations.length} (stations.json)`,
-  () => stationSet,
+const stationsJson = jsonBlock(
+  "transitStations (waiting for the server)",
+  () => state?.transitStations,
 );
 document
   .querySelector("#json")!
   .replaceChildren(
-    el("h2", "JSON"),
-    lineJson.details,
-    geometryJson.details,
-    lineStationsJson.details,
-    allStationsJson.details,
+    el("h2", "Server state"),
+    linesJson.details,
+    geometriesJson.details,
+    stationsJson.details,
   );
 
 function el<K extends keyof HTMLElementTagNameMap>(
@@ -105,16 +95,42 @@ function table(headers: string[], rows: string[][]): HTMLTableElement {
   return t;
 }
 
-function render(line: TransitLine) {
-  currentLine = line;
-  lineJson.title(
-    `TransitLine: ${line.id}, ${line.stops.length} stops, ${line.vehicles.length} vehicles (as received from the server)`,
+function receiveState(received: State) {
+  state = received;
+  stationsById = new Map(state.transitStations.map((s) => [s.id, s]));
+  geometriesJson.title(
+    `transitLineGeometries: ${state.transitLineGeometries
+      .map((g) => `${g.line_id} (${g.segments.length} segments)`)
+      .join(", ")}`,
   );
-  lineJson.refresh();
-  lineStationsJson.title(
-    `Stations on this line: ${lineStations().length} TransitStations (from stations.json)`,
+  geometriesJson.refresh();
+  stationsJson.title(
+    `transitStations: ${state.transitStations.length} TransitStations`,
   );
-  lineStationsJson.refresh();
+  stationsJson.refresh();
+  render();
+}
+
+function render() {
+  if (!state) return;
+  linesJson.title(
+    `transitLines: ${state.transitLines
+      .map(
+        (l) =>
+          `${l.id} (${l.stops.length} stops, ${l.vehicles.length} vehicles)`,
+      )
+      .join(", ")}`,
+  );
+  linesJson.refresh();
+
+  const line = state.transitLines.find((l) => l.id === lineId);
+  if (!line) {
+    stateEl.textContent = `The server holds no line ${lineId}.`;
+    return;
+  }
+  const geometry = state.transitLineGeometries.find(
+    (g) => g.line_id === line.id,
+  );
 
   const title = el("h1");
   const swatch = el("span");
@@ -137,8 +153,7 @@ function render(line: TransitLine) {
   }
 
   const stops = line.stops.map((stop) => {
-    const position = stationsById.get(stop.station_id)?.location;
-    return { stop, point: position ? toLocal(position) : undefined };
+    return { stop, point: stationsById.get(stop.station_id)?.point };
   });
 
   stateEl.replaceChildren(
@@ -174,9 +189,7 @@ function render(line: TransitLine) {
     stops.flatMap(({ stop, point }) =>
       point ? [{ label: `${stop.id} (${stop.station_id})`, ...point }] : [],
     ),
-    lineGeometry.line_id === line.id
-      ? lineGeometry.segments.map((segment) => segment.path)
-      : [],
+    geometry?.segments.map((segment) => segment.path) ?? [],
   );
 }
 
@@ -184,17 +197,27 @@ function connect() {
   const socket = new WebSocket(url);
   let timer: ReturnType<typeof setInterval> | undefined;
 
+  const send = (message: ClientMessage) => socket.send(message);
+
   socket.addEventListener("open", () => {
     connected = true;
-    timer = setInterval(() => socket.send("get"), 1000 / requestsPerSecond);
+    send("state");
+    timer = setInterval(() => send("lines"), 1000 / requestsPerSecond);
   });
 
   socket.addEventListener("message", (event) => {
-    received++;
     const raw = String(event.data);
-    if (raw === lastRaw) return;
-    lastRaw = raw;
-    render(JSON.parse(raw) as TransitLine);
+    const message = JSON.parse(raw) as ServerMessage;
+    if (message.kind === "state") {
+      lastLinesRaw = undefined;
+      receiveState(message.state);
+      return;
+    }
+    received++;
+    if (!state || raw === lastLinesRaw) return;
+    lastLinesRaw = raw;
+    state.transitLines = message.transitLines;
+    render();
   });
 
   socket.addEventListener("close", () => {
