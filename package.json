@@ -8,7 +8,8 @@
   "scripts": {
     "start": "node server/server.ts",
     "client": "vite client",
-    "dev": "node dev.ts"
+    "dev": "node dev.ts",
+    "test": "node --test \"**/*.test.ts\""
   },
   "dependencies": {
     "ws": "^8.23.1"
