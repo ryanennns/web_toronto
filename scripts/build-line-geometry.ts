@@ -24,7 +24,7 @@ type OsmRelation = {
 type OsmElement = OsmNode | OsmWay | OsmRelation;
 
 const usage =
-  "usage: node scripts/build-line-geometry.ts <relation-full.json> <relation id> <transit-line.json> [--network <tram-network.json> [--prefer <relation-full.json> <relation id>]...]";
+  "usage: node scripts/build-line-geometry.ts <relation-full.json> <relation id> <transit-line.json> [--network <tram-network.json> [--prefer <relation-full.json> <relation id>]... [--roads <highways.json>]]";
 const [osmPath, relationId, linePath, ...options] = process.argv.slice(2);
 if (!osmPath || !relationId || !linePath) throw new Error(usage);
 
@@ -33,16 +33,19 @@ if (!osmPath || !relationId || !linePath) throw new Error(usage);
 // routes that call where no relation goes (a night route over parts of two
 // day routes, or a diversion). The relation's ways, and any --prefer
 // relation's, are preferred; other track costs NETWORK_DETOUR times more.
+// With --roads, a stop with no track near it is reached along the streets.
 let networkPath: string | undefined;
+let roadsPath: string | undefined;
 const preferred: Array<[string, string]> = [];
 for (let i = 0; i < options.length; i++) {
   if (options[i] === "--network" && options[i + 1]) networkPath = options[++i];
+  else if (options[i] === "--roads" && options[i + 1]) roadsPath = options[++i];
   else if (options[i] === "--prefer" && options[i + 2]) {
     preferred.push([options[i + 1], options[i + 2]]);
     i += 2;
   } else throw new Error(usage);
 }
-if (preferred.length && !networkPath) throw new Error(usage);
+if ((preferred.length || roadsPath) && !networkPath) throw new Error(usage);
 
 const read = <T>(path: string): T => JSON.parse(readFileSync(path, "utf8"));
 const nodes = new Map<number, OsmNode>();
@@ -105,8 +108,6 @@ function routeThroughNetwork(path: string): number[] {
       (r) => r.members.filter((m) => m.type === "way").map((m) => m.ref),
     ),
   );
-  const elements = read<{ elements: OsmElement[] }>(path).elements;
-  for (const e of elements) if (e.type === "node") nodes.set(e.id, e);
   const local = new Map<number, Vector3D>();
   const at = (id: number) => {
     let p = local.get(id);
@@ -118,58 +119,86 @@ function routeThroughNetwork(path: string): number[] {
     return p;
   };
 
-  // Split every way into pieces of at most PIECE metres, so a stop can snap
-  // to the middle of a long straight. Pieces get negative ids.
-  const edges = new Map<number, Array<{ to: number; cost: number }>>();
-  const link = (a: number, b: number, cost: number) => {
-    if (!edges.has(a)) edges.set(a, []);
-    if (!edges.has(b)) edges.set(b, []);
-    edges.get(a)!.push({ to: b, cost });
-    edges.get(b)!.push({ to: a, cost });
-  };
-  const onPreferred = new Set<number>();
+  // A graph of the given ways, each split into pieces of at most PIECE
+  // metres so a stop can snap to the middle of a long straight. Pieces get
+  // negative ids.
   let pieceId = 0;
-  let ways = 0;
-  for (const way of elements) {
-    if (way.type !== "way") continue;
-    const tags = (way as OsmWay & { tags?: Record<string, string> }).tags;
-    if (tags?.railway !== "tram" || tags.service === "yard") continue;
-    ways++;
-    const isPreferred = preferredWays.has(way.id);
-    const factor = isPreferred ? 1 : NETWORK_DETOUR;
-    for (let i = 1; i < way.nodes.length; i++) {
-      const a = nodes.get(way.nodes[i - 1])!;
-      const b = nodes.get(way.nodes[i])!;
-      const length = Math.hypot(
-        at(b.id).x - at(a.id).x,
-        at(b.id).y - at(a.id).y,
-      );
-      const pieces = Math.max(1, Math.ceil(length / PIECE));
-      let previous = a.id;
-      for (let k = 1; k < pieces; k++) {
-        const id = --pieceId;
-        const t = k / pieces;
-        nodes.set(id, {
-          type: "node",
-          id,
-          lat: a.lat + (b.lat - a.lat) * t,
-          lon: a.lon + (b.lon - a.lon) * t,
-        });
-        link(previous, id, (length / pieces) * factor);
-        if (isPreferred) onPreferred.add(id);
-        previous = id;
+  type Graph = Map<number, Array<{ to: number; cost: number }>>;
+  function graphOf(
+    file: string,
+    factorFor: (way: OsmWay, tags: Record<string, string>) => number | null,
+  ) {
+    const elements = read<{ elements: OsmElement[] }>(file).elements;
+    for (const e of elements) if (e.type === "node") nodes.set(e.id, e);
+    const edges: Graph = new Map();
+    const cheapest = new Set<number>();
+    const link = (a: number, b: number, cost: number) => {
+      if (!edges.has(a)) edges.set(a, []);
+      if (!edges.has(b)) edges.set(b, []);
+      edges.get(a)!.push({ to: b, cost });
+      edges.get(b)!.push({ to: a, cost });
+    };
+    let ways = 0;
+    for (const way of elements) {
+      if (way.type !== "way") continue;
+      const tags = (way as OsmWay & { tags?: Record<string, string> }).tags;
+      const factor = tags ? factorFor(way, tags) : null;
+      if (factor === null) continue;
+      ways++;
+      for (let i = 1; i < way.nodes.length; i++) {
+        const a = nodes.get(way.nodes[i - 1])!;
+        const b = nodes.get(way.nodes[i])!;
+        const length = Math.hypot(
+          at(b.id).x - at(a.id).x,
+          at(b.id).y - at(a.id).y,
+        );
+        const pieces = Math.max(1, Math.ceil(length / PIECE));
+        let previous = a.id;
+        for (let k = 1; k < pieces; k++) {
+          const id = --pieceId;
+          const t = k / pieces;
+          nodes.set(id, {
+            type: "node",
+            id,
+            lat: a.lat + (b.lat - a.lat) * t,
+            lon: a.lon + (b.lon - a.lon) * t,
+          });
+          link(previous, id, (length / pieces) * factor);
+          if (factor === 1) cheapest.add(id);
+          previous = id;
+        }
+        link(previous, b.id, (length / pieces) * factor);
+        if (factor === 1) cheapest.add(a.id).add(b.id);
       }
-      link(previous, b.id, (length / pieces) * factor);
-      if (isPreferred) onPreferred.add(a.id).add(b.id);
     }
+    return { edges, cheapest, ways };
   }
-  console.log(
-    `network: ${ways} tram ways, ${edges.size} nodes after splitting into ${PIECE} m pieces`,
-  );
 
-  // Snap each stop to the route's own track when that's within MAX_SNAP
-  // metres, otherwise to the nearest track (where the route diverts). A stop
-  // at a junction would otherwise often snap onto the cross street.
+  // Track: the preferred relations' ways at face value, other running track
+  // NETWORK_DETOUR times dearer. Yard track (carhouse leads) is left out.
+  const track = graphOf(path, (way, tags) =>
+    tags.railway !== "tram" || tags.service === "yard"
+      ? null
+      : preferredWays.has(way.id)
+        ? 1
+        : NETWORK_DETOUR,
+  );
+  console.log(
+    `network: ${track.ways} tram ways, ${track.edges.size} nodes after splitting into ${PIECE} m pieces`,
+  );
+  // Roads, for stops where no streetcar track runs (a diversion over a
+  // street without rails): legs to and from such a stop follow the streets.
+  const roads = roadsPath
+    ? graphOf(roadsPath, (_, tags) =>
+        /^(motorway|trunk|primary|secondary|tertiary|unclassified|residential)(_link)?$/.test(
+          tags.highway ?? "",
+        )
+          ? 1
+          : null,
+      )
+    : undefined;
+  if (roads) console.log(`roads: ${roads.ways} ways`);
+
   const nearest = (station: Vector3D, ids: Iterable<number>) => {
     let best = 0;
     let gap = Infinity;
@@ -180,24 +209,40 @@ function routeThroughNetwork(path: string): number[] {
     }
     return { id: best, gap };
   };
-  let offRoute = 0;
+  // Snap each stop to the route's own track when that's within MAX_SNAP
+  // metres, otherwise to the nearest track (where the route diverts), and
+  // only failing that to a road. A stop at a junction would otherwise often
+  // snap onto the cross street.
+  const counts = { own: 0, other: 0, road: 0 };
   const snapped = line.stops.map((stop) => {
     const station = toLocal(stations.get(stop.station_id)!.location);
-    const own = nearest(station, onPreferred);
-    if (own.gap <= MAX_SNAP) return own.id;
-    const any = nearest(station, edges.keys());
-    if (any.gap > MAX_SNAP)
+    const road = roads && nearest(station, roads.edges.keys());
+    const onRoad = road && road.gap <= MAX_SNAP ? road.id : undefined;
+    const own = nearest(station, track.cheapest);
+    if (own.gap <= MAX_SNAP) {
+      counts.own++;
+      return { track: own.id, road: onRoad };
+    }
+    const any = nearest(station, track.edges.keys());
+    if (any.gap <= MAX_SNAP) {
+      counts.other++;
+      return { track: any.id, road: onRoad };
+    }
+    if (onRoad === undefined)
       throw new Error(
-        `stop ${stop.id} is ${any.gap.toFixed(0)} m from any tram track`,
+        `stop ${stop.id} is ${any.gap.toFixed(0)} m from any tram track${roads ? " and road" : " (try --roads)"}`,
       );
-    offRoute++;
-    return any.id;
+    counts.road++;
+    console.log(
+      `stop ${stop.id} ${stations.get(stop.station_id)!.name} is ${any.gap.toFixed(0)} m from any tram track; it's reached by road`,
+    );
+    return { track: undefined, road: onRoad };
   });
   console.log(
-    `${offRoute} of ${line.stops.length} stops are off the preferred relations' track`,
+    `stops: ${counts.own} on the preferred relations' track, ${counts.other} on other track, ${counts.road} on roads only`,
   );
 
-  const route = (from: number, to: number): number[] => {
+  const route = (edges: Graph, from: number, to: number): number[] => {
     const cost = new Map([[from, 0]]);
     const via = new Map<number, number>();
     const queue: Array<[number, number]> = [[0, from]];
@@ -239,15 +284,31 @@ function routeThroughNetwork(path: string): number[] {
         }
       }
     }
-    if (!cost.has(to)) throw new Error(`no track from node ${from} to ${to}`);
+    if (!cost.has(to)) throw new Error(`no way from node ${from} to ${to}`);
     const path = [to];
     while (path[path.length - 1] !== from) path.push(via.get(path.at(-1)!)!);
     return path.reverse();
   };
 
-  const routed: number[] = [snapped[0]];
+  let roadLegs = 0;
+  const routed: number[] = [];
   snapped.slice(1).forEach((to, i) => {
-    const leg = route(snapped[i], to);
+    const from = snapped[i];
+    let leg: number[];
+    if (from.track !== undefined && to.track !== undefined) {
+      leg = route(track.edges, from.track, to.track);
+    } else {
+      if (from.road === undefined || to.road === undefined)
+        throw new Error(
+          `stops ${line.stops[i].id} and ${line.stops[i + 1].id} need a road between them, and one isn't within ${MAX_SNAP} m of a road`,
+        );
+      leg = route(roads!.edges, from.road, to.road);
+      roadLegs++;
+    }
+    if (!routed.length) {
+      routed.push(...leg);
+      return;
+    }
     // A stop at a junction can snap onto the cross street's track, a few
     // metres off the route, which the route then runs into and back out of.
     // Trim that spur; the stop is projected onto the route below.
@@ -267,8 +328,10 @@ function routeThroughNetwork(path: string): number[] {
         `trimmed a ${spur.toFixed(0)} m spur off the track at stop ${line.stops[i].id}`,
       );
     }
-    routed.push(...leg.slice(1));
+    // Between track and road the route jumps a few metres, stop to stop.
+    routed.push(...(leg[0] === routed.at(-1) ? leg.slice(1) : leg));
   });
+  if (roadLegs) console.log(`${roadLegs} legs follow roads, not track`);
   const used = new Set<number>();
   for (const id of routed) if (id > 0) used.add(id);
   console.log(

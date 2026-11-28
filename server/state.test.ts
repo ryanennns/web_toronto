@@ -17,6 +17,14 @@ const streetcars = [
     backward: "eastbound",
     each: 2,
   },
+  {
+    id: "ttc-streetcar-303",
+    first: "Bingham Loop",
+    last: "Dufferin Gate Loop",
+    forward: "westbound",
+    backward: "eastbound",
+    each: 2,
+  },
 ];
 const lineIds = [
   "ttc-line-1",
