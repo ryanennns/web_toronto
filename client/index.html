@@ -36,6 +36,15 @@
           </button>
           <p id="vehicle-info"></p>
         </div>
+        <section id="vehicle-panel" hidden>
+          <h2 id="vehicle-panel-title"></h2>
+          <svg
+            id="velocity-chart"
+            role="img"
+            aria-label="Bar chart of the selected vehicle's velocity, one bar per second for the last 90 seconds"
+          ></svg>
+          <p id="velocity-summary"></p>
+        </section>
         <div class="chart-controls">
           <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
           <button id="zoom-out" type="button" aria-label="Zoom out">−</button>

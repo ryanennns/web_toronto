@@ -57,6 +57,46 @@ aside {
   font-weight: 600;
 }
 
+aside:has(#vehicle-panel:not([hidden])) #chart {
+  max-height: calc(100vh - 19rem);
+}
+
+#vehicle-panel {
+  border-top: 1px solid #ddd;
+  padding-top: 0.5rem;
+  animation: open-panel 180ms ease-out;
+  transform-origin: top;
+}
+
+#vehicle-panel h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+#vehicle-panel p {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  color: #666;
+  font-variant-numeric: tabular-nums;
+}
+
+#velocity-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#velocity-chart text {
+  fill: #666;
+}
+
+@keyframes open-panel {
+  from {
+    opacity: 0;
+    transform: scaleY(0.6);
+  }
+}
+
 tr.selected td {
   background: #fde8e8;
 }

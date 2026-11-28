@@ -4,9 +4,13 @@ import type {
   TransitStation,
   TransitVehicle,
 } from "../common/types.ts";
-import type { ServerMessage } from "../common/protocol.ts";
+import { TICKS_PER_SECOND, type ServerMessage } from "../common/protocol.ts";
 import { vehiclePosition } from "../common/geometry.ts";
 import { createTransitMap, type VehicleMarker } from "./transit-map.ts";
+import { createVelocityHistory } from "./velocity-history.ts";
+import { drawVelocityChart } from "./velocity-chart.ts";
+
+const historySeconds = 90;
 
 const lineId = "ttc-line-1";
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
@@ -36,6 +40,40 @@ let selectedVehicleId = new URLSearchParams(location.hash.slice(1)).get(
   "vehicle",
 );
 let selectedMarker: VehicleMarker | undefined;
+
+const velocityHistory = createVelocityHistory(historySeconds, TICKS_PER_SECOND);
+const vehiclePanel = document.querySelector<HTMLElement>("#vehicle-panel")!;
+const vehiclePanelTitle = document.querySelector<HTMLElement>(
+  "#vehicle-panel-title",
+)!;
+const velocityChart = document.querySelector<SVGSVGElement>("#velocity-chart")!;
+const velocitySummary =
+  document.querySelector<HTMLElement>("#velocity-summary")!;
+
+function renderVehiclePanel(line: TransitLine, vehicle?: TransitVehicle) {
+  vehiclePanel.hidden = !vehicle;
+  if (!vehicle) return;
+  vehiclePanelTitle.textContent = `${shortId(vehicle)} velocity, last ${historySeconds} s`;
+  const bars = velocityHistory.bars(vehicle.id);
+  drawVelocityChart(
+    velocityChart,
+    bars,
+    line.vehicle_spec.max_speed,
+    line.color,
+  );
+  const recorded = velocityHistory.recordedSeconds(vehicle.id);
+  const speeds = bars.flatMap((bar) =>
+    bar.velocity === null ? [] : [bar.velocity],
+  );
+  const average = speeds.length
+    ? speeds.reduce((sum, v) => sum + v, 0) / speeds.length
+    : 0;
+  velocitySummary.textContent =
+    `Now ${vehicle.velocity.toFixed(1)} m/s · average ${average.toFixed(1)} m/s` +
+    (recorded < historySeconds
+      ? ` · ${Math.floor(recorded)} of ${historySeconds} s recorded since the page connected`
+      : "");
+}
 
 function selectVehicle(id: string | null) {
   selectedVehicleId = id || null;
@@ -93,7 +131,6 @@ function describe(vehicle: TransitVehicle) {
 
 let connected = false;
 let received = 0;
-let lastLinesRaw: string | undefined;
 let state: State | undefined;
 let stationsById = new Map<string, TransitStation>();
 
@@ -213,6 +250,7 @@ function render() {
         }
       : undefined;
   zoomVehicle.disabled = !selectedMarker;
+  renderVehiclePanel(line, selected);
   vehicleInfo.textContent = selected
     ? position
       ? describe(selected)
@@ -313,17 +351,16 @@ function connect() {
   });
 
   socket.addEventListener("message", (event) => {
-    const raw = String(event.data);
-    const message = JSON.parse(raw) as ServerMessage;
+    const message = JSON.parse(String(event.data)) as ServerMessage;
     if (message.kind === "state") {
-      lastLinesRaw = undefined;
+      velocityHistory.clear();
       receiveState(message.state);
       return;
     }
     received++;
-    if (!state || raw === lastLinesRaw) return;
-    lastLinesRaw = raw;
+    if (!state) return;
     state.transitLines = message.transitLines;
+    velocityHistory.record(message.transitLines.flatMap((l) => l.vehicles));
     render();
   });
 
