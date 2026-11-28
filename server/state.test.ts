@@ -44,7 +44,7 @@ test("Line 1 vehicles have a spec", () => {
   assert.deepEqual(state.transitLines[0].vehicle_spec, {
     max_speed: 20,
     time_to_max_speed: 20,
-    time_from_max_speed_to_stop: 20,
+    time_from_max_speed_to_stop: 12,
     stop_time: 10,
   });
 });

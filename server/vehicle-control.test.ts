@@ -192,19 +192,23 @@ test("an hour of Line 1 keeps every vehicle on the track and under max speed", (
   const state = loadState();
   const line = state.transitLines[0];
   const stopIds = line.stops.map((stop) => stop.id);
-  const start = line.vehicles.map((v) => v.current_station);
+  const visited = line.vehicles.map((v) => new Set([v.current_station]));
   const control = createVehicleControl(state);
 
-  for (let tick = 0; tick < 60 * 60 * 20; tick++) control(dt);
+  for (let tick = 0; tick < 60 * 60 * 20; tick++) {
+    control(dt);
+    line.vehicles.forEach((v, i) => visited[i].add(v.current_station));
+  }
 
-  let moved = 0;
   line.vehicles.forEach((vehicle, i) => {
     assert.ok(vehicle.value >= 0 && vehicle.value <= 1, vehicle.id);
     assert.ok(vehicle.velocity >= 0 && vehicle.velocity <= 20, vehicle.id);
     const from = stopIds.indexOf(vehicle.current_station);
     const step = vehicle.direction === "northbound" ? 1 : -1;
     assert.equal(stopIds[from + step], vehicle.next_station, vehicle.id);
-    if (vehicle.current_station !== start[i]) moved++;
+    assert.ok(
+      visited[i].size >= 10,
+      `${vehicle.id} only visited ${visited[i].size} stations`,
+    );
   });
-  assert.equal(moved, line.vehicles.length);
 });
