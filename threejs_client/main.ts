@@ -28,6 +28,7 @@ import { loadTrainFleet, type TrainFleet } from "./train-model.ts";
 import { ROCKET_CARS, carAnchor } from "./rocket-layout.ts";
 import { T1_CARS } from "./t1-layout.ts";
 import { FLEXITY_CARS } from "./flexity-layout.ts";
+import { STREETCAR_CARS } from "./streetcar-layout.ts";
 import { doorOpening } from "./doors.ts";
 
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
@@ -36,9 +37,13 @@ const TRACK_SPACING = 4.5;
 const PLATFORM_GAP = 1.6;
 const PLATFORM_WIDTH = 4;
 const PLATFORM_HEIGHT = 1.11;
-// Each line sits one level below the one before it, in server order, so
-// Line 2 runs under Line 1 where they cross (as at Bloor-Yonge).
+// Streetcars stop at the kerb or a low island, not a high platform.
+const STREETCAR_PLATFORM_HEIGHT = 0.3;
+// Each subway or LRT line sits one level below the one before it, in server
+// order, so Line 2 runs under Line 1 where they cross (as at Bloor-Yonge).
+// Every streetcar route shares one street level, a level above Line 1.
 const LEVEL_DEPTH = 12;
+const STREETCAR_LEVEL = LEVEL_DEPTH;
 
 const toScene = (p: Vector3D, lift = 0) =>
   new THREE.Vector3(p.x, p.z + lift, -p.y);
@@ -100,7 +105,7 @@ window.addEventListener("resize", () => {
   routeMaterial.resolution.set(window.innerWidth, window.innerHeight);
 });
 
-const [rockets, t1s, flexities] = await Promise.all([
+const [rockets, t1s, flexities, streetcars] = await Promise.all([
   loadTrainFleet(
     "Toronto Rocket",
     `${import.meta.env.BASE_URL}ttc_rocket.glb`,
@@ -119,17 +124,25 @@ const [rockets, t1s, flexities] = await Promise.all([
     FLEXITY_CARS,
     MAX_TRAINS,
   ),
+  loadTrainFleet(
+    "Streetcar",
+    `${import.meta.env.BASE_URL}ttc_streetcar.glb`,
+    STREETCAR_CARS,
+    MAX_TRAINS,
+  ),
 ]);
-const fleets = [rockets, t1s, flexities];
+const fleets = [rockets, t1s, flexities, streetcars];
 scene.add(...fleets.map((f) => f.object));
-// Line 2 runs T1s, Line 5 Flexity Freedom LRVs; everything else runs
-// Toronto Rockets.
+// Line 2 runs T1s, Line 5 Flexity Freedom LRVs, streetcar routes
+// streetcars; everything else runs Toronto Rockets.
 const fleetFor = (line: TransitLine): TrainFleet =>
-  line.id === "ttc-line-2"
-    ? t1s
-    : line.id === "ttc-line-5"
-      ? flexities
-      : rockets;
+  line.mode === "streetcar"
+    ? streetcars
+    : line.id === "ttc-line-2"
+      ? t1s
+      : line.id === "ttc-line-5"
+        ? flexities
+        : rockets;
 
 let state: State | undefined;
 let lastTickAt = performance.now();
@@ -175,12 +188,14 @@ function buildRoutes() {
   }
   views.clear();
   if (!state) return;
-  state.transitLines.forEach((line, i) => {
+  let below = 0;
+  state.transitLines.forEach((line) => {
     const geometry = state!.transitLineGeometries.find(
       (g) => g.line_id === line.id,
     );
     if (!geometry) return;
-    const level = -i * LEVEL_DEPTH;
+    const level =
+      line.mode === "streetcar" ? STREETCAR_LEVEL : -below++ * LEVEL_DEPTH;
     const smooth = smoothLineGeometry(lowered(geometry, level));
     const tracks = {
       inStopOrder: createLineTrack(
@@ -224,6 +239,8 @@ function platforms(
       ...c.toArray(),
       ...d.toArray(),
     );
+  const height =
+    line.mode === "streetcar" ? STREETCAR_PLATFORM_HEIGHT : PLATFORM_HEIGHT;
   for (const { side, lineTrack } of sides) {
     for (const station of stationDistances(lineTrack)) {
       const edges = platformEdges(
@@ -233,8 +250,8 @@ function platforms(
         side * PLATFORM_GAP,
         side * (PLATFORM_GAP + PLATFORM_WIDTH),
       ).map(({ inner, outer }) => ({
-        topInner: toScene(inner, PLATFORM_HEIGHT),
-        topOuter: toScene(outer, PLATFORM_HEIGHT),
+        topInner: toScene(inner, height),
+        topOuter: toScene(outer, height),
         bottomInner: toScene(inner),
         bottomOuter: toScene(outer),
       }));

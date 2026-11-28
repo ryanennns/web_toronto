@@ -6,17 +6,50 @@ import { loadState, validateState, type State } from "./state.ts";
 const state = loadState();
 const copy = (): State => structuredClone(state);
 
-test("state holds Lines 1, 2 and 5, their geometry and every station", () => {
+// Night streetcar routes: their first and last stops, which way their
+// vehicles run from the first stop, and how many run each way.
+const streetcars = [
+  {
+    id: "ttc-streetcar-301",
+    first: "Queen St East at Neville Park Blvd",
+    last: "Long Branch Loop - Long Branch GO Station",
+    forward: "westbound",
+    backward: "eastbound",
+    each: 2,
+  },
+];
+const lineIds = [
+  "ttc-line-1",
+  "ttc-line-2",
+  "ttc-line-5",
+  ...streetcars.map((s) => s.id),
+];
+
+test("state holds the subway, LRT and streetcar lines, their geometry and every station", () => {
   assert.deepEqual(
     state.transitLines.map((line) => line.id),
-    ["ttc-line-1", "ttc-line-2", "ttc-line-5"],
+    lineIds,
   );
   assert.deepEqual(
     state.transitLineGeometries.map((geometry) => geometry.line_id),
-    ["ttc-line-1", "ttc-line-2", "ttc-line-5"],
+    lineIds,
   );
   assert.equal(state.transitStations.length, 5342);
 });
+
+for (const { id, first, last, forward, backward, each } of streetcars) {
+  test(`${id} runs ${forward} from ${first} and ${backward} back`, () => {
+    const line = state.transitLines.find((l) => l.id === id)!;
+    const name = (stationId: string) =>
+      state.transitStations.find((s) => s.id === stationId)!.name;
+    assert.equal(line.mode, "streetcar");
+    assert.equal(name(line.stops[0].station_id), first);
+    assert.equal(name(line.stops.at(-1)!.station_id), last);
+    const directions = line.vehicles.map((vehicle) => vehicle.direction);
+    assert.equal(directions.filter((d) => d === forward).length, each);
+    assert.equal(directions.filter((d) => d === backward).length, each);
+  });
+}
 
 test("Line 2 runs westbound to Kipling and eastbound to Kennedy", () => {
   const line2 = state.transitLines[1];
@@ -75,7 +108,10 @@ test("rejects geometry that does not end at its stops' points", () => {
 
 test("every vehicle starts at rest", () => {
   const vehicles = state.transitLines.flatMap((line) => line.vehicles);
-  assert.equal(vehicles.length, 65 + 45 + 28);
+  assert.equal(
+    vehicles.length,
+    65 + 45 + 28 + streetcars.reduce((sum, s) => sum + 2 * s.each, 0),
+  );
   for (const vehicle of vehicles) assert.equal(vehicle.velocity, 0);
 });
 
@@ -89,15 +125,27 @@ test("rejects a vehicle without a velocity", () => {
 });
 
 // Line 5's spec is a placeholder copy of Line 1's until there are real
-// LRT figures.
-test("Lines 1, 2 and 5 vehicles share a spec", () => {
+// LRT figures. The streetcar spec is an estimate too: 50 km/h, about
+// 1.3 m/s^2 either way and 15 s at each stop.
+test("subway and LRT vehicles share a spec, and streetcars another", () => {
   for (const line of state.transitLines) {
-    assert.deepEqual(line.vehicle_spec, {
-      max_speed: 20,
-      time_to_max_speed: 20,
-      time_from_max_speed_to_stop: 12,
-      stop_time: 10,
-    });
+    assert.deepEqual(
+      line.vehicle_spec,
+      line.mode === "streetcar"
+        ? {
+            max_speed: 14,
+            time_to_max_speed: 11,
+            time_from_max_speed_to_stop: 11,
+            stop_time: 15,
+          }
+        : {
+            max_speed: 20,
+            time_to_max_speed: 20,
+            time_from_max_speed_to_stop: 12,
+            stop_time: 10,
+          },
+      line.id,
+    );
   }
 });
 
