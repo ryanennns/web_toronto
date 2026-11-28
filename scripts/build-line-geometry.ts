@@ -96,6 +96,11 @@ const stations = new Map(
     new URL("../common/stations.json", import.meta.url).pathname,
   ).stations.map((s) => [s.id, s]),
 );
+// Where each stop is aimed at on the track: its station, unless --network
+// matched it to a named OSM stop position (see routeThroughNetwork).
+const stopTargets = line.stops.map((stop) =>
+  toLocal(stations.get(stop.station_id)!.location),
+);
 const track = networkPath ? routeThroughNetwork(networkPath) : stitch(relation);
 
 // The track from stop to stop through the tram network, as OSM node ids.
@@ -103,11 +108,25 @@ function routeThroughNetwork(path: string): number[] {
   const NETWORK_DETOUR = 3;
   const PIECE = 10;
   const MAX_SNAP = 60;
+  const preferredRelations = [
+    relation,
+    ...preferred.map(([p, id]) => loadRelation(p, id)),
+  ];
   const preferredWays = new Set(
-    [relation, ...preferred.map(([p, id]) => loadRelation(p, id))].flatMap(
-      (r) => r.members.filter((m) => m.type === "way").map((m) => m.ref),
+    preferredRelations.flatMap((r) =>
+      r.members.filter((m) => m.type === "way").map((m) => m.ref),
     ),
   );
+  // The preferred relations' stop positions, by name.
+  const normal = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const namedStops = new Map<string, number>();
+  for (const r of preferredRelations)
+    for (const m of r.members)
+      if (m.type === "node" && m.role.startsWith("stop")) {
+        const name = nodes.get(m.ref)?.tags?.name;
+        if (name && !namedStops.has(normal(name)))
+          namedStops.set(normal(name), m.ref);
+      }
   const local = new Map<number, Vector3D>();
   const at = (id: number) => {
     let p = local.get(id);
@@ -229,8 +248,8 @@ function routeThroughNetwork(path: string): number[] {
   // the pole is usually nearer the right one, but not always, so which
   // candidate each stop uses is chosen for the route as a whole below.
   type Candidate = { node: number; gap: number; road: boolean };
-  const candidates: Candidate[][] = line.stops.map((stop) => {
-    const station = toLocal(stations.get(stop.station_id)!.location);
+  const candidates: Candidate[][] = line.stops.map((stop, i) => {
+    const station = stopTargets[i];
     const byWay = new Map<number, Candidate>();
     for (const [id, wayId] of track.wayOf) {
       const p = at(id);
@@ -241,6 +260,19 @@ function routeThroughNetwork(path: string): number[] {
         byWay.set(wayId, { node: id, gap, road: false });
     }
     if (byWay.size) return [...byWay.values()];
+    // No track near the station's location, but a preferred relation stops
+    // at a stop position of the same name: a big station whose location is
+    // far from its streetcar platform (Union and Spadina's are underground
+    // loops). OSM says the route stops there, so aim the stop at it.
+    const name = stations.get(stop.station_id)!.name;
+    const named = namedStops.get(normal(name));
+    if (named !== undefined && track.edges.has(named)) {
+      stopTargets[i] = at(named);
+      console.log(
+        `stop ${stop.id} ${name} has no tram track within ${MAX_SNAP} m; it's at the relation's "${nodes.get(named)!.tags!.name}" stop position, ${Math.hypot(at(named).x - station.x, at(named).y - station.y).toFixed(0)} m away`,
+      );
+      return [{ node: named, gap: 0, road: false }];
+    }
     // No track near: a diversion over a street without rails.
     const road = roads && nearest(station, roads.edges.keys());
     if (!road || road.gap > MAX_SNAP)
@@ -512,7 +544,7 @@ function stopsProjectedOntoTrack() {
 
   let previous = { k: 0, t: 0, s: -Infinity };
   const projected = line.stops.map((stop, i) => {
-    const station = toLocal(stations.get(stop.station_id)!.location);
+    const station = stopTargets[i];
     let best: { k: number; t: number; s: number; gap: number } | undefined;
     for (let k = previous.k; k < points.length - 1; k++) {
       if (along[k] > Math.max(previous.s, 0) + SEARCH_AHEAD) break;

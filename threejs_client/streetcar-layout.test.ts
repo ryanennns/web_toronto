@@ -140,9 +140,10 @@ test("streetcar sections stay joined along every streetcar route, both tracks", 
       `${line.id}: worst streetcar joint gap ${worstGap.toFixed(4)} m, sharpest joint bend ${degrees(worstBend).toFixed(1)}°`,
     );
     // Terminal loops are the tightest curves: posing each section from two
-    // points along the track opens a joint 5.6 cm round Bingham Loop (303)
-    // and 12 cm round Dundas West (304), still inside the 0.65 m bellows.
-    // This catches broken track, which pulls joints metres apart.
-    assert.ok(worstGap < 0.15, `${line.id} joints pull ${worstGap} m apart`);
+    // points along the track opens a joint 5.6 cm round Bingham Loop (303),
+    // 12 cm round Dundas West (304, 305) and 14 cm in the Union Station loop
+    // (310), still inside the 0.65 m bellows. This catches broken track,
+    // which pulls joints metres apart.
+    assert.ok(worstGap < 0.2, `${line.id} joints pull ${worstGap} m apart`);
   }
 });
