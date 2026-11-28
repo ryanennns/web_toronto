@@ -26,6 +26,7 @@ export function createTransitMap(root: SVGSVGElement) {
   let color = "#000";
   let stops: Stop[] = [];
   let paths: Point[][] = [];
+  let vertices: Point[] = [];
   let fit: View | undefined;
   let view: View | undefined;
   let moved = false;
@@ -35,6 +36,9 @@ export function createTransitMap(root: SVGSVGElement) {
     color = lineColor;
     stops = lineStops;
     paths = linePaths;
+    vertices = [
+      ...new Map(paths.flat().map((p) => [`${p.x},${p.y}`, p])).values(),
+    ];
     fit = fitView();
     if (!moved || !view) view = { ...fit };
     draw();
@@ -169,6 +173,16 @@ export function createTransitMap(root: SVGSVGElement) {
           stroke: color,
           "stroke-width": 2.5,
           "stroke-linejoin": "round",
+        }),
+      ),
+      ...vertices.map(({ x, y }) =>
+        svg("circle", {
+          class: "vertex",
+          cx: x,
+          cy: -y,
+          r: unit * 0.25,
+          fill: "#888",
+          "fill-opacity": 0.5,
         }),
       ),
       ...stops.map(({ label, x, y }) => {
