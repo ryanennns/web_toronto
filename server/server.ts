@@ -19,14 +19,19 @@ const sockets = new WebSocketServer({ server, path: "/line" });
 sockets.on("connection", (socket) => {
   socket.on("message", (message) => {
     const request = message.toString() as ClientMessage;
-    const reply: ServerMessage | undefined =
-      request === "state"
-        ? { kind: "state", state }
-        : request === "lines"
-          ? { kind: "lines", transitLines: state.transitLines }
-          : undefined;
-    if (reply) socket.send(JSON.stringify(reply));
-  });
+    let reply: ServerMessage | undefined = undefined;
+    if (request === "state") {
+      reply = { kind: "state", state };
+    }
+
+    if (request !== "state" && request === "lines") {
+      reply = { kind: "lines", transitLines: state.transitLines };
+    }
+
+    if (reply) {
+      socket.send(JSON.stringify(reply));
+    }
+  }); 
 });
 
 server.listen(port, () => {
