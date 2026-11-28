@@ -22,6 +22,7 @@ const lineDirs = [
   "streetcar-304",
   "streetcar-305",
   "streetcar-306",
+  "streetcar-310",
 ];
 
 export function loadState(): State {

@@ -51,6 +51,14 @@ const streetcars = [
     backward: "eastbound",
     each: 2,
   },
+  {
+    id: "ttc-streetcar-310",
+    first: "Union Station",
+    last: "Spadina Station",
+    forward: "northbound",
+    backward: "southbound",
+    each: 2,
+  },
 ];
 const lineIds = [
   "ttc-line-1",
