@@ -72,7 +72,10 @@ test("distances from the origin are within 1 cm per km for every station", () =>
 
 test("distances between consecutive Line 1 stops are within 1 cm per km", () => {
   const line = JSON.parse(
-    readFileSync(new URL("./transit-line.json", import.meta.url), "utf8"),
+    readFileSync(
+      new URL("./lines/line-1/transit-line.json", import.meta.url),
+      "utf8",
+    ),
   );
   let worst = 0;
   for (let i = 0; i < line.stops.length - 1; i++) {

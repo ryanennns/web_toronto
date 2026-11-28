@@ -66,7 +66,7 @@ for (const member of relation.members.filter(
 }
 
 const line = read<TransitLine>(
-  new URL("../common/transit-line.json", import.meta.url).pathname,
+  new URL("../common/lines/line-1/transit-line.json", import.meta.url).pathname,
 );
 const stations = new Map(
   read<{ stations: TransitStation[] }>(
@@ -135,8 +135,10 @@ function round(v: number) {
   return Math.round(v * 100) / 100;
 }
 
-const out = new URL("../common/transit-line-geometry.json", import.meta.url)
-  .pathname;
+const out = new URL(
+  "../common/lines/line-1/transit-line-geometry.json",
+  import.meta.url,
+).pathname;
 writeFileSync(out, JSON.stringify(geometry, null, 2) + "\n");
 console.log(
   `wrote ${geometry.segments.length} segments, ${track.length} track nodes to ${out}`,

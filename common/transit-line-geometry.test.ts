@@ -11,8 +11,10 @@ import type {
 
 const read = <T>(file: string): T =>
   JSON.parse(readFileSync(new URL(file, import.meta.url), "utf8"));
-const line = read<TransitLine>("./transit-line.json");
-const geometry = read<TransitLineGeometry>("./transit-line-geometry.json");
+const line = read<TransitLine>("./lines/line-1/transit-line.json");
+const geometry = read<TransitLineGeometry>(
+  "./lines/line-1/transit-line-geometry.json",
+);
 const stations = new Map(
   read<{ stations: TransitStation[] }>("./stations.json").stations.map((s) => [
     s.id,

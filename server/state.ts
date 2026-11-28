@@ -15,9 +15,13 @@ const readJson = <T>(path: string): T =>
 
 export function loadState(): State {
   const state: State = {
-    transitLines: [readJson<TransitLine>("../common/transit-line.json")],
+    transitLines: [
+      readJson<TransitLine>("../common/lines/line-1/transit-line.json"),
+    ],
     transitLineGeometries: [
-      readJson<TransitLineGeometry>("../common/transit-line-geometry.json"),
+      readJson<TransitLineGeometry>(
+        "../common/lines/line-1/transit-line-geometry.json",
+      ),
     ],
     transitStations: readJson<{
       stations: Omit<TransitStation, "point">[];
