@@ -1,0 +1,607 @@
+{
+  "id": "ttc-line-2",
+  "name": "Line 2 (Bloor - Danforth)",
+  "short_name": "2",
+  "mode": "subway",
+  "color": "#008000",
+  "max_active_vehicles": 45.0,
+  "max_active_period": "am",
+  "stops": [
+    {
+      "id": "13865",
+      "station_id": "ttc-station-kennedy",
+      "point": {
+        "x": 9381.38,
+        "y": 9663.58,
+        "z": 0
+      }
+    },
+    {
+      "id": "13731",
+      "station_id": "ttc-station-warden",
+      "point": {
+        "x": 8151.31,
+        "y": 7316.55,
+        "z": 0
+      }
+    },
+    {
+      "id": "13733",
+      "station_id": "ttc-station-victoria-park",
+      "point": {
+        "x": 7361.84,
+        "y": 5475.91,
+        "z": 0
+      }
+    },
+    {
+      "id": "13736",
+      "station_id": "ttc-station-main-street",
+      "point": {
+        "x": 6338.07,
+        "y": 4831.65,
+        "z": 0
+      }
+    },
+    {
+      "id": "13737",
+      "station_id": "ttc-station-woodbine",
+      "point": {
+        "x": 5426.37,
+        "y": 4549.93,
+        "z": 0
+      }
+    },
+    {
+      "id": "13740",
+      "station_id": "ttc-station-coxwell",
+      "point": {
+        "x": 4604.28,
+        "y": 4302.81,
+        "z": 0
+      }
+    },
+    {
+      "id": "13741",
+      "station_id": "ttc-station-greenwood",
+      "point": {
+        "x": 4020.82,
+        "y": 4131.37,
+        "z": 0
+      }
+    },
+    {
+      "id": "13744",
+      "station_id": "ttc-station-donlands",
+      "point": {
+        "x": 3417.98,
+        "y": 3958.11,
+        "z": 0
+      }
+    },
+    {
+      "id": "13745",
+      "station_id": "ttc-station-pape",
+      "point": {
+        "x": 2861.13,
+        "y": 3804.18,
+        "z": 0
+      }
+    },
+    {
+      "id": "13747",
+      "station_id": "ttc-station-chester",
+      "point": {
+        "x": 2233.21,
+        "y": 3626.59,
+        "z": 0
+      }
+    },
+    {
+      "id": "13750",
+      "station_id": "ttc-station-broadview",
+      "point": {
+        "x": 1725.09,
+        "y": 3444.39,
+        "z": 0
+      }
+    },
+    {
+      "id": "13751",
+      "station_id": "ttc-station-castle-frank",
+      "point": {
+        "x": 898.41,
+        "y": 3105.58,
+        "z": 0
+      }
+    },
+    {
+      "id": "13754",
+      "station_id": "ttc-station-sherbourne",
+      "point": {
+        "x": 357.38,
+        "y": 2959.15,
+        "z": 0
+      }
+    },
+    {
+      "id": "13755",
+      "station_id": "ttc-station-bloor-yonge",
+      "point": {
+        "x": -478.82,
+        "y": 2800.04,
+        "z": 0
+      }
+    },
+    {
+      "id": "13758",
+      "station_id": "ttc-station-bay",
+      "point": {
+        "x": -814.84,
+        "y": 2734.89,
+        "z": 0
+      }
+    },
+    {
+      "id": "13855",
+      "station_id": "ttc-station-st-george",
+      "point": {
+        "x": -1503.58,
+        "y": 2541.52,
+        "z": 0
+      }
+    },
+    {
+      "id": "13851",
+      "station_id": "ttc-station-spadina",
+      "point": {
+        "x": -1984.61,
+        "y": 2391.32,
+        "z": 0
+      }
+    },
+    {
+      "id": "13759",
+      "station_id": "ttc-station-bathurst",
+      "point": {
+        "x": -2522.23,
+        "y": 2244.15,
+        "z": 0
+      }
+    },
+    {
+      "id": "13762",
+      "station_id": "ttc-station-christie",
+      "point": {
+        "x": -3072.05,
+        "y": 2061.09,
+        "z": 0
+      }
+    },
+    {
+      "id": "13763",
+      "station_id": "ttc-station-ossington",
+      "point": {
+        "x": -3831.31,
+        "y": 1831.74,
+        "z": 0
+      }
+    },
+    {
+      "id": "13766",
+      "station_id": "ttc-station-dufferin",
+      "point": {
+        "x": -4452.12,
+        "y": 1630.76,
+        "z": 0
+      }
+    },
+    {
+      "id": "13767",
+      "station_id": "ttc-station-lansdowne",
+      "point": {
+        "x": -4980.93,
+        "y": 1519.81,
+        "z": 0
+      }
+    },
+    {
+      "id": "13770",
+      "station_id": "ttc-station-dundas-west",
+      "point": {
+        "x": -5868.74,
+        "y": 1273.16,
+        "z": 0
+      }
+    },
+    {
+      "id": "13771",
+      "station_id": "ttc-station-keele",
+      "point": {
+        "x": -6405.19,
+        "y": 1111,
+        "z": 0
+      }
+    },
+    {
+      "id": "13774",
+      "station_id": "ttc-station-high-park",
+      "point": {
+        "x": -6999.87,
+        "y": 926,
+        "z": 0
+      }
+    },
+    {
+      "id": "13775",
+      "station_id": "ttc-station-runnymede",
+      "point": {
+        "x": -7685.71,
+        "y": 699.35,
+        "z": 0
+      }
+    },
+    {
+      "id": "13778",
+      "station_id": "ttc-station-jane",
+      "point": {
+        "x": -8348.12,
+        "y": 498.96,
+        "z": 0
+      }
+    },
+    {
+      "id": "13779",
+      "station_id": "ttc-station-old-mill",
+      "point": {
+        "x": -9174.33,
+        "y": 461.49,
+        "z": 0
+      }
+    },
+    {
+      "id": "13782",
+      "station_id": "ttc-station-royal-york",
+      "point": {
+        "x": -10478.07,
+        "y": 323.46,
+        "z": 0
+      }
+    },
+    {
+      "id": "13783",
+      "station_id": "ttc-station-islington",
+      "point": {
+        "x": -11671.37,
+        "y": -18.08,
+        "z": 0
+      }
+    },
+    {
+      "id": "14948",
+      "station_id": "ttc-station-kipling",
+      "point": {
+        "x": -12585.37,
+        "y": -934.15,
+        "z": 0
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "ttc-line-2:vehicle-01",
+      "current_station": "13865",
+      "next_station": "13731",
+      "value": 0.218,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-02",
+      "current_station": "13865",
+      "next_station": "13731",
+      "value": 0.655,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-03",
+      "current_station": "13731",
+      "next_station": "13733",
+      "value": 0.121,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-04",
+      "current_station": "13731",
+      "next_station": "13733",
+      "value": 0.695,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-05",
+      "current_station": "13733",
+      "next_station": "13736",
+      "value": 0.442,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-06",
+      "current_station": "13736",
+      "next_station": "13737",
+      "value": 0.479,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-07",
+      "current_station": "13737",
+      "next_station": "13740",
+      "value": 0.782,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-08",
+      "current_station": "13741",
+      "next_station": "13744",
+      "value": 0.569,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-09",
+      "current_station": "13745",
+      "next_station": "13747",
+      "value": 0.471,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-10",
+      "current_station": "13750",
+      "next_station": "13751",
+      "value": 0.273,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-11",
+      "current_station": "13751",
+      "next_station": "13754",
+      "value": 0.947,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-12",
+      "current_station": "13755",
+      "next_station": "13758",
+      "value": 0.671,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-13",
+      "current_station": "13855",
+      "next_station": "13851",
+      "value": 0.786,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-14",
+      "current_station": "13759",
+      "next_station": "13762",
+      "value": 0.572,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-15",
+      "current_station": "13763",
+      "next_station": "13766",
+      "value": 0.233,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-16",
+      "current_station": "13767",
+      "next_station": "13770",
+      "value": 0.099,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-17",
+      "current_station": "13770",
+      "next_station": "13771",
+      "value": 0.57,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-18",
+      "current_station": "13774",
+      "next_station": "13775",
+      "value": 0.255,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-19",
+      "current_station": "13775",
+      "next_station": "13778",
+      "value": 0.956,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-20",
+      "current_station": "13779",
+      "next_station": "13782",
+      "value": 0.226,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-21",
+      "current_station": "13782",
+      "next_station": "13783",
+      "value": 0.134,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-22",
+      "current_station": "13783",
+      "next_station": "14948",
+      "value": 0.074,
+      "direction": "to Kipling Station"
+    },
+    {
+      "id": "ttc-line-2:vehicle-23",
+      "current_station": "14948",
+      "next_station": "13783",
+      "value": 0.0,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-24",
+      "current_station": "14948",
+      "next_station": "13783",
+      "value": 0.926,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-25",
+      "current_station": "13783",
+      "next_station": "13782",
+      "value": 0.866,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-26",
+      "current_station": "13782",
+      "next_station": "13779",
+      "value": 0.774,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-27",
+      "current_station": "13778",
+      "next_station": "13775",
+      "value": 0.044,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-28",
+      "current_station": "13775",
+      "next_station": "13774",
+      "value": 0.745,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-29",
+      "current_station": "13771",
+      "next_station": "13770",
+      "value": 0.43,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-30",
+      "current_station": "13770",
+      "next_station": "13767",
+      "value": 0.901,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-31",
+      "current_station": "13766",
+      "next_station": "13763",
+      "value": 0.767,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-32",
+      "current_station": "13762",
+      "next_station": "13759",
+      "value": 0.428,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-33",
+      "current_station": "13851",
+      "next_station": "13855",
+      "value": 0.214,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-34",
+      "current_station": "13758",
+      "next_station": "13755",
+      "value": 0.329,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-35",
+      "current_station": "13754",
+      "next_station": "13751",
+      "value": 0.053,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-36",
+      "current_station": "13751",
+      "next_station": "13750",
+      "value": 0.727,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-37",
+      "current_station": "13747",
+      "next_station": "13745",
+      "value": 0.529,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-38",
+      "current_station": "13744",
+      "next_station": "13741",
+      "value": 0.431,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-39",
+      "current_station": "13740",
+      "next_station": "13737",
+      "value": 0.218,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-40",
+      "current_station": "13737",
+      "next_station": "13736",
+      "value": 0.521,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-41",
+      "current_station": "13736",
+      "next_station": "13733",
+      "value": 0.558,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-42",
+      "current_station": "13733",
+      "next_station": "13731",
+      "value": 0.305,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-43",
+      "current_station": "13733",
+      "next_station": "13731",
+      "value": 0.879,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-44",
+      "current_station": "13731",
+      "next_station": "13865",
+      "value": 0.345,
+      "direction": "to Kennedy Station - Westbound Platform"
+    },
+    {
+      "id": "ttc-line-2:vehicle-45",
+      "current_station": "13731",
+      "next_station": "13865",
+      "value": 0.782,
+      "direction": "to Kennedy Station - Westbound Platform"
+    }
+  ]
+}

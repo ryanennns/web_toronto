@@ -1,4 +1,5 @@
 import { readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
 import { toLocal } from "../common/coordinates.ts";
 import type {
   TransitLine,
@@ -21,10 +22,10 @@ type OsmRelation = {
 };
 type OsmElement = OsmNode | OsmWay | OsmRelation;
 
-const [osmPath, relationId] = process.argv.slice(2);
-if (!osmPath || !relationId) {
+const [osmPath, relationId, linePath] = process.argv.slice(2);
+if (!osmPath || !relationId || !linePath) {
   throw new Error(
-    "usage: node scripts/build-line-geometry.ts <relation-full.json> <relation id>",
+    "usage: node scripts/build-line-geometry.ts <relation-full.json> <relation id> <transit-line.json>",
   );
 }
 
@@ -65,9 +66,7 @@ for (const member of relation.members.filter(
   track.push(...ids);
 }
 
-const line = read<TransitLine>(
-  new URL("../common/lines/line-1/transit-line.json", import.meta.url).pathname,
-);
+const line = read<TransitLine>(linePath);
 const stations = new Map(
   read<{ stations: TransitStation[] }>(
     new URL("../common/stations.json", import.meta.url).pathname,
@@ -118,16 +117,18 @@ const stopIndexes = line.stops.map((stop, i) => {
   return index;
 });
 
+const trackPoint = (id: number) => {
+  const node = nodes.get(id)!;
+  const point = toLocal({ latitude: node.lat, longitude: node.lon });
+  return { x: round(point.x), y: round(point.y), z: round(point.z) };
+};
+
 const geometry: TransitLineGeometry = {
   line_id: line.id,
   segments: line.stops.slice(0, -1).map((stop, i) => ({
     stop_a_id: stop.id,
     stop_b_id: line.stops[i + 1].id,
-    path: track.slice(stopIndexes[i], stopIndexes[i + 1] + 1).map((id) => {
-      const node = nodes.get(id)!;
-      const point = toLocal({ latitude: node.lat, longitude: node.lon });
-      return { x: round(point.x), y: round(point.y), z: round(point.z) };
-    }),
+    path: track.slice(stopIndexes[i], stopIndexes[i + 1] + 1).map(trackPoint),
   })),
 };
 
@@ -135,11 +136,30 @@ function round(v: number) {
   return Math.round(v * 100) / 100;
 }
 
-const out = new URL(
-  "../common/lines/line-1/transit-line-geometry.json",
-  import.meta.url,
-).pathname;
+const out = join(dirname(linePath), "transit-line-geometry.json");
 writeFileSync(out, JSON.stringify(geometry, null, 2) + "\n");
 console.log(
   `wrote ${geometry.segments.length} segments, ${track.length} track nodes to ${out}`,
 );
+
+// Each stop's point is where OSM says this line's trains stop, which is
+// where its segments start and end. Only the stops array is rewritten so
+// the rest of the file keeps its formatting.
+const stops = line.stops.map((stop, i) => ({
+  id: stop.id,
+  station_id: stop.station_id,
+  point: trackPoint(track[stopIndexes[i]]),
+}));
+const lineText = readFileSync(linePath, "utf8");
+const stopsStart = lineText.indexOf('"stops": [');
+const stopsEnd = lineText.indexOf("\n  ]", stopsStart) + "\n  ]".length;
+if (stopsStart === -1 || stopsEnd < stopsStart) {
+  throw new Error(`can't find the stops array in ${linePath}`);
+}
+writeFileSync(
+  linePath,
+  lineText.slice(0, stopsStart) +
+    `"stops": ${JSON.stringify(stops, null, 2).replaceAll("\n", "\n  ")}` +
+    lineText.slice(stopsEnd),
+);
+console.log(`wrote ${stops.length} stop points to ${linePath}`);
