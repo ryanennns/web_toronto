@@ -29,7 +29,6 @@ const CASING_UNTIL = 20_000;
 
 export interface StreetLayer {
   object: THREE.Group;
-  attribution: string;
   // Re-drapes the streets, after the cover's been reshaped.
   drape(): void;
   setVisible(visible: boolean): void;
@@ -87,7 +86,6 @@ export async function loadStreets(
 
   const layer: StreetLayer = {
     object: group,
-    attribution: `Streets: ${meta.source} (${meta.fetched}). ${meta.attribution}`,
     counts: Object.fromEntries(layers.map((l) => [l.name, l.flat.length / 6])) as Record<StreetClass, number>,
     drape() {
       for (const l of layers) {

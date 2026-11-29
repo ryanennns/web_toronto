@@ -57,12 +57,6 @@ canvas {
   font-size: 12px;
 }
 
-.hud .attribution {
-  margin: 4px 0 0;
-  color: #666;
-  font-size: 11px;
-}
-
 #status.ok {
   color: #2e7d32;
 }

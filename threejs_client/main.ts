@@ -155,7 +155,6 @@ loadTerrain(import.meta.env.BASE_URL, renderer).then(
   (cover) => {
     terrain = cover;
     scene.add(cover.object);
-    document.querySelector("#terrain-attribution")!.textContent = cover.attribution;
     terrainControls.disabled = false;
     syncTerrain();
     // The tunnels' mouths are where the bores leave the ground. (The routes
@@ -167,7 +166,6 @@ loadTerrain(import.meta.env.BASE_URL, renderer).then(
         layer.setVisible(streetsShow.checked);
         // On the cover's mesh, so they rise and float with its relief.
         cover.object.add(layer.object);
-        document.querySelector("#streets-attribution")!.textContent = layer.attribution;
         const total = Object.values(layer.counts).reduce((a, b) => a + b, 0);
         streetsStatus.textContent = `${Math.round(total / 1000)}k pieces`;
       },

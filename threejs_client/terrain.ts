@@ -14,7 +14,6 @@ const MESH_CELLS = 2;
 
 export interface TerrainCover {
   object: THREE.Mesh;
-  attribution: string;
   // Metres from the lake to the highest ground, at relief 1.
   range: number;
   // The mesh's grid, in the scene: its north-west vertex at (west,
@@ -44,7 +43,7 @@ export async function loadTerrain(
   renderer: THREE.WebGLRenderer,
 ): Promise<TerrainCover> {
   const [meta, bytes, map] = await Promise.all([
-    fetch(`${base}terrain.json`).then((r) => r.json() as Promise<TerrainMeta & { attribution: string; source: string }>),
+    fetch(`${base}terrain.json`).then((r) => r.json() as Promise<TerrainMeta>),
     fetch(`${base}terrain.bin`).then(async (r) => new Uint8Array(await r.arrayBuffer())),
     new THREE.TextureLoader().loadAsync(`${base}terrain-map.png`),
   ]);
@@ -85,7 +84,6 @@ export async function loadTerrain(
 
   return {
     object: mesh,
-    attribution: `Elevation: ${meta.source}. ${meta.attribution}`,
     range: meta.elevation.max - meta.water_level,
     grid: { west: ground.west, north: ground.north, step: ground.step },
     setOpacity(opacity) {
