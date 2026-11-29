@@ -4,7 +4,7 @@
   "short_name": "303",
   "mode": "streetcar",
   "color": "#0054A6",
-  "max_active_vehicles": null,
+  "max_active_vehicles": 0,
   "max_active_period": null,
   "stops": [
     {
@@ -500,42 +500,5 @@
     "time_from_max_speed_to_stop": 11,
     "stop_time": 15
   },
-  "vehicles": [
-    {
-      "id": "ttc-streetcar-303:vehicle-01",
-      "current_station": "2783",
-      "next_station": "2770",
-      "value": 0.795,
-      "velocity": 0,
-      "stop_time_remaining": 0,
-      "direction": "westbound"
-    },
-    {
-      "id": "ttc-streetcar-303:vehicle-02",
-      "current_station": "3063",
-      "next_station": "3034",
-      "value": 0.955,
-      "velocity": 0,
-      "stop_time_remaining": 0,
-      "direction": "eastbound"
-    },
-    {
-      "id": "ttc-streetcar-303:vehicle-03",
-      "current_station": "4146",
-      "next_station": "15635",
-      "value": 0.295,
-      "velocity": 0,
-      "stop_time_remaining": 0,
-      "direction": "westbound"
-    },
-    {
-      "id": "ttc-streetcar-303:vehicle-04",
-      "current_station": "4163",
-      "next_station": "4188",
-      "value": 0.455,
-      "velocity": 0,
-      "stop_time_remaining": 0,
-      "direction": "eastbound"
-    }
-  ]
+  "vehicles": []
 }

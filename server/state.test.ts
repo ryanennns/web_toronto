@@ -15,7 +15,8 @@ const streetcars = [
     last: "Long Branch Loop - Long Branch GO Station",
     forward: "westbound",
     backward: "eastbound",
-    each: 2,
+    forwardCount: 12,
+    backwardCount: 13,
   },
   {
     id: "ttc-streetcar-303",
@@ -23,7 +24,8 @@ const streetcars = [
     last: "Dufferin Gate Loop",
     forward: "westbound",
     backward: "eastbound",
-    each: 2,
+    forwardCount: 0,
+    backwardCount: 0,
   },
   // TTC lists 304's stops from Dundas West; they're reversed here so that
   // westbound runs toward higher stop indexes, as on every other line.
@@ -33,7 +35,8 @@ const streetcars = [
     last: "Dundas West Station",
     forward: "westbound",
     backward: "eastbound",
-    each: 2,
+    forwardCount: 9,
+    backwardCount: 10,
   },
   {
     id: "ttc-streetcar-305",
@@ -41,7 +44,8 @@ const streetcars = [
     last: "Dundas West Station",
     forward: "westbound",
     backward: "eastbound",
-    each: 2,
+    forwardCount: 15,
+    backwardCount: 16,
   },
   {
     id: "ttc-streetcar-306",
@@ -49,7 +53,8 @@ const streetcars = [
     last: "High Park Loop",
     forward: "westbound",
     backward: "eastbound",
-    each: 2,
+    forwardCount: 10,
+    backwardCount: 11,
   },
   {
     id: "ttc-streetcar-310",
@@ -57,7 +62,8 @@ const streetcars = [
     last: "Spadina Station",
     forward: "northbound",
     backward: "southbound",
-    each: 2,
+    forwardCount: 7,
+    backwardCount: 7,
   },
 ];
 const lineIds = [
@@ -79,7 +85,15 @@ test("state holds the subway, LRT and streetcar lines, their geometry and every 
   assert.equal(state.transitStations.length, 5342);
 });
 
-for (const { id, first, last, forward, backward, each } of streetcars) {
+for (const {
+  id,
+  first,
+  last,
+  forward,
+  backward,
+  forwardCount,
+  backwardCount,
+} of streetcars) {
   test(`${id} runs ${forward} from ${first} and ${backward} back`, () => {
     const line = state.transitLines.find((l) => l.id === id)!;
     const name = (stationId: string) =>
@@ -88,8 +102,11 @@ for (const { id, first, last, forward, backward, each } of streetcars) {
     assert.equal(name(line.stops[0].station_id), first);
     assert.equal(name(line.stops.at(-1)!.station_id), last);
     const directions = line.vehicles.map((vehicle) => vehicle.direction);
-    assert.equal(directions.filter((d) => d === forward).length, each);
-    assert.equal(directions.filter((d) => d === backward).length, each);
+    assert.equal(directions.filter((d) => d === forward).length, forwardCount);
+    assert.equal(
+      directions.filter((d) => d === backward).length,
+      backwardCount,
+    );
   });
 }
 
@@ -150,7 +167,10 @@ test("every vehicle starts at rest", () => {
   const vehicles = state.transitLines.flatMap((line) => line.vehicles);
   assert.equal(
     vehicles.length,
-    65 + 45 + 28 + streetcars.reduce((sum, s) => sum + 2 * s.each, 0),
+    65 +
+      45 +
+      28 +
+      streetcars.reduce((sum, s) => sum + s.forwardCount + s.backwardCount, 0),
   );
   for (const vehicle of vehicles) assert.equal(vehicle.velocity, 0);
 });

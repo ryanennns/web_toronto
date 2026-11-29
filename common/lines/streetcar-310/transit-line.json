@@ -4,8 +4,8 @@
   "short_name": "310",
   "mode": "streetcar",
   "color": "#0054A6",
-  "max_active_vehicles": null,
-  "max_active_period": null,
+  "max_active_vehicles": 14,
+  "max_active_period": "pm",
   "stops": [
     {
       "id": "10935",
@@ -179,36 +179,126 @@
   "vehicles": [
     {
       "id": "ttc-streetcar-310:vehicle-01",
-      "current_station": "15333",
-      "next_station": "6864",
-      "value": 0.295,
+      "current_station": "10935",
+      "next_station": "10946",
+      "value": 0.748,
       "velocity": 0,
       "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
       "id": "ttc-streetcar-310:vehicle-02",
-      "current_station": "7353",
-      "next_station": "7346",
-      "value": 0.455,
+      "current_station": "15333",
+      "next_station": "6864",
+      "value": 0.451,
       "velocity": 0,
       "stop_time_remaining": 0,
-      "direction": "southbound"
+      "direction": "northbound"
     },
     {
       "id": "ttc-streetcar-310:vehicle-03",
-      "current_station": "7356",
-      "next_station": "7349",
-      "value": 0.795,
+      "current_station": "12085",
+      "next_station": "10777",
+      "value": 0.171,
       "velocity": 0,
       "stop_time_remaining": 0,
       "direction": "northbound"
     },
     {
       "id": "ttc-streetcar-310:vehicle-04",
+      "current_station": "7346",
+      "next_station": "7353",
+      "value": 0.755,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "northbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-05",
+      "current_station": "7356",
+      "next_station": "7349",
+      "value": 0.31,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "northbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-06",
+      "current_station": "7347",
+      "next_station": "7358",
+      "value": 0.026,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "northbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-07",
       "current_station": "7357",
-      "next_station": "7351",
-      "value": 0.955,
+      "next_station": "14816",
+      "value": 0.084,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "northbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-08",
+      "current_station": "14816",
+      "next_station": "7357",
+      "value": 0.916,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "southbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-09",
+      "current_station": "7358",
+      "next_station": "7347",
+      "value": 0.974,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "southbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-10",
+      "current_station": "7349",
+      "next_station": "7356",
+      "value": 0.69,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "southbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-11",
+      "current_station": "7353",
+      "next_station": "7346",
+      "value": 0.245,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "southbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-12",
+      "current_station": "10777",
+      "next_station": "12085",
+      "value": 0.829,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "southbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-13",
+      "current_station": "6864",
+      "next_station": "15333",
+      "value": 0.549,
+      "velocity": 0,
+      "stop_time_remaining": 0,
+      "direction": "southbound"
+    },
+    {
+      "id": "ttc-streetcar-310:vehicle-14",
+      "current_station": "10946",
+      "next_station": "10935",
+      "value": 0.252,
       "velocity": 0,
       "stop_time_remaining": 0,
       "direction": "southbound"
