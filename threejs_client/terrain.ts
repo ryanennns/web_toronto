@@ -1,6 +1,6 @@
 import * as THREE from "three";
 import { decodeTerrain, type TerrainMeta } from "../common/terrain.ts";
-import { terrainMeshArrays } from "./terrain-mesh.ts";
+import { cutMesh, meshHeight, raiseMesh, terrainMeshArrays, type TerrainMeshArrays } from "./terrain-mesh.ts";
 
 // Toronto's lidar terrain (scripts/build-terrain.ts), draped with its baked
 // relief map (scripts/bake-terrain-map.ts), as a translucent cover over the
@@ -17,9 +17,26 @@ export interface TerrainCover {
   attribution: string;
   // Metres from the lake to the highest ground, at relief 1.
   range: number;
+  // The mesh's grid, in the scene: its north-west vertex at (west,
+  // -north), a vertex every `step` metres.
+  grid: { west: number; north: number; step: number };
   setOpacity(opacity: number): void;
   setRelief(relief: number): void;
   setFloat(float: number): void;
+  // The mesh's height above the lake at local (x, y), at relief 1 and
+  // before it's floated, as it's drawn (raised over the tunnels), or as the
+  // ground has it (not); NaN off it.
+  heightAt(x: number, y: number, as?: "drawn" | "ground"): number;
+  // The ground's height as heightAt, were it raised to at least each
+  // point's height (local x, y), as reshape would.
+  raised(raise: ReadonlyArray<{ x: number; y: number; height: number }>): (x: number, y: number) => number;
+  // Redraws the mesh from the ground: raised to at least each point's
+  // height (local x, y; over the tunnels), and with the convex holes
+  // (local x, y; the tunnels' open cuts) cut out of it.
+  reshape(
+    raise: ReadonlyArray<{ x: number; y: number; height: number }>,
+    holes: ReadonlyArray<ReadonlyArray<readonly [number, number]>>,
+  ): void;
 }
 
 export async function loadTerrain(
@@ -32,14 +49,23 @@ export async function loadTerrain(
     new THREE.TextureLoader().loadAsync(`${base}terrain-map.png`),
   ]);
   const terrain = decodeTerrain(meta, bytes);
-  const arrays = terrainMeshArrays(terrain, meta.water_level, MESH_CELLS);
+  const ground = terrainMeshArrays(terrain, meta.water_level, MESH_CELLS);
+  let drawn: TerrainMeshArrays = ground;
 
   const geometry = new THREE.BufferGeometry();
-  geometry.setAttribute("position", new THREE.BufferAttribute(arrays.positions, 3));
-  geometry.setAttribute("uv", new THREE.BufferAttribute(arrays.uvs, 2));
-  geometry.setIndex(new THREE.BufferAttribute(arrays.indices, 1));
-  geometry.computeBoundingBox();
-  geometry.computeBoundingSphere();
+  const draw = (arrays: TerrainMeshArrays) => {
+    geometry.setAttribute("position", new THREE.BufferAttribute(arrays.positions, 3));
+    geometry.setAttribute("uv", new THREE.BufferAttribute(arrays.uvs, 2));
+    geometry.setIndex(new THREE.BufferAttribute(arrays.indices, 1));
+    geometry.computeBoundingBox();
+    geometry.computeBoundingSphere();
+  };
+  draw(ground);
+  const raiseGround = (raise: ReadonlyArray<{ x: number; y: number; height: number }>) => {
+    const raised = { ...ground, positions: ground.positions.slice() };
+    raiseMesh(raised, raise.map((p) => ({ x: p.x, z: -p.y, y: p.height })));
+    return raised;
+  };
 
   map.colorSpace = THREE.SRGBColorSpace;
   map.anisotropy = renderer.capabilities.getMaxAnisotropy();
@@ -61,6 +87,7 @@ export async function loadTerrain(
     object: mesh,
     attribution: `Elevation: ${meta.source}. ${meta.attribution}`,
     range: meta.elevation.max - meta.water_level,
+    grid: { west: ground.west, north: ground.north, step: ground.step },
     setOpacity(opacity) {
       material.opacity = opacity;
       mesh.visible = opacity > 0;
@@ -71,6 +98,18 @@ export async function loadTerrain(
     },
     setFloat(float) {
       mesh.position.y = float;
+    },
+    heightAt(x, y, as = "drawn") {
+      return meshHeight(as === "drawn" ? drawn : ground, x, -y);
+    },
+    raised(raise) {
+      const lifted = raiseGround(raise);
+      return (x, y) => meshHeight(lifted, x, -y);
+    },
+    reshape(raise, holes) {
+      const raised = raiseGround(raise);
+      drawn = raised;
+      draw(cutMesh(raised, holes.map((hole) => hole.map(([x, y]) => [x, -y] as const))));
     },
   };
 }

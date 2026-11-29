@@ -50,7 +50,8 @@ canvas {
   flex: 1;
 }
 
-#terrain-status {
+#terrain-status,
+#streets-status {
   margin-left: 6px;
   color: #666;
   font-size: 12px;

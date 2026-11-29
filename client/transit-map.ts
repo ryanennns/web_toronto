@@ -3,6 +3,16 @@ type Stop = Point & { label: string };
 export type VehicleMarker = Point & { label: string; heading: Point };
 export type MapLine = { color: string; stops: Stop[]; paths: Point[][] };
 type View = { left: number; top: number; width: number; height: number };
+// Streets under the lines (common/streets.ts): each class's polylines, x, y
+// pairs, its colour and width in pixels, and the widest view (metres) it's
+// drawn in: the lesser classes only closer in.
+export type MapStreets = Array<{
+  name: string;
+  polylines: ArrayLike<number>[];
+  color: string;
+  width: number;
+  until: number;
+}>;
 
 const TICK_SPACINGS = [100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000];
 const MIN_WIDTH = 200;
@@ -25,6 +35,12 @@ function svg<K extends keyof SVGElementTagNameMap>(
 }
 
 export function createTransitMap(root: SVGSVGElement) {
+  // The streets are drawn once, into a group that stays put; everything
+  // else is redrawn into `layer` (every tick).
+  const streetGroup = svg("g", { class: "streets" });
+  const layer = svg("g", {});
+  root.replaceChildren(streetGroup, layer);
+  let streetPaths: Array<{ path: SVGPathElement; until: number }> = [];
   let lines: MapLine[] = [];
   let vertices: Point[] = [];
   let vehicle: VehicleMarker | undefined;
@@ -144,7 +160,10 @@ export function createTransitMap(root: SVGSVGElement) {
     }
 
     root.setAttribute("viewBox", `${left} ${top} ${width} ${height}`);
-    root.replaceChildren(
+    const across = Math.max(width, height);
+    for (const { path, until } of streetPaths)
+      path.setAttribute("display", across <= until ? "inline" : "none");
+    layer.replaceChildren(
       svg("line", { ...line, x1: left, y1: xAxis, x2: right, y2: xAxis }),
       svg("line", { ...line, x1: yAxis, y1: top, x2: yAxis, y2: bottom }),
       ...ticks,
@@ -406,10 +425,35 @@ export function createTransitMap(root: SVGSVGElement) {
     }
   });
 
+  function setStreets(streets: MapStreets, attribution: string) {
+    streetPaths = streets.map(({ name, polylines, color, width, until }) => {
+      let d = "";
+      for (const p of polylines) {
+        for (let i = 0; i < p.length; i += 2)
+          d += `${i ? "L" : "M"}${p[i].toFixed(1)} ${(-p[i + 1]).toFixed(1)}`;
+      }
+      const path = svg("path", {
+        class: `street ${name}`,
+        d,
+        fill: "none",
+        stroke: color,
+        "stroke-width": width,
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round",
+        "vector-effect": "non-scaling-stroke",
+      });
+      return { path, until };
+    });
+    const title = svg("title", {}, attribution);
+    // The bigger classes over the smaller.
+    streetGroup.replaceChildren(title, ...streetPaths.map((s) => s.path).reverse());
+    requestDraw();
+  }
+
   function setShowJoints(show: boolean) {
     showJoints = show;
     requestDraw();
   }
 
-  return { setData, zoom, focus, reset, setShowJoints };
+  return { setData, setStreets, zoom, focus, reset, setShowJoints };
 }

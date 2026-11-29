@@ -2,6 +2,9 @@ import type { State, TransitLine, TransitVehicle } from "../common/types.ts";
 import { TICKS_PER_SECOND, type ServerMessage } from "../common/protocol.ts";
 import { vehiclePosition } from "../common/geometry.ts";
 import { createTransitMap, type VehicleMarker } from "./transit-map.ts";
+import { decodeStreets, type StreetClass, type StreetsMeta } from "../common/streets.ts";
+import streetsBin from "../threejs_client/public/streets.bin?url";
+import streetsJson from "../threejs_client/public/streets.json?url";
 import { createVelocityHistory } from "./velocity-history.ts";
 import { drawVelocityChart } from "./velocity-chart.ts";
 
@@ -12,6 +15,37 @@ const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}
 const statusEl = document.querySelector<HTMLElement>("#status")!;
 const stateEl = document.querySelector<HTMLElement>("#state")!;
 const map = createTransitMap(document.querySelector<SVGSVGElement>("#chart")!);
+
+// Toronto's streets under the lines, from the City's Toronto Centreline
+// (scripts/build-streets.ts): the lesser ones only when zoomed in (the view
+// this many metres across or less). Muted, so no line's colour (Line 1's
+// yellow) passes for a street's.
+const STREET_STYLE: Record<StreetClass, { color: string; width: number; until: number }> = {
+  expressway: { color: "#d8a585", width: 2.5, until: Infinity },
+  major: { color: "#e2cca6", width: 2, until: Infinity },
+  minor: { color: "#e6dcc6", width: 1.5, until: 40_000 },
+  collector: { color: "#c4c4c4", width: 1.2, until: 16_000 },
+  local: { color: "#d4d4d4", width: 0.8, until: 6_000 },
+  laneway: { color: "#e2e2e2", width: 0.6, until: 2_500 },
+};
+const streetsInfo = document.querySelector<HTMLElement>("#streets-info")!;
+Promise.all([
+  fetch(streetsJson).then((r) => r.json() as Promise<StreetsMeta>),
+  fetch(streetsBin).then(async (r) => new Uint8Array(await r.arrayBuffer())),
+]).then(
+  ([meta, bytes]) => {
+    const streets = decodeStreets(meta, bytes);
+    map.setStreets(
+      streets.classes.map(({ name, polylines }) => ({ name, polylines, ...STREET_STYLE[name] })),
+      `Streets: ${meta.source} (${meta.fetched}). ${meta.attribution}`,
+    );
+    streetsInfo.textContent = `Streets: ${meta.source}, ${meta.fetched}. ${meta.attribution}`;
+  },
+  (error) => {
+    console.error(error);
+    streetsInfo.textContent = `Streets failed to load: ${error}`;
+  },
+);
 document
   .querySelector("#zoom-in")!
   .addEventListener("click", () => map.zoom(1 / 1.5));

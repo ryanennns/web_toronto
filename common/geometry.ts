@@ -43,7 +43,13 @@ export function pointAlong(path: Vector3D[], distance: number): PathPosition {
 
 const MAX_MITER = 4;
 
-export function offsetPath(path: Vector3D[], distance: number): Vector3D[] {
+// A copy of the path `distance` to the right of travel (left if negative),
+// or, given a function, as far as it gives for each point's index.
+export function offsetPath(
+  path: Vector3D[],
+  distance: number | ((index: number) => number),
+): Vector3D[] {
+  const by = typeof distance === "number" ? () => distance : distance;
   const right = (a: Vector3D, b: Vector3D) => {
     const length = Math.hypot(b.x - a.x, b.y - a.y);
     return length > 1e-9
@@ -73,22 +79,32 @@ export function offsetPath(path: Vector3D[], distance: number): Vector3D[] {
         scale = Math.min(1 / cos, MAX_MITER);
       }
     }
+    const d = by(i);
     return {
-      x: p.x + normal.x * distance * scale,
-      y: p.y + normal.y * distance * scale,
+      x: p.x + normal.x * d * scale,
+      y: p.y + normal.y * d * scale,
       z: p.z,
     };
   });
 }
 
+// The line's geometry offset `distance` to the right, or by a function of
+// the distance along it in plan from its start (planDistances), which its
+// heights don't change.
 export function offsetLineGeometry(
   geometry: TransitLineGeometry,
-  distance: number,
+  distance: number | ((along: number) => number),
 ): TransitLineGeometry {
   const whole = geometry.segments.flatMap((segment) => segment.path);
-  const shifted = offsetPath(whole, distance);
+  let by: number | ((index: number) => number) = distance as number;
+  if (typeof distance === "function") {
+    const along = planDistances(whole);
+    by = (i) => distance(along[i]);
+  }
+  const shifted = offsetPath(whole, by);
   let start = 0;
   return {
+    ...geometry,
     line_id: geometry.line_id,
     segments: geometry.segments.map((segment) => {
       const path = shifted.slice(start, start + segment.path.length);
@@ -96,6 +112,17 @@ export function offsetLineGeometry(
       return { ...segment, path };
     }),
   };
+}
+
+// Each point's distance from the first along the path in plan (x, y only).
+export function planDistances(path: Vector3D[]): number[] {
+  const along = [0];
+  for (let i = 1; i < path.length; i++) {
+    const a = path[i - 1];
+    const b = path[i];
+    along.push(along[i - 1] + Math.hypot(b.x - a.x, b.y - a.y));
+  }
+  return along;
 }
 
 export interface Track {

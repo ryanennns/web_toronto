@@ -1,8 +1,9 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import type {
   State,
   TransitLine,
   TransitLineGeometry,
+  TransitLineProfile,
   TransitStation,
   Vector3D,
 } from "../common/types.ts";
@@ -30,11 +31,17 @@ export function loadState(): State {
     transitLines: lineDirs.map((dir) =>
       readJson<TransitLine>(`../common/lines/${dir}/transit-line.json`),
     ),
-    transitLineGeometries: lineDirs.map((dir) =>
-      readJson<TransitLineGeometry>(
+    transitLineGeometries: lineDirs.map((dir) => {
+      const geometry = readJson<TransitLineGeometry>(
         `../common/lines/${dir}/transit-line-geometry.json`,
-      ),
-    ),
+      );
+      // A subway's or Line 5's tunnels, bridges and open track, for the
+      // 3D client's tunnels.
+      const profile = `../common/lines/${dir}/transit-line-profile.json`;
+      if (existsSync(new URL(profile, import.meta.url)))
+        geometry.runs_in = readJson<TransitLineProfile>(profile).runs_in;
+      return geometry;
+    }),
     transitStations: readJson<{ stations: TransitStation[] }>(
       "../common/stations.json",
     ).stations,

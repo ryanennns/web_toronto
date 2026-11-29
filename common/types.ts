@@ -62,6 +62,10 @@ export interface TransitSegment {
 export interface TransitLineGeometry {
   line_id: string;
   segments: Array<TransitSegment>;
+  // A subway's or Line 5's: what it runs in, from its profile
+  // (TransitLineProfile's runs_in), metres along its segments' paths in plan
+  // from its first stop. The server adds it; the files don't carry it.
+  runs_in?: TransitLineProfile["runs_in"];
 }
 
 // A subway's or Line 5's vertical profile and where it comes from

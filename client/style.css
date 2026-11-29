@@ -52,6 +52,11 @@ aside {
   font-variant-numeric: tabular-nums;
 }
 
+.chart-options .attribution {
+  color: #666;
+  font-size: 0.75rem;
+}
+
 #chart text.vehicle-label {
   fill: #d62828;
   font-weight: 600;

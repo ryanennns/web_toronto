@@ -18,6 +18,7 @@
         </select>
       </label>
       <p id="info"></p>
+      <label><input type="checkbox" id="tunnels-show" checked /> Tunnels</label>
       <fieldset id="terrain-controls" disabled>
         <legend>
           <label><input type="checkbox" id="terrain-show" checked /> Terrain</label>
@@ -32,7 +33,12 @@
           <input type="range" id="terrain-relief" min="0" max="3" step="0.1" value="1" />
           <output id="terrain-relief-value">1×</output>
         </label>
+        <label>
+          <input type="checkbox" id="streets-show" checked /> Streets
+          <span id="streets-status" class="status">loading…</span>
+        </label>
         <p id="terrain-attribution" class="attribution"></p>
+        <p id="streets-attribution" class="attribution"></p>
       </fieldset>
       <p class="hint">Drag to orbit · right-drag to pan · scroll to zoom</p>
     </div>

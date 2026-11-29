@@ -31,6 +31,15 @@ import { FLEXITY_CARS } from "./flexity-layout.ts";
 import { STREETCAR_CARS } from "./streetcar-layout.ts";
 import { doorOpening } from "./doors.ts";
 import { loadTerrain, type TerrainCover } from "./terrain.ts";
+import {
+  BOX_FLOOR,
+  LRT_BORE,
+  SUBWAY_BORE,
+  planTunnels,
+  type TunnelPlan,
+} from "./tunnel-plan.ts";
+import { TUNNEL_MATERIALS, buildTunnels } from "./tunnels.ts";
+import { loadStreets, type StreetLayer } from "./streets.ts";
 
 const url = `${location.protocol === "https:" ? "wss" : "ws"}://${location.host}/line`;
 const MAX_TRAINS = 256;
@@ -107,6 +116,7 @@ const route = new THREE.Group();
 route.name = "Tracks";
 scene.add(route);
 
+let routesReady = false;
 // The terrain loads alongside the trains, and the scene runs without it.
 const terrainControls = document.querySelector<HTMLFieldSetElement>("#terrain-controls")!;
 const terrainShow = document.querySelector<HTMLInputElement>("#terrain-show")!;
@@ -114,7 +124,18 @@ const terrainOpacity = document.querySelector<HTMLInputElement>("#terrain-opacit
 const terrainRelief = document.querySelector<HTMLInputElement>("#terrain-relief")!;
 const terrainReliefValue = document.querySelector<HTMLOutputElement>("#terrain-relief-value")!;
 const terrainStatus = document.querySelector<HTMLElement>("#terrain-status")!;
+const tunnelsShow = document.querySelector<HTMLInputElement>("#tunnels-show")!;
+const streetsShow = document.querySelector<HTMLInputElement>("#streets-show")!;
+const streetsStatus = document.querySelector<HTMLElement>("#streets-status")!;
 let terrain: TerrainCover | undefined;
+// Toronto's streets, draped on the terrain once it's there.
+let streets: StreetLayer | undefined;
+streetsShow.addEventListener("input", () => streets?.setVisible(streetsShow.checked));
+// Each line's tunnels, shown or hidden together.
+const tunnelGroups: THREE.Object3D[] = [];
+tunnelsShow.addEventListener("input", () => {
+  for (const group of tunnelGroups) group.visible = tunnelsShow.checked;
+});
 function syncTerrain() {
   if (!terrain) return;
   terrain.setOpacity(terrainShow.checked ? Number(terrainOpacity.value) : 0);
@@ -129,7 +150,7 @@ for (const input of [terrainShow, terrainOpacity, terrainRelief])
 // The lines follow the relief too, once the slider's let go: their tracks
 // and platforms are rebuilt at it.
 const relief = () => Number(terrainRelief.value);
-terrainRelief.addEventListener("change", () => buildRoutes());
+terrainRelief.addEventListener("change", () => routesReady && buildRoutes());
 loadTerrain(import.meta.env.BASE_URL, renderer).then(
   (cover) => {
     terrain = cover;
@@ -137,6 +158,24 @@ loadTerrain(import.meta.env.BASE_URL, renderer).then(
     document.querySelector("#terrain-attribution")!.textContent = cover.attribution;
     terrainControls.disabled = false;
     syncTerrain();
+    // The tunnels' mouths are where the bores leave the ground. (The routes
+    // may not be set up yet: the trains are still loading.)
+    if (routesReady) buildRoutes();
+    loadStreets(import.meta.env.BASE_URL, cover.grid, (x, z) => cover.heightAt(x, -z)).then(
+      (layer) => {
+        streets = layer;
+        layer.setVisible(streetsShow.checked);
+        // On the cover's mesh, so they rise and float with its relief.
+        cover.object.add(layer.object);
+        document.querySelector("#streets-attribution")!.textContent = layer.attribution;
+        const total = Object.values(layer.counts).reduce((a, b) => a + b, 0);
+        streetsStatus.textContent = `${Math.round(total / 1000)}k pieces`;
+      },
+      (error) => {
+        console.error(error);
+        streetsStatus.textContent = `failed to load: ${error}`;
+      },
+    );
   },
   (error) => {
     console.error(error);
@@ -240,52 +279,124 @@ function trackLine({ track }: LineTrack): Line2 {
   return line;
 }
 
+// A subway's or Line 5's tunnels (tunnel-plan.ts), at relief 1 and so
+// planned once per geometry, and again once the terrain's there to find
+// the mouths on.
+const plans = new WeakMap<
+  TransitLineGeometry,
+  { terrain: TerrainCover | undefined; plan: TunnelPlan }
+>();
+function planFor(line: TransitLine, geometry: TransitLineGeometry) {
+  if (!geometry.runs_in) return undefined;
+  const cached = plans.get(geometry);
+  if (cached && cached.terrain === terrain) return cached.plan;
+  const cover = terrain;
+  const plan = planTunnels({
+    centre: smoothOnce(geometry),
+    raw: geometry,
+    runsIn: geometry.runs_in,
+    // The ground as the terrain has it, not as it's been raised over
+    // the tunnels, which is from these plans.
+    ground: cover ? (x, y) => cover.heightAt(x, y, "ground") : undefined,
+    raised: cover ? (raise) => cover.raised(raise) : undefined,
+    sink: terrainSink(1),
+    bore: line.mode === "light_rail" ? LRT_BORE : SUBWAY_BORE,
+    openSpacing: TRACK_SPACING,
+    platformLength: fleetFor(line).length,
+    platformReach: PLATFORM_GAP + PLATFORM_WIDTH,
+  });
+  plans.set(geometry, { terrain, plan });
+  return plan;
+}
+// The plans the terrain was last reshaped for.
+let reshapedFor: TunnelPlan[] = [];
+
 function buildRoutes() {
   for (const child of [...route.children]) {
     route.remove(child);
     child.traverse((node) => {
       if (!(node instanceof THREE.Mesh)) return;
       node.geometry.dispose();
-      // Line2 is a Mesh too, but its material is the shared routeMaterial.
-      if (node.material !== routeMaterial) node.material.dispose();
+      // Line2 is a Mesh too, but its material is the shared routeMaterial,
+      // and the tunnels share theirs.
+      if (node.material !== routeMaterial && !TUNNEL_MATERIALS.has(node.material))
+        node.material.dispose();
     });
   }
   views.clear();
+  tunnelGroups.length = 0;
   if (!state) return;
-  state.transitLines.forEach((line) => {
+  const lines = state.transitLines.flatMap((line) => {
     const geometry = state!.transitLineGeometries.find(
       (g) => g.line_id === line.id,
     );
-    if (!geometry) return;
+    return geometry ? [{ line, geometry, plan: planFor(line, geometry) }] : [];
+  });
+  // The terrain cover over the tunnels and out of their open cuts.
+  const current = lines.flatMap((l) => (l.plan ? [l.plan] : []));
+  if (
+    terrain &&
+    (current.length !== reshapedFor.length || current.some((p, i) => p !== reshapedFor[i]))
+  ) {
+    terrain.reshape(
+      current.flatMap((p) => p.raise),
+      current.flatMap((p) => p.cuts),
+    );
+    reshapedFor = current;
+    // The streets follow the cover where it's been raised.
+    streets?.drape();
+  }
+  const scale = relief();
+  // The cover's scene y, as it's drawn at this relief.
+  const cover = (x: number, y: number) =>
+    terrain ? terrain.heightAt(x, y) * scale + terrainFloat(scale) : NaN;
+
+  for (const { line, geometry, plan } of lines) {
     const level = LAKE_LEVEL;
-    const smooth = lowered(smoothOnce(geometry), level, relief());
+    const smooth = lowered(smoothOnce(geometry), level, scale);
+    // A bore's spacing apart underground, closer in the open.
+    const half = plan ? plan.halfSpacing : () => TRACK_SPACING / 2;
     const tracks = {
-      inStopOrder: createLineTrack(
-        offsetLineGeometry(smooth, TRACK_SPACING / 2),
-      ),
-      reverse: createLineTrack(offsetLineGeometry(smooth, -TRACK_SPACING / 2)),
+      inStopOrder: createLineTrack(offsetLineGeometry(smooth, half)),
+      reverse: createLineTrack(offsetLineGeometry(smooth, (s) => -half(s))),
     };
     views.set(line.id, { geometry, level, tracks, lowest: lowestOf(smooth) });
     const group = new THREE.Group();
     group.name = `${line.name} tracks`;
+    // In a station box, its platforms stand on the box's floor.
+    const boxed = new Set(plan?.stations.map((b) => b.index));
     group.add(
       trackLine(tracks.inStopOrder),
       trackLine(tracks.reverse),
-      platforms(line, [
-        { side: 1, lineTrack: tracks.inStopOrder },
-        { side: -1, lineTrack: tracks.reverse },
-      ]),
+      platforms(
+        line,
+        [
+          { side: 1, lineTrack: tracks.inStopOrder },
+          { side: -1, lineTrack: tracks.reverse },
+        ],
+        (stop) => (boxed.has(stop) ? BOX_FLOOR : 0),
+      ),
     );
+    if (plan) {
+      const tunnels = buildTunnels({ plan, centre: smooth, cover });
+      tunnels.name = `${line.name} tunnels`;
+      tunnels.visible = tunnelsShow.checked;
+      tunnelGroups.push(tunnels);
+      group.add(tunnels);
+    }
     route.add(group);
-  });
-  // The backdrop under the lowest rail (below the lake under downtown).
+  }
+  // The backdrop under the lowest rail (below the lake under downtown), and
+  // the tunnels' floors.
   const lowest = Math.min(LAKE_LEVEL, ...[...views.values()].map((v) => v.lowest));
-  ground.position.y = lowest - 1;
+  ground.position.y = lowest - 3;
 }
 
 function platforms(
   line: TransitLine,
   sides: Array<{ side: 1 | -1; lineTrack: LineTrack }>,
+  // How far under the rail each stop's platforms reach down.
+  depth: (stop: number) => number = () => 0,
 ) {
   const positions: number[] = [];
   const quad = (
@@ -305,7 +416,8 @@ function platforms(
   const height =
     line.mode === "streetcar" ? STREETCAR_PLATFORM_HEIGHT : PLATFORM_HEIGHT;
   for (const { side, lineTrack } of sides) {
-    for (const station of stationDistances(lineTrack)) {
+    for (const [stop, station] of stationDistances(lineTrack).entries()) {
+      const below = -depth(stop);
       const edges = platformEdges(
         lineTrack.track,
         station,
@@ -315,8 +427,8 @@ function platforms(
       ).map(({ inner, outer }) => ({
         topInner: toScene(inner, height),
         topOuter: toScene(outer, height),
-        bottomInner: toScene(inner),
-        bottomOuter: toScene(outer),
+        bottomInner: toScene(inner, below),
+        bottomOuter: toScene(outer, below),
       }));
       edges.slice(1).forEach((b, i) => {
         const a = edges[i];
@@ -563,9 +675,11 @@ function updateTrains() {
 renderer.setAnimationLoop(() => {
   updateTrains();
   controls.update();
+  streets?.update(camera.position.distanceTo(controls.target));
   renderer.render(scene, camera);
 });
 
+routesReady = true;
 connect();
 
 Object.assign(window, {
@@ -574,5 +688,16 @@ Object.assign(window, {
   controls,
   fleets,
   terrain: () => terrain,
-  debug: () => ({ state, views, place }),
+  streets: () => streets,
+  debug: () => ({
+    state,
+    views,
+    place,
+    tunnels: new Map(
+      (state?.transitLineGeometries ?? []).flatMap((g) => {
+        const plan = plans.get(g)?.plan;
+        return plan ? [[g.line_id, plan] as const] : [];
+      }),
+    ),
+  }),
 });
