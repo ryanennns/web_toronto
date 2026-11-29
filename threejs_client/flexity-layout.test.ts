@@ -36,8 +36,10 @@ const SECTIONS = [
 const onSection = (pose: CarPose, car: number, x: number) => {
   const along = x - carAnchor(FLEXITY_CARS[car]);
   return {
-    x: pose.point.x + pose.heading.x * along,
-    y: pose.point.y + pose.heading.y * along,
+    // Along the section, tipped to its pitch.
+    x: pose.point.x + pose.heading.x * along * Math.cos(pose.pitch),
+    y: pose.point.y + pose.heading.y * along * Math.cos(pose.pitch),
+    z: pose.point.z + along * Math.sin(pose.pitch),
   };
 };
 
@@ -97,7 +99,7 @@ test("round a 25 m curve the bogies and joints stay on the rail", () => {
   FLEXITY_JOINTS.forEach((joint, i) => {
     const behind = onSection(poses[i], i, joint);
     const ahead = onSection(poses[i + 1], i + 1, joint);
-    const gap = Math.hypot(behind.x - ahead.x, behind.y - ahead.y);
+    const gap = Math.hypot(behind.x - ahead.x, behind.y - ahead.y, behind.z - ahead.z);
     assert.ok(gap < 0.02, `joint ${i + 1} pulls ${gap} m apart`);
   });
   // The centre bogie isn't one of C's two points, so it sits a little inside.
@@ -121,7 +123,7 @@ test("Flexity sections stay joined and within the model's 22° joint limit along
         const ahead = onSection(poses[i + 1], i + 1, joint);
         worstGap = Math.max(
           worstGap,
-          Math.hypot(behind.x - ahead.x, behind.y - ahead.y),
+          Math.hypot(behind.x - ahead.x, behind.y - ahead.y, behind.z - ahead.z),
         );
         worstBend = Math.max(
           worstBend,

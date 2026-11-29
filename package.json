@@ -16,6 +16,9 @@
     "terrain:fetch": "node scripts/build-terrain.ts",
     "terrain:bake": "node scripts/bake-terrain-map.ts",
     "lines:elevate": "node scripts/elevate-lines.ts",
+    "lines:structure": "node scripts/osm-structure.ts",
+    "epr:scan": "node scripts/epr-profiles.ts scan",
+    "epr:extract": "node scripts/epr-profiles.ts extract",
     "dev": "node dev.ts",
     "test": "node --test \"**/*.test.ts\""
   },

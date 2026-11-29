@@ -1,0 +1,105 @@
+{
+  "about": "How each row of research/elevation_controls.csv is used by scripts/elevate-lines.ts. Every row must be matched here by line, location, kind and value; `use` says what it fixes: depth (rail depth below the lidar ground at the point, metres), elevation (top of rail in its datum block's datum), min_depth (rail at least this deep), chainage (registers a drawing's stationing, not a height) or skip. `at` is the stop's station id; `offset` moves the point along the line toward a compass direction (an end of a station). `datum` names a block in datum_blocks; a block's offset is added to convert its elevations to the terrain's CGVD2013. Classes: A surveyed/as-built, B detailed design, C preliminary design or lidar-tied, D documented depth, E assumed.",
+  "datum_blocks": {
+    "tysse-2009": {
+      "stated_datum": "not stated in the report (Golder 2009, Report No. 08-1111-0039(2340) Ver. B §2); TTC's survey datum is CGVD28 pre-1978 adjustment",
+      "method": "nominal: CGVD2013 − CGVD28 at Toronto, NRCan preliminary −0.42 m; the Toronto Harbour gaugehouse benchmark TORO 1-1959 reads 75.943 m CGVD2013 and 76.355 m CGVD28:1978",
+      "offset": -0.41,
+      "sigma": 0.15,
+      "check": "the report gives the ground along the station box as 190–196 m, against the lidar there"
+    },
+    "ttc-city-datum": {
+      "stated_datum": "'ELEVATIONS SHOWN ARE TO CITY DATUM' (W8RT-932-3, -4, -5, -6, 1964)",
+      "method": "printed tie: at STA 296+20, where the datum changes, W8RT-932-3 gives the rail as 349.23 (City) and '349.53 (GEOD.)', and W8RT-932-10 (geodetic, with 'GEODETIC DATUM ← ⊗ → CITY DATUM' there) 349.53 and 349.23: so City + 0.30 ft (0.091 m) is geodetic (CGVD28, pre-1978); then the nominal CGVD2013 − CGVD28 at Toronto (−0.41 m, as tysse-2009)",
+      "offset": -0.319,
+      "sigma": 0.2
+    },
+    "ttc-geodetic-1960s": {
+      "stated_datum": "'ELEVATIONS SHOWN ARE TO GEODETIC DATUM' (W8RT-932-9/1, -10, -11): CGVD28, pre-1978",
+      "method": "nominal CGVD2013 − CGVD28 at Toronto, as tysse-2009",
+      "offset": -0.41,
+      "sigma": 0.2
+    },
+    "epr-2010": {
+      "stated_datum": "not stated on the 2010 EPR's plan and profile sheets",
+      "method": "ground line: the sheets' existing ground (scripts/epr-profiles.ts), registered to the line by the stations' design chainages, against the lidar under it; the median difference, over every sheet's points",
+      "ground_line": "line-5/epr-2010",
+      "sigma": 0.3
+    },
+    "eglinton-epr-2010": {
+      "stated_datum": "not stated on the 2010 EPR station section; its levels pair with relative levels whose zero is 161.96 m",
+      "method": "ground reference, a check on epr-2010: the section's zero (161.96 m, taken as the street at Yonge and Eglinton) against the lidar ground at the Line 5 Eglinton stop",
+      "reference": 161.96,
+      "at": { "line": "line-5", "station": "ttc-station-eglinton" },
+      "sigma": 0.5
+    }
+  },
+  "rules": [
+    { "line": "2", "location": "St George", "kind": "documentary_depth", "value": 40, "use": "depth", "at": "ttc-station-st-george", "sigma": 2.5, "class": "D", "note": "RCCAO: two-level station, 21 ft at the Line 1 platform and 40 ft for Line 2" },
+    { "line": "2", "location": "Bloor-Yonge", "kind": "documentary_depth", "value": 45, "use": "depth", "at": "ttc-station-bloor-yonge", "sigma": 2.5, "class": "D", "note": "RCCAO contract D-1A: 'Yonge station depth is 45 feet' (13.7 m), the lower level under Line 1's Bloor station" },
+    { "line": "2", "location": "Sherbourne", "kind": "documentary_depth", "value": 40, "use": "depth", "at": "ttc-station-sherbourne", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Broadview", "kind": "documentary_depth", "value": 40, "use": "depth", "at": "ttc-station-broadview", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Chester", "kind": "documentary_depth", "value": 45, "use": "depth", "at": "ttc-station-chester", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Pape", "kind": "documentary_depth", "value": 45, "use": "depth", "at": "ttc-station-pape", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Donlands", "kind": "documentary_depth", "value": 33, "use": "depth", "at": "ttc-station-donlands", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Greenwood", "kind": "documentary_depth", "value": 32, "use": "depth", "at": "ttc-station-greenwood", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Woodbine", "kind": "documentary_depth", "value": 40, "use": "depth", "at": "ttc-station-woodbine", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Spadina", "kind": "documentary_depth", "value": 37, "use": "depth", "at": "ttc-station-spadina", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Bathurst", "kind": "documentary_depth", "value": 35, "use": "depth", "at": "ttc-station-bathurst", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Christie", "kind": "documentary_depth", "value": 40, "use": "depth", "at": "ttc-station-christie", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Ossington", "kind": "documentary_depth", "value": 40, "use": "depth", "at": "ttc-station-ossington", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Dufferin", "kind": "documentary_depth", "value": 30, "use": "depth", "at": "ttc-station-dufferin", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Lansdowne", "kind": "documentary_depth", "value": 36, "use": "depth", "at": "ttc-station-lansdowne", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Dundas West", "kind": "documentary_depth", "value": 40, "use": "depth", "at": "ttc-station-dundas-west", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Main Street", "kind": "documentary_depth", "value": 39, "use": "depth", "at": "ttc-station-main-street", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "High Park", "kind": "documentary_depth", "value": 24, "use": "depth", "at": "ttc-station-high-park", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Runnymede", "kind": "documentary_depth", "value": 33, "use": "depth", "at": "ttc-station-runnymede", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Jane", "kind": "documentary_depth", "value": 44, "use": "depth", "at": "ttc-station-jane", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Royal York", "kind": "documentary_depth", "value": 32, "use": "depth", "at": "ttc-station-royal-york", "sigma": 2.5, "class": "D" },
+    { "line": "2", "location": "Bay", "kind": "documentary_depth", "value": 46, "use": "skip", "note": "Lower Bay, out of service: Line 2 calls at the upper level" },
+    { "line": "2", "location": "Bay", "kind": "documentary_depth", "value": 32, "use": "depth", "at": "ttc-station-bay", "sigma": 2.5, "class": "D", "note": "the upper level, Line 2's platform" },
+    { "line": "2", "location": "Coxwell", "kind": "documentary_depth_range", "value": 35, "use": "depth", "depth": 37.5, "at": "ttc-station-coxwell", "sigma": 2.5, "class": "D", "note": "35 to 40 ft: the middle, ±2.5 ft wider than the others" },
+    { "line": "2", "location": "Old Mill", "kind": "documentary_depth", "value": 29, "use": "depth", "at": "ttc-station-old-mill", "offset": { "metres": 62, "toward": "west" }, "sigma": 2.5, "class": "D", "note": "RCCAO W-3: 'The station is 29 feet deep at its west end, but above ground for most of its length over the Humber Valley'; 294 ft of it is on the bridge, so its west end is about 62 m west of the bridge's west end, where OSM's stop is" },
+    { "line": "2", "location": "Victoria Park", "kind": "structure_height_above_street", "value": 18, "use": "skip", "note": "the station building's height above the street, not the rail's: OSM's open track holds it" },
+
+    { "line": "1", "location": "St Andrew", "kind": "documentary_depth", "value": 44, "use": "depth", "at": "ttc-station-st-andrew", "sigma": 2.5, "class": "D" },
+    { "line": "1", "location": "Osgoode", "kind": "documentary_depth", "value": 37, "use": "depth", "at": "ttc-station-osgoode", "sigma": 2.5, "class": "D" },
+    { "line": "1", "location": "St Patrick", "kind": "documentary_depth", "value": 40, "use": "depth", "at": "ttc-station-st-patrick", "sigma": 2.5, "class": "D" },
+    { "line": "1", "location": "Queen’s Park", "kind": "documentary_depth", "value": 32, "use": "depth", "at": "ttc-station-queen-s-park", "sigma": 2.5, "class": "D" },
+    { "line": "1", "location": "St George", "kind": "documentary_depth", "value": 21, "use": "depth", "at": "ttc-station-st-george", "sigma": 2.5, "class": "D", "note": "RCCAO contract U-3: '21 feet at the Line 1 platform and 40 feet for Line 2'" },
+    { "line": "1", "location": "Dupont", "kind": "documentary_depth", "value": 38, "use": "depth", "at": "ttc-station-dupont", "sigma": 2.5, "class": "D" },
+    { "line": "1", "location": "St Clair West", "kind": "reported_track_depth", "value": 50, "use": "depth", "at": "ttc-station-st-clair-west", "sigma": 1.5, "class": "D", "note": "RCCAO A7-2: 'Station depth was 50 feet at track level': explicitly the rail" },
+    { "line": "1", "location": "Lawrence", "kind": "documentary_depth", "value": 21.3, "use": "depth", "at": "ttc-station-lawrence", "offset": { "metres": 70, "toward": "north" }, "sigma": 2.5, "class": "D", "note": "RCCAO Y-3: 'the north end of the Lawrence station is 21.3 metres (70 feet)'" },
+    { "line": "1", "location": "York Mills", "kind": "documentary_depth", "value": 15.8, "use": "depth", "at": "ttc-station-york-mills", "offset": { "metres": 70, "toward": "north" }, "sigma": 2.5, "class": "D", "note": "RCCAO Y-5: 'Depth reached 15.8 metres (55 feet) at the north end'" },
+    { "line": "1", "location": "Sheppard-Yonge", "kind": "documentary_depth", "value": 18.9, "use": "depth", "at": "ttc-station-sheppard-yonge", "offset": { "metres": 70, "toward": "south" }, "sigma": 2.5, "class": "D", "note": "RCCAO Y-7: 'The south end of Sheppard station was 18.9 metres (62 feet)'" },
+    { "line": "1", "location": "Finch", "kind": "documentary_depth", "value": 11.7, "use": "depth", "depth": 10.7, "at": "ttc-station-finch", "sigma": 2, "class": "D", "note": "RCCAO Y-16: the excavation is 11.7 m below the surface; the rail a metre of slab and ballast above its floor" },
+    { "line": "1", "location": "Glen Echo/Yonge tunnels", "kind": "documentary_depth", "value": 28, "use": "min_depth", "depth": 27, "point": { "latitude": 43.7337, "longitude": -79.4045 }, "spread": 50, "class": "D", "note": "RCCAO Y-4: 'the tunnels at Glen Echo and Yonge were more than 28 metres (92 feet)'; to the invert, a metre under the rail, at Yonge and Glen Echo Road (OSM)" },
+    { "line": "1", "location": "Highway 407", "kind": "design_top_of_rail", "value": 175.0, "use": "elevation", "at": "ttc-station-highway-407", "offset": { "metres": 85, "toward": "south" }, "datum": "tysse-2009", "sigma": 0.5, "spread": 0, "class": "B", "note": "Golder 2009 §2: top of rail about 175 m at STA 18+182, the south end of the box; the platform runs 18+192 to 18+342, so the stop (its middle, 18+267) is 85 m north" },
+    { "line": "1", "location": "Highway 407", "kind": "design_top_of_rail", "value": 176.5, "use": "elevation", "at": "ttc-station-highway-407", "offset": { "metres": 74, "toward": "north" }, "datum": "tysse-2009", "sigma": 0.5, "spread": 0, "class": "B", "note": "Golder 2009 §2: rising to about 176.5 m at STA 18+341, the north end of the box" },
+
+    { "line": "1", "location": "Vaughan Metropolitan Centre", "kind": "documentary_depth_range", "value": 20, "use": "depth", "depth": 22.5, "at": "ttc-station-vaughan-metropolitan-centre", "sigma": 2.5, "class": "D", "note": "RCCAO: TYSSE stops are 20 to 25 m deep" },
+    { "line": "1", "location": "Pioneer Village", "kind": "documentary_depth_range", "value": 20, "use": "depth", "depth": 22.5, "at": "ttc-station-pioneer-village", "sigma": 2.5, "class": "D", "note": "RCCAO: TYSSE stops are 20 to 25 m deep" },
+    { "line": "1", "location": "York University", "kind": "documentary_depth_range", "value": 20, "use": "depth", "depth": 22.5, "at": "ttc-station-york-university", "sigma": 2.5, "class": "D", "note": "RCCAO: TYSSE stops are 20 to 25 m deep" },
+    { "line": "1", "location": "Finch West", "kind": "documentary_depth_range", "value": 20, "use": "depth", "depth": 22.5, "at": "ttc-station-finch-west", "sigma": 2.5, "class": "D", "note": "RCCAO: TYSSE stops are 20 to 25 m deep" },
+    { "line": "1", "location": "Downsview Park", "kind": "documentary_depth_range", "value": 20, "use": "depth", "depth": 22.5, "at": "ttc-station-downsview-park", "sigma": 2.5, "class": "D", "note": "RCCAO: TYSSE stops are 20 to 25 m deep" },
+    { "line": "1", "location": "Highway 407", "kind": "ground_surface_range", "value": 190, "use": "skip", "note": "a check of datum block tysse-2009 against the lidar (common/transit-line-geometry.test.ts), not a rail control" },
+
+    { "line": "5", "location": "Keelesdale", "kind": "design_station_chainage", "value": 106700, "use": "chainage", "at": "ttc-station-keelesdale" },
+    { "line": "5", "location": "Caledonia", "kind": "design_station_chainage", "value": 107460, "use": "chainage", "at": "ttc-station-caledonia" },
+    { "line": "5", "location": "Fairbank", "kind": "design_station_chainage", "value": 108780, "use": "chainage", "at": "ttc-station-fairbank" },
+    { "line": "5", "location": "Oakwood", "kind": "design_station_chainage", "value": 109420, "use": "chainage", "at": "ttc-station-oakwood" },
+    { "line": "5", "location": "Cedarvale", "kind": "design_station_chainage", "value": 109990, "use": "chainage", "at": "ttc-station-cedarvale" },
+    { "line": "5", "location": "Forest Hill", "kind": "design_station_chainage", "value": 110860, "use": "chainage", "at": "ttc-station-forest-hill" },
+    { "line": "5", "location": "Chaplin", "kind": "design_station_chainage", "value": 111520, "use": "chainage", "at": "ttc-station-chaplin" },
+    { "line": "5", "location": "Avenue", "kind": "design_station_chainage", "value": 112300, "use": "chainage", "at": "ttc-station-avenue" },
+    { "line": "5", "location": "Eglinton", "kind": "design_station_chainage", "value": 113140, "use": "chainage", "at": "ttc-station-eglinton" },
+    { "line": "5", "location": "Mount Pleasant", "kind": "design_station_chainage", "value": 113920, "use": "chainage", "at": "ttc-station-mount-pleasant" },
+    { "line": "5", "location": "Leaside", "kind": "design_station_chainage", "value": 114960, "use": "chainage", "at": "ttc-station-leaside" },
+    { "line": "5", "location": "Laird", "kind": "design_station_chainage", "value": 116040, "use": "chainage", "at": "ttc-station-laird" },
+    { "line": "5", "location": "Eglinton", "kind": "existing_pedestrian_tunnel_level", "value": 156.06, "use": "skip", "note": "not the rail" },
+    { "line": "5", "location": "Eglinton", "kind": "design_mezzanine_level", "value": 146.83, "use": "skip", "note": "not the rail" },
+    { "line": "5", "location": "Eglinton", "kind": "design_platform_level", "value": 141.88, "use": "elevation", "at": "ttc-station-eglinton", "datum": "epr-2010", "sigma": 0.75, "class": "C", "note": "2010 EPR station section, 'LRT platform level' 141.88 m: the level the sheets' LRT profile runs through the station at (141.88–141.92 m on T21R), so taken as the rail's" },
+    { "line": "5", "location": "Mount Pleasant", "kind": "design_top_of_rail", "value": 141, "use": "elevation", "at": "ttc-station-mount-pleasant", "datum": "epr-2010", "sigma": 0.75, "class": "C", "note": "2010 EPR T22R and T22AR, note 2: 'ASSUME ECLRT TOP OF RAIL AT EL. 141 THRU STATION'" },
+    { "line": "5", "location": "Eglinton", "kind": "inferred_drawing_reference_elevation", "value": 161.96, "use": "skip", "note": "used as the reference of datum block eglinton-epr-2010" }
+  ]
+}

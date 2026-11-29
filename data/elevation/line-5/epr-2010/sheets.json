@@ -1,0 +1,434 @@
+{
+ "about": "The 2010 EPR's tunnel-section plan and profile sheets (EA_complete.pdf), and their calibration as read off each sheet: `start` is the chainage at the profile panel's left edge (the title's 'PLAN AND PROFILE STA <start> TO STA <start + 350>'), `labels` two labelled elevation lines (metres) with the y (page points, from the top) of their label; scripts/epr-profiles.ts snaps each to its grid line. Read 2026-11-28 from 80 dpi renders. T22AR (page 226), Mount Pleasant station's detail, repeats T22R and T23R and isn't listed; its note 'ASSUME ECLRT TOP OF RAIL AT EL. 141 THRU STATION' is a control (data/elevation/controls.json).",
+ "source": "https://assets.metrolinx.com/image/upload/Images/Metrolinx/EA_complete.pdf",
+ "sha256": "4758aa497aac75fe6b86c72697b506d5acb55934510554a34745014fe4bfa18f",
+ "sheets": [
+  {
+   "sheet": "T1R",
+   "page": 192,
+   "start": 106150,
+   "labels": [
+    {
+     "elevation": 130,
+     "y": 493.5
+    },
+    {
+     "elevation": 110,
+     "y": 635
+    }
+   ]
+  },
+  {
+   "sheet": "T2R",
+   "page": 193,
+   "start": 106500,
+   "labels": [],
+   "note": "No elevation labels or stationing on the sheet (Keele station); stationing between T1R's end and T3's start, its elevations by continuity with them at its 1:400 scale"
+  },
+  {
+   "sheet": "T3",
+   "page": 195,
+   "start": 106850,
+   "labels": [
+    {
+     "elevation": 140,
+     "y": 464
+    },
+    {
+     "elevation": 120,
+     "y": 606
+    }
+   ]
+  },
+  {
+   "sheet": "T4",
+   "page": 196,
+   "start": 107200,
+   "labels": [
+    {
+     "elevation": 150,
+     "y": 465
+    },
+    {
+     "elevation": 130,
+     "y": 606.5
+    }
+   ]
+  },
+  {
+   "sheet": "T5",
+   "page": 197,
+   "start": 107550,
+   "labels": [
+    {
+     "elevation": 150,
+     "y": 492.5
+    },
+    {
+     "elevation": 130,
+     "y": 635
+    }
+   ]
+  },
+  {
+   "sheet": "T6R",
+   "page": 198,
+   "start": 107900,
+   "labels": [
+    {
+     "elevation": 170,
+     "y": 412.5
+    },
+    {
+     "elevation": 150,
+     "y": 550
+    }
+   ]
+  },
+  {
+   "sheet": "T7",
+   "page": 199,
+   "start": 108250,
+   "labels": [
+    {
+     "elevation": 170,
+     "y": 464.5
+    },
+    {
+     "elevation": 150,
+     "y": 606
+    }
+   ]
+  },
+  {
+   "sheet": "T8",
+   "page": 200,
+   "start": 108600,
+   "labels": [
+    {
+     "elevation": 170,
+     "y": 496.5
+    },
+    {
+     "elevation": 150,
+     "y": 636.5
+    }
+   ]
+  },
+  {
+   "sheet": "T9",
+   "page": 201,
+   "start": 108950,
+   "labels": [
+    {
+     "elevation": 170,
+     "y": 493
+    },
+    {
+     "elevation": 150,
+     "y": 635
+    }
+   ]
+  },
+  {
+   "sheet": "T10",
+   "page": 202,
+   "start": 109300,
+   "labels": [
+    {
+     "elevation": 160,
+     "y": 522
+    },
+    {
+     "elevation": 140,
+     "y": 663
+    }
+   ]
+  },
+  {
+   "sheet": "T11R",
+   "page": 203,
+   "start": 109650,
+   "labels": [
+    {
+     "elevation": 180,
+     "y": 411.5
+    },
+    {
+     "elevation": 160,
+     "y": 550
+    }
+   ]
+  },
+  {
+   "sheet": "T12R",
+   "page": 209,
+   "start": 110000,
+   "labels": [
+    {
+     "elevation": 180,
+     "y": 411.5
+    },
+    {
+     "elevation": 160,
+     "y": 552
+    }
+   ]
+  },
+  {
+   "sheet": "T13R",
+   "page": 210,
+   "start": 110350,
+   "labels": [
+    {
+     "elevation": 170,
+     "y": 493.5
+    },
+    {
+     "elevation": 150,
+     "y": 636
+    }
+   ]
+  },
+  {
+   "sheet": "T14R",
+   "page": 211,
+   "start": 110700,
+   "labels": [
+    {
+     "elevation": 180,
+     "y": 465
+    },
+    {
+     "elevation": 160,
+     "y": 606.5
+    }
+   ]
+  },
+  {
+   "sheet": "T15R",
+   "page": 212,
+   "start": 111050,
+   "labels": [
+    {
+     "elevation": 180,
+     "y": 437
+    },
+    {
+     "elevation": 160,
+     "y": 579
+    }
+   ]
+  },
+  {
+   "sheet": "T16R",
+   "page": 213,
+   "start": 111400,
+   "labels": [
+    {
+     "elevation": 180,
+     "y": 411.5
+    },
+    {
+     "elevation": 160,
+     "y": 550.5
+    }
+   ]
+  },
+  {
+   "sheet": "T17R",
+   "page": 214,
+   "start": 111750,
+   "labels": [
+    {
+     "elevation": 180,
+     "y": 411.5
+    },
+    {
+     "elevation": 160,
+     "y": 549.5
+    }
+   ]
+  },
+  {
+   "sheet": "T18R",
+   "page": 215,
+   "start": 112100,
+   "labels": [
+    {
+     "elevation": 180,
+     "y": 411.5
+    },
+    {
+     "elevation": 160,
+     "y": 549.5
+    }
+   ]
+  },
+  {
+   "sheet": "T19R",
+   "page": 216,
+   "start": 112450,
+   "labels": [
+    {
+     "elevation": 160,
+     "y": 523
+    },
+    {
+     "elevation": 140,
+     "y": 663
+    }
+   ]
+  },
+  {
+   "sheet": "T20R",
+   "page": 217,
+   "start": 112800,
+   "labels": [
+    {
+     "elevation": 160,
+     "y": 465.5
+    },
+    {
+     "elevation": 140,
+     "y": 606
+    }
+   ]
+  },
+  {
+   "sheet": "T21R",
+   "page": 224,
+   "start": 113150,
+   "labels": [
+    {
+     "elevation": 160,
+     "y": 465.5
+    },
+    {
+     "elevation": 140,
+     "y": 606
+    }
+   ]
+  },
+  {
+   "sheet": "T22R",
+   "page": 225,
+   "start": 113500,
+   "labels": [
+    {
+     "elevation": 160,
+     "y": 464.5
+    },
+    {
+     "elevation": 140,
+     "y": 606.5
+    }
+   ]
+  },
+  {
+   "sheet": "T23R",
+   "page": 227,
+   "start": 113850,
+   "labels": [
+    {
+     "elevation": 160,
+     "y": 465.5
+    },
+    {
+     "elevation": 140,
+     "y": 606
+    }
+   ]
+  },
+  {
+   "sheet": "T24R",
+   "page": 228,
+   "start": 114200,
+   "labels": [
+    {
+     "elevation": 160,
+     "y": 464
+    },
+    {
+     "elevation": 140,
+     "y": 606.5
+    }
+   ]
+  },
+  {
+   "sheet": "T25R",
+   "page": 229,
+   "start": 114550,
+   "labels": [
+    {
+     "elevation": 160,
+     "y": 411.5
+    },
+    {
+     "elevation": 140,
+     "y": 550
+    }
+   ]
+  },
+  {
+   "sheet": "T26R",
+   "page": 230,
+   "start": 114900,
+   "labels": [
+    {
+     "elevation": 140,
+     "y": 522
+    },
+    {
+     "elevation": 120,
+     "y": 663.5
+    }
+   ]
+  },
+  {
+   "sheet": "T27R",
+   "page": 231,
+   "start": 115250,
+   "labels": [
+    {
+     "elevation": 140,
+     "y": 436
+    },
+    {
+     "elevation": 120,
+     "y": 578.5
+    }
+   ]
+  },
+  {
+   "sheet": "T28R",
+   "page": 232,
+   "start": 115600,
+   "labels": [
+    {
+     "elevation": 140,
+     "y": 436
+    },
+    {
+     "elevation": 120,
+     "y": 578.5
+    }
+   ]
+  },
+  {
+   "sheet": "T29R",
+   "page": 233,
+   "start": 115950,
+   "labels": [
+    {
+     "elevation": 140,
+     "y": 436
+    },
+    {
+     "elevation": 120,
+     "y": 578.5
+    }
+   ]
+  }
+ ]
+}

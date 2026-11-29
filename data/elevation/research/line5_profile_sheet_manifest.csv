@@ -1,0 +1,20 @@
+sheet,start_m,end_m,source_url,notes
+T3,106850,107200,https://assets.metrolinx.com/image/upload/Images/Metrolinx/EA_complete.pdf,1:1000 H / 1:400 V
+W15R,,,https://assets.metrolinx.com/image/upload/Images/Metrolinx/EA_complete.pdf,West surface; range not in recovered report
+T12,110000,110350,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T13,110350,110700,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T14,110700,111050,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T15,111050,111400,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T16,111400,111750,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T17,111750,112100,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T18,112100,112450,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T19,112450,112800,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T20,112800,113150,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T21,113150,113500,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T22,113500,113850,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T23,113850,114200,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T24,114200,114550,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T25,114550,114900,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T26,114900,115250,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T27,115250,115600,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use
+T28,115600,115950,https://lrt.daxack.ca/blog/presentations/EglintonCrosstownReport/ttr_epr_2010-03-09-section-3-g.pdf,350 m sheet range derived from reported contiguous sequence T12–T28; verify individual sheet before use

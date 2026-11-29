@@ -1,0 +1,13 @@
+{
+  "station_records": 94,
+  "station_counts": {
+    "1": 38,
+    "2": 31,
+    "5": 25
+  },
+  "numerical_controls": 56,
+  "line5_sheet_records": 19,
+  "normalized_tor_records": 0,
+  "verified_coordinate_records": 0,
+  "original_zip_recovered": false
+}

@@ -28,8 +28,10 @@ const degrees = (radians: number) => (radians * 180) / Math.PI;
 const onSection = (pose: CarPose, car: number, x: number) => {
   const along = x - carAnchor(STREETCAR_CARS[car]);
   return {
-    x: pose.point.x + pose.heading.x * along,
-    y: pose.point.y + pose.heading.y * along,
+    // Along the section, tipped to its pitch.
+    x: pose.point.x + pose.heading.x * along * Math.cos(pose.pitch),
+    y: pose.point.y + pose.heading.y * along * Math.cos(pose.pitch),
+    z: pose.point.z + along * Math.sin(pose.pitch),
   };
 };
 
@@ -102,7 +104,7 @@ test("round a 15 m street corner the bogies and joints stay on the rail", () => 
   STREETCAR_JOINTS.forEach((joint, i) => {
     const behind = onSection(poses[i], i, joint);
     const ahead = onSection(poses[i + 1], i + 1, joint);
-    const gap = Math.hypot(behind.x - ahead.x, behind.y - ahead.y);
+    const gap = Math.hypot(behind.x - ahead.x, behind.y - ahead.y, behind.z - ahead.z);
     assert.ok(gap < 0.05, `joint ${i + 1} pulls ${gap} m apart`);
   });
 });
@@ -127,7 +129,7 @@ test("streetcar sections stay joined along every streetcar route, both tracks", 
           const ahead = onSection(poses[i + 1], i + 1, joint);
           worstGap = Math.max(
             worstGap,
-            Math.hypot(behind.x - ahead.x, behind.y - ahead.y),
+            Math.hypot(behind.x - ahead.x, behind.y - ahead.y, behind.z - ahead.z),
           );
           worstBend = Math.max(
             worstBend,

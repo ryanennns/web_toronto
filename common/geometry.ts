@@ -144,6 +144,8 @@ export function trackPoint(track: Track, distance: number): Vector3D {
 export interface CarPose {
   point: Vector3D;
   heading: { x: number; y: number };
+  // Radians nose-up, from its trucks' heights: a car rides the grade.
+  pitch: number;
 }
 
 export function articulate(
@@ -159,6 +161,7 @@ export function articulate(
     return {
       point: { x: (r.x + f.x) / 2, y: (r.y + f.y) / 2, z: (r.z + f.z) / 2 },
       heading: { x: (f.x - r.x) / flat, y: (f.y - r.y) / flat },
+      pitch: Math.atan2(f.z - r.z, flat),
     };
   });
 }

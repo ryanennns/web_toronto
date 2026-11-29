@@ -121,11 +121,9 @@ test("every stop has its own point, near its station", () => {
   const stations = new Map(state.transitStations.map((s) => [s.id, s]));
   for (const stop of state.transitLines.flatMap((line) => line.stops)) {
     const station = toLocal(stations.get(stop.station_id)!.location);
-    const gap = Math.hypot(
-      stop.point.x - station.x,
-      stop.point.y - station.y,
-      stop.point.z - station.z,
-    );
+    // Over the ground: the stop's z is its rail's elevation, the station's
+    // location has none.
+    const gap = Math.hypot(stop.point.x - station.x, stop.point.y - station.y);
     assert.ok(gap < 250, `${stop.id} is ${gap.toFixed(0)} m from its station`);
   }
 });

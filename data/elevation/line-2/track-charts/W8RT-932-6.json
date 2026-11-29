@@ -1,0 +1,55 @@
+{
+  "drawing": "W8RT-932-6 B",
+  "title": "Track Chart, Bloor Danforth Subway, STA 638+06 to STA 713+27",
+  "source": "https://stevemunro.ca/wp-content/uploads/2024/12/line-2-atc-part-8.pdf",
+  "page": 38,
+  "scale": "1 in = 400 ft horizontal, 1 in = 20 ft vertical",
+  "stated_datum": "ELEVATIONS SHOWN ARE TO CITY DATUM",
+  "datum": "ttc-city-datum",
+  "units": "stations of 100 ft; elevations in ft",
+  "read": "2026-11-28, as for W8RT-932-4. The axis isn't labelled in the part read; stations from the match lines (638+06, 713+27) at 30.45 px a station.",
+  "points": [
+    { "sta": 638.06, "z": 343.94, "what": "match line STA 638+06; both tracks' BVC, 200 ft VC" },
+    { "sta": 657.38, "z": 348.62, "what": "both tracks' EVC, PI 348.32; then +0.30%" },
+    { "sta": 662.38, "z": 350.12, "what": "BVC, 200 ft VC" },
+    { "sta": 664.38, "z": 351.058, "what": "EVC; PI 350.42 from the +0.30% and +0.6380% grades (printed 350.505)" },
+    { "sta": 674.37, "z": 357.43, "what": "BVC, 200 ft VC, after +0.6380%" },
+    { "sta": 676.37, "z": 358.37, "what": "EVC; PI 358.068 from the grades (printed 357.985)" },
+    { "sta": 681.37, "z": 359.87, "what": "BVC, 200 ft VC, after +0.30%" },
+    { "sta": 683.37, "z": 360.89, "what": "EVC; PI 360.17 from the +0.30% and +0.7155% grades (printed 360.27)" },
+    { "sta": 696.55, "z": 370.32, "what": "BVC, 200 ft VC, after +0.7155%" },
+    { "sta": 698.55, "z": 374.11, "what": "EVC; PI 371.04 from the grades (printed 371.62)" },
+    { "sta": 700.8, "z": 380.94, "what": "BVC, 200 ft VC, after +3.0758%" },
+    { "sta": 702.8, "z": 384.51, "what": "EVC (PI printed 383.32; 384.02–384.21 from the grades)" },
+    { "sta": 710.24, "z": 386.56, "what": "BVC, 200 ft VC, after +0.30%" },
+    { "sta": 712.24, "z": 388.70, "what": "EVC; PI 386.86 and +1.843% beyond (EVC printed 388.70 or 389.70: 388.70 closes to the match line)" },
+    { "sta": 713.27, "z": 390.55, "what": "match line STN 713+27 to drawing for east extension" }
+  ],
+  "tracks": {
+    "about": "Through the Greenwood wye the two tracks part (a grade separation): each one's own points between 638+06 and 657.38. The line's profile there is their mean.",
+    "westbound": [
+      { "sta": 638.06, "z": 343.94, "what": "BVC, 200 ft VC" },
+      { "sta": 640.06, "z": 345.09, "what": "EVC; PI 343.64 from the -0.30% and +1.4472% grades (printed 344.08)" },
+      { "sta": 647.59, "z": 355.99, "what": "BVC, 400 ft VC, after +1.4472%" },
+      { "sta": 651.59, "z": 355.77, "what": "EVC; PI 358.88 from the +1.4472% and -1.5542% grades (printed 357.38)" },
+      { "sta": 655.38, "z": 349.874, "what": "BVC, 200 ft VC, after -1.5542%" },
+      { "sta": 657.38, "z": 348.62, "what": "EVC; PI 348.32" }
+    ],
+    "eastbound": [
+      { "sta": 638.06, "z": 343.94, "what": "BVC, 200 ft VC" },
+      { "sta": 640.06, "z": 340.59, "what": "EVC; PI 343.64 from the -0.30% and -3.0489% grades (printed 342.95)" },
+      { "sta": 642.76, "z": 332.36, "what": "BVC, 200 ft VC, after -3.0489%" },
+      { "sta": 644.76, "z": 330.31, "what": "EVC; PI 329.31, then +1.0%" },
+      { "sta": 649.95, "z": 335.50, "what": "BVC, 200 ft VC, after +1.0%" },
+      { "sta": 651.95, "z": 338.68, "what": "EVC; PI 336.50 from the +1.0% and +2.1768% grades (printed 336.79)" },
+      { "sta": 655.38, "z": 346.14, "what": "BVC, 200 ft VC, after +2.1768%" },
+      { "sta": 657.38, "z": 348.62, "what": "EVC; PI 348.32 (printed 347.85)" }
+    ]
+  },
+  "stations": [
+    { "name": "Greenwood", "sta": 660.1 },
+    { "name": "Coxwell", "sta": 679.1 },
+    { "name": "Woodbine", "sta": 704.9 }
+  ],
+  "stations_read": "box centres from a 200 dpi render of the TRACKS AND ALIGNMENT panel, about ±0.3 station"
+}

@@ -40,20 +40,19 @@ const PLATFORM_WIDTH = 4;
 const PLATFORM_HEIGHT = 1.11;
 // Streetcars stop at the kerb or a low island, not a high platform.
 const STREETCAR_PLATFORM_HEIGHT = 0.3;
-// Each subway or LRT line sits one level below the one before it, in server
-// order, so Line 2 runs under Line 1 where they cross (as at Bloor-Yonge).
-// Streetcars ride the ground: their geometry's z is the street's elevation
-// above the lake (scripts/elevate-lines.ts), times the terrain's relief,
-// from a lake level a level above Line 1.
-const LEVEL_DEPTH = 12;
-const STREETCAR_LEVEL = LEVEL_DEPTH;
-// The terrain cover is the ground the streetcars stand on: it rises from the
-// same lake level with the same relief. Its mesh only approximates the
+// Every line's geometry has z, its rail's elevation above the lake
+// (scripts/elevate-lines.ts): a streetcar's is the street's, a subway's or
+// Line 5's its profile, under the ground in its tunnels and on it in the
+// open. The scene's y is that times the terrain's relief, from the lake at
+// LAKE_LEVEL.
+const LAKE_LEVEL = 0;
+// The terrain cover is the ground the open track stands on: it rises from
+// the same lake level with the same relief. Its mesh only approximates the
 // ground, coming within 0.3 m of a street's track at relief 1 (and the
 // tracks are smoothed again here), so it's sunk a little under, in
 // proportion, or the cars would sink into it.
 const terrainSink = (relief: number) => 0.2 + 0.65 * relief;
-const terrainFloat = (relief: number) => STREETCAR_LEVEL - terrainSink(relief);
+const terrainFloat = (relief: number) => LAKE_LEVEL - terrainSink(relief);
 
 const toScene = (p: Vector3D, lift = 0) =>
   new THREE.Vector3(p.x, p.z + lift, -p.y);
@@ -123,12 +122,12 @@ function syncTerrain() {
   terrain.setRelief(relief);
   terrain.setFloat(terrainFloat(relief));
   terrainReliefValue.textContent = `${relief.toFixed(1)}×`;
-  terrainStatus.textContent = `lake +${STREETCAR_LEVEL} m, ground to +${Math.round(STREETCAR_LEVEL + terrain.range * relief)} m`;
+  terrainStatus.textContent = `ground to ${Math.round(terrain.range * relief)} m over the lake`;
 }
 for (const input of [terrainShow, terrainOpacity, terrainRelief])
   input.addEventListener("input", syncTerrain);
-// The streetcars follow the relief too, once the slider's let go: their
-// tracks and platforms are rebuilt at it.
+// The lines follow the relief too, once the slider's let go: their tracks
+// and platforms are rebuilt at it.
 const relief = () => Number(terrainRelief.value);
 terrainRelief.addEventListener("change", () => buildRoutes());
 loadTerrain(import.meta.env.BASE_URL, renderer).then(
@@ -200,10 +199,17 @@ interface LineView {
   geometry: TransitLineGeometry;
   level: number;
   tracks: { inStopOrder: LineTrack; reverse: LineTrack };
+  // The lowest point of its track in the scene.
+  lowest: number;
 }
+const lowestOf = (geometry: TransitLineGeometry) =>
+  geometry.segments.reduce(
+    (low, s) => s.path.reduce((l, p) => Math.min(l, p.z), low),
+    Infinity,
+  );
 const views = new Map<string, LineView>();
 
-// The geometry at its level, its own heights (a streetcar's ground) scaled.
+// The geometry at its level, its heights scaled by the relief.
 const lowered = (
   geometry: TransitLineGeometry,
   level: number,
@@ -217,7 +223,7 @@ const lowered = (
 });
 
 // Smoothing is the slow part of building a line's tracks, and is linear,
-// so it's done once per geometry and the level and scale applied after.
+// so it's done once per geometry and the level and relief applied after.
 const smoothed = new WeakMap<TransitLineGeometry, TransitLineGeometry>();
 function smoothOnce(geometry: TransitLineGeometry) {
   let smooth = smoothed.get(geometry);
@@ -246,22 +252,20 @@ function buildRoutes() {
   }
   views.clear();
   if (!state) return;
-  let below = 0;
   state.transitLines.forEach((line) => {
     const geometry = state!.transitLineGeometries.find(
       (g) => g.line_id === line.id,
     );
     if (!geometry) return;
-    const street = line.mode === "streetcar";
-    const level = street ? STREETCAR_LEVEL : -below++ * LEVEL_DEPTH;
-    const smooth = lowered(smoothOnce(geometry), level, street ? relief() : 1);
+    const level = LAKE_LEVEL;
+    const smooth = lowered(smoothOnce(geometry), level, relief());
     const tracks = {
       inStopOrder: createLineTrack(
         offsetLineGeometry(smooth, TRACK_SPACING / 2),
       ),
       reverse: createLineTrack(offsetLineGeometry(smooth, -TRACK_SPACING / 2)),
     };
-    views.set(line.id, { geometry, level, tracks });
+    views.set(line.id, { geometry, level, tracks, lowest: lowestOf(smooth) });
     const group = new THREE.Group();
     group.name = `${line.name} tracks`;
     group.add(
@@ -274,8 +278,9 @@ function buildRoutes() {
     );
     route.add(group);
   });
-  const lowest = Math.min(0, ...[...views.values()].map((v) => v.level));
-  ground.position.y = lowest - 0.05;
+  // The backdrop under the lowest rail (below the lake under downtown).
+  const lowest = Math.min(LAKE_LEVEL, ...[...views.values()].map((v) => v.lowest));
+  ground.position.y = lowest - 1;
 }
 
 function platforms(
@@ -415,7 +420,10 @@ setInterval(() => {
 const matrix = new THREE.Matrix4();
 const anchorOffset = new THREE.Matrix4();
 const rotation = new THREE.Quaternion();
+const pitched = new THREE.Quaternion();
 const up = new THREE.Vector3(0, 1, 0);
+// A car's own across axis: pitching about it lifts its nose (+x).
+const across = new THREE.Vector3(0, 0, 1);
 const unitScale = new THREE.Vector3(1, 1, 1);
 
 interface Placed {
@@ -468,7 +476,10 @@ function place(
 
 function setCarMatrices(fleet: TrainFleet, train: number, poses: CarPose[]) {
   poses.forEach((pose, car) => {
-    rotation.setFromAxisAngle(up, yawOf(pose.heading));
+    // Turned to its heading, then tipped to the grade it's on.
+    rotation
+      .setFromAxisAngle(up, yawOf(pose.heading))
+      .multiply(pitched.setFromAxisAngle(across, pose.pitch));
     matrix.compose(toScene(pose.point), rotation, unitScale);
     anchorOffset.makeTranslation(-carAnchor(fleet.cars[car]), 0, 0);
     matrix.multiply(anchorOffset);

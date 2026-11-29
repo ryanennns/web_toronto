@@ -1,0 +1,386 @@
+{
+  "line": "line-2",
+  "source": "https://api.openstreetmap.org/api/0.6/relation/7885232/full.json",
+  "relation_version": 46,
+  "attribution": "Track data (c) OpenStreetMap contributors, ODbL 1.0.",
+  "length": 26349.4,
+  "spans": [
+    {
+      "from": 0,
+      "to": 2355,
+      "kind": "tunnel",
+      "layer": -2,
+      "ways": [
+        1456842762,
+        993338613,
+        993338609,
+        993338614
+      ]
+    },
+    {
+      "from": 2355,
+      "to": 2575,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        35981471
+      ]
+    },
+    {
+      "from": 2575,
+      "to": 2645,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        35974314
+      ]
+    },
+    {
+      "from": 2645,
+      "to": 3045,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        681630570,
+        992604650
+      ]
+    },
+    {
+      "from": 3045,
+      "to": 3115,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        681630569
+      ]
+    },
+    {
+      "from": 3115,
+      "to": 4565,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        992604654,
+        992604651
+      ]
+    },
+    {
+      "from": 4565,
+      "to": 4595,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        35981460
+      ]
+    },
+    {
+      "from": 4595,
+      "to": 4985,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        35981461
+      ]
+    },
+    {
+      "from": 4985,
+      "to": 5025,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        35981472
+      ]
+    },
+    {
+      "from": 5025,
+      "to": 5145,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        35981473
+      ]
+    },
+    {
+      "from": 5145,
+      "to": 6015,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        992604647
+      ]
+    },
+    {
+      "from": 6015,
+      "to": 10765,
+      "kind": "tunnel",
+      "layer": -2,
+      "ways": [
+        35928486
+      ]
+    },
+    {
+      "from": 10765,
+      "to": 10895,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        992610978
+      ]
+    },
+    {
+      "from": 10895,
+      "to": 11035,
+      "kind": "tunnel",
+      "layer": -2,
+      "ways": [
+        992610979
+      ]
+    },
+    {
+      "from": 11035,
+      "to": 11175,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        992610977
+      ]
+    },
+    {
+      "from": 11175,
+      "to": 11645,
+      "kind": "bridge",
+      "layer": 2,
+      "ways": [
+        195244983
+      ]
+    },
+    {
+      "from": 11645,
+      "to": 11985,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        993322528,
+        195244988
+      ]
+    },
+    {
+      "from": 11985,
+      "to": 12085,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        993322525
+      ]
+    },
+    {
+      "from": 12085,
+      "to": 13245,
+      "kind": "tunnel",
+      "layer": -2,
+      "ways": [
+        993322524,
+        550878814,
+        993322521
+      ]
+    },
+    {
+      "from": 13245,
+      "to": 14955,
+      "kind": "tunnel",
+      "layer": -3,
+      "ways": [
+        550878810
+      ]
+    },
+    {
+      "from": 14955,
+      "to": 19105,
+      "kind": "tunnel",
+      "layer": -2,
+      "ways": [
+        993316061,
+        993316058,
+        993316060,
+        993193785,
+        993192619,
+        550878816,
+        993192615,
+        993192617
+      ]
+    },
+    {
+      "from": 19105,
+      "to": 19255,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        868277422,
+        1096836670
+      ]
+    },
+    {
+      "from": 19255,
+      "to": 19575,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        42433261
+      ]
+    },
+    {
+      "from": 19575,
+      "to": 20265,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        993192623,
+        36357151
+      ]
+    },
+    {
+      "from": 20265,
+      "to": 20375,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        36357156
+      ]
+    },
+    {
+      "from": 20375,
+      "to": 20395,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        36357155
+      ]
+    },
+    {
+      "from": 20395,
+      "to": 20525,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        36357157
+      ]
+    },
+    {
+      "from": 20525,
+      "to": 20755,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        992966130
+      ]
+    },
+    {
+      "from": 20755,
+      "to": 21165,
+      "kind": "tunnel",
+      "layer": -2,
+      "ways": [
+        992966135
+      ]
+    },
+    {
+      "from": 21165,
+      "to": 22195,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        992966133,
+        36357154,
+        992966137
+      ]
+    },
+    {
+      "from": 22195,
+      "to": 22435,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        22999542,
+        551538984
+      ]
+    },
+    {
+      "from": 22435,
+      "to": 24285,
+      "kind": "tunnel",
+      "layer": -1,
+      "ways": [
+        27165797,
+        992955194,
+        992955193,
+        992955189,
+        992955191,
+        992955198,
+        992955200
+      ]
+    },
+    {
+      "from": 24285,
+      "to": 24415,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        27165795
+      ]
+    },
+    {
+      "from": 24415,
+      "to": 24505,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        27165794
+      ]
+    },
+    {
+      "from": 24505,
+      "to": 24635,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        27165796
+      ]
+    },
+    {
+      "from": 24635,
+      "to": 25225,
+      "kind": "tunnel",
+      "layer": -2,
+      "ways": [
+        8630814
+      ]
+    },
+    {
+      "from": 25225,
+      "to": 25365,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        27165645
+      ]
+    },
+    {
+      "from": 25365,
+      "to": 25415,
+      "kind": "bridge",
+      "layer": 1,
+      "ways": [
+        27165646
+      ]
+    },
+    {
+      "from": 25415,
+      "to": 26349.4,
+      "kind": "open",
+      "layer": 0,
+      "ways": [
+        5090562
+      ]
+    }
+  ]
+}

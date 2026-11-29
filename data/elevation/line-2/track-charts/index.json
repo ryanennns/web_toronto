@@ -1,0 +1,64 @@
+{
+  "about": "TTC Line 2 track charts, from the Line 2 ATC RFP (P77PW25002, December 2024) as split by Steve Munro: https://stevemunro.ca/ttc-atc-line-2-rfp/ (part 8, pages 35-42; scans, 600 dpi). Each transcribed chart has its own file: its main line's grade-break elevations as printed (checked against the printed grades), in feet, at stations of 100 ft, with the station boxes it shows. scripts/elevate-lines.ts registers the stations to the line by the station boxes and converts by the chart's datum block (data/elevation/controls.json).",
+  "charts": [
+    {
+      "drawing": "W8RT-932-3 BC",
+      "page": 35,
+      "stations": "296+20 to 430+00",
+      "datum": "City",
+      "file": "W8RT-932-3.json"
+    },
+    {
+      "drawing": "W8RT-932-4 B",
+      "page": 36,
+      "stations": "429+00 to 532+64",
+      "datum": "City",
+      "file": "W8RT-932-4.json"
+    },
+    {
+      "drawing": "W8RT-932-5 B",
+      "page": 37,
+      "stations": "532+64 to 638+06",
+      "datum": "City",
+      "file": "W8RT-932-5.json"
+    },
+    {
+      "drawing": "W8RT-932-6 B",
+      "page": 38,
+      "stations": "638+06 to 713+27",
+      "datum": "City",
+      "file": "W8RT-932-6.json"
+    },
+    {
+      "drawing": "W8RT-932-9/1",
+      "page": 39,
+      "stations": "780+42 to 858+42",
+      "datum": "Geodetic",
+      "file": null,
+      "why_not": "Victoria Park to Warden, open track on OSM (tied to the lidar already); this scan's small figures didn't check against its grades as read (1-8 ft out), so they're not transcribed rather than guessed"
+    },
+    {
+      "drawing": "W8RT-932-10 ABC",
+      "page": 40,
+      "stations": "197+15 to 296+20",
+      "datum": "Geodetic",
+      "file": "W8RT-932-10.json"
+    },
+    {
+      "drawing": "W8RT-932-11 ABC(D)",
+      "page": 41,
+      "stations": "114+24 to 197+15",
+      "datum": "Geodetic",
+      "file": "W8RT-932-11.json"
+    },
+    {
+      "drawing": "W8RT-932-19/1",
+      "page": 42,
+      "stations": "858+41 to 943+45",
+      "datum": "not read",
+      "file": null,
+      "why_not": "Warden to Kennedy, mostly open track on OSM; as W8RT-932-9/1"
+    }
+  ],
+  "missing": "No chart in parts 7 or 8 covers Kipling to about 114+24, or 713+27 to 780+42 (Main Street); the RFP's CBTC overview lists 16 charts (W8RT-932-3 to -20, WRT-3537-1 to -7). W8RT-932-9/1 and -19/1 (Victoria Park to Kennedy) are left untranscribed (above)."
+}

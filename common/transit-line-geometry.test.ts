@@ -74,7 +74,8 @@ for (const { dir, minTrack, maxTrack } of [
   test(`${dir}: each stop is within 250 m of its station`, () => {
     for (const stop of line.stops) {
       const station = toLocal(stations.get(stop.station_id)!.location);
-      const distance = gap(stop.point, station);
+      // Over the ground: a station's location has no height.
+      const distance = Math.hypot(stop.point.x - station.x, stop.point.y - station.y);
       assert.ok(distance < 250, `${stop.id} is ${distance} m from its station`);
     }
   });

@@ -106,6 +106,41 @@ export function distancesAlong(path: Vector3D[]): number[] {
   return out;
 }
 
+// Points every `spacing` metres along the path (over the ground), from its
+// start to its end, given each point's distance along it (distancesAlong).
+export function pointsEvery(path: Vector3D[], along: number[], spacing: number): Vector3D[] {
+  const length = along.at(-1) ?? 0;
+  const count = Math.floor(length / spacing + 1e-9) + 1;
+  const out: Vector3D[] = [];
+  let k = 0;
+  for (let j = 0; j < count; j++) {
+    const s = j * spacing;
+    while (k < path.length - 2 && along[k + 1] < s) k++;
+    if (path.length < 2) {
+      out.push({ ...path[0] });
+      continue;
+    }
+    const t = (s - along[k]) / (along[k + 1] - along[k] || 1);
+    out.push({
+      x: path[k].x + (path[k + 1].x - path[k].x) * t,
+      y: path[k].y + (path[k + 1].y - path[k].y) * t,
+      z: path[k].z + (path[k + 1].z - path[k].z) * t,
+    });
+  }
+  return out;
+}
+
+// A line's geometry as one path, densified segment by segment so every stop
+// stays a point of it, with each point's distance along it.
+export function wholePath(
+  segments: Array<{ path: Vector3D[] }>,
+  step: number,
+): { segments: Vector3D[][]; whole: Vector3D[]; along: number[] } {
+  const dense = segments.map((s) => densifyPath(s.path, step));
+  const whole = dense.flatMap((path, i) => (i ? path.slice(1) : path));
+  return { segments: dense, whole, along: distancesAlong(whole) };
+}
+
 // The steepest grade (rise over run) over any `run` metres of a profile
 // sampled every `spacing` metres.
 export function steepestGrade(profile: number[], spacing: number, run: number): number {
